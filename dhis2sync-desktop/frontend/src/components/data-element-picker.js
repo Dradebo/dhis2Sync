@@ -88,32 +88,32 @@ export class DataElementPicker {
         const indeterminate = this.selectedIds.size > 0 && this.selectedIds.size < this.elements.length;
 
         const html = `
-            <div class="card bg-light border-0">
-                <div class="card-body p-2">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <div class="fw-bold small text-muted">Required Data Elements</div>
-                        <div class="badge bg-secondary">${this.selectedIds.size} / ${this.elements.length}</div>
+            <div class="card border border-surface shadow-sm">
+                <div class="card-body p-3">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="fw-bold small text-secondary text-uppercase ls-1">Required Data Elements</div>
+                        <div class="badge bg-primary bg-opacity-10 text-primary">${this.selectedIds.size} / ${this.elements.length}</div>
                     </div>
                     
-                    <div class="input-group input-group-sm mb-2">
-                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-search"></i></span>
-                        <input type="text" class="form-control border-start-0" id="${this.containerId}-search" placeholder="Filter elements..." onkeyup="dataElementPicker_${this.containerId}.filter(this.value)">
+                    <div class="input-group input-group-sm mb-3">
+                        <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-search"></i></span>
+                        <input type="text" class="form-control border-start-0 ps-0" id="${this.containerId}-search" placeholder="Filter elements..." onkeyup="dataElementPicker_${this.containerId}.filter(this.value)">
                     </div>
 
-                    <div class="form-check mb-2 border-bottom pb-2">
+                    <div class="form-check mb-3 border-bottom pb-2">
                         <input class="form-check-input" type="checkbox" id="${this.containerId}-select-all" 
                             ${allSelected ? 'checked' : ''} 
                             onchange="dataElementPicker_${this.containerId}.toggleAll(this.checked)">
-                        <label class="form-check-label small fw-bold" for="${this.containerId}-select-all">
+                        <label class="form-check-label small fw-bold text-main" for="${this.containerId}-select-all">
                             Select All
                         </label>
                     </div>
 
-                    <div class="overflow-auto" style="max-height: 200px; background: white; border: 1px solid #dee2e6; border-radius: 4px;">
+                    <div class="overflow-auto custom-scrollbar" style="max-height: 250px; border-radius: 6px;">
                         <div class="list-group list-group-flush">
                             ${this.filteredElements.length > 0 ? this.filteredElements.map(de => `
-                                <label class="list-group-item list-group-item-action py-1 px-2 d-flex align-items-center" style="font-size: 0.9rem;">
-                                    <input class="form-check-input me-2 mt-0" type="checkbox" value="${de.id}" 
+                                <label class="list-group-item list-group-item-action py-2 px-2 d-flex align-items-center border-0 rounded mb-1" style="font-size: 0.9rem;">
+                                    <input class="form-check-input me-3 mt-0" type="checkbox" value="${de.id}" 
                                         ${this.selectedIds.has(de.id) ? 'checked' : ''} 
                                         onchange="dataElementPicker_${this.containerId}.toggleOne('${de.id}', this.checked)">
                                     <div class="text-truncate" title="${de.name}">
@@ -121,11 +121,11 @@ export class DataElementPicker {
                                     </div>
                                 </label>
                             `).join('') : `
-                                <div class="p-3 text-center text-muted small">No elements found</div>
+                                <div class="p-4 text-center text-muted small">No elements found</div>
                             `}
                         </div>
                     </div>
-                    <div class="form-text small mt-1">
+                    <div class="form-text small mt-2 text-muted">
                         <i class="bi bi-info-circle me-1"></i> Only selected elements will be checked for completeness.
                     </div>
                 </div>

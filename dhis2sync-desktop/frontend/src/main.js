@@ -78,16 +78,22 @@ class DHIS2SyncApp {
             <!-- Main Header -->
             <header class="main-header">
                 <div class="container">
-                    <div class="d-flex justify-content-between align-items-center">
+                    <div class="d-flex justify-content-between align-items-center position-relative" style="z-index: 2;">
                         <div>
-                            <h1 class="mb-1">DHIS2 Data Synchronization Tool</h1>
-                            <p class="mb-0 opacity-75">Manage data transfers and completeness between DHIS2 instances</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-3 bg-white bg-opacity-10 p-2">
+                                    <i class="bi bi-arrow-repeat fs-3"></i>
+                                </div>
+                                <div>
+                                    <h1 class="mb-0 fs-3">DHIS2 Sync</h1>
+                                    <p class="mb-0 opacity-75 small fw-light">Desktop Data Transfer Tool</p>
+                                </div>
+                            </div>
                         </div>
                         <div class="text-end">
-                            <div class="small opacity-75">Connection Status</div>
-                            <div>
-                                <span class="connection-status unknown"></span>
-                                <small id="connection-status-text">Ready to Connect</small>
+                            <div class="d-inline-flex align-items-center bg-white bg-opacity-10 rounded-pill px-3 py-2 border border-white border-opacity-10">
+                                <span class="connection-status unknown me-2"></span>
+                                <small id="connection-status-text" class="fw-medium">Ready to Connect</small>
                             </div>
                         </div>
                     </div>
@@ -99,27 +105,27 @@ class DHIS2SyncApp {
                 <!-- Navigation Tabs -->
                 <ul class="nav nav-tabs" id="mainTabs" role="tablist">
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="dashboard-tab" data-bs-toggle="tab" data-bs-target="#dashboard-pane" type="button" role="tab" aria-controls="dashboard-pane" aria-selected="true" aria-label="Dashboard - View recent activity and system status">
+                        <button class="nav-link active" id="dashboard-tab" data-bs-toggle="tab" data-bs-target="#dashboard-pane" type="button" role="tab" aria-controls="dashboard-pane" aria-selected="true">
                             <i class="tab-icon bi bi-speedometer2" aria-hidden="true"></i>Dashboard
                         </button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="settings-tab" data-bs-toggle="tab" data-bs-target="#settings-pane" type="button" role="tab" aria-controls="settings-pane" aria-selected="false" aria-label="Connections - Manage connection profiles and scheduled jobs">
+                        <button class="nav-link" id="settings-tab" data-bs-toggle="tab" data-bs-target="#settings-pane" type="button" role="tab" aria-controls="settings-pane" aria-selected="false">
                             <i class="tab-icon bi bi-hdd-network" aria-hidden="true"></i>Connections
                         </button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="transfer-tab" data-bs-toggle="tab" data-bs-target="#transfer-pane" type="button" role="tab" aria-controls="transfer-pane" aria-selected="false" aria-label="Transfer - Transfer data, metadata, and tracker events">
+                        <button class="nav-link" id="transfer-tab" data-bs-toggle="tab" data-bs-target="#transfer-pane" type="button" role="tab" aria-controls="transfer-pane" aria-selected="false">
                             <i class="tab-icon bi bi-arrow-left-right" aria-hidden="true"></i>Transfer
                         </button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="completeness-tab" data-bs-toggle="tab" data-bs-target="#completeness-pane" type="button" role="tab" aria-controls="completeness-pane" aria-selected="false" aria-label="Completeness - Assess data completeness and quality">
+                        <button class="nav-link" id="completeness-tab" data-bs-toggle="tab" data-bs-target="#completeness-pane" type="button" role="tab" aria-controls="completeness-pane" aria-selected="false">
                             <i class="tab-icon bi bi-check-circle" aria-hidden="true"></i>Completeness
                         </button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="audit-tab" data-bs-toggle="tab" data-bs-target="#audit-pane" type="button" role="tab" aria-controls="audit-pane" aria-selected="false" aria-label="Audit - Check for missing metadata before transfer">
+                        <button class="nav-link" id="audit-tab" data-bs-toggle="tab" data-bs-target="#audit-pane" type="button" role="tab" aria-controls="audit-pane" aria-selected="false">
                             <i class="tab-icon bi bi-shield-check" aria-hidden="true"></i>Audit
                         </button>
                     </li>
@@ -128,19 +134,19 @@ class DHIS2SyncApp {
                 <!-- Tab Content -->
                 <div class="tab-content" id="mainTabContent">
                     <!-- Dashboard Tab -->
-                    <div class="tab-pane fade show active" id="dashboard-pane" role="tabpanel" aria-labelledby="dashboard-tab">
-                        <div class="row">
+                    <div class="tab-pane fade show active fade-in-up" id="dashboard-pane" role="tabpanel" aria-labelledby="dashboard-tab">
+                        <div class="row g-4">
                             <div class="col-md-8">
-                                <div class="card">
-                                    <div class="card-header d-flex justify-content-between align-items-center">
-                                        <h5 class="mb-0">
-                                            <i class="bi bi-clock-history me-2"></i>Recent Jobs
-                                        </h5>
-                                        <button class="btn btn-sm btn-outline-primary" onclick="app.refreshJobHistory()">
-                                            <i class="bi bi-arrow-clockwise"></i>
-                                        </button>
+                                <div class="card h-100 border-0 shadow-sm">
+                                    <div class="card-header bg-transparent border-bottom-0 pt-4 px-4 pb-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h5 class="mb-0 fw-bold">Recent Activity</h5>
+                                            <button class="btn btn-sm btn-outline-secondary rounded-pill px-3" onclick="app.refreshJobHistory()">
+                                                <i class="bi bi-arrow-clockwise me-1"></i>Refresh
+                                            </button>
+                                        </div>
                                     </div>
-                                    <div class="card-body" id="job-history-container">
+                                    <div class="card-body p-4" id="job-history-container">
                                         <div class="d-flex justify-content-center py-4">
                                             <div class="spinner-border text-primary" role="status">
                                                 <span class="visually-hidden">Loading...</span>
@@ -151,41 +157,43 @@ class DHIS2SyncApp {
                             </div>
 
                             <div class="col-md-4">
-                                <div class="card mb-3">
-                                    <div class="card-header">
-                                        <h6 class="mb-0">Quick Actions</h6>
-                                    </div>
-                                    <div class="card-body">
-                                        <div class="d-grid gap-2">
-                                            <button class="btn btn-outline-primary" onclick="app.switchToTab('transfer-tab')">
-                                                <i class="bi bi-arrow-left-right me-1"></i>New Transfer
-                                            </button>
-                                            <button class="btn btn-outline-success" onclick="app.switchToTab('completeness-tab')">
-                                                <i class="bi bi-check-circle me-1"></i>Check Completeness
-                                            </button>
-                                            <button class="btn btn-outline-secondary" onclick="app.switchToTab('settings-tab')">
-                                                <i class="bi bi-gear me-1"></i>Manage Settings
-                                            </button>
+                                <div class="d-flex flex-column gap-3">
+                                    <div class="card border-0 shadow-sm">
+                                        <div class="card-header bg-transparent border-bottom-0 pt-3 px-3">
+                                            <h6 class="mb-0 fw-bold text-secondary text-uppercase small ls-1">Quick Actions</h6>
+                                        </div>
+                                        <div class="card-body p-3">
+                                            <div class="d-grid gap-2">
+                                                <button class="btn btn-primary text-start px-3" onclick="app.switchToTab('transfer-tab')">
+                                                    <i class="bi bi-arrow-left-right me-2"></i>New Transfer
+                                                </button>
+                                                <button class="btn btn-outline-secondary text-start px-3 border-0 bg-secondary bg-opacity-10 text-dark" onclick="app.switchToTab('completeness-tab')">
+                                                    <i class="bi bi-check-circle me-2"></i>Check Completeness
+                                                </button>
+                                                <button class="btn btn-outline-secondary text-start px-3 border-0" onclick="app.switchToTab('settings-tab')">
+                                                    <i class="bi bi-gear me-2"></i>Manage Settings
+                                                </button>
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
 
-                                <div class="card">
-                                    <div class="card-header">
-                                        <h6 class="mb-0">System Status</h6>
-                                    </div>
-                                    <div class="card-body" id="system-status-container">
-                                        <div class="d-flex justify-content-between align-items-center mb-2">
-                                            <span>Source Connection</span>
-                                            <span id="status-source-badge" class="badge bg-secondary">Not Configured</span>
+                                    <div class="card border-0 shadow-sm">
+                                        <div class="card-header bg-transparent border-bottom-0 pt-3 px-3">
+                                            <h6 class="mb-0 fw-bold text-secondary text-uppercase small ls-1">System Status</h6>
                                         </div>
-                                        <div class="d-flex justify-content-between align-items-center mb-2">
-                                            <span>Destination Connection</span>
-                                            <span id="status-dest-badge" class="badge bg-secondary">Not Configured</span>
-                                        </div>
-                                        <div class="d-flex justify-content-between align-items-center">
-                                            <span>Sync Profiles</span>
-                                            <span id="status-profiles-badge" class="badge bg-secondary">0</span>
+                                        <div class="card-body p-3" id="system-status-container">
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <span class="text-muted small">Source</span>
+                                                <span id="status-source-badge" class="badge bg-secondary">Not Configured</span>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <span class="text-muted small">Destination</span>
+                                                <span id="status-dest-badge" class="badge bg-secondary">Not Configured</span>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <span class="text-muted small">Profiles</span>
+                                                <span id="status-profiles-badge" class="badge bg-secondary">0</span>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>

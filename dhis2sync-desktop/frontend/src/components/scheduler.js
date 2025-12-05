@@ -91,47 +91,45 @@ export class SchedulerManager {
                 </button>
             </div>
             <div class="table-responsive">
-                <table class="table table-hover align-middle">
-                    <thead class="table-light">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="bg-surface-200 text-secondary small text-uppercase">
                         <tr>
-                            <th>Name</th>
-                            <th>Type</th>
-                            <th>Schedule (Cron)</th>
-                            <th>Status</th>
-                            <th>Actions</th>
+                            <th class="border-0 py-3 ps-3">Name</th>
+                            <th class="border-0 py-3">Type</th>
+                            <th class="border-0 py-3">Schedule</th>
+                            <th class="border-0 py-3">Status</th>
+                            <th class="border-0 py-3 text-end pe-3">Actions</th>
                         </tr>
                     </thead>
-                    <tbody>
+                    <tbody class="border-top-0">
                         ${this.jobs.map(job => `
                             <tr>
-                                <td>
-                                    <div class="fw-bold">${job.name}</div>
-                                    <small class="text-muted">${job.id}</small>
+                                <td class="ps-3">
+                                    <div class="fw-semibold text-main">${job.name}</div>
+                                    <div class="small text-muted font-monospace">${job.id}</div>
                                 </td>
                                 <td>
-                                    <span class="badge bg-${job.job_type === 'transfer' ? 'info' : 'success'}">
+                                    <span class="badge ${job.job_type === 'transfer' ? 'bg-info bg-opacity-10 text-info' : 'bg-success bg-opacity-10 text-success'}">
+                                        <i class="bi ${job.job_type === 'transfer' ? 'bi-arrow-left-right' : 'bi-check-circle'} me-1"></i>
                                         ${job.job_type === 'transfer' ? 'Transfer' : 'Completeness'}
                                     </span>
                                 </td>
                                 <td>
-                                    <code>${job.cron_expression}</code>
+                                    <code class="bg-surface-200 px-2 py-1 rounded text-primary">${job.cron_expression}</code>
                                 </td>
                                 <td>
                                     <div class="form-check form-switch">
                                         <input class="form-check-input" type="checkbox" 
                                             ${job.enabled ? 'checked' : ''} 
                                             onchange="scheduler.toggleJob('${job.id}', this.checked)">
-                                        <label class="form-check-label small text-muted">
-                                            ${job.enabled ? 'Enabled' : 'Disabled'}
-                                        </label>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="btn-group btn-group-sm">
-                                        <button class="btn btn-outline-secondary" onclick="app.scheduler.editJob('${job.id}')" title="Edit">
+                                <td class="text-end pe-3">
+                                    <div class="btn-group">
+                                        <button class="btn btn-sm btn-light text-secondary" onclick="app.scheduler.editJob('${job.id}')" title="Edit">
                                             <i class="bi bi-pencil"></i>
                                         </button>
-                                        <button class="btn btn-outline-danger" onclick="app.scheduler.deleteJob('${job.id}')" title="Delete">
+                                        <button class="btn btn-sm btn-light text-danger" onclick="app.scheduler.deleteJob('${job.id}')" title="Delete">
                                             <i class="bi bi-trash"></i>
                                         </button>
                                     </div>

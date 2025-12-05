@@ -267,16 +267,16 @@ export class OrgUnitTreePicker {
 
         // Only show expand button if node has children
         const expandButton = hasChildren
-            ? `<button class="btn btn-link btn-sm p-0 me-1 expand-toggle"
+            ? `<button class="btn btn-link btn-sm p-0 me-2 expand-toggle text-secondary"
                    data-ou-id="${orgUnit.id}"
-                   style="width: 20px; text-decoration: none;">
-               <i class="bi bi-${isExpanded ? 'dash-square' : 'plus-square'}"></i>
+                   style="width: 20px; text-decoration: none; transition: transform 0.2s;">
+               <i class="bi bi-chevron-${isExpanded ? 'down' : 'right'}"></i>
            </button>`
-            : `<span style="width: 20px; display: inline-block;"></span>`; // spacer for alignment
+            : `<span style="width: 20px; display: inline-block;" class="me-2"></span>`; // spacer for alignment
 
         return `
         <div class="org-unit-node" data-ou-id="${orgUnit.id}" style="margin-left: ${indent}px;">
-            <div class="d-flex align-items-center py-1">
+            <div class="d-flex align-items-center py-1 rounded ps-1">
                 ${expandButton}
                 <div class="form-check">
                     <input class="form-check-input ou-checkbox" type="checkbox"
@@ -315,7 +315,7 @@ export class OrgUnitTreePicker {
             // Update icon
             const toggleBtn = document.querySelector(`button.expand-toggle[data-ou-id="${orgUnitId}"]`);
             if (toggleBtn) {
-                toggleBtn.innerHTML = '<i class="bi bi-plus-square"></i>';
+                toggleBtn.innerHTML = '<i class="bi bi-chevron-right"></i>';
             }
         } else {
             // Expand
@@ -346,7 +346,7 @@ export class OrgUnitTreePicker {
             // Update icon
             const toggleBtn = document.querySelector(`button.expand-toggle[data-ou-id="${orgUnitId}"]`);
             if (toggleBtn) {
-                toggleBtn.innerHTML = '<i class="bi bi-dash-square"></i>';
+                toggleBtn.innerHTML = '<i class="bi bi-chevron-down"></i>';
             }
         }
     }

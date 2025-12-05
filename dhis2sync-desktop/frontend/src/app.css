@@ -1,500 +1,322 @@
 /**
  * DHIS2 Sync Desktop - Main Application Styles
- * Ported from web app (dashboard.html) for visual parity
+ * Premium Design System
  */
 
 /* ============================
    HEADER STYLING
    ============================ */
 .main-header {
-    background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
     color: white;
-    padding: 1.5rem 0;
-    margin-bottom: 2rem;
-    box-shadow: 0 2px 10px rgba(13, 110, 253, 0.2);
+    padding: 2rem 0;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 20px rgba(79, 70, 229, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.main-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.1) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.main-header h1 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    font-size: 2rem;
 }
 
 /* ============================
    TAB NAVIGATION
    ============================ */
+.nav-tabs {
+    border-bottom: 1px solid var(--surface-border);
+    margin-bottom: 0;
+    gap: 0.5rem;
+}
+
 .nav-tabs .nav-link {
-    background: none;
+    background: transparent;
     border: none;
-    padding: 1rem 1.5rem;
-    margin-right: 0.25rem;
-    border-radius: 0.5rem 0.5rem 0 0;
-    color: #6c757d;
-    font-weight: 500;
-    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+    padding: 1rem 1.25rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    transition: var(--transition-base);
+    border-radius: 0;
+    margin: 0;
+    opacity: 0.7;
 }
 
 .nav-tabs .nav-link:hover {
-    border-color: transparent;
-    background: #f8f9fa;
-    color: #0d6efd;
+    color: var(--primary);
+    opacity: 1;
+    background: transparent;
 }
 
 .nav-tabs .nav-link.active {
-    background: white;
-    color: #0d6efd;
-    border: 1px solid #dee2e6;
-    border-bottom-color: white;
-    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+    color: var(--primary);
+    background: transparent;
+    border-bottom-color: var(--primary);
+    opacity: 1;
 }
 
-.nav-tabs {
-    border-bottom: 1px solid #dee2e6;
-    margin-bottom: 0;
+.nav-tabs .nav-link i {
+    margin-right: 0.5rem;
 }
 
 .tab-content {
-    background: white;
-    border: 1px solid #dee2e6;
+    background: var(--surface-100);
+    border: 1px solid var(--surface-border);
     border-top: none;
-    border-radius: 0 0 0.5rem 0.5rem;
+    border-radius: 0 0 1rem 1rem;
     padding: 2rem;
-}
-
-.tab-icon {
-    margin-right: 0.5rem;
-    font-size: 1.1rem;
+    box-shadow: var(--shadow-sm);
+    min-height: 500px;
 }
 
 /* ============================
-   GLOBAL UI NORMALIZATION
+   GLOBAL COMPONENTS
    ============================ */
+/* Buttons */
 .btn {
-    padding: 0.5rem 1rem;
-    min-height: 2.5rem;
+    padding: 0.625rem 1.25rem;
     border-radius: 0.5rem;
-    font-weight: 500;
+    font-weight: 600;
+    transition: var(--transition-base);
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.btn i {
-    margin-right: 0.35rem;
+.btn:active {
+    transform: scale(0.98);
 }
 
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    box-shadow: 0 4px 6px rgba(79, 70, 229, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: var(--surface-300);
+    color: var(--text-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--surface-border);
+    color: var(--text-main);
+}
+
+.btn-outline-secondary {
+    border: 1px solid var(--surface-border);
+    color: var(--text-secondary);
+    background: transparent;
+}
+
+.btn-outline-secondary:hover {
+    background: var(--surface-200);
+    color: var(--text-main);
+    border-color: var(--text-muted);
+}
+
+/* Forms */
 .form-control,
 .form-select {
-    min-height: 2.5rem;
-    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--surface-border);
     border-radius: 0.5rem;
+    padding: 0.625rem 1rem;
+    font-size: 0.95rem;
+    transition: var(--transition-base);
+    background-color: var(--surface-100);
+    color: var(--text-main);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+    outline: none;
 }
 
 .form-label {
-    font-weight: 500;
-    margin-bottom: 0.25rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
 }
 
-.input-group>.form-control,
-.input-group>.form-select,
-.input-group>.btn {
-    height: 2.5rem;
+.form-text {
+    color: var(--text-muted);
+    font-size: 0.85rem;
 }
 
+/* Cards */
+.card {
+    border: 1px solid var(--surface-border);
+    border-radius: 1rem;
+    box-shadow: var(--shadow-sm);
+    background: var(--surface-100);
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+.card-header {
+    background: var(--surface-200);
+    border-bottom: 1px solid var(--surface-border);
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Badges */
 .badge {
-    padding: 0.4em 0.6em;
-    border-radius: 0.4rem;
+    padding: 0.5em 0.75em;
+    font-weight: 600;
+    border-radius: 2rem;
+    letter-spacing: 0.02em;
 }
 
 /* ============================
    STEPPER COMPONENT
    ============================ */
 .stepper {
-    list-style: none;
-    padding: 0;
-    margin: 0;
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    padding: 0;
+    list-style: none;
+    position: relative;
+    gap: 1rem;
 }
 
 .stepper-step {
-    flex: 1 1 220px;
-    min-width: 180px;
+    flex: 1;
     display: flex;
-    gap: 0.75rem;
-    padding: 0.85rem;
+    align-items: center;
+    padding: 1rem;
+    background: var(--surface-100);
+    border: 1px solid var(--surface-border);
     border-radius: 0.75rem;
-    border: 1px solid #e5e7eb;
-    background: #f8f9fa;
     position: relative;
-}
-
-.stepper-step.complete {
-    border-color: #cfe2ff;
-    background: #e9f2ff;
+    transition: var(--transition-base);
 }
 
 .stepper-step.active {
-    border-color: #0d6efd;
-    background: #e7f1ff;
+    border-color: var(--primary);
+    background: var(--primary-light);
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.1);
 }
 
-.stepper-step.disabled {
-    opacity: 0.5;
+.stepper-step.complete {
+    border-color: var(--success);
+    background-color: #ecfdf5;
 }
 
 .stepper-index {
-    width: 32px;
-    height: 32px;
+    width: 2.5rem;
+    height: 2.5rem;
     border-radius: 50%;
+    background: var(--surface-200);
+    color: var(--text-muted);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-weight: 600;
-    border: 2px solid #ced4da;
-    color: #6c757d;
-    background: white;
-}
-
-.stepper-step.complete .stepper-index {
-    border-color: #198754;
-    color: #198754;
+    font-weight: 700;
+    margin-right: 1rem;
+    border: 2px solid var(--surface-border);
+    flex-shrink: 0;
 }
 
 .stepper-step.active .stepper-index {
-    border-color: #0d6efd;
-    color: #0d6efd;
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.stepper-step.complete .stepper-index {
+    background: var(--success);
+    color: white;
+    border-color: var(--success);
 }
 
 .stepper-label {
-    font-weight: 600;
-    color: #212529;
+    font-weight: 700;
+    color: var(--text-main);
+    display: block;
+    line-height: 1.2;
 }
 
 .stepper-description {
     font-size: 0.85rem;
-    color: #6c757d;
-}
-
-.stepper-copy {
-    flex: 1;
-    min-width: 0;
+    color: var(--text-muted);
+    display: block;
+    margin-top: 0.25rem;
 }
 
 /* ============================
-   SECTION STATE CARDS
+   ORG UNIT TREE
    ============================ */
-.section-state {
-    border: 1px solid #e5e7eb;
-    border-radius: 0.75rem;
-    padding: 1rem 1.25rem;
-    background: #fff;
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
-    margin-bottom: 1rem;
-}
-
-.section-state-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 1rem;
-}
-
-.section-state-title {
-    font-weight: 600;
-    margin-bottom: 0.15rem;
-}
-
-.section-state-subtitle {
-    font-size: 0.9rem;
-    color: #6c757d;
-}
-
-.section-state-body {
-    margin-top: 0.75rem;
-    color: #495057;
-}
-
-.section-state-actions {
-    margin-top: 1rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-}
-
-.status-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 0.25rem 0.65rem;
-    border-radius: 999px;
-    text-transform: capitalize;
-}
-
-.status-pill.status-success {
-    background: #d1e7dd;
-    color: #0f5132;
-}
-
-.status-pill.status-warning {
-    background: #fff3cd;
-    color: #664d03;
-}
-
-.status-pill.status-danger {
-    background: #f8d7da;
-    color: #842029;
-}
-
-.status-pill.status-info {
-    background: #cfe2ff;
-    color: #084298;
-}
-
-.status-pill.status-neutral {
-    background: #e9ecef;
-    color: #495057;
-}
-
-/* ============================
-   PROGRESS PANEL
-   ============================ */
-.progress-panel {
-    border: 1px solid #e5e7eb;
-    border-radius: 0.75rem;
-    padding: 1rem;
-    background: #fff;
-}
-
-.progress-panel-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 0.75rem;
-}
-
-.progress-log {
-    max-height: 160px;
-    overflow-y: auto;
-    border-left: 2px solid #e5e7eb;
-    padding-left: 0.75rem;
-}
-
-.progress-log-entry {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.45rem;
-    font-size: 0.85rem;
-    color: #495057;
-    margin-bottom: 0.35rem;
-}
-
-.progress-log-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #0d6efd;
-    margin-top: 0.35rem;
-    flex-shrink: 0;
-}
-
-/* ============================
-   TRANSFER PREVIEW METRICS
-   ============================ */
-.mini-stat {
-    border: 1px solid #e5e7eb;
-    border-radius: 0.75rem;
-    padding: 0.75rem 1rem;
-    background: #fff;
-}
-
-.mini-stat-label {
-    font-size: 0.85rem;
-    color: #6c757d;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-}
-
-.mini-stat-value {
-    font-size: 1.35rem;
-    font-weight: 600;
-    color: #212529;
-}
-
-.selected-period-badges .badge {
-    margin: 0.15rem;
-}
-
-/* ============================
-   RESPONSIVE ACTION BAR
-   ============================ */
-.action-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem;
-}
-
-@media (max-width: 576px) {
-    .action-bar .btn {
-        flex: 1 1 100%;
-    }
-}
-
-/* ============================
-   CARD COMPONENTS
-   ============================ */
-.card-header {
-    background: #f8f9fa;
-    border-bottom: 1px solid #dee2e6;
-    font-weight: 600;
-}
-
-.status-badge {
-    position: absolute;
-    top: 0.5rem;
-    right: 0.5rem;
-    font-size: 0.75rem;
-}
-
-/* ============================
-   CONNECTION STATUS INDICATOR
-   ============================ */
-.connection-status {
-    display: inline-block;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    margin-right: 0.5rem;
-}
-
-.connection-status.connected {
-    background: #198754;
-}
-
-.connection-status.disconnected {
-    background: #dc3545;
-}
-
-.connection-status.unknown {
-    background: #6c757d;
-}
-
-/* ============================
-   UTILITY CLASSES
-   ============================ */
-.min-height-50 {
-    min-height: 50px;
-}
-
-.fs-1 {
-    font-size: 2.5rem !important;
-}
-
-/* ============================
-   TRANSFER TAB SPECIFIC
-   ============================ */
-.nav-pills .nav-link {
-    padding: 0.5rem 1rem;
-    margin-right: 0.25rem;
-    border-radius: 0.375rem;
-}
-
-.nav-pills .nav-link.active {
-    background-color: #0d6efd;
-}
-
-/* Period selection badges */
-.period-badge {
-    display: inline-block;
-    padding: 0.25rem 0.5rem;
-    margin: 0.25rem;
-    background: #e9ecef;
-    border-radius: 0.25rem;
-    font-size: 0.875rem;
-}
-
-.period-badge .btn-close {
-    font-size: 0.6rem;
-    margin-left: 0.5rem;
-}
-
-/* ============================
-   ORG UNIT TREE PICKER
-   ============================ */
-.ou-tree-item {
-    padding: 0.25rem 0;
-}
-
-.ou-tree-caret {
-    cursor: pointer;
-    user-select: none;
-    width: 20px;
-    display: inline-block;
-    text-align: center;
-}
-
-.ou-tree-children {
-    padding-left: 1.5rem;
-}
-
-/* ============================
-   DATA ELEMENT CHECKLIST
-   ============================ */
-.de-checklist-item {
-    padding: 0.5rem;
-    border-bottom: 1px solid #e9ecef;
-}
-
-.de-checklist-item:hover {
-    background: #f8f9fa;
-}
-
-/* ============================
-   PROGRESS COMPONENTS
-   ============================ */
-.progress {
-    height: 1.5rem;
+.org-unit-tree {
+    border: 1px solid var(--surface-border);
     border-radius: 0.5rem;
+    padding: 1rem;
+    background: var(--surface-100);
+    max-height: 400px;
+    overflow-y: auto;
 }
 
-.progress-bar {
-    font-weight: 500;
-    font-size: 0.875rem;
+.org-unit-node {
+    position: relative;
 }
 
-/* ============================
-   COMPLETENESS RESULTS
-   ============================ */
-.compliance-bar {
-    height: 8px;
-    border-radius: 4px;
-    background: #e9ecef;
-    overflow: hidden;
+.org-unit-node .d-flex {
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.375rem;
+    transition: var(--transition-base);
 }
 
-.compliance-fill {
-    height: 100%;
-    transition: width 0.3s ease;
+.org-unit-node .d-flex:hover {
+    background-color: var(--surface-200);
 }
 
-.compliance-fill.high {
-    background: #198754;
+.expand-toggle {
+    color: var(--text-secondary);
+    transition: var(--transition-base);
 }
 
-.compliance-fill.medium {
-    background: #ffc107;
+.expand-toggle:hover {
+    color: var(--primary);
 }
 
-.compliance-fill.low {
-    background: #dc3545;
-}
-
-/* ============================
-   SCHEDULE MODAL
-   ============================ */
-.cron-preset-btn {
-    font-size: 0.875rem;
+.ou-checkbox:checked {
+    background-color: var(--primary);
+    border-color: var(--primary);
 }
 
 /* ============================
-   ANIMATION UTILITIES
+   UTILITIES & ANIMATIONS
    ============================ */
-@keyframes fadeIn {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(10px);
@@ -506,48 +328,44 @@
     }
 }
 
-.fade-in {
-    animation: fadeIn 0.3s ease;
+.fade-in-up {
+    animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* ============================
-   PROFILE SELECTION
-   ============================ */
-.active-profile-item {
-    border: 2px solid #0d6efd !important;
-    background-color: #e7f1ff !important;
-    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.1) !important;
+.section-state {
+    background: var(--surface-100);
+    border: 1px solid var(--surface-border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
 }
 
-.active-profile-item h6 {
-    color: #0d6efd !important;
+.text-primary {
+    color: var(--primary) !important;
 }
 
-/* ============================
-   RESPONSIVE TWEAKS
-   ============================ */
-@media (max-width: 768px) {
-    .main-header h1 {
-        font-size: 1.5rem;
-    }
-
-    .tab-content {
-        padding: 1rem;
-    }
-
-    .nav-tabs .nav-link {
-        padding: 0.75rem 1rem;
-        font-size: 0.9rem;
-    }
+.bg-light {
+    background-color: var(--surface-200) !important;
 }
 
-@media (max-width: 576px) {
-    .table-responsive {
-        font-size: 0.875rem;
-    }
+/* Connection Status */
+.connection-status {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 0.5rem;
+}
 
-    .btn-sm {
-        font-size: 0.75rem;
-        padding: 0.25rem 0.5rem;
-    }
+.connection-status.connected {
+    background-color: var(--success);
+    box-shadow: 0 0 0 2px #dcfce7;
+}
+
+.connection-status.disconnected {
+    background-color: var(--danger);
+}
+
+.connection-status.unknown {
+    background-color: var(--text-muted);
 }
