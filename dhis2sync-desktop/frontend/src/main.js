@@ -38,7 +38,7 @@ class DHIS2SyncApp {
         // Completeness functionality is now handled directly in main.js methods
         this.audit = new AuditModule(this);
         this.dataOUPicker = null; // Transfer tab org unit picker
-        this.trkOUPicker = null;  // Tracker tab org unit picker
+        this.trackerOUPicker = null;  // Tracker tab org unit picker
 
         this.init();
     }
@@ -592,8 +592,9 @@ class DHIS2SyncApp {
                                             <div class="row g-3 mt-1">
                                                 <div class="col-md-4">
                                                     <label class="form-label">Org Unit (source)</label>
-                                                    <input type="text" class="form-control" id="trk-orgunit-input" placeholder="Enter org unit UID" />
-                                                    <div class="form-text">Enter source org unit UID; descendants will be included</div>
+                                                    <label class="form-label">Org Unit (source)</label>
+                                                    <div id="tracker-ou-picker-container" class="mb-1"></div>
+                                                    <div class="form-text">Select source org unit(s); descendants will be included</div>
                                                 </div>
                                                 <div class="col-md-4">
                                                     <label class="form-label">Start Date</label>
@@ -667,7 +668,7 @@ class DHIS2SyncApp {
                                         <div class="row g-3 mt-1">
                                             <div class="col-md-12">
                                                 <label class="form-label">Organization Units</label>
-                                                <div id="comp-ou-picker-container"></div>
+                                                <div id="comp-ou-picker-container" class="mb-1"></div>
                                                 <div class="form-text">Select one or more organization units from the hierarchy</div>
                                             </div>
                                         </div>
@@ -1184,6 +1185,7 @@ class DHIS2SyncApp {
         await this.loadDatasets();
         await this.loadDestinationDatasets();
         await this.loadTrackerPrograms();
+        await this.initTrackerOUPicker();
     }
 
     /**
@@ -2192,12 +2194,16 @@ class DHIS2SyncApp {
      */
     async previewTrackerEvents() {
         const programId = document.getElementById('trk-program')?.value;
+        const programName = document.getElementById('trk-program')?.options[document.getElementById('trk-program')?.selectedIndex]?.text;
         const stageId = document.getElementById('trk-stage')?.value || '';
-        const orgUnit = document.getElementById('trk-orgunit-input')?.value;
         const startDate = document.getElementById('trk-start-date')?.value;
         const endDate = document.getElementById('trk-end-date')?.value;
 
-        if (!programId || !orgUnit || !startDate || !endDate) {
+        // Get selected org units from picker
+        const selectedOUs = this.trackerOUPicker ? this.trackerOUPicker.getSelectedIds() : [];
+        const orgUnit = selectedOUs.join(',');
+
+        if (!programId || selectedOUs.length === 0 || !startDate || !endDate) {
             toast.warning('Please fill in all required fields');
             return;
         }
@@ -2300,11 +2306,14 @@ class DHIS2SyncApp {
     async startTrackerTransfer(dryRun = false) {
         const programId = document.getElementById('trk-program')?.value;
         const stageId = document.getElementById('trk-stage')?.value || '';
-        const orgUnit = document.getElementById('trk-orgunit-input')?.value;
         const startDate = document.getElementById('trk-start-date')?.value;
         const endDate = document.getElementById('trk-end-date')?.value;
 
-        if (!programId || !orgUnit || !startDate || !endDate) {
+        // Get selected org units from picker
+        const selectedOUs = this.trackerOUPicker ? this.trackerOUPicker.getSelectedIds() : [];
+        const orgUnit = selectedOUs.join(',');
+
+        if (!programId || selectedOUs.length === 0 || !startDate || !endDate) {
             toast.warning('Please fill in all required fields');
             return;
         }
@@ -2738,6 +2747,11 @@ class DHIS2SyncApp {
 
             await this.completenessOUPicker.initialize();
 
+            // Set callback to update button state
+            this.completenessOUPicker.setOnSelectionChange(() => {
+                this.updateCompletenessRunButtonState();
+            });
+
             console.log('Completeness OU picker initialized');
 
         } catch (error) {
@@ -2748,6 +2762,45 @@ class DHIS2SyncApp {
             }
         } finally {
             this._completenessOUPickerInitializing = false;
+        }
+    }
+
+    /**
+     * Initialize org unit picker for Tracker tab
+     */
+    async initTrackerOUPicker() {
+        if (this.trackerOUPicker) {
+            return;
+        }
+
+        try {
+            const container = document.getElementById('tracker-ou-picker-container');
+            if (!container) return;
+
+            if (!this.currentProfile) {
+                container.innerHTML = '<div class="alert alert-warning small">Please select a connection profile first.</div>';
+                return;
+            }
+
+            // Dynamically import the OrgUnitTreePicker component
+            const { OrgUnitTreePicker } = await import('./components/org-unit-tree.js');
+
+            // Initialize picker
+            this.trackerOUPicker = new OrgUnitTreePicker(
+                'tracker-ou-picker-container',
+                this.currentProfile.id,
+                'source'
+            );
+
+            await this.trackerOUPicker.initialize();
+            console.log('Tracker OU picker initialized');
+
+        } catch (error) {
+            console.error('Failed to initialize Tracker OU picker:', error);
+            const container = document.getElementById('tracker-ou-picker-container');
+            if (container) {
+                container.innerHTML = `<div class="alert alert-danger small">Failed to initialize picker: ${error}</div>`;
+            }
         }
     }
 
@@ -2808,6 +2861,20 @@ class DHIS2SyncApp {
             datasetSelect.innerHTML = '<option value="">Error loading datasets</option>';
             toast.error(`Failed to load datasets: ${error} `);
         }
+    }
+
+    /**
+     * Update completeness run button state based on current selections
+     */
+    updateCompletenessRunButtonState() {
+        const btn = document.getElementById('comp-run-btn');
+        if (!btn) return;
+
+        const hasDataset = !!document.getElementById('comp_dataset_id')?.value;
+        const hasPeriods = this.completenessPeriods && this.completenessPeriods.size > 0;
+        const hasOUs = this.completenessOUPicker ? this.completenessOUPicker.getSelectedIds().length > 0 : false;
+
+        btn.disabled = !(hasDataset && hasPeriods && hasOUs);
     }
 
     /**

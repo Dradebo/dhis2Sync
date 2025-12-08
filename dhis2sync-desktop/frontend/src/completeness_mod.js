@@ -30,12 +30,6 @@ export class CompletenessModule {
         // Results state
         this.lastResults = null;
         this.selectedResultOUs = new Set();
-
-        // OU Tree Cache - profile-specific
-        this.ouCache = {}; // Format: { profileId_instance_parentId: [...nodes] }
-        this.currentProfileId = null;
-        this.ouTreeFullyLoaded = false;
-        this.ouLoadingProgress = { loaded: 0, total: 0 };
     }
 
     /**
@@ -44,20 +38,8 @@ export class CompletenessModule {
     async init() {
         console.log('[Completeness] Initializing...');
 
-        // Check if profile changed - clear cache if so
-        const newProfileId = this.app.currentProfile?.id;
-        if (newProfileId !== this.currentProfileId) {
-            console.log('[Completeness] Profile changed, clearing OU cache');
-            this.ouCache = {};
-            this.currentProfileId = newProfileId;
-            this.ouTreeFullyLoaded = false;
-        }
-
         // Load datasets for currently selected instance
         await this.loadDatasets();
-
-        // Load OU tree (full hierarchy)
-        await this.loadOUTreeRoot();
 
         // Setup event listeners
         this.setupEventListeners();
@@ -75,7 +57,13 @@ export class CompletenessModule {
             instSelect.addEventListener('change', async () => {
                 this.currentInstance = instSelect.value;
                 await this.loadDatasets();
-                await this.loadOUTreeRoot();
+
+                // Re-init picker if available
+                if (this.app.completenessOUPicker) {
+                    // We might need to handle instance change in picker, but main.js handles re-init mostly
+                    // Ideally we trigger a re-init from main or here
+                }
+
                 this.reset();
             });
         }
@@ -229,252 +217,7 @@ export class CompletenessModule {
         this.updateRunButtonState();
     }
 
-    /**
-     * Load org units using BATCH level fetch (much faster than recursive loading).
-     * This fetches all levels in parallel instead of recursively loading each parent.
-     */
-    async loadOUTreeRoot() {
-        const tree = document.getElementById('comp_ou_tree');
-        if (!tree) return;
-
-        const cacheKey = `${this.currentProfileId}_${this.currentInstance}_root`;
-
-        // Check if already fully loaded
-        if (this.ouTreeFullyLoaded && this.ouCache[cacheKey]) {
-            console.log('[Completeness] Loading OU tree from cache (fully loaded)');
-            tree.innerHTML = this.renderOUTreeNodes(this.ouCache[cacheKey]);
-            return;
-        }
-
-        // Show loading animation
-        tree.innerHTML = `
-            <div class="d-flex flex-column align-items-center text-primary py-4" id="ou-loading-indicator">
-                <div class="spinner-border mb-3" role="status">
-                    <span class="visually-hidden">Loading...</span>
-                </div>
-                <div class="fw-bold mb-1">Loading Organization Hierarchy</div>
-                <span class="small text-muted" id="ou-loading-text">Fetching all levels in parallel...</span>
-            </div>
-        `;
-
-        try {
-            console.log('[Completeness] Fetching org units by level (batch)...');
-
-            // Use the new batch method - fetches all levels in parallel
-            const orgUnitsByLevel = await App.GetOrgUnitsByLevelBatch(
-                this.app.currentProfile.id,
-                this.currentInstance,
-                10 // max levels
-            );
-
-            if (!orgUnitsByLevel || Object.keys(orgUnitsByLevel).length === 0) {
-                console.warn('[Completeness] No org units returned from batch fetch');
-                tree.innerHTML = '<div class="text-muted small">No organization units found</div>';
-                return;
-            }
-
-            // Build parent-child mapping
-            const allUnits = [];
-            const childrenByParent = new Map();
-
-            for (const [levelStr, units] of Object.entries(orgUnitsByLevel)) {
-                for (const ou of units) {
-                    allUnits.push(ou);
-
-                    // Track parent-child relationships
-                    if (ou.parent?.id) {
-                        if (!childrenByParent.has(ou.parent.id)) {
-                            childrenByParent.set(ou.parent.id, []);
-                        }
-                        childrenByParent.get(ou.parent.id).push(ou);
-                    }
-                }
-            }
-
-            // Cache children by parent ID
-            for (const [parentId, children] of childrenByParent) {
-                const childCacheKey = `${this.currentProfileId}_${this.currentInstance}_${parentId}`;
-                // Sort alphabetically
-                children.sort((a, b) => (a.displayName || a.name || '').localeCompare(b.displayName || b.name || ''));
-                this.ouCache[childCacheKey] = children;
-
-                // Mark parent as having children
-                const parent = allUnits.find(u => u.id === parentId);
-                if (parent) parent.hasChildren = true;
-            }
-
-            // Get root units (level 1)
-            const roots = allUnits.filter(ou => ou.level === 1);
-            roots.sort((a, b) => (a.displayName || a.name || '').localeCompare(b.displayName || b.name || ''));
-
-            // Mark roots that have children
-            roots.forEach(root => {
-                if (childrenByParent.has(root.id)) {
-                    root.hasChildren = true;
-                }
-            });
-
-            // Cache roots
-            this.ouCache[cacheKey] = roots;
-            this.ouTreeFullyLoaded = true;
-
-            console.log(`[Completeness] Loaded ${allUnits.length} org units across ${Object.keys(orgUnitsByLevel).length} levels`);
-
-            // Render the tree
-            tree.innerHTML = this.renderOUTreeNodes(roots);
-
-        } catch (error) {
-            console.error('[Completeness] Failed to load OU tree', error);
-            tree.innerHTML = `<div class="text-danger small">Failed to load: ${error.message || error}</div>`;
-        }
-    }
-
-    /**
-     * Update loading progress indicator
-     */
-    updateLoadingProgress() {
-        const textEl = document.getElementById('ou-loading-text');
-        if (textEl) {
-            textEl.textContent = `Loaded ${this.ouLoadingProgress.loaded} organization units...`;
-        }
-    }
-
-    /**
-     * Render OU tree nodes
-     */
-    renderOUTreeNodes(nodes) {
-        const sorted = (nodes || []).slice().sort((a, b) => {
-            const an = (a.displayName || a.name || a.id || '').toLowerCase();
-            const bn = (b.displayName || b.name || b.id || '').toLowerCase();
-            return an.localeCompare(bn);
-        });
-
-        return `<ul class="list-unstyled mb-0">${sorted.map(n => this.renderOUTreeNode(n)).join('')}</ul>`;
-    }
-
-    /**
-     * Render single OU tree node
-     */
-    renderOUTreeNode(node) {
-        const checked = this.selectedOrgUnits.has(node.id) ? 'checked' : '';
-        const caret = node.hasChildren ? `
-            <button type="button" class="btn btn-sm btn-secondary p-0 px-1 me-1"
-                    onclick="app.completeness.toggleOUTree('${node.id}', event)"
-                    data-ou-caret="${node.id}" title="Expand/Collapse">
-                <i class="bi bi-caret-right-fill" data-ou-icon="${node.id}"></i>
-            </button>
-        ` : '<span class="me-1"></span>';
-
-        return `
-            <li class="mb-1" data-ou-node="${node.id}">
-                ${caret}
-                <input class="form-check-input me-1" type="checkbox" id="ou_${node.id}" ${checked}
-                       onchange="app.completeness.toggleOU('${node.id}', this.checked)">
-                <label for="ou_${node.id}" class="form-check-label">${node.displayName || node.name || node.id}</label>
-                <div class="ms-4 mt-1" data-ou-children="${node.id}" style="display:none;"></div>
-            </li>
-        `;
-    }
-
-    /**
-     * Toggle OU tree node expansion (instant with preloaded data)
-     */
-    async toggleOUTree(ouId, event) {
-        if (event && event.preventDefault) event.preventDefault();
-        if (event && event.stopPropagation) event.stopPropagation();
-
-        const container = document.querySelector(`[data-ou-children='${ouId}']`);
-        if (!container) return;
-
-        // If already loaded, just toggle visibility
-        if (container.getAttribute('data-loaded') === '1') {
-            const visible = container.style.display !== 'none';
-            container.style.display = visible ? 'none' : 'block';
-            const icon = document.querySelector(`[data-ou-icon='${ouId}']`);
-            if (icon) icon.className = visible ? 'bi bi-caret-right-fill' : 'bi bi-caret-down-fill';
-            return;
-        }
-
-        const cacheKey = `${this.currentProfileId}_${this.currentInstance}_${ouId}`;
-
-        // Check cache (should already be loaded if tree was preloaded)
-        if (this.ouCache[cacheKey]) {
-            console.log('[Completeness] Loading OU children from cache (instant)');
-            container.innerHTML = this.renderOUTreeNodes(this.ouCache[cacheKey]);
-            container.setAttribute('data-loaded', '1');
-            container.style.display = 'block';
-            const icon = document.querySelector(`[data-ou-icon='${ouId}']`);
-            if (icon) icon.className = 'bi bi-caret-down-fill';
-            return;
-        }
-
-        // Fallback: load on demand if not in cache (shouldn't happen with preload)
-        console.warn('[Completeness] OU children not in cache, loading on demand');
-        container.innerHTML = `
-            <div class="d-flex align-items-center text-muted py-1">
-                <div class="spinner-border spinner-border-sm me-2" style="width: 1rem; height: 1rem;" role="status">
-                    <span class="visually-hidden">Loading...</span>
-                </div>
-                <small>Loading...</small>
-            </div>
-        `;
-        container.style.display = 'block';
-
-        try {
-            const children = await this.app.listOrgUnits(ouId, this.currentInstance);
-            this.ouCache[cacheKey] = children;
-            container.innerHTML = this.renderOUTreeNodes(children);
-            container.setAttribute('data-loaded', '1');
-            container.style.display = 'block';
-            const icon = document.querySelector(`[data-ou-icon='${ouId}']`);
-            if (icon) icon.className = 'bi bi-caret-down-fill';
-        } catch (error) {
-            console.error('[Completeness] Failed to load OU children', error);
-            container.innerHTML = `<div class="text-danger small">${error.message}</div>`;
-        }
-    }
-
-    /**
-     * Toggle OU selection
-     */
-    toggleOU(ouId, checked) {
-        if (checked) {
-            this.selectedOrgUnits.add(ouId);
-        } else {
-            this.selectedOrgUnits.delete(ouId);
-        }
-        this.updateRunButtonState();
-    }
-
-    /**
-     * Expand all OU nodes
-     */
-    expandAllOrgUnits() {
-        document.querySelectorAll('[data-ou-caret]').forEach(btn => btn.click());
-    }
-
-    /**
-     * Collapse all OU nodes
-     */
-    collapseAllOrgUnits() {
-        document.querySelectorAll('[data-ou-children]').forEach(div => {
-            div.style.display = 'none';
-        });
-        document.querySelectorAll('[data-ou-icon]').forEach(icon => {
-            icon.className = 'bi bi-caret-right-fill';
-        });
-    }
-
-    /**
-     * Filter org units by search query
-     */
-    filterOrgUnits() {
-        const query = (document.getElementById('comp_ou_search')?.value || '').toLowerCase();
-        document.querySelectorAll('[data-ou-node]').forEach(li => {
-            const label = li.querySelector('label')?.textContent?.toLowerCase() || '';
-            li.style.display = query && !label.includes(query) ? 'none' : '';
-        });
-    }
+    /* Legacy tree methods removed - replaced by OrgUnitTreePicker component */
 
     /**
      * Clear all org unit selections
@@ -632,7 +375,12 @@ export class CompletenessModule {
 
         const hasDataset = !!document.getElementById('comp_dataset_id')?.value;
         const hasPeriods = this.selectedPeriods.length > 0;
-        const hasOUs = this.selectedOrgUnits.size > 0;
+
+        // Check picker selection if available, otherwise fallback to set (though set is likely unused now)
+        let hasOUs = this.selectedOrgUnits.size > 0;
+        if (this.app.completenessOUPicker) {
+            hasOUs = this.app.completenessOUPicker.getSelectedIds().length > 0;
+        }
 
         btn.disabled = !(hasDataset && hasPeriods && hasOUs);
     }
@@ -646,7 +394,12 @@ export class CompletenessModule {
 
         const dsName = this.datasetInfo?.dataset_name || this.datasetInfo?.displayName || 'Dataset';
         const elsCount = this.selectedElements.size;
-        const ouCount = this.selectedOrgUnits.size;
+
+        let ouCount = this.selectedOrgUnits.size;
+        if (this.app.completenessOUPicker) {
+            ouCount = this.app.completenessOUPicker.getSelectedIds().length;
+        }
+
         const pCount = this.selectedPeriods.length;
         const threshold = parseInt(document.getElementById('comp_threshold')?.value || '100', 10);
 

@@ -27,6 +27,14 @@ export class OrgUnitTreePicker {
         this.orgUnitsCache = new Map(); // Cache fetched org units by ID
         this.childrenCache = new Map();  // Cache children by parent ID
         this.searchTerm = '';
+        this.onSelectionChange = null; // Callback function(selectedIds)
+    }
+
+    /**
+     * Set callback for selection changes
+     */
+    setOnSelectionChange(callback) {
+        this.onSelectionChange = callback;
     }
 
     /**
@@ -56,7 +64,7 @@ export class OrgUnitTreePicker {
                     </button>
                 </div>
                 <div id="${this.containerId}-tree" class="org-unit-tree border rounded p-2"
-                     style="max-height: 300px; overflow-y: auto;">
+                     style="max-height: 400px; overflow-y: auto; overflow-x: hidden;">
                     <div class="text-muted small">Loading...</div>
                 </div>
                 <div class="small text-muted mt-2">
@@ -69,11 +77,59 @@ export class OrgUnitTreePicker {
         this.searchInput = document.getElementById(`${this.containerId}-search`);
         this.treeContainer = document.getElementById(`${this.containerId}-tree`);
 
-        // Attach event listeners
+        // Attach event listeners using event delegation for dynamic content
         this.searchInput.addEventListener('input', () => this.handleSearch());
         document.getElementById(`${this.containerId}-expand-all`).addEventListener('click', () => this.expandAll());
         document.getElementById(`${this.containerId}-collapse-all`).addEventListener('click', () => this.collapseAll());
         document.getElementById(`${this.containerId}-clear`).addEventListener('click', () => this.clearSelection());
+
+        // Use event delegation for expand buttons and checkboxes (handles dynamically added content)
+        // This MUST be set up before preloadAll() so it's ready when buttons are rendered
+        if (!this.treeContainer) {
+            console.error(`[OrgUnitTree] treeContainer is null for ${this.containerId}`);
+            return;
+        }
+        
+        // Event delegation for expand buttons - handles all clicks within tree container
+        const clickHandler = (e) => {
+            // Check if click is on expand button or any element inside it
+            let target = e.target;
+            let expandBtn = null;
+            
+            // Walk up the DOM tree to find the expand button
+            while (target && target !== this.treeContainer) {
+                if (target.classList && target.classList.contains('expand-toggle')) {
+                    expandBtn = target;
+                    break;
+                }
+                target = target.parentElement;
+            }
+            
+            if (expandBtn) {
+                e.preventDefault();
+                e.stopPropagation();
+                const ouId = expandBtn.getAttribute('data-ou-id');
+                if (ouId) {
+                    console.log(`[OrgUnitTree] Expand button clicked for ${ouId} in ${this.containerId}`);
+                    this.handleToggle(ouId).catch(err => {
+                        console.error(`[OrgUnitTree] Error toggling ${ouId}:`, err);
+                    });
+                }
+                return false;
+            }
+        };
+        
+        this.treeContainer.addEventListener('click', clickHandler);
+
+        this.treeContainer.addEventListener('change', (e) => {
+            if (e.target.classList.contains('ou-checkbox')) {
+                e.stopPropagation();
+                const ouId = e.target.getAttribute('data-ou-id');
+                if (ouId) {
+                    this.handleSelection(ouId);
+                }
+            }
+        });
 
         // Load the entire hierarchy in one batch operation
         // This replaces the old loadRoots() + preloadAll() pattern
@@ -100,9 +156,7 @@ export class OrgUnitTreePicker {
 
             // Render tree
             this.renderTree(roots);
-
-            // Attach event listeners to rendered nodes (FIX: was missing)
-            this.attachTreeEventListeners();
+            // Event listeners are handled via event delegation in initialize()
 
             return true;
 
@@ -189,7 +243,7 @@ export class OrgUnitTreePicker {
             }
 
             this.renderTree(roots);
-            this.attachTreeEventListeners();
+            // Event listeners are handled via event delegation in initialize()
 
         } catch (error) {
             console.error('Failed to preload hierarchy:', error);
@@ -269,7 +323,8 @@ export class OrgUnitTreePicker {
         const expandButton = hasChildren
             ? `<button class="btn btn-link btn-sm p-0 me-2 expand-toggle text-secondary"
                    data-ou-id="${orgUnit.id}"
-                   style="width: 20px; text-decoration: none; transition: transform 0.2s;">
+                   type="button"
+                   style="width: 20px; text-decoration: none; transition: transform 0.2s; cursor: pointer;">
                <i class="bi bi-chevron-${isExpanded ? 'down' : 'right'}"></i>
            </button>`
             : `<span style="width: 20px; display: inline-block;" class="me-2"></span>`; // spacer for alignment
@@ -312,8 +367,8 @@ export class OrgUnitTreePicker {
                 childrenContainer.innerHTML = '';
             }
 
-            // Update icon
-            const toggleBtn = document.querySelector(`button.expand-toggle[data-ou-id="${orgUnitId}"]`);
+            // Update icon - scope to this picker's container
+            const toggleBtn = this.treeContainer.querySelector(`button.expand-toggle[data-ou-id="${orgUnitId}"]`);
             if (toggleBtn) {
                 toggleBtn.innerHTML = '<i class="bi bi-chevron-right"></i>';
             }
@@ -336,15 +391,32 @@ export class OrgUnitTreePicker {
                 if (children && children.length > 0) {
                     // Use proper nesting level based on parent
                     childrenContainer.innerHTML = children.map(child => this.renderNode(child, childLevel)).join('');
-                    this.attachNodeEventListeners(childrenContainer);
+                    // Event listeners are handled via event delegation, so no need to attach here
                     console.log(`[OrgUnitTree] Rendered ${children.length} children nodes`);
+                    
+                    // Scroll the expanded content into view within the tree container
+                    setTimeout(() => {
+                        if (this.treeContainer && childrenContainer) {
+                            const containerRect = this.treeContainer.getBoundingClientRect();
+                            const childRect = childrenContainer.getBoundingClientRect();
+                            
+                            // If the expanded content is below the visible area, scroll down
+                            if (childRect.bottom > containerRect.bottom) {
+                                this.treeContainer.scrollTop += (childRect.bottom - containerRect.bottom) + 20;
+                            }
+                            // If the expanded content is above the visible area, scroll up
+                            else if (childRect.top < containerRect.top) {
+                                this.treeContainer.scrollTop -= (containerRect.top - childRect.top) + 20;
+                            }
+                        }
+                    }, 50);
                 } else {
                     childrenContainer.innerHTML = '<div class="text-muted small ms-4">No children</div>';
                 }
             }
 
-            // Update icon
-            const toggleBtn = document.querySelector(`button.expand-toggle[data-ou-id="${orgUnitId}"]`);
+            // Update icon - scope to this picker's container
+            const toggleBtn = this.treeContainer.querySelector(`button.expand-toggle[data-ou-id="${orgUnitId}"]`);
             if (toggleBtn) {
                 toggleBtn.innerHTML = '<i class="bi bi-chevron-down"></i>';
             }
@@ -362,6 +434,10 @@ export class OrgUnitTreePicker {
         }
 
         this.updateSelectionCount();
+
+        if (this.onSelectionChange) {
+            this.onSelectionChange(Array.from(this.selectedIds));
+        }
     }
 
     /**
@@ -373,9 +449,7 @@ export class OrgUnitTreePicker {
         // Re-render tree with filter
         const roots = Array.from(this.orgUnitsCache.values()).filter(ou => ou.level === 1);
         this.renderTree(roots);
-
-        // Re-attach event listeners
-        this.attachTreeEventListeners();
+        // Event listeners are handled via event delegation in initialize()
     }
 
     /**
@@ -400,9 +474,7 @@ export class OrgUnitTreePicker {
         // Re-render tree
         const roots = Array.from(this.orgUnitsCache.values()).filter(ou => ou.level === 1);
         this.renderTree(roots);
-
-        // Re-attach event listeners
-        this.attachTreeEventListeners();
+        // Event listeners are handled via event delegation in initialize()
     }
 
     /**
@@ -417,6 +489,10 @@ export class OrgUnitTreePicker {
         });
 
         this.updateSelectionCount();
+
+        if (this.onSelectionChange) {
+            this.onSelectionChange([]);
+        }
     }
 
     /**
@@ -438,9 +514,12 @@ export class OrgUnitTreePicker {
 
     /**
      * Attach event listeners to tree nodes
+     * Note: Event listeners are now attached via event delegation in initialize(),
+     * so this method is kept for backwards compatibility but is no longer needed
      */
     attachTreeEventListeners() {
-        this.attachNodeEventListeners(this.treeContainer);
+        // Event delegation is handled in initialize(), so this is a no-op
+        // Kept for backwards compatibility
     }
 
     /**
@@ -451,8 +530,11 @@ export class OrgUnitTreePicker {
         container.querySelectorAll('.expand-toggle').forEach(btn => {
             btn.addEventListener('click', (e) => {
                 e.preventDefault();
+                e.stopPropagation();
                 const ouId = btn.getAttribute('data-ou-id');
-                this.handleToggle(ouId);
+                if (ouId) {
+                    this.handleToggle(ouId);
+                }
             });
         });
 
