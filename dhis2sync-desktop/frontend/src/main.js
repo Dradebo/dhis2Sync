@@ -588,20 +588,21 @@ class DHIS2SyncApp {
                                                 </div>
                                             </div>
 
-                                            <!-- Org Unit and Date Selection -->
-                                            <div class="row g-3 mt-1">
-                                                <div class="col-md-4">
-                                                    <label class="form-label">Org Unit (source)</label>
-                                                    <label class="form-label">Org Unit (source)</label>
-                                                    <div id="tracker-ou-picker-container" class="mb-1"></div>
-                                                    <div class="form-text">Select source org unit(s); descendants will be included</div>
-                                                </div>
-                                                <div class="col-md-4">
+                                            <!-- Org Unit Selection -->
+                                            <div class="mb-3">
+                                                <label class="form-label">Organization Units (source)</label>
+                                                <div id="tracker-ou-picker-container" class="border rounded p-2 bg-light"></div>
+                                                <div class="form-text">Select source org unit(s); descendants will be included</div>
+                                            </div>
+
+                                            <!-- Date Selection -->
+                                            <div class="row g-3">
+                                                <div class="col-md-6">
                                                     <label class="form-label">Start Date</label>
                                                     <input type="date" class="form-control" id="trk-start-date" />
                                                     <div class="form-text">Start date for event query</div>
                                                 </div>
-                                                <div class="col-md-4">
+                                                <div class="col-md-6">
                                                     <label class="form-label">End Date</label>
                                                     <input type="date" class="form-control" id="trk-end-date" />
                                                     <div class="form-text">End date for event query</div>
@@ -668,7 +669,7 @@ class DHIS2SyncApp {
                                         <div class="row g-3 mt-1">
                                             <div class="col-md-12">
                                                 <label class="form-label">Organization Units</label>
-                                                <div id="comp-ou-picker-container" class="mb-1"></div>
+                                                <div id="comp-ou-picker-container" class="border rounded p-2 bg-light"></div>
                                                 <div class="form-text">Select one or more organization units from the hierarchy</div>
                                             </div>
                                         </div>
@@ -771,6 +772,9 @@ class DHIS2SyncApp {
                     this.loadCompletenessTab();
                 } else if (target === '#audit-pane') {
                     this.loadAuditTab();
+                } else if (target === '#subtab-pane-tracker') {
+                    // Initialize Tracker OU picker when subtab becomes visible
+                    this.initTrackerOUPicker();
                 }
             });
         });
@@ -1185,7 +1189,8 @@ class DHIS2SyncApp {
         await this.loadDatasets();
         await this.loadDestinationDatasets();
         await this.loadTrackerPrograms();
-        await this.initTrackerOUPicker();
+        // Note: initTrackerOUPicker() is now called when Tracker subtab becomes visible
+        // This ensures the picker is initialized when its container is in the DOM and visible
     }
 
     /**

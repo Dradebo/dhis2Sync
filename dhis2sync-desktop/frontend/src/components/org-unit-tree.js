@@ -89,13 +89,13 @@ export class OrgUnitTreePicker {
             console.error(`[OrgUnitTree] treeContainer is null for ${this.containerId}`);
             return;
         }
-        
+
         // Event delegation for expand buttons - handles all clicks within tree container
         const clickHandler = (e) => {
             // Check if click is on expand button or any element inside it
             let target = e.target;
             let expandBtn = null;
-            
+
             // Walk up the DOM tree to find the expand button
             while (target && target !== this.treeContainer) {
                 if (target.classList && target.classList.contains('expand-toggle')) {
@@ -104,7 +104,7 @@ export class OrgUnitTreePicker {
                 }
                 target = target.parentElement;
             }
-            
+
             if (expandBtn) {
                 e.preventDefault();
                 e.stopPropagation();
@@ -118,7 +118,7 @@ export class OrgUnitTreePicker {
                 return false;
             }
         };
-        
+
         this.treeContainer.addEventListener('click', clickHandler);
 
         this.treeContainer.addEventListener('change', (e) => {
@@ -361,7 +361,8 @@ export class OrgUnitTreePicker {
         if (isExpanded) {
             // Collapse
             this.expandedIds.delete(orgUnitId);
-            const childrenContainer = document.getElementById(`children-${orgUnitId}`);
+            // Scope to this picker's container to avoid conflicts with duplicate IDs
+            const childrenContainer = this.treeContainer.querySelector(`#children-${orgUnitId}`);
             if (childrenContainer) {
                 childrenContainer.style.display = 'none';
                 childrenContainer.innerHTML = '';
@@ -384,8 +385,8 @@ export class OrgUnitTreePicker {
             const children = await this.loadChildren(orgUnitId);
             console.log(`[OrgUnitTree] handleToggle: ${orgUnitId} has ${children?.length || 0} children at level ${childLevel}`);
 
-            // Render children
-            const childrenContainer = document.getElementById(`children-${orgUnitId}`);
+            // Render children - scope to this picker's container
+            const childrenContainer = this.treeContainer.querySelector(`#children-${orgUnitId}`);
             if (childrenContainer) {
                 childrenContainer.style.display = 'block';
                 if (children && children.length > 0) {
@@ -393,13 +394,13 @@ export class OrgUnitTreePicker {
                     childrenContainer.innerHTML = children.map(child => this.renderNode(child, childLevel)).join('');
                     // Event listeners are handled via event delegation, so no need to attach here
                     console.log(`[OrgUnitTree] Rendered ${children.length} children nodes`);
-                    
+
                     // Scroll the expanded content into view within the tree container
                     setTimeout(() => {
                         if (this.treeContainer && childrenContainer) {
                             const containerRect = this.treeContainer.getBoundingClientRect();
                             const childRect = childrenContainer.getBoundingClientRect();
-                            
+
                             // If the expanded content is below the visible area, scroll down
                             if (childRect.bottom > containerRect.bottom) {
                                 this.treeContainer.scrollTop += (childRect.bottom - containerRect.bottom) + 20;
