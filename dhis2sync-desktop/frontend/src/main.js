@@ -642,108 +642,118 @@ class DHIS2SyncApp {
         return `
             <!-- Completeness Tab -->
                 <div class="tab-pane fade" id="completeness-pane" role="tabpanel" aria-labelledby="completeness-tab">
-                    <div class="row">
-                        <div class="col-md-8">
-                            <div class="card">
-                                <div class="card-header">
-                                    <h6 class="mb-0"><i class="bi bi-check2-square me-2"></i>Completeness Assessment</h6>
-                                </div>
-                                <div class="card-body">
-                                    <form id="comp-form">
-                                        <div class="row g-3">
-                                            <div class="col-md-6">
-                                                <label class="form-label">Instance</label>
-                                                <select id="comp_instance" class="form-select">
-                                                    <option value="source">Source</option>
-                                                    <option value="dest">Destination</option>
-                                                </select>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <label class="form-label">Dataset</label>
-                                                <select id="comp_dataset_id" class="form-select">
-                                                    <option value="">Choose a dataset...</option>
-                                                </select>
-                                            </div>
-                                        </div>
-
-                                        <div class="row g-3 mt-1">
-                                            <div class="col-md-12">
-                                                <label class="form-label">Organization Units</label>
-                                                <div id="comp-ou-picker-container" class="border rounded p-2 bg-light"></div>
-                                                <div class="form-text">Select one or more organization units from the hierarchy</div>
-                                            </div>
-                                        </div>
-
-                                        <div class="row g-3 mt-1">
-                                            <div class="col-md-12">
-                                                <div id="comp-de-picker-container"></div>
-                                            </div>
-                                        </div>
-
-                                        <div class="row g-3 mt-1">
-                                            <div class="col-md-6">
-                                                <label class="form-label">Quick Periods</label>
-                                                <div class="d-flex flex-wrap gap-2" id="comp-period-chips">
-                                                    <button type="button" class="btn btn-sm btn-outline-primary" data-period-chip="this-month">This Month</button>
-                                                    <button type="button" class="btn btn-sm btn-outline-primary" data-period-chip="last-month">Last Month</button>
-                                                    <button type="button" class="btn btn-sm btn-outline-primary" data-period-chip="last-quarter">Last Quarter</button>
-                                                    <button type="button" class="btn btn-sm btn-outline-primary" data-period-chip="this-year">This Year</button>
-                                                </div>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <label class="form-label">Custom Periods</label>
-                                                <select id="comp-period-select" class="form-select" multiple size="5"></select>
-                                                <div class="form-text">Use Cmd/Ctrl + Click to select multiple periods.</div>
-                                            </div>
-                                        </div>
-
-                                        <div class="mt-2" id="comp-period-summary">
-                                            <small class="text-muted">Choose at least one period to enable the assessment.</small>
-                                        </div>
-
-                                        <div class="row g-3 mt-1">
-                                            <div class="col-md-6">
-                                                <label class="form-label">Compliance Threshold (%)</label>
-                                                <input id="comp_threshold" type="number" class="form-control" value="100" min="0" max="100" />
-                                            </div>
-                                            <div class="col-md-6 d-flex align-items-end">
-                                                <div class="form-check">
-                                                    <input id="comp_include_parents" class="form-check-input" type="checkbox" />
-                                                    <label class="form-check-label" for="comp_include_parents">Include Parents</label>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </form>
-
-                                    <div class="mt-3 d-flex gap-2">
-                                        <button class="btn btn-primary" onclick="app.startCompletenessAssessment()" id="comp-run-btn" type="button">
-                                            <i class="bi bi-play-circle me-1"></i>Run Assessment
-                                        </button>
-                                    </div>
-
-                                    <div id="comp-progress" class="mt-3"></div>
-
-                                    <div id="comp-actions" class="mt-3">
-                                        <div class="d-flex gap-2">
-                                            <button class="btn btn-outline-primary" id="comp-export-json" onclick="app.exportCompleteness('json')" disabled title="Run an assessment to enable exports">
-                                                <i class="bi bi-filetype-json me-1"></i>Export JSON
-                                            </button>
-                                            <button class="btn btn-outline-secondary" id="comp-export-csv" onclick="app.exportCompleteness('csv')" disabled title="Run an assessment to enable exports">
-                                                <i class="bi bi-filetype-csv me-1"></i>Export CSV
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                    <!-- Assessment Configuration Card -->
+                    <div class="card mb-3">
+                        <div class="card-header">
+                            <h6 class="mb-0"><i class="bi bi-check2-square me-2"></i>Completeness Assessment</h6>
                         </div>
+                        <div class="card-body">
+                            <form id="comp-form">
+                                <div class="row g-3">
+                                    <div class="col-md-3">
+                                        <label class="form-label">Instance</label>
+                                        <select id="comp_instance" class="form-select">
+                                            <option value="source">Source</option>
+                                            <option value="dest">Destination</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label class="form-label">Dataset</label>
+                                        <select id="comp_dataset_id" class="form-select">
+                                            <option value="">Choose a dataset...</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <label class="form-label">Compliance Threshold (%)</label>
+                                        <input id="comp_threshold" type="number" class="form-control" value="100" min="0" max="100" />
+                                    </div>
+                                    <div class="col-md-3 d-flex align-items-end">
+                                        <div class="form-check">
+                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" />
+                                            <label class="form-check-label" for="comp_include_parents">Include Parents</label>
+                                        </div>
+                                    </div>
+                                </div>
 
-                        <div class="col-md-4">
-                            <div class="card">
-                                <div class="card-header"><h6 class="mb-0">Results</h6></div>
-                                <div class="card-body">
-                                    <div id="comp-results" class="small">No results yet.</div>
+                                <div class="row g-3 mt-2">
+                                    <div class="col-md-12">
+                                        <label class="form-label">Organization Units</label>
+                                        <div id="comp-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 250px; overflow-y: auto;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3 mt-2">
+                                    <div class="col-md-12">
+                                        <div id="comp-de-picker-container"></div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3 mt-2">
+                                    <div class="col-md-12">
+                                        <label class="form-label">Periods <small class="text-muted" id="comp-period-type-hint"></small></label>
+                                        <select id="comp-period-select" class="form-select" multiple size="5"></select>
+                                        <div class="form-text">Use Cmd/Ctrl + Click to select multiple periods. Periods are based on the selected dataset.</div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-2" id="comp-period-summary">
+                                    <small class="text-muted">Choose at least one period to enable the assessment.</small>
+                                </div>
+                            </form>
+
+                            <div class="mt-3 d-flex gap-2 align-items-center">
+                                <button class="btn btn-primary" onclick="app.startCompletenessAssessment()" id="comp-run-btn" type="button">
+                                    <i class="bi bi-play-circle me-1"></i>Run Assessment
+                                </button>
+                                <button class="btn btn-outline-primary" id="comp-export-json" onclick="app.exportCompleteness('json')" disabled>
+                                    <i class="bi bi-filetype-json me-1"></i>Export JSON
+                                </button>
+                                <button class="btn btn-outline-secondary" id="comp-export-csv" onclick="app.exportCompleteness('csv')" disabled>
+                                    <i class="bi bi-filetype-csv me-1"></i>Export CSV
+                                </button>
+                            </div>
+
+                            <div id="comp-progress" class="mt-3"></div>
+                        </div>
+                    </div>
+
+                    <!-- Results Card (Full Width Below) -->
+                    <div class="card" id="comp-results-card" style="display: none;">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <h6 class="mb-0"><i class="bi bi-bar-chart me-2"></i>Assessment Results</h6>
+                            <div id="comp-results-summary" class="d-flex gap-2"></div>
+                        </div>
+                        <div class="card-body">
+                            <!-- Filter Bar -->
+                            <div class="d-flex flex-wrap gap-3 mb-3 align-items-center">
+                                <div class="btn-group" role="group" id="comp-filter-tabs">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm active" data-filter="all" onclick="app.filterCompletenessResults('all')">
+                                        All <span class="badge bg-secondary ms-1" id="comp-count-all">0</span>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-success btn-sm" data-filter="compliant" onclick="app.filterCompletenessResults('compliant')">
+                                        Compliant <span class="badge bg-success ms-1" id="comp-count-compliant">0</span>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-danger btn-sm" data-filter="non-compliant" onclick="app.filterCompletenessResults('non-compliant')">
+                                        Non-compliant <span class="badge bg-danger ms-1" id="comp-count-noncompliant">0</span>
+                                    </button>
+                                </div>
+                                <div class="input-group input-group-sm" style="max-width: 250px;">
+                                    <span class="input-group-text"><i class="bi bi-search"></i></span>
+                                    <input type="text" class="form-control" id="comp-search" placeholder="Search org units..." oninput="app.filterCompletenessResults()">
+                                </div>
+                                <div class="ms-auto d-flex gap-2" id="comp-bulk-actions" style="display: none !important;">
+                                    <span class="text-muted small align-self-center" id="comp-selected-count">0 selected</span>
+                                    <button class="btn btn-success btn-sm" onclick="app.bulkCompleteSelected()" id="comp-bulk-complete" disabled>
+                                        <i class="bi bi-check-circle me-1"></i>Mark Complete
+                                    </button>
+                                    <button class="btn btn-warning btn-sm" onclick="app.bulkIncompleteSelected()" id="comp-bulk-incomplete" disabled>
+                                        <i class="bi bi-x-circle me-1"></i>Mark Incomplete
+                                    </button>
                                 </div>
                             </div>
+
+                            <!-- Results Table -->
+                            <div id="comp-results" class="table-responsive" style="max-height: 450px; overflow-y: auto;"></div>
                         </div>
                     </div>
                 </div>
@@ -790,7 +800,7 @@ class DHIS2SyncApp {
     }
 
     /**
-     * Refresh job history table
+     * Load settings tab content
      */
     async loadSettings() {
         // If we are already on the settings tab, just refresh the current view
@@ -2618,6 +2628,72 @@ class DHIS2SyncApp {
         }
     }
 
+    /**
+     * Update completeness period picker based on dataset's period type
+     */
+    updateCompletenessPeriodPicker(periodType) {
+        const select = document.getElementById('comp-period-select');
+        const hint = document.getElementById('comp-period-type-hint');
+
+        if (hint) {
+            hint.textContent = `(${periodType})`;
+        }
+
+        if (!select) return;
+
+        // Determine how many periods to generate based on type
+        let count = 12;
+        switch (periodType) {
+            case 'Daily':
+                count = 90;
+                break;
+            case 'Weekly':
+            case 'WeeklyWednesday':
+            case 'WeeklyThursday':
+            case 'WeeklySaturday':
+            case 'WeeklySunday':
+            case 'BiWeekly':
+                count = 52;
+                break;
+            case 'Monthly':
+                count = 24;
+                break;
+            case 'Quarterly':
+                count = 12;
+                break;
+            case 'Yearly':
+                count = 5;
+                break;
+            default:
+                count = 12;
+        }
+
+        const periods = generatePeriods(periodType, count);
+
+        select.innerHTML = '';
+        periods.forEach(period => {
+            const option = document.createElement('option');
+            option.value = period.id;
+            option.textContent = period.name;
+            select.appendChild(option);
+        });
+
+        // Reset selection
+        this.completenessPeriods = new Set();
+
+        // Add change listener if not already added
+        if (!select.dataset.periodListenerAdded) {
+            select.addEventListener('change', () => {
+                this.completenessPeriods = new Set(Array.from(select.selectedOptions || []).map(opt => opt.value));
+                this.updateCompletenessPeriodSummary();
+                this.updateCompletenessRunButtonState();
+            });
+            select.dataset.periodListenerAdded = 'true';
+        }
+
+        this.updateCompletenessPeriodSummary();
+    }
+
     setCompletenessExportState(enabled) {
         ['comp-export-json', 'comp-export-csv'].forEach(id => {
             const btn = document.getElementById(id);
@@ -2854,11 +2930,28 @@ class DHIS2SyncApp {
             });
             console.log('[Completeness] Dataset dropdown populated successfully');
 
-            // Add change listener for data element picker
-            datasetSelect.onchange = () => {
-                if (datasetSelect.value && this.dataElementPicker) {
-                    this.dataElementPicker.load(this.currentProfile, datasetSelect.value);
+            // Add change listener for data element picker and period picker
+            datasetSelect.onchange = async () => {
+                const datasetId = datasetSelect.value;
+
+                // Load data elements
+                if (datasetId && this.dataElementPicker) {
+                    this.dataElementPicker.load(this.currentProfile, datasetId);
                 }
+
+                // Load period picker based on dataset's period type
+                if (datasetId) {
+                    try {
+                        const info = await App.GetDatasetInfo(this.currentProfile.id, datasetId, instance);
+                        if (info && info.periodType) {
+                            this.updateCompletenessPeriodPicker(info.periodType);
+                        }
+                    } catch (error) {
+                        console.error('[Completeness] Failed to get dataset info for period type:', error);
+                    }
+                }
+
+                this.updateCompletenessRunButtonState();
             };
 
         } catch (error) {
@@ -2976,8 +3069,14 @@ class DHIS2SyncApp {
 
         } catch (error) {
             console.error('Failed to start assessment:', error);
-            document.getElementById('comp-progress').innerHTML = `<div class="alert alert-danger" > ${this.escapeHtml(String(error))}</div> `;
-            document.getElementById('comp-run-btn').disabled = false;
+            const progressDiv = document.getElementById('comp-progress');
+            if (progressDiv) {
+                progressDiv.innerHTML = `<div class="alert alert-danger">${this.escapeHtml(String(error))}</div>`;
+            }
+            const runBtn = document.getElementById('comp-run-btn');
+            if (runBtn) {
+                runBtn.disabled = false;
+            }
             this.completenessRunning = false;
             this.updateCompletenessPeriodSummary();
             toast.error('Failed to start assessment');
@@ -2985,22 +3084,23 @@ class DHIS2SyncApp {
     }
 
     /**
- * Render completeness results
- * 
- * Backend returns:
- * {
- *   total_compliant: number,
- *   total_non_compliant: number, 
- *   total_errors: number,
- *   hierarchy: { [parentId]: { name, compliant: [], non_compliant: [] } },
- *   compliance_details: { [orgUnitId]: { id, name, compliance_percentage, elements_present, elements_required, ... } }
- * }
- */
+    * Render completeness results
+    * 
+    * Backend returns:
+    * {
+    *   total_compliant: number,
+    *   total_non_compliant: number, 
+    *   total_errors: number,
+    *   hierarchy: { [parentId]: { name, compliant: [], non_compliant: [] } },
+    *   compliance_details: { [orgUnitId]: { id, name, compliance_percentage, elements_present, elements_required, ... } }
+    * }
+    */
     renderCompletenessResults(results) {
+        const resultsCard = document.getElementById('comp-results-card');
         const resultsDiv = document.getElementById('comp-results');
 
         if (!results) {
-            resultsDiv.innerHTML = '<div class="text-muted">No results to display</div>';
+            if (resultsCard) resultsCard.style.display = 'none';
             return;
         }
 
@@ -3010,7 +3110,6 @@ class DHIS2SyncApp {
         let orgUnits = [];
 
         if (results.compliance_details && Object.keys(results.compliance_details).length > 0) {
-            // Use compliance_details - contains all org units with details
             orgUnits = Object.entries(results.compliance_details).map(([id, info]) => ({
                 id: id,
                 name: info.name || id,
@@ -3021,7 +3120,6 @@ class DHIS2SyncApp {
                 compliant: (info.compliance_percentage || 0) >= 100
             }));
         } else if (results.hierarchy && Object.keys(results.hierarchy).length > 0) {
-            // Fallback to hierarchy - extract from compliant/non_compliant arrays
             for (const [parentId, hierarchyResult] of Object.entries(results.hierarchy)) {
                 if (hierarchyResult.compliant) {
                     orgUnits.push(...hierarchyResult.compliant.map(ou => ({ ...ou, compliant: true })));
@@ -3031,76 +3129,294 @@ class DHIS2SyncApp {
                 }
             }
         } else if (results.org_units) {
-            // Legacy format fallback
             orgUnits = results.org_units;
         }
 
         if (orgUnits.length === 0) {
-            resultsDiv.innerHTML = '<div class="text-muted">No organization units found in results</div>';
+            if (resultsCard) resultsCard.style.display = 'none';
             return;
         }
 
-        // Sort by name
+        // Sort by name and store for filtering
         orgUnits.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+        this.completenessOrgUnits = orgUnits;
+        this.completenessSelectedIds = new Set();
+        this.completenessFilter = 'all';
 
-        const compliantCount = results.total_compliant || orgUnits.filter(ou => ou.compliant).length;
-        const nonCompliantCount = results.total_non_compliant || orgUnits.filter(ou => !ou.compliant).length;
+        // Show results card
+        if (resultsCard) resultsCard.style.display = 'block';
+
+        // Update summary in header  
+        const compliantCount = orgUnits.filter(ou => ou.compliant).length;
+        const nonCompliantCount = orgUnits.filter(ou => !ou.compliant).length;
         const totalCount = compliantCount + nonCompliantCount;
         const complianceRate = totalCount > 0 ? (compliantCount / totalCount * 100).toFixed(1) : 0;
 
+        const summaryDiv = document.getElementById('comp-results-summary');
+        if (summaryDiv) {
+            summaryDiv.innerHTML = `
+                <div class="progress" style="width: 150px; height: 20px;">
+                    <div class="progress-bar bg-success" style="width: ${complianceRate}%">${complianceRate}%</div>
+                </div>
+            `;
+        }
+
+        // Update filter counts
+        const countAll = document.getElementById('comp-count-all');
+        const countCompliant = document.getElementById('comp-count-compliant');
+        const countNoncompliant = document.getElementById('comp-count-noncompliant');
+        if (countAll) countAll.textContent = totalCount;
+        if (countCompliant) countCompliant.textContent = compliantCount;
+        if (countNoncompliant) countNoncompliant.textContent = nonCompliantCount;
+
+        // Show bulk actions
+        const bulkActions = document.getElementById('comp-bulk-actions');
+        if (bulkActions) bulkActions.style.display = 'flex';
+
+        // Render table
+        this.renderCompletenessTable(orgUnits);
+    }
+
+    renderCompletenessTable(orgUnits) {
+        const resultsDiv = document.getElementById('comp-results');
+        if (!resultsDiv) return;
+
+        const allSelected = orgUnits.length > 0 && this.completenessSelectedIds &&
+            orgUnits.every(ou => this.completenessSelectedIds.has(ou.id));
+
         let html = `
-        <div class="mb-3">
-            <div class="d-flex justify-content-between mb-2">
-                <strong>Summary</strong>
-                <div>
-                    <span class="badge bg-success me-1">${compliantCount} Compliant</span>
-                    <span class="badge bg-danger">${nonCompliantCount} Non-compliant</span>
-                </div>
-            </div>
-            <div class="progress" style="height: 20px;">
-                <div class="progress-bar bg-success" style="width: ${complianceRate}%">
-                    ${complianceRate}% (${compliantCount}/${totalCount})
-                </div>
-            </div>
-        </div>
-        <div class="small" style="max-height: 400px; overflow:auto;">
-            <table class="table table-sm table-striped">
-                <thead>
+            <table class="table table-sm table-hover mb-0">
+                <thead class="table-light sticky-top">
                     <tr>
-                        <th>Org Unit</th>
-                        <th class="text-end">Present/Required</th>
-                        <th class="text-end">Compliance %</th>
-                        <th class="text-center">Status</th>
+                        <th style="width: 40px;">
+                            <input type="checkbox" class="form-check-input" id="comp-select-all" 
+                                ${allSelected ? 'checked' : ''} 
+                                onchange="app.toggleAllCompletenessSelection(this.checked)">
+                        </th>
+                        <th>Organization Unit</th>
+                        <th class="text-center" style="width: 120px;">Data Present</th>
+                        <th class="text-center" style="width: 100px;">Compliance</th>
+                        <th class="text-center" style="width: 100px;">Status</th>
                     </tr>
                 </thead>
                 <tbody>`;
 
-        orgUnits.slice(0, 100).forEach(ou => {
+        orgUnits.forEach(ou => {
             const compliancePercent = ou.compliance_percentage !== undefined
-                ? ou.compliance_percentage.toFixed(1)
-                : (ou.elements_required > 0 ? (ou.elements_present / ou.elements_required * 100).toFixed(1) : '0.0');
+                ? ou.compliance_percentage.toFixed(0)
+                : (ou.elements_required > 0 ? (ou.elements_present / ou.elements_required * 100).toFixed(0) : '0');
 
             const statusBadge = ou.compliant
-                ? '<span class="badge bg-success">Compliant</span>'
+                ? '<span class="badge bg-success">Complete</span>'
                 : '<span class="badge bg-danger">Incomplete</span>';
 
+            const isSelected = this.completenessSelectedIds && this.completenessSelectedIds.has(ou.id);
+            const progressColor = ou.compliant ? 'bg-success' : 'bg-danger';
+
             html += `
-            <tr>
-                <td><small>${this.escapeHtml(ou.name || ou.id || 'Unknown')}</small></td>
-                <td class="text-end"><small>${ou.elements_present || 0}/${ou.elements_required || 0}</small></td>
-                <td class="text-end"><small>${compliancePercent}%</small></td>
-                <td class="text-center">${statusBadge}</td>
-            </tr>`;
+                <tr class="${isSelected ? 'table-active' : ''}" data-ou-id="${ou.id}" data-compliant="${ou.compliant}">
+                    <td>
+                        <input type="checkbox" class="form-check-input comp-row-check" value="${ou.id}"
+                            ${isSelected ? 'checked' : ''} 
+                            onchange="app.toggleCompletenessSelection('${ou.id}', this.checked)">
+                    </td>
+                    <td>
+                        <div class="fw-medium">${this.escapeHtml(ou.name || 'Unknown')}</div>
+                        <small class="text-muted">${ou.id}</small>
+                    </td>
+                    <td class="text-center">
+                        <small>${ou.elements_present || 0} / ${ou.elements_required || 0}</small>
+                    </td>
+                    <td class="text-center">
+                        <div class="progress" style="height: 18px;">
+                            <div class="progress-bar ${progressColor}" style="width: ${compliancePercent}%">
+                                ${compliancePercent}%
+                            </div>
+                        </div>
+                    </td>
+                    <td class="text-center">${statusBadge}</td>
+                </tr>`;
         });
 
         html += '</tbody></table>';
 
-        if (orgUnits.length > 100) {
-            html += `<div class="text-muted text-center">Showing first 100 of ${orgUnits.length} org units. Export for full results.</div>`;
+        if (this.completenessOrgUnits && this.completenessOrgUnits.length > orgUnits.length) {
+            const filtered = this.completenessOrgUnits.length - orgUnits.length;
+            html += `<div class="text-muted text-center py-2 small">${filtered} org units hidden by filter</div>`;
         }
 
-        html += '</div>';
         resultsDiv.innerHTML = html;
+    }
+
+    filterCompletenessResults(filterType) {
+        if (filterType) {
+            this.completenessFilter = filterType;
+            // Update active button
+            const filterTabs = document.querySelectorAll('#comp-filter-tabs button');
+            filterTabs.forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.filter === filterType);
+            });
+        }
+
+        const searchQuery = (document.getElementById('comp-search')?.value || '').toLowerCase();
+
+        let filtered = this.completenessOrgUnits || [];
+
+        // Apply status filter
+        if (this.completenessFilter === 'compliant') {
+            filtered = filtered.filter(ou => ou.compliant);
+        } else if (this.completenessFilter === 'non-compliant') {
+            filtered = filtered.filter(ou => !ou.compliant);
+        }
+
+        // Apply search filter
+        if (searchQuery) {
+            filtered = filtered.filter(ou =>
+                (ou.name || '').toLowerCase().includes(searchQuery) ||
+                (ou.id || '').toLowerCase().includes(searchQuery)
+            );
+        }
+
+        this.renderCompletenessTable(filtered);
+    }
+
+    toggleCompletenessSelection(ouId, selected) {
+        if (!this.completenessSelectedIds) {
+            this.completenessSelectedIds = new Set();
+        }
+
+        if (selected) {
+            this.completenessSelectedIds.add(ouId);
+        } else {
+            this.completenessSelectedIds.delete(ouId);
+        }
+
+        this.updateCompletenessSelectionUI();
+    }
+
+    toggleAllCompletenessSelection(selected) {
+        if (!this.completenessSelectedIds) {
+            this.completenessSelectedIds = new Set();
+        }
+
+        // Get currently visible rows
+        const visibleRows = document.querySelectorAll('#comp-results tbody tr[data-ou-id]');
+        visibleRows.forEach(row => {
+            const ouId = row.dataset.ouId;
+            if (selected) {
+                this.completenessSelectedIds.add(ouId);
+            } else {
+                this.completenessSelectedIds.delete(ouId);
+            }
+        });
+
+        // Re-render to update checkboxes
+        this.filterCompletenessResults();
+        this.updateCompletenessSelectionUI();
+    }
+
+    updateCompletenessSelectionUI() {
+        const count = this.completenessSelectedIds ? this.completenessSelectedIds.size : 0;
+
+        const countSpan = document.getElementById('comp-selected-count');
+        if (countSpan) countSpan.textContent = `${count} selected`;
+
+        const bulkComplete = document.getElementById('comp-bulk-complete');
+        const bulkIncomplete = document.getElementById('comp-bulk-incomplete');
+
+        if (bulkComplete) bulkComplete.disabled = count === 0;
+        if (bulkIncomplete) bulkIncomplete.disabled = count === 0;
+    }
+
+    async bulkCompleteSelected() {
+        if (!this.completenessSelectedIds || this.completenessSelectedIds.size === 0) {
+            toast.warning('No org units selected');
+            return;
+        }
+
+        const orgUnitIds = Array.from(this.completenessSelectedIds);
+        const dataset = document.getElementById('comp_dataset_id')?.value;
+        const instance = document.getElementById('comp_instance')?.value || 'source';
+        const periods = this.completenessPeriods ? Array.from(this.completenessPeriods) : [];
+
+        if (!dataset || periods.length === 0) {
+            toast.error('Missing dataset or periods');
+            return;
+        }
+
+        try {
+            toast.info(`Marking ${orgUnitIds.length} org units as complete...`);
+
+            const taskId = await App.StartCompletenessBulkAction({
+                profile_id: this.currentProfile,
+                dataset_id: dataset,
+                org_units: orgUnitIds,
+                periods: periods,
+                action: 'complete',
+                instance: instance
+            });
+
+            // Track progress
+            progressTracker.track(taskId, 'bulk-action', {
+                progressContainer: document.getElementById('comp-progress'),
+                onComplete: () => {
+                    toast.success(`Marked ${orgUnitIds.length} org units as complete`);
+                    this.completenessSelectedIds.clear();
+                    this.updateCompletenessSelectionUI();
+                },
+                onError: (data) => {
+                    toast.error(data?.message || 'Bulk action failed');
+                }
+            });
+        } catch (error) {
+            console.error('Bulk complete failed:', error);
+            toast.error(`Failed: ${error}`);
+        }
+    }
+
+    async bulkIncompleteSelected() {
+        if (!this.completenessSelectedIds || this.completenessSelectedIds.size === 0) {
+            toast.warning('No org units selected');
+            return;
+        }
+
+        const orgUnitIds = Array.from(this.completenessSelectedIds);
+        const dataset = document.getElementById('comp_dataset_id')?.value;
+        const instance = document.getElementById('comp_instance')?.value || 'source';
+        const periods = this.completenessPeriods ? Array.from(this.completenessPeriods) : [];
+
+        if (!dataset || periods.length === 0) {
+            toast.error('Missing dataset or periods');
+            return;
+        }
+
+        try {
+            toast.info(`Marking ${orgUnitIds.length} org units as incomplete...`);
+
+            const taskId = await App.StartCompletenessBulkAction({
+                profile_id: this.currentProfile,
+                dataset_id: dataset,
+                org_units: orgUnitIds,
+                periods: periods,
+                action: 'incomplete',
+                instance: instance
+            });
+
+            progressTracker.track(taskId, 'bulk-action', {
+                progressContainer: document.getElementById('comp-progress'),
+                onComplete: () => {
+                    toast.success(`Marked ${orgUnitIds.length} org units as incomplete`);
+                    this.completenessSelectedIds.clear();
+                    this.updateCompletenessSelectionUI();
+                },
+                onError: (data) => {
+                    toast.error(data?.message || 'Bulk action failed');
+                }
+            });
+        } catch (error) {
+            console.error('Bulk incomplete failed:', error);
+            toast.error(`Failed: ${error}`);
+        }
     }
 
     /**
@@ -3129,27 +3445,6 @@ class DHIS2SyncApp {
         } catch (error) {
             console.error('Failed to export:', error);
             toast.error(`Failed to export: ${error}`);
-        }
-    }
-
-    /**
-     * Load connection profiles from backend
-     */
-    async loadSettings() {
-        const settingsContent = document.getElementById('settings-content');
-        if (!settingsContent) return;
-
-        try {
-            const profiles = await App.ListProfiles();
-            this.renderProfiles(profiles);
-        } catch (error) {
-            console.error('Failed to load profiles:', error);
-            settingsContent.innerHTML = `
-                <div class="alert alert-danger">
-                    <i class="bi bi-exclamation-triangle me-2"></i>
-                    Failed to load connection profiles: ${error}
-                </div>
-            `;
         }
     }
 

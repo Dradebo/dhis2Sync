@@ -10,8 +10,11 @@ export class DataElementPicker {
         this.datasetId = null;
         this.profileId = null;
 
+        // Sanitize container ID for use as JS identifier (hyphens aren't valid in identifiers)
+        this.globalName = `dataElementPicker_${containerId.replace(/-/g, '_')}`;
+
         // Expose instance for inline event handlers
-        window[`dataElementPicker_${containerId}`] = this;
+        window[this.globalName] = this;
     }
 
     /**
@@ -97,13 +100,13 @@ export class DataElementPicker {
                     
                     <div class="input-group input-group-sm mb-3">
                         <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-search"></i></span>
-                        <input type="text" class="form-control border-start-0 ps-0" id="${this.containerId}-search" placeholder="Filter elements..." onkeyup="dataElementPicker_${this.containerId}.filter(this.value)">
+                        <input type="text" class="form-control border-start-0 ps-0" id="${this.containerId}-search" placeholder="Filter elements..." onkeyup="${this.globalName}.filter(this.value)">
                     </div>
 
                     <div class="form-check mb-3 border-bottom pb-2">
                         <input class="form-check-input" type="checkbox" id="${this.containerId}-select-all" 
                             ${allSelected ? 'checked' : ''} 
-                            onchange="dataElementPicker_${this.containerId}.toggleAll(this.checked)">
+                            onchange="${this.globalName}.toggleAll(this.checked)">
                         <label class="form-check-label small fw-bold text-main" for="${this.containerId}-select-all">
                             Select All
                         </label>
@@ -115,7 +118,7 @@ export class DataElementPicker {
                                 <label class="list-group-item list-group-item-action py-2 px-2 d-flex align-items-center border-0 rounded mb-1" style="font-size: 0.9rem;">
                                     <input class="form-check-input me-3 mt-0" type="checkbox" value="${de.id}" 
                                         ${this.selectedIds.has(de.id) ? 'checked' : ''} 
-                                        onchange="dataElementPicker_${this.containerId}.toggleOne('${de.id}', this.checked)">
+                                        onchange="${this.globalName}.toggleOne('${de.id}', this.checked)">
                                     <div class="text-truncate" title="${de.name}">
                                         ${de.name}
                                     </div>

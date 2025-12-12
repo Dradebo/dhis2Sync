@@ -157,6 +157,9 @@ export class AuditModule {
     }
 
     async init() {
+        // Register globally so onclick handlers work
+        window.auditModule = this;
+
         // Check if profile is selected and show appropriate state
         if (!this.app.currentProfile) {
             document.getElementById('audit-empty-state').style.display = 'block';
@@ -386,15 +389,17 @@ export class AuditModule {
         const bar = document.getElementById('audit-progress-bar');
         const text = document.getElementById('audit-progress-text');
         const stepIndicator = document.getElementById('audit-step-indicator');
-        const messages = document.getElementById('audit-progress-messages');
+        const messagesEl = document.getElementById('audit-progress-messages');
 
-        const percent = progress.percent || 0;
+        // Backend returns 'progress' not 'percent'
+        const percent = progress.progress || 0;
 
         // Update progress bar with percentage
         if (bar) {
             bar.style.width = `${percent}%`;
             bar.setAttribute('aria-valuenow', percent);
-            bar.querySelector('span').textContent = `${percent}%`;
+            const spanEl = bar.querySelector('span');
+            if (spanEl) spanEl.textContent = `${percent}%`;
         }
 
         // Update percentage text
@@ -402,14 +407,15 @@ export class AuditModule {
             text.textContent = `${percent}%`;
         }
 
-        // Update step indicator with current operation
-        if (stepIndicator && progress.message) {
-            stepIndicator.textContent = progress.message;
+        // Update step indicator with current operation (backend returns 'messages' array)
+        const msgs = progress.messages || [];
+        if (stepIndicator && msgs.length > 0) {
+            stepIndicator.textContent = msgs[msgs.length - 1];
         }
 
-        // Update messages log
-        if (messages && progress.logs) {
-            messages.innerHTML = progress.logs.slice(-5).map(log =>
+        // Update messages log (backend returns 'messages' not 'logs')
+        if (messagesEl && msgs.length > 0) {
+            messagesEl.innerHTML = msgs.slice(-5).map(log =>
                 `<div class="text-muted small"><i class="bi bi-dot"></i> ${log}</div>`
             ).join('');
         }
@@ -473,6 +479,7 @@ export class AuditModule {
             return;
         }
 
+        // Backend returns 'suggestion' not 'structural_match' - same as org units
         tbody.innerHTML = items.map(item => `
             <tr>
                 <td class="ps-3">
@@ -480,17 +487,17 @@ export class AuditModule {
                     <small class="text-muted">${item.id}</small>
                 </td>
                 <td>
-                    ${item.structural_match ? `
+                    ${item.suggestion ? `
                         <div class="text-success">
-                            <i class="bi bi-check-circle me-1"></i>${item.structural_match.name}
-                            <small class="text-muted">(Structural match)</small>
+                            <i class="bi bi-check-circle me-1"></i>${item.suggestion.name}
+                            <small class="text-muted">(Structural match - ${item.suggestion.score}%)</small>
                         </div>
                     ` : '<span class="text-muted">No match found</span>'}
                 </td>
                 <td class="pe-3 text-end">
                     <select class="form-select form-select-sm action-select" data-id="${item.id}" data-type="coc" style="width: 150px;">
                         <option value="skip">Skip</option>
-                        ${item.structural_match ? `<option value="map:${item.structural_match.id}">Map to Match</option>` : ''}
+                        ${item.suggestion ? `<option value="map:${item.suggestion.id}">Map to Match</option>` : ''}
                     </select>
                 </td>
             </tr>
