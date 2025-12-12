@@ -61,6 +61,25 @@ class DHIS2SyncApp {
         }, 30000);
     }
 
+    initTooltips() {
+        try {
+            // Dispose existing tooltips first to prevent memory leaks
+            const existingTooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+            existingTooltips.forEach(el => {
+                const existingInstance = bootstrap.Tooltip.getInstance(el);
+                if (existingInstance) {
+                    existingInstance.dispose();
+                }
+            });
+
+            // Initialize new tooltips
+            const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+            [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+        } catch (error) {
+            console.error('Error initializing tooltips:', error);
+        }
+    }
+
 
     renderApp() {
         const transferStepper = renderStepper([
@@ -214,6 +233,7 @@ class DHIS2SyncApp {
         `;
 
         document.querySelector('#app').innerHTML = appHtml;
+        this.initTooltips();
     }
 
     renderSettingsTab() {
@@ -261,7 +281,7 @@ class DHIS2SyncApp {
                                             <div id="profile-wizard-source" class="profile-wizard-step">
                                                 <div class="mb-3">
                                                     <label for="profile_name" class="form-label">Profile Name</label>
-                                                    <input type="text" class="form-control" id="profile_name" placeholder="e.g., Production ↔ Staging" required>
+                                                    <input type="text" class="form-control" id="profile_name" placeholder="e.g., Production ↔ Staging" required data-bs-toggle="tooltip" data-bs-title="A unique name to identify this connection pair">
                                                 </div>
 
                                                 <div class="mb-3">
@@ -273,7 +293,7 @@ class DHIS2SyncApp {
                                                     <h6 class="text-primary">Source Instance</h6>
                                                     <div class="mb-3">
                                                         <label for="source_url" class="form-label">Server URL</label>
-                                                        <input type="url" class="form-control" id="source_url" placeholder="https://source.dhis2.org" required>
+                                                        <input type="url" class="form-control" id="source_url" placeholder="https://source.dhis2.org" required data-bs-toggle="tooltip" data-bs-title="The full URL of the DHIS2 instance (e.g., https://play.dhis2.org/demo)">
                                                     </div>
                                                     <div class="row">
                                                         <div class="col-md-6 mb-3">
@@ -306,7 +326,7 @@ class DHIS2SyncApp {
                                                     <h6 class="text-success">Destination Instance</h6>
                                                     <div class="mb-3">
                                                         <label for="dest_url" class="form-label">Server URL</label>
-                                                        <input type="url" class="form-control" id="dest_url" placeholder="https://destination.dhis2.org" required>
+                                                        <input type="url" class="form-control" id="dest_url" placeholder="https://destination.dhis2.org" required data-bs-toggle="tooltip" data-bs-title="The full URL of the destination DHIS2 instance">
                                                     </div>
                                                     <div class="row">
                                                         <div class="col-md-6 mb-3">
@@ -404,9 +424,26 @@ class DHIS2SyncApp {
                                             </div>
                                             <div class="col-md-4">
                                                 <label class="form-label">&nbsp;</label>
-                                                <button type="button" class="btn btn-outline-primary d-block w-100" onclick="app.loadDatasetInfo()" id="load-dataset-btn" disabled>
+                                                <button type="button" class="btn btn-outline-primary d-block w-100" onclick="app.loadDatasetInfo()" id="load-dataset-btn" disabled data-bs-toggle="tooltip" data-bs-title="Reload dataset details from the source server">
                                                     <i class="bi bi-arrow-repeat me-1"></i>Refresh Dataset Info
                                                 </button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Instructions Collapsible -->
+                                        <div class="mb-4">
+                                            <a class="text-decoration-none text-secondary d-inline-flex align-items-center small" data-bs-toggle="collapse" href="#transferInstructions" role="button" aria-expanded="false" aria-controls="transferInstructions">
+                                                <i class="bi bi-info-circle me-1"></i> How to transfer data?
+                                            </a>
+                                            <div class="collapse mt-2" id="transferInstructions">
+                                                <div class="card card-body bg-light border-0 small text-secondary">
+                                                    <ol class="mb-0 ps-3">
+                                                        <li>Select a <strong>Dataset</strong> from the source instance.</li>
+                                                        <li>Choose the <strong>Organization Units</strong> you want to include (leave empty for all).</li>
+                                                        <li>Select the <strong>Periods</strong> (e.g., specific months or years).</li>
+                                                        <li>Review the preview and click <strong>Start Transfer</strong>.</li>
+                                                    </ol>
+                                                </div>
                                             </div>
                                         </div>
 
@@ -665,11 +702,11 @@ class DHIS2SyncApp {
                                     </div>
                                     <div class="col-md-3">
                                         <label class="form-label">Compliance Threshold (%)</label>
-                                        <input id="comp_threshold" type="number" class="form-control" value="100" min="0" max="100" />
+                                        <input id="comp_threshold" type="number" class="form-control" value="100" min="0" max="100" data-bs-toggle="tooltip" data-bs-title="Minimum percentage of data required to be considered 'Complete'"/>
                                     </div>
                                     <div class="col-md-3 d-flex align-items-end">
                                         <div class="form-check">
-                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" />
+                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" data-bs-toggle="tooltip" data-bs-title="Include parent organization units in the assessment"/>
                                             <label class="form-check-label" for="comp_include_parents">Include Parents</label>
                                         </div>
                                     </div>
@@ -786,6 +823,9 @@ class DHIS2SyncApp {
                     // Initialize Tracker OU picker when subtab becomes visible
                     this.initTrackerOUPicker();
                 }
+
+                // Re-initialize tooltips for new content
+                setTimeout(() => this.initTooltips(), 100);
             });
         });
     }
@@ -889,7 +929,7 @@ class DHIS2SyncApp {
                         </div>
                         <h5>No Connection Profiles</h5>
                         <p class="text-muted mb-4">Create a profile to connect source and destination DHIS2 instances.</p>
-                        <button class="btn btn-primary" onclick="app.showProfileForm()">
+                        <button class="btn btn-primary" onclick="app.showAddProfileForm()">
                             <i class="bi bi-plus-circle me-2"></i>Create First Profile
                         </button>
                     </div >
@@ -900,7 +940,7 @@ class DHIS2SyncApp {
             let html = `
             <div class="d-flex justify-content-between align-items-center mb-3" >
                     <h5 class="mb-0">Saved Profiles</h5>
-                    <button class="btn btn-sm btn-primary" onclick="app.showProfileForm()">
+                    <button class="btn btn-sm btn-primary" onclick="app.showAddProfileForm()">
                         <i class="bi bi-plus-circle me-2"></i>New Profile
                     </button>
                 </div >
@@ -3579,11 +3619,95 @@ class DHIS2SyncApp {
         const formTitle = document.getElementById('form-title');
         const form = document.getElementById('connection-form');
 
-        if (formContainer && formTitle && form) {
-            formTitle.textContent = 'New Profile';
-            form.reset();
-            formContainer.style.display = 'block';
+        if (!formContainer) {
+            console.error('Profile form container not found');
+            toast.error('Profile form not found. Please refresh the page.');
+            return;
+        }
+
+        if (formTitle) formTitle.textContent = 'New Profile';
+        if (form) form.reset();
+        formContainer.style.display = 'block';
+
+        try {
             this.setProfileFormStep(1);
+        } catch (error) {
+            console.error('Error setting profile form step:', error);
+        }
+
+        // Reset connection test status
+        this.sourceConnectionTested = false;
+        this.destConnectionTested = false;
+        const sourceStatus = document.getElementById('source-test-status');
+        const destStatus = document.getElementById('dest-test-status');
+        if (sourceStatus) sourceStatus.innerHTML = '';
+        if (destStatus) destStatus.innerHTML = '';
+
+        // Scroll to form
+        try {
+            formContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } catch (error) {
+            // Fallback for browsers that don't support smooth scroll
+            formContainer.scrollIntoView(true);
+        }
+
+        // Reinitialize tooltips for the form
+        setTimeout(() => this.initTooltips(), 100);
+    }
+
+    /**
+     * Edit an existing profile
+     */
+    async editProfile(profileId) {
+        try {
+            // Fetch profile data
+            const profiles = await App.ListProfiles();
+            const profile = profiles.find(p => p.id === profileId);
+
+            if (!profile) {
+                toast.error('Profile not found');
+                return;
+            }
+
+            const formContainer = document.getElementById('profile-form-container');
+            const formTitle = document.getElementById('form-title');
+            const form = document.getElementById('connection-form');
+
+            if (!formContainer) {
+                console.error('Profile form container not found');
+                toast.error('Profile form not found. Please refresh the page.');
+                return;
+            }
+
+            // Populate form fields
+            const fields = {
+                'profile_name': profile.name,
+                'profile_owner': profile.owner || '',
+                'source_url': profile.source_url,
+                'source_username': profile.source_username,
+                'source_password': profile.source_password,
+                'dest_url': profile.dest_url,
+                'dest_username': profile.dest_username,
+                'dest_password': profile.dest_password
+            };
+
+            Object.entries(fields).forEach(([id, value]) => {
+                const element = document.getElementById(id);
+                if (element) element.value = value || '';
+            });
+
+            // Update form UI
+            if (formTitle) formTitle.textContent = 'Edit Profile';
+            formContainer.style.display = 'block';
+
+            // Store profile ID for update
+            this.editingProfileId = profileId;
+
+            try {
+                this.setProfileFormStep(1);
+            } catch (error) {
+                console.error('Error setting profile form step:', error);
+            }
 
             // Reset connection test status
             this.sourceConnectionTested = false;
@@ -3594,7 +3718,18 @@ class DHIS2SyncApp {
             if (destStatus) destStatus.innerHTML = '';
 
             // Scroll to form
-            formContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            try {
+                formContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } catch (error) {
+                formContainer.scrollIntoView(true);
+            }
+
+            // Reinitialize tooltips for the form
+            setTimeout(() => this.initTooltips(), 100);
+
+        } catch (error) {
+            console.error('Failed to load profile for editing:', error);
+            toast.error(`Failed to load profile: ${error}`);
         }
     }
 
@@ -3623,6 +3758,9 @@ class DHIS2SyncApp {
         const destStatus = document.getElementById('dest-test-status');
         if (sourceStatus) sourceStatus.innerHTML = '';
         if (destStatus) destStatus.innerHTML = '';
+
+        // Clear editing state
+        this.editingProfileId = null;
         this.setProfileFormStep(1);
     }
 
@@ -3827,19 +3965,20 @@ class DHIS2SyncApp {
             toast.warning('Consider testing connections before saving');
         }
 
+        const isEditing = !!this.editingProfileId;
+
         try {
             // Show loading state
             if (formStatus) {
                 formStatus.innerHTML = `
                     <div class="alert alert-info">
                         <i class="bi bi-hourglass-split me-2"></i>
-                        Saving profile...
+                        ${isEditing ? 'Updating' : 'Saving'} profile...
                     </div>
                 `;
             }
 
-            // Call backend to create profile
-            await App.CreateProfile({
+            const profileData = {
                 name: name,
                 owner: owner || '',
                 source_url: sourceUrl,
@@ -3848,23 +3987,36 @@ class DHIS2SyncApp {
                 dest_url: destUrl,
                 dest_username: destUsername,
                 dest_password: destPassword
-            });
+            };
 
-            toast.success('Profile created successfully!');
+            if (isEditing) {
+                // Update existing profile
+                profileData.id = this.editingProfileId;
+                await App.UpdateProfile(profileData);
+                toast.success('Profile updated successfully!');
+            } else {
+                // Create new profile
+                await App.CreateProfile(profileData);
+                toast.success('Profile created successfully!');
+            }
+
+            // Clear editing state
+            this.editingProfileId = null;
+
             this.hideProfileForm();
             await this.loadSettings();
 
         } catch (error) {
-            console.error('Failed to create profile:', error);
+            console.error(`Failed to ${isEditing ? 'update' : 'create'} profile:`, error);
             if (formStatus) {
                 formStatus.innerHTML = `
                     <div class="alert alert-danger">
                         <i class="bi bi-exclamation-triangle me-2"></i>
-                        Failed to create profile: ${error}
+                        Failed to ${isEditing ? 'update' : 'create'} profile: ${error}
                     </div>
                 `;
             }
-            toast.error(`Failed to create profile: ${error}`);
+            toast.error(`Failed to ${isEditing ? 'update' : 'create'} profile: ${error}`);
         }
     }
 

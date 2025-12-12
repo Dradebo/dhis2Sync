@@ -248,9 +248,18 @@ export class SchedulerManager {
         if (type === 'transfer') {
             container.innerHTML = `
                 <div class="mb-3">
-                    <label class="form-label">Source Dataset ID</label>
-                    <input type="text" class="form-control" id="pl-dataset" value="${values.dataset_id || ''}" required>
-                    <div class="form-text">The UID of the dataset to transfer</div>
+                    <label class="form-label">Dataset</label>
+                    <select class="form-select" id="pl-dataset" required>
+                        <option value="">Loading datasets...</option>
+                    </select>
+                    <div class="form-text">Select the dataset to transfer</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Organization Units (Optional)</label>
+                    <div id="scheduler-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 200px; overflow-y: auto;">
+                        <div class="text-muted small">Loading...</div>
+                    </div>
+                    <div class="form-text">Leave empty to transfer all org units</div>
                 </div>
                 <div class="form-check">
                     <input class="form-check-input" type="checkbox" id="pl-mark-complete" ${values.mark_complete ? 'checked' : ''}>
@@ -260,8 +269,17 @@ export class SchedulerManager {
         } else {
             container.innerHTML = `
                 <div class="mb-3">
-                    <label class="form-label">Dataset ID</label>
-                    <input type="text" class="form-control" id="pl-dataset" value="${values.dataset_id || ''}" required>
+                    <label class="form-label">Dataset</label>
+                    <select class="form-select" id="pl-dataset" required>
+                        <option value="">Loading datasets...</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Organization Units (Optional)</label>
+                    <div id="scheduler-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 200px; overflow-y: auto;">
+                        <div class="text-muted small">Loading...</div>
+                    </div>
+                    <div class="form-text">Leave empty to assess all org units</div>
                 </div>
                 <div class="row">
                     <div class="col-md-6 mb-3">
@@ -282,6 +300,10 @@ export class SchedulerManager {
                 </div>
             `;
         }
+
+        // Load datasets and initialize org unit picker
+        this.loadDatasetsForScheduler(values.dataset_id);
+        this.initSchedulerOUPicker(values.org_units || []);
     }
 
     async saveJob() {
@@ -296,20 +318,25 @@ export class SchedulerManager {
             return;
         }
 
+        // Get selected org units from picker
+        const orgUnits = this.ouPicker ? this.ouPicker.getSelectedIds() : [];
+
         // Build payload
         const payload = {};
         if (type === 'transfer') {
             payload.dataset_id = document.getElementById('pl-dataset').value;
+            payload.org_units = orgUnits;
             payload.mark_complete = document.getElementById('pl-mark-complete').checked;
         } else {
             payload.dataset_id = document.getElementById('pl-dataset').value;
+            payload.org_units = orgUnits;
             payload.threshold = parseInt(document.getElementById('pl-threshold').value);
             payload.instance = document.getElementById('pl-instance').value;
             payload.include_parents = document.getElementById('pl-include-parents').checked;
         }
 
         if (!payload.dataset_id) {
-            toast.warning('Dataset ID is required');
+            toast.warning('Dataset is required');
             return;
         }
 
@@ -361,6 +388,62 @@ export class SchedulerManager {
             toast.error(`Failed to update job status: ${error}`);
             // Revert UI
             this.loadJobs();
+        }
+    }
+
+    async loadDatasetsForScheduler(selectedId = null) {
+        const select = document.getElementById('pl-dataset');
+        if (!select || !this.currentProfile) return;
+
+        try {
+            const datasets = await App.ListDatasets(this.currentProfile, 'source');
+            select.innerHTML = '<option value="">Choose a dataset...</option>';
+            datasets.forEach(ds => {
+                const option = document.createElement('option');
+                option.value = ds.id;
+                option.textContent = ds.displayName || ds.name;
+                if (selectedId && ds.id === selectedId) {
+                    option.selected = true;
+                }
+                select.appendChild(option);
+            });
+        } catch (error) {
+            console.error('Failed to load datasets for scheduler:', error);
+            select.innerHTML = '<option value="">Error loading datasets</option>';
+        }
+    }
+
+    async initSchedulerOUPicker(selectedIds = []) {
+        const container = document.getElementById('scheduler-ou-picker-container');
+        if (!container || !this.currentProfile) return;
+
+        try {
+            // Dynamically import OrgUnitTreePicker
+            const { OrgUnitTreePicker } = await import('./org-unit-tree.js');
+
+            // Clean up previous picker if exists
+            if (this.ouPicker) {
+                this.ouPicker = null;
+            }
+
+            this.ouPicker = new OrgUnitTreePicker(
+                'scheduler-ou-picker-container',
+                this.currentProfile,
+                'source'
+            );
+
+            await this.ouPicker.initialize();
+
+            // Pre-select org units if provided
+            if (selectedIds && selectedIds.length > 0) {
+                // Note: OrgUnitTreePicker would need a method to set selected IDs
+                // For now, this is a placeholder
+                console.log('Pre-selecting org units:', selectedIds);
+            }
+
+        } catch (error) {
+            console.error('Failed to initialize org unit picker:', error);
+            container.innerHTML = '<div class="text-danger small">Failed to load org unit picker</div>';
         }
     }
 }

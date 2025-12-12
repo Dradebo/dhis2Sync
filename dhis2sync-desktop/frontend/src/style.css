@@ -1,46 +1,72 @@
 :root {
-    /* Brand Colors */
+    /* Brand Colors - Premium Indigo Theme */
     --primary: #4f46e5;
-    /* Indigo 600 */
+    /* Indigo 600 - Vibrant Main Action */
     --primary-hover: #4338ca;
-    /* Indigo 700 */
+    /* Indigo 700 - Deep Interaction */
+    --primary-active: #3730a3;
+    /* Indigo 800 - Click State */
     --primary-light: #e0e7ff;
-    /* Indigo 100 */
-    --secondary: #64748b;
-    /* Slate 500 */
-    --success: #10b981;
-    /* Emerald 500 */
-    --danger: #ef4444;
-    /* Red 500 */
-    --warning: #f59e0b;
-    /* Amber 500 */
-    --info: #3b82f6;
-    /* Blue 500 */
+    /* Indigo 100 - Subtle Backgrounds */
+    --primary-subtle: #818cf8;
+    /* Indigo 400 - Accents */
 
-    /* Surface Colors */
+    /* Secondary / Neutral */
+    --secondary: #64748b;
+    /* Slate 500 - Secondary Text */
+    --secondary-hover: #475569;
+    /* Slate 600 */
+
+    /* Semantic Colors */
+    --success: #10b981;
+    /* Emerald 500 - Success */
+    --success-light: #ecfdf5;
+    /* Emerald 50 */
+    --danger: #ef4444;
+    /* Red 500 - Error */
+    --danger-light: #fef2f2;
+    /* Red 50 */
+    --warning: #f59e0b;
+    /* Amber 500 - Warning */
+    --warning-light: #fffbeb;
+    /* Amber 50 */
+    --info: #3b82f6;
+    /* Blue 500 - Info */
+    --info-light: #eff6ff;
+    /* Blue 50 */
+
+    /* Surface Colors - Clean Slate Scale */
+    --surface-50: #f8fafc;
+    /* Slate 50 - App Background */
     --surface-100: #ffffff;
-    --surface-200: #f8fafc;
-    /* Slate 50 */
-    --surface-300: #f1f5f9;
-    /* Slate 100 */
-    --surface-border: #e2e8f0;
-    /* Slate 200 */
+    /* White - Cards/Modals */
+    --surface-200: #f1f5f9;
+    /* Slate 100 - Hover States */
+    --surface-300: #e2e8f0;
+    /* Slate 200 - Borders/Dividers */
+    --surface-border: #cbd5e1;
+    /* Slate 300 - Stronger Borders */
 
     /* Text Colors */
     --text-main: #0f172a;
-    /* Slate 900 */
-    --text-secondary: #475569;
-    /* Slate 600 */
+    /* Slate 900 - Headings */
+    --text-body: #334155;
+    /* Slate 700 - Body Copy */
+    --text-secondary: #64748b;
+    /* Slate 500 - Metadata */
     --text-muted: #94a3b8;
-    /* Slate 400 */
+    /* Slate 400 - Disabled/Placeholder */
+    --text-on-primary: #ffffff;
 
-    /* Shadows */
+    /* Shadows - Soft & Modern */
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
     --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
     --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
 
     /* Animation */
     --transition-base: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 html {
