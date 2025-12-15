@@ -334,3 +334,89 @@ func TestImportSummary(t *testing.T) {
 		assert.Equal(t, "Data element not found", summary.Conflicts[0].Value)
 	})
 }
+
+func TestApplyCOCMapping(t *testing.T) {
+	ctx := context.Background()
+	service := NewService(ctx)
+
+	t.Run("Should map CategoryOptionCombo IDs", func(t *testing.T) {
+		dataValues := []DataValue{
+			{DataElement: "de1", CategoryOptionCombo: "srcCOC1", Value: "100"},
+			{DataElement: "de2", CategoryOptionCombo: "srcCOC2", Value: "200"},
+		}
+
+		cocMapping := map[string]string{
+			"srcCOC1": "destCOC1",
+			"srcCOC2": "destCOC2",
+		}
+
+		mapped := service.applyCOCMapping(dataValues, cocMapping)
+
+		require.Len(t, mapped, 2)
+		assert.Equal(t, "destCOC1", mapped[0].CategoryOptionCombo)
+		assert.Equal(t, "destCOC2", mapped[1].CategoryOptionCombo)
+	})
+
+	t.Run("Should also map AttributeOptionCombo IDs", func(t *testing.T) {
+		dataValues := []DataValue{
+			{DataElement: "de1", CategoryOptionCombo: "srcCOC1", AttributeOptionCombo: "srcAOC1", Value: "100"},
+		}
+
+		cocMapping := map[string]string{
+			"srcCOC1": "destCOC1",
+			"srcAOC1": "destAOC1",
+		}
+
+		mapped := service.applyCOCMapping(dataValues, cocMapping)
+
+		require.Len(t, mapped, 1)
+		assert.Equal(t, "destCOC1", mapped[0].CategoryOptionCombo)
+		assert.Equal(t, "destAOC1", mapped[0].AttributeOptionCombo)
+	})
+
+	t.Run("Should return unchanged when no mapping provided", func(t *testing.T) {
+		dataValues := []DataValue{
+			{DataElement: "de1", CategoryOptionCombo: "origCOC", Value: "100"},
+		}
+
+		mapped := service.applyCOCMapping(dataValues, nil)
+
+		require.Len(t, mapped, 1)
+		assert.Equal(t, "origCOC", mapped[0].CategoryOptionCombo)
+	})
+
+	t.Run("Should leave unmapped COCs unchanged", func(t *testing.T) {
+		dataValues := []DataValue{
+			{DataElement: "de1", CategoryOptionCombo: "srcCOC1", Value: "100"},
+			{DataElement: "de2", CategoryOptionCombo: "unmappedCOC", Value: "200"},
+		}
+
+		cocMapping := map[string]string{
+			"srcCOC1": "destCOC1",
+		}
+
+		mapped := service.applyCOCMapping(dataValues, cocMapping)
+
+		require.Len(t, mapped, 2)
+		assert.Equal(t, "destCOC1", mapped[0].CategoryOptionCombo)
+		assert.Equal(t, "unmappedCOC", mapped[1].CategoryOptionCombo, "Unmapped COC should remain unchanged")
+	})
+
+	t.Run("Should not mutate original data values", func(t *testing.T) {
+		original := DataValue{
+			DataElement:         "de1",
+			CategoryOptionCombo: "srcCOC",
+			Value:               "100",
+		}
+		dataValues := []DataValue{original}
+
+		cocMapping := map[string]string{"srcCOC": "destCOC"}
+
+		mapped := service.applyCOCMapping(dataValues, cocMapping)
+
+		// Original should be unchanged
+		assert.Equal(t, "srcCOC", original.CategoryOptionCombo)
+		// Mapped copy should have new COC
+		assert.Equal(t, "destCOC", mapped[0].CategoryOptionCombo)
+	})
+}

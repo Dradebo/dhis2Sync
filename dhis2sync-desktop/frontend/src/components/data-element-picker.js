@@ -180,19 +180,34 @@ export class DataElementPicker {
         } else {
             this.selectedIds.delete(id);
         }
-        this.render();
-        // Restore search query and focus
-        const searchInput = document.getElementById(`${this.containerId}-search`);
-        if (searchInput) {
-            const val = searchInput.value;
-            searchInput.focus();
-            // Re-apply filter if needed, though render() uses filteredElements which should be preserved if we didn't reset it.
-            // Actually render() uses filteredElements which is state.
-            // But render() re-generates HTML, so we lose focus.
-            // The filter method re-renders.
-            // Here we called render() directly.
+
+        // Update UI without full re-render to preserve scroll position
+        this.updateSelectionUI();
+    }
+
+    /**
+     * Update selection UI elements without full re-render
+     */
+    updateSelectionUI() {
+        // Update the count badge
+        const container = document.getElementById(this.containerId);
+        if (!container) return;
+
+        const badge = container.querySelector('.badge');
+        if (badge) {
+            badge.textContent = `${this.selectedIds.size} / ${this.elements.length}`;
+        }
+
+        // Update select-all checkbox state
+        const selectAllCheckbox = document.getElementById(`${this.containerId}-select-all`);
+        if (selectAllCheckbox) {
+            const allSelected = this.elements.length > 0 && this.selectedIds.size === this.elements.length;
+            const indeterminate = this.selectedIds.size > 0 && this.selectedIds.size < this.elements.length;
+            selectAllCheckbox.checked = allSelected;
+            selectAllCheckbox.indeterminate = indeterminate;
         }
     }
+
 
     getSelectedIds() {
         return Array.from(this.selectedIds);

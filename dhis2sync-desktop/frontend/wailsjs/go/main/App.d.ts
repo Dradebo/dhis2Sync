@@ -9,6 +9,8 @@ import {models} from '../models';
 import {tracker} from '../models';
 import {scheduler} from '../models';
 
+export function BuildCOCMapping(arg1:string,arg2:string,arg3:string):Promise<Record<string, string>>;
+
 export function BuildMetadataPayloadPreview(arg1:string,arg2:Array<metadata.MetadataType>,arg3:Record<metadata.MetadataType, Record<string, string>>):Promise<metadata.PayloadPreviewResponse>;
 
 export function CreateProfile(arg1:main.CreateProfileRequest):Promise<void>;

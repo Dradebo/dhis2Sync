@@ -145,7 +145,124 @@ func (s *Service) GetDatasetInfo(profileID string, datasetID string, sourceOrDes
 	return datasetInfo, nil
 }
 
+// BuildCOCMapping builds a CategoryOptionCombo mapping between source and destination datasets
+// Maps source COC IDs to destination COC IDs by matching name or code
+func (s *Service) BuildCOCMapping(profileID, sourceDatasetID, destDatasetID string) (map[string]string, error) {
+	// If datasets are the same, no mapping needed
+	if sourceDatasetID == destDatasetID {
+		return nil, nil
+	}
+
+	// Get profile
+	db := database.GetDB()
+	var profile models.ConnectionProfile
+	if err := db.Where("id = ?", profileID).First(&profile).Error; err != nil {
+		return nil, fmt.Errorf("profile not found: %w", err)
+	}
+
+	// Get source dataset COCs
+	sourceClient, err := s.getAPIClient(&profile, "source")
+	if err != nil {
+		return nil, err
+	}
+
+	sourceInfo, err := s.fetchDatasetCOCs(sourceClient, sourceDatasetID)
+	if err != nil {
+		return nil, fmt.Errorf("failed to fetch source COCs: %w", err)
+	}
+
+	// Get destination dataset COCs
+	destClient, err := s.getAPIClient(&profile, "dest")
+	if err != nil {
+		return nil, err
+	}
+
+	destInfo, err := s.fetchDatasetCOCs(destClient, destDatasetID)
+	if err != nil {
+		return nil, fmt.Errorf("failed to fetch destination COCs: %w", err)
+	}
+
+	// Build mapping by name and code
+	mapping := make(map[string]string)
+
+	// Create lookup maps for destination COCs
+	destByName := make(map[string]string) // name -> ID
+	destByCode := make(map[string]string) // code -> ID
+
+	for _, coc := range destInfo {
+		if coc.Name != "" {
+			destByName[strings.ToLower(coc.Name)] = coc.ID
+		}
+		if coc.Code != "" {
+			destByCode[strings.ToLower(coc.Code)] = coc.ID
+		}
+	}
+
+	// Match source COCs to destination
+	for _, srcCOC := range sourceInfo {
+		// Try matching by ID first (exact match)
+		for _, destCOC := range destInfo {
+			if srcCOC.ID == destCOC.ID {
+				mapping[srcCOC.ID] = destCOC.ID
+				break
+			}
+		}
+
+		// If not already mapped, try by code
+		if _, exists := mapping[srcCOC.ID]; !exists && srcCOC.Code != "" {
+			if destID, found := destByCode[strings.ToLower(srcCOC.Code)]; found {
+				mapping[srcCOC.ID] = destID
+			}
+		}
+
+		// If still not mapped, try by name
+		if _, exists := mapping[srcCOC.ID]; !exists && srcCOC.Name != "" {
+			if destID, found := destByName[strings.ToLower(srcCOC.Name)]; found {
+				mapping[srcCOC.ID] = destID
+			}
+		}
+	}
+
+	log.Printf("Built COC mapping: %d/%d source COCs mapped to destination", len(mapping), len(sourceInfo))
+
+	return mapping, nil
+}
+
+// fetchDatasetCOCs fetches the category option combos for a dataset
+func (s *Service) fetchDatasetCOCs(client *api.Client, datasetID string) ([]CategoryOptionCombo, error) {
+	endpoint := fmt.Sprintf("api/dataSets/%s.json", datasetID)
+	params := map[string]string{
+		"fields": "categoryCombo[categoryOptionCombos[id,name,code]]",
+	}
+
+	resp, err := client.Get(endpoint, params)
+	if err != nil {
+		return nil, err
+	}
+
+	if !resp.IsSuccess() {
+		return nil, fmt.Errorf("API request failed: %s", resp.Status())
+	}
+
+	var result struct {
+		CategoryCombo *struct {
+			CategoryOptionCombos []CategoryOptionCombo `json:"categoryOptionCombos"`
+		} `json:"categoryCombo"`
+	}
+
+	if err := json.Unmarshal(resp.Body(), &result); err != nil {
+		return nil, err
+	}
+
+	if result.CategoryCombo == nil {
+		return []CategoryOptionCombo{}, nil
+	}
+
+	return result.CategoryCombo.CategoryOptionCombos, nil
+}
+
 // GetOrgUnitTree fetches org unit hierarchy for selection UI
+
 func (s *Service) GetOrgUnitTree(profileID, sourceOrDest, rootID string, maxDepth int) (*OrgUnitTreeResponse, error) {
 	// Get profile from database
 	db := database.GetDB()
@@ -613,6 +730,9 @@ func (s *Service) performTransfer(taskID string, req TransferRequest) {
 				continue
 			}
 
+			// 3b. Apply COC Mapping (CategoryOptionCombo ID mapping)
+			sanitizedValues = s.applyCOCMapping(sanitizedValues, req.COCMapping)
+
 			// 4. Import to Destination
 			// Use Bulk Async for performance (chunk size 1000)
 
@@ -932,6 +1052,43 @@ func (s *Service) applyResolutions(dataValues []DataValue, resolutions []Resolut
 	}
 
 	return sanitized, skippedCount
+}
+
+// applyCOCMapping applies Category Option Combo mapping to data values
+// This maps source COC IDs to destination COC IDs to prevent import failures when IDs differ
+func (s *Service) applyCOCMapping(dataValues []DataValue, cocMapping map[string]string) []DataValue {
+	// No mapping provided → return as-is
+	if len(cocMapping) == 0 {
+		return dataValues
+	}
+
+	mapped := make([]DataValue, 0, len(dataValues))
+	mappedCount := 0
+
+	for _, dv := range dataValues {
+		mappedDV := dv
+
+		// Map CategoryOptionCombo
+		if destCOC, exists := cocMapping[dv.CategoryOptionCombo]; exists {
+			mappedDV.CategoryOptionCombo = destCOC
+			mappedCount++
+		}
+
+		// Map AttributeOptionCombo (uses same COC mapping lookup)
+		if dv.AttributeOptionCombo != "" {
+			if destAOC, exists := cocMapping[dv.AttributeOptionCombo]; exists {
+				mappedDV.AttributeOptionCombo = destAOC
+			}
+		}
+
+		mapped = append(mapped, mappedDV)
+	}
+
+	if mappedCount > 0 {
+		log.Printf("Applied COC mapping to %d/%d data values", mappedCount, len(dataValues))
+	}
+
+	return mapped
 }
 
 // importDataValues sends data values to destination, chunking large payloads to avoid timeouts

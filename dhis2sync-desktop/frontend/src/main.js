@@ -18,6 +18,7 @@ import { SchedulerManager } from './components/scheduler';
 // CompletenessModule removed - was dead code, all functionality consolidated in main.js
 import { AuditModule } from './audit.js';
 import { DataElementPicker } from './components/data-element-picker';
+import { TOOLTIP_CONTENT, getTooltip, applyTooltips } from './utils/tooltips';
 
 /**
  * Main DHIS2 Sync Application Class
@@ -63,6 +64,9 @@ class DHIS2SyncApp {
 
     initTooltips() {
         try {
+            // Apply tooltips from centralized content map
+            applyTooltips();
+
             // Dispose existing tooltips first to prevent memory leaks
             const existingTooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
             existingTooltips.forEach(el => {
@@ -72,9 +76,14 @@ class DHIS2SyncApp {
                 }
             });
 
-            // Initialize new tooltips
+            // Initialize new tooltips with enhanced configuration
             const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
-            [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+            [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl, {
+                delay: { show: 500, hide: 100 }, // Delay show to avoid accidental tooltips
+                html: false, // Keep as text for security
+                trigger: 'hover focus', // Show on both hover and focus for accessibility
+                placement: tooltipTriggerEl.getAttribute('data-bs-placement') || 'top'
+            }));
         } catch (error) {
             console.error('Error initializing tooltips:', error);
         }
@@ -154,6 +163,32 @@ class DHIS2SyncApp {
                 <div class="tab-content" id="mainTabContent">
                     <!-- Dashboard Tab -->
                     <div class="tab-pane fade show active fade-in-up" id="dashboard-pane" role="tabpanel" aria-labelledby="dashboard-tab">
+                        
+                        <!-- Welcome Banner -->
+                        <div class="welcome-banner mb-4" id="welcome-banner">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="fw-bold mb-2">Welcome to DHIS2 Sync</h4>
+                                    <p class="mb-3 text-muted">Your premium tool for seamless data and metadata transfer between DHIS2 instances.</p>
+                                    <div class="d-flex gap-4 welcome-steps">
+                                        <div class="d-flex align-items-center">
+                                            <div class="step-circle">1</div>
+                                            <span class="ms-2">Connect Instances</span>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <div class="step-circle">2</div>
+                                            <span class="ms-2">Select Data</span>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <div class="step-circle">3</div>
+                                            <span class="ms-2">Start Transfer</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn-close btn-close-white" aria-label="Close" onclick="app.dismissWelcome()"></button>
+                            </div>
+                        </div>
+
                         <div class="row g-4">
                             <div class="col-md-8">
                                 <div class="card h-100 border-0 shadow-sm">
@@ -262,6 +297,24 @@ class DHIS2SyncApp {
                         <div class="tab-pane fade show active" id="pills-profiles" role="tabpanel">
                             <p class="text-muted">Manage DHIS2 instance connections</p>
 
+                            <!-- Connection Help Panel -->
+                            <div class="help-panel" id="profile-help-panel">
+                                <a class="help-panel-trigger" data-bs-toggle="collapse" href="#profileHelpContent" role="button" aria-expanded="false" aria-controls="profileHelpContent">
+                                    <i class="bi bi-info-circle"></i> What is a Connection Profile?
+                                </a>
+                                <div class="collapse" id="profileHelpContent">
+                                    <div class="help-panel-content">
+                                        <p>A connection profile stores the credentials and URLs for <strong>both</strong> a source and destination DHIS2 instance. This allows you to:</p>
+                                        <ul>
+                                            <li><strong>Transfer data</strong> between instances (e.g., from production to staging)</li>
+                                            <li><strong>Check completeness</strong> of data on either instance</li>
+                                            <li><strong>Schedule automated jobs</strong> for regular data synchronization</li>
+                                        </ul>
+                                        <p class="mb-0"><strong>Security:</strong> All passwords are encrypted using PBKDF2 before storage and never transmitted in logs.</p>
+                                    </div>
+                                </div>
+                            </div>
+
                             <!-- Profile Form (hidden by default) -->
                             <div id="profile-form-container" class="mb-4" style="display: none;">
                                 <!-- ... existing form ... -->
@@ -270,7 +323,7 @@ class DHIS2SyncApp {
                                         <h5 class="mb-0">
                                             <i class="bi bi-plus-circle me-2"></i><span id="form-title">New Profile</span>
                                         </h5>
-                                        <button class="btn btn-sm btn-outline-secondary" onclick="app.hideProfileForm()">
+                                        <button class="btn btn-sm btn-outline-secondary" onclick="app.hideProfileForm()" aria-label="Cancel profile form">
                                             <i class="bi bi-x-lg"></i> Cancel
                                         </button>
                                     </div>
@@ -279,33 +332,34 @@ class DHIS2SyncApp {
                                             <div id="profile-step-indicator" class="mb-3"></div>
 
                                             <div id="profile-wizard-source" class="profile-wizard-step">
-                                                <div class="mb-3">
+                                                <div class="mb-3 field-required">
                                                     <label for="profile_name" class="form-label">Profile Name</label>
-                                                    <input type="text" class="form-control" id="profile_name" placeholder="e.g., Production ↔ Staging" required data-bs-toggle="tooltip" data-bs-title="A unique name to identify this connection pair">
+                                                    <input type="text" class="form-control" id="profile_name" placeholder="e.g., Production ↔ Staging" required data-tooltip="profile_name">
                                                 </div>
 
                                                 <div class="mb-3">
-                                                    <label for="profile_owner" class="form-label">Owner (optional)</label>
-                                                    <input type="text" class="form-control" id="profile_owner" placeholder="Your name">
+                                                    <label for="profile_owner" class="form-label">Owner <span class="optional-badge">Optional</span></label>
+                                                    <input type="text" class="form-control" id="profile_owner" placeholder="Your name" data-tooltip="profile_owner">
                                                 </div>
 
                                                 <div class="mb-4">
-                                                    <h6 class="text-primary">Source Instance</h6>
-                                                    <div class="mb-3">
+                                                    <h6 class="text-primary"><i class="bi bi-cloud-download me-2"></i>Source Instance</h6>
+                                                    <div class="mb-3 field-required">
                                                         <label for="source_url" class="form-label">Server URL</label>
-                                                        <input type="url" class="form-control" id="source_url" placeholder="https://source.dhis2.org" required data-bs-toggle="tooltip" data-bs-title="The full URL of the DHIS2 instance (e.g., https://play.dhis2.org/demo)">
+                                                        <input type="url" class="form-control" id="source_url" placeholder="https://source.dhis2.org" required data-tooltip="source_url">
+                                                        <div class="form-text">Example: https://play.dhis2.org/2.39.1</div>
                                                     </div>
                                                     <div class="row">
-                                                        <div class="col-md-6 mb-3">
+                                                        <div class="col-md-6 mb-3 field-required">
                                                             <label for="source_username" class="form-label">Username</label>
-                                                            <input type="text" class="form-control" id="source_username" required>
+                                                            <input type="text" class="form-control" id="source_username" required data-tooltip="source_username" autocomplete="username">
                                                         </div>
-                                                        <div class="col-md-6 mb-3">
+                                                        <div class="col-md-6 mb-3 field-required">
                                                             <label for="source_password" class="form-label">Password</label>
-                                                            <input type="password" class="form-control" id="source_password" required>
+                                                            <input type="password" class="form-control" id="source_password" required data-tooltip="source_password" autocomplete="current-password">
                                                         </div>
                                                     </div>
-                                                    <button type="button" class="btn btn-sm btn-outline-primary" onclick="app.testSourceConnection()">
+                                                    <button type="button" class="btn btn-sm btn-outline-primary" onclick="app.testSourceConnection()" data-tooltip="test_source_connection" aria-label="Test source connection">
                                                         <i class="bi bi-plug me-1"></i>Test Source Connection
                                                     </button>
                                                     <div id="source-test-status" class="mt-2"></div>
@@ -323,22 +377,23 @@ class DHIS2SyncApp {
 
                                             <div id="profile-wizard-dest" class="profile-wizard-step" style="display:none;">
                                                 <div class="mb-4">
-                                                    <h6 class="text-success">Destination Instance</h6>
-                                                    <div class="mb-3">
+                                                    <h6 class="text-success"><i class="bi bi-cloud-upload me-2"></i>Destination Instance</h6>
+                                                    <div class="mb-3 field-required">
                                                         <label for="dest_url" class="form-label">Server URL</label>
-                                                        <input type="url" class="form-control" id="dest_url" placeholder="https://destination.dhis2.org" required data-bs-toggle="tooltip" data-bs-title="The full URL of the destination DHIS2 instance">
+                                                        <input type="url" class="form-control" id="dest_url" placeholder="https://destination.dhis2.org" required data-tooltip="dest_url">
+                                                        <div class="form-text">Example: https://play.dhis2.org/2.39.1</div>
                                                     </div>
                                                     <div class="row">
-                                                        <div class="col-md-6 mb-3">
+                                                        <div class="col-md-6 mb-3 field-required">
                                                             <label for="dest_username" class="form-label">Username</label>
-                                                            <input type="text" class="form-control" id="dest_username" required>
+                                                            <input type="text" class="form-control" id="dest_username" required data-tooltip="dest_username" autocomplete="username">
                                                         </div>
-                                                        <div class="col-md-6 mb-3">
+                                                        <div class="col-md-6 mb-3 field-required">
                                                             <label for="dest_password" class="form-label">Password</label>
-                                                            <input type="password" class="form-control" id="dest_password" required>
+                                                            <input type="password" class="form-control" id="dest_password" required data-tooltip="dest_password" autocomplete="current-password">
                                                         </div>
                                                     </div>
-                                                    <button type="button" class="btn btn-sm btn-outline-success" onclick="app.testDestConnection()">
+                                                    <button type="button" class="btn btn-sm btn-outline-success" onclick="app.testDestConnection()" data-tooltip="test_dest_connection" aria-label="Test destination connection">
                                                         <i class="bi bi-plug me-1"></i>Test Destination Connection
                                                     </button>
                                                     <div id="dest-test-status" class="mt-2"></div>
@@ -415,32 +470,32 @@ class DHIS2SyncApp {
                                         </div>
                                         <!-- Step 1: Dataset Selection -->
                                         <div class="row mb-3">
-                                            <div class="col-md-8">
+                                            <div class="col-md-8 field-required">
                                                 <label for="source_dataset" class="form-label">Select Dataset</label>
-                                                <select class="form-select" id="source_dataset" name="source_dataset" required>
+                                                <select class="form-select" id="source_dataset" name="source_dataset" required data-tooltip="source_dataset">
                                                     <option value="">Choose a dataset...</option>
                                                 </select>
                                                 <div class="form-text">Choose dataset from the source instance. Details load automatically.</div>
                                             </div>
                                             <div class="col-md-4">
                                                 <label class="form-label">&nbsp;</label>
-                                                <button type="button" class="btn btn-outline-primary d-block w-100" onclick="app.loadDatasetInfo()" id="load-dataset-btn" disabled data-bs-toggle="tooltip" data-bs-title="Reload dataset details from the source server">
+                                                <button type="button" class="btn btn-outline-primary d-block w-100" onclick="app.loadDatasetInfo()" id="load-dataset-btn" disabled data-tooltip="load_dataset_btn">
                                                     <i class="bi bi-arrow-repeat me-1"></i>Refresh Dataset Info
                                                 </button>
                                             </div>
                                         </div>
 
                                         <!-- Instructions Collapsible -->
-                                        <div class="mb-4">
-                                            <a class="text-decoration-none text-secondary d-inline-flex align-items-center small" data-bs-toggle="collapse" href="#transferInstructions" role="button" aria-expanded="false" aria-controls="transferInstructions">
-                                                <i class="bi bi-info-circle me-1"></i> How to transfer data?
+                                        <div class="help-panel" id="transfer-help-panel">
+                                            <a class="help-panel-trigger" data-bs-toggle="collapse" href="#transferInstructions" role="button" aria-expanded="false" aria-controls="transferInstructions">
+                                                <i class="bi bi-info-circle"></i> How to transfer data?
                                             </a>
-                                            <div class="collapse mt-2" id="transferInstructions">
-                                                <div class="card card-body bg-light border-0 small text-secondary">
-                                                    <ol class="mb-0 ps-3">
+                                            <div class="collapse" id="transferInstructions">
+                                                <div class="help-panel-content">
+                                                    <ol class="mb-0">
                                                         <li>Select a <strong>Dataset</strong> from the source instance.</li>
-                                                        <li>Choose the <strong>Organization Units</strong> you want to include (leave empty for all).</li>
-                                                        <li>Select the <strong>Periods</strong> (e.g., specific months or years).</li>
+                                                        <li>Choose the <strong>Organization Units</strong> you want to include (leave empty for auto-discovery).</li>
+                                                        <li>Select the <strong>Periods</strong> (e.g., specific months) and <strong>Period Type</strong>.</li>
                                                         <li>Review the preview and click <strong>Start Transfer</strong>.</li>
                                                     </ol>
                                                 </div>
@@ -449,9 +504,39 @@ class DHIS2SyncApp {
 
                                         <!-- Org Unit Selection -->
                                         <div class="mb-4">
-                                            <label class="form-label">Organization Units (Optional)</label>
-                                            <div id="data-ou-picker-container" class="border rounded p-2 bg-light"></div>
+                                            <label class="form-label">Organization Units <span class="optional-badge">Optional</span></label>
+                                            <div id="data-ou-picker-container" class="border rounded p-2 bg-light" data-tooltip="data_ou_picker"></div>
                                             <div class="form-text small">Leave empty to transfer all accessible organization units.</div>
+                                        </div>
+
+                                        <!-- Destination Dataset & Mapping Section (hidden initially) -->
+                                        <div id="mapping-section" class="mb-4" style="display: none;">
+                                            <div class="card bg-light">
+                                                <div class="card-header">
+                                                    <h6 class="mb-0">
+                                                        <i class="bi bi-arrow-right-circle me-2"></i>Destination Configuration
+                                                    </h6>
+                                                </div>
+                                                <div class="card-body">
+                                                    <div class="row g-3">
+                                                        <div class="col-md-6 field-required">
+                                                            <label for="dest_dataset" class="form-label">Destination Dataset</label>
+                                                            <select class="form-select" id="dest_dataset" data-tooltip="dest_dataset">
+                                                                <option value="">Loading...</option>
+                                                            </select>
+                                                            <div class="form-text">Select the dataset in the destination where data will be imported.</div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div id="mapping-info" class="h-100 d-flex align-items-center">
+                                                                <div class="alert alert-info mb-0 w-100">
+                                                                    <i class="bi bi-info-circle me-2"></i>
+                                                                    Select a destination dataset to see mapping info.
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
                                         </div>
 
                                         <!-- Step 2: Period Selection (hidden initially) -->
@@ -473,19 +558,19 @@ class DHIS2SyncApp {
 
                                                     <div id="dataset-info-display" class="mb-3"></div>
 
-                                                    <div class="mb-3">
+                                                    <div class="mb-3 field-required">
                                                         <label for="period-type" class="form-label">Period Type</label>
-                                                        <select class="form-select" id="period-type" onchange="app.updatePeriodPicker()">
+                                                        <select class="form-select" id="period-type" onchange="app.updatePeriodPicker()" data-tooltip="period_type">
                                                             <option value="">Select period type...</option>
                                                         </select>
                                                     </div>
 
-                                                    <div class="mb-3">
+                                                    <div class="mb-3 field-required">
                                                         <label for="period-select" class="form-label">Select Periods</label>
-                                                        <select class="form-select" id="period-select" multiple size="6">
+                                                        <select class="form-select" id="period-select" multiple size="6" data-tooltip="period_select">
                                                             <option value="">No periods available</option>
                                                         </select>
-                                                        <div class="form-text">Hold Ctrl/Cmd to select multiple periods</div>
+                                                        <div class="form-text keyboard-hint"><kbd>Ctrl</kbd> + Click to select multiple</div>
                                                     </div>
 
                                                     <div class="alert alert-info">
@@ -495,14 +580,14 @@ class DHIS2SyncApp {
                                                     </div>
 
                                                     <div class="form-check mb-3">
-                                                        <input class="form-check-input" type="checkbox" id="mark-complete-checkbox">
+                                                        <input class="form-check-input" type="checkbox" id="mark-complete-checkbox" data-tooltip="mark_complete_checkbox">
                                                             <label class="form-check-label" for="mark-complete-checkbox">
                                                                 Mark datasets as complete after transfer
                                                                 <small class="text-muted d-block">Registers completion in destination instance</small>
                                                             </label>
                                                     </div>
 
-                                                    <button type="button" class="btn btn-success" onclick="app.startDataTransfer()" id="start-transfer-btn" disabled>
+                                                    <button type="button" class="btn btn-success" onclick="app.startDataTransfer()" id="start-transfer-btn" disabled data-tooltip="start_transfer_btn">
                                                         <i class="bi bi-play me-1"></i>Start Transfer
                                                     </button>
                                                 </div>
@@ -528,6 +613,24 @@ class DHIS2SyncApp {
                                 <!-- Metadata Subtab -->
                                 <div class="tab-pane fade" id="subtab-pane-metadata" role="tabpanel">
                                     <div id="metadata-transfer-content">
+                                        
+                                        <!-- Metadata Help Panel -->
+                                        <div class="help-panel" id="metadata-help-panel">
+                                            <a class="help-panel-trigger" data-bs-toggle="collapse" href="#metadataHelpContent" role="button" aria-expanded="false" aria-controls="metadataHelpContent">
+                                                <i class="bi bi-info-circle"></i> What is Metadata Assessment?
+                                            </a>
+                                            <div class="collapse" id="metadataHelpContent">
+                                                <div class="help-panel-content">
+                                                    <p>This process compares metadata objects between source and destination:</p>
+                                                    <ul>
+                                                        <li><strong>Step 1 (Assessment):</strong> Runs a "dry run" import to identify conflicts or new objects.</li>
+                                                        <li><strong>Step 2 (Review):</strong> You see a report of what will be created, updated, or ignored.</li>
+                                                        <li><strong>Step 3 (Apply):</strong> You confirm to apply changes to the destination instance.</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+
                                         <div class="alert alert-info">
                                             <i class="bi bi-info-circle me-2"></i>
                                             Assess metadata differences between source and destination before data transfers. No changes will be applied in this step.
@@ -540,34 +643,34 @@ class DHIS2SyncApp {
                                                     <label class="form-label">Scope</label>
                                                     <div class="d-flex flex-wrap gap-2">
                                                         <div class="form-check">
-                                                            <input class="form-check-input" type="checkbox" value="organisationUnits" id="md_ou" checked>
+                                                            <input class="form-check-input" type="checkbox" value="organisationUnits" id="md_ou" checked data-tooltip="metadata_scope_ou">
                                                                 <label class="form-check-label" for="md_ou">Organisation Units</label>
                                                         </div>
                                                         <div class="form-check">
-                                                            <input class="form-check-input" type="checkbox" value="categories" id="md_cat" checked>
+                                                            <input class="form-check-input" type="checkbox" value="categories" id="md_cat" checked data-tooltip="metadata_scope_cat">
                                                                 <label class="form-check-label" for="md_cat">Categories/Combos</label>
                                                         </div>
                                                         <div class="form-check">
-                                                            <input class="form-check-input" type="checkbox" value="categoryOptions" id="md_copt" checked>
+                                                            <input class="form-check-input" type="checkbox" value="categoryOptions" id="md_copt" checked data-tooltip="metadata_scope_copt">
                                                                 <label class="form-check-label" for="md_copt">Category Options/COCs</label>
                                                         </div>
                                                         <div class="form-check">
-                                                            <input class="form-check-input" type="checkbox" value="optionSets" id="md_opt" checked>
+                                                            <input class="form-check-input" type="checkbox" value="optionSets" id="md_opt" checked data-tooltip="metadata_scope_opt">
                                                                 <label class="form-check-label" for="md_opt">Option Sets</label>
                                                         </div>
                                                         <div class="form-check">
-                                                            <input class="form-check-input" type="checkbox" value="dataElements" id="md_de" checked>
+                                                            <input class="form-check-input" type="checkbox" value="dataElements" id="md_de" checked data-tooltip="metadata_scope_de">
                                                                 <label class="form-check-label" for="md_de">Data Elements</label>
                                                         </div>
                                                         <div class="form-check">
-                                                            <input class="form-check-input" type="checkbox" value="dataSets" id="md_ds" checked>
+                                                            <input class="form-check-input" type="checkbox" value="dataSets" id="md_ds" checked data-tooltip="metadata_scope_ds">
                                                                 <label class="form-check-label" for="md_ds">Datasets</label>
                                                         </div>
                                                     </div>
                                                 </div>
                                             </div>
                                             <div class="mt-3 d-flex gap-2">
-                                                <button type="button" id="btn-run-assessment" class="btn btn-primary" onclick="app.startMetadataAssessment()">
+                                                <button type="button" id="btn-run-assessment" class="btn btn-primary" onclick="app.startMetadataAssessment()" data-tooltip="metadata_run_assessment">
                                                     <i class="bi bi-search me-1"></i>Run Assessment
                                                 </button>
                                             </div>
@@ -588,10 +691,10 @@ class DHIS2SyncApp {
                                                 <button type="button" class="btn btn-outline-dark" onclick="app.previewMetadataPayload()">
                                                     <i class="bi bi-eye me-1"></i>Preview Payload
                                                 </button>
-                                                <button type="button" class="btn btn-outline-primary" onclick="app.runMetadataDryRun()">
+                                                <button type="button" class="btn btn-outline-primary" onclick="app.runMetadataDryRun()" data-tooltip="metadata_dry_run">
                                                     <i class="bi bi-play-circle me-1"></i>Dry-Run Import
                                                 </button>
-                                                <button type="button" class="btn btn-success" onclick="app.applyMetadataImport()">
+                                                <button type="button" class="btn btn-success" onclick="app.applyMetadataImport()" data-tooltip="metadata_apply">
                                                     <i class="bi bi-check2-circle me-1"></i>Apply (After Dry-Run)
                                                 </button>
                                             </div>
@@ -602,24 +705,36 @@ class DHIS2SyncApp {
                                 <!-- Tracker Subtab -->
                                 <div class="tab-pane fade" id="subtab-pane-tracker" role="tabpanel">
                                     <div id="tracker-transfer-content">
-                                        <div class="alert alert-info">
-                                            <i class="bi bi-info-circle me-2"></i>
-                                            Event-only programs supported. Select a program and date range to preview and transfer events.
+                                        
+                                        <!-- Tracker Help Panel -->
+                                        <div class="help-panel" id="tracker-help-panel">
+                                            <a class="help-panel-trigger" data-bs-toggle="collapse" href="#trackerHelpContent" role="button" aria-expanded="false" aria-controls="trackerHelpContent">
+                                                <i class="bi bi-info-circle"></i> Understanding Tracker Transfer
+                                            </a>
+                                            <div class="collapse" id="trackerHelpContent">
+                                                <div class="help-panel-content">
+                                                    <p>Transfer individual events from event-only programs:</p>
+                                                    <ul>
+                                                        <li><strong>Event Programs:</strong> Best for single-event data (e.g., Surveys, Daily Registers).</li>
+                                                        <li><strong>Tracker Programs:</strong> Currently standard transfer only supports basic event data.</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
                                         </div>
 
                                         <form id="tracker-form" class="mb-3">
                                             <!-- Program Selection -->
                                             <div class="row g-3">
-                                                <div class="col-md-6">
+                                                <div class="col-md-6 field-required">
                                                     <label class="form-label">Program (source)</label>
-                                                    <select class="form-select" id="trk-program">
+                                                    <select class="form-select" id="trk-program" data-tooltip="tracker_program">
                                                         <option value="">Choose a program...</option>
                                                     </select>
                                                     <div class="form-text">Event-only programs recommended. List loads from source.</div>
                                                 </div>
                                                 <div class="col-md-6">
-                                                    <label class="form-label">Program Stage (optional)</label>
-                                                    <select class="form-select" id="trk-stage">
+                                                    <label class="form-label">Program Stage <span class="optional-badge">Optional</span></label>
+                                                    <select class="form-select" id="trk-stage" data-tooltip="tracker_stage">
                                                         <option value="">Any stage</option>
                                                     </select>
                                                 </div>
@@ -627,34 +742,33 @@ class DHIS2SyncApp {
 
                                             <!-- Org Unit Selection -->
                                             <div class="mb-3">
-                                                <label class="form-label">Organization Units (source)</label>
-                                                <div id="tracker-ou-picker-container" class="border rounded p-2 bg-light"></div>
+                                                <label class="form-label">Organization Units (source) <span class="optional-badge">Optional</span></label>
+                                                <div id="tracker-ou-picker-container" class="border rounded p-2 bg-light" data-tooltip="tracker_ou_picker"></div>
                                                 <div class="form-text">Select source org unit(s); descendants will be included</div>
                                             </div>
 
                                             <!-- Date Selection -->
                                             <div class="row g-3">
-                                                <div class="col-md-6">
+                                                <div class="col-md-6 field-required">
                                                     <label class="form-label">Start Date</label>
-                                                    <input type="date" class="form-control" id="trk-start-date" />
+                                                    <input type="date" class="form-control" id="trk-start-date" data-tooltip="tracker_start_date" />
                                                     <div class="form-text">Start date for event query</div>
                                                 </div>
-                                                <div class="col-md-6">
+                                                <div class="col-md-6 field-required">
                                                     <label class="form-label">End Date</label>
-                                                    <input type="date" class="form-control" id="trk-end-date" />
+                                                    <input type="date" class="form-control" id="trk-end-date" data-tooltip="tracker_end_date" />
                                                     <div class="form-text">End date for event query</div>
                                                 </div>
                                             </div>
 
-                                            <!-- Action Buttons -->
                                             <div class="mt-3 d-flex gap-2">
-                                                <button type="button" class="btn btn-outline-primary" onclick="app.previewTrackerEvents()" id="trk-preview-btn">
+                                                <button type="button" class="btn btn-outline-primary" onclick="app.previewTrackerEvents()" id="trk-preview-btn" data-tooltip="tracker_preview">
                                                     <i class="bi bi-search me-1"></i>Preview
                                                 </button>
-                                                <button type="button" class="btn btn-success" onclick="app.startTrackerTransfer(false)" id="trk-transfer-btn" disabled>
+                                                <button type="button" class="btn btn-success" onclick="app.startTrackerTransfer(false)" id="trk-transfer-btn" disabled data-tooltip="tracker_transfer">
                                                     <i class="bi bi-play me-1"></i>Transfer
                                                 </button>
-                                                <button type="button" class="btn btn-secondary" onclick="app.startTrackerTransfer(true)" id="trk-dryrun-btn" disabled>
+                                                <button type="button" class="btn btn-secondary" onclick="app.startTrackerTransfer(true)" id="trk-dryrun-btn" disabled data-tooltip="tracker_dry_run">
                                                     <i class="bi bi-play-circle me-1"></i>Dry Run
                                                 </button>
                                             </div>
@@ -685,28 +799,45 @@ class DHIS2SyncApp {
                             <h6 class="mb-0"><i class="bi bi-check2-square me-2"></i>Completeness Assessment</h6>
                         </div>
                         <div class="card-body">
+                            <!-- Completeness Help Panel -->
+                            <div class="help-panel" id="completeness-help-panel">
+                                <a class="help-panel-trigger" data-bs-toggle="collapse" href="#completenessHelpContent" role="button" aria-expanded="false" aria-controls="completenessHelpContent">
+                                    <i class="bi bi-info-circle"></i> Understanding Completeness
+                                </a>
+                                <div class="collapse" id="completenessHelpContent">
+                                    <div class="help-panel-content">
+                                        <p>Checks if expected data exists for org units and periods:</p>
+                                        <ul>
+                                            <li><strong>Threshold:</strong> Percentage of data elements that must have values (e.g., 100% = complete).</li>
+                                            <li><strong>Compliance:</strong> An org unit is "compliant" if it meets the threshold for a period.</li>
+                                            <li><strong>Source vs Dest:</strong> Check source to find gaps before transfer, or destination to verify success.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
                             <form id="comp-form">
                                 <div class="row g-3">
-                                    <div class="col-md-3">
+                                    <div class="col-md-3 field-required">
                                         <label class="form-label">Instance</label>
-                                        <select id="comp_instance" class="form-select">
+                                        <select id="comp_instance" class="form-select" data-tooltip="comp_instance">
                                             <option value="source">Source</option>
                                             <option value="dest">Destination</option>
                                         </select>
                                     </div>
-                                    <div class="col-md-3">
+                                    <div class="col-md-3 field-required">
                                         <label class="form-label">Dataset</label>
-                                        <select id="comp_dataset_id" class="form-select">
+                                        <select id="comp_dataset_id" class="form-select" data-tooltip="comp_dataset">
                                             <option value="">Choose a dataset...</option>
                                         </select>
                                     </div>
-                                    <div class="col-md-3">
+                                    <div class="col-md-3 field-required">
                                         <label class="form-label">Compliance Threshold (%)</label>
-                                        <input id="comp_threshold" type="number" class="form-control" value="100" min="0" max="100" data-bs-toggle="tooltip" data-bs-title="Minimum percentage of data required to be considered 'Complete'"/>
+                                        <input id="comp_threshold" type="number" class="form-control" value="100" min="0" max="100" data-tooltip="comp_threshold"/>
                                     </div>
                                     <div class="col-md-3 d-flex align-items-end">
                                         <div class="form-check">
-                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" data-bs-toggle="tooltip" data-bs-title="Include parent organization units in the assessment"/>
+                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" data-tooltip="comp_include_parents"/>
                                             <label class="form-check-label" for="comp_include_parents">Include Parents</label>
                                         </div>
                                     </div>
@@ -714,8 +845,8 @@ class DHIS2SyncApp {
 
                                 <div class="row g-3 mt-2">
                                     <div class="col-md-12">
-                                        <label class="form-label">Organization Units</label>
-                                        <div id="comp-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 250px; overflow-y: auto;"></div>
+                                        <label class="form-label">Organization Units <span class="optional-badge">Optional</span></label>
+                                        <div id="comp-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 250px; overflow-y: auto;" data-tooltip="comp_ou_picker"></div>
                                     </div>
                                 </div>
 
@@ -726,10 +857,10 @@ class DHIS2SyncApp {
                                 </div>
 
                                 <div class="row g-3 mt-2">
-                                    <div class="col-md-12">
+                                    <div class="col-md-12 field-required">
                                         <label class="form-label">Periods <small class="text-muted" id="comp-period-type-hint"></small></label>
-                                        <select id="comp-period-select" class="form-select" multiple size="5"></select>
-                                        <div class="form-text">Use Cmd/Ctrl + Click to select multiple periods. Periods are based on the selected dataset.</div>
+                                        <select id="comp-period-select" class="form-select" multiple size="5" data-tooltip="comp_period_select"></select>
+                                        <div class="form-text keyboard-hint"><kbd>Ctrl</kbd> + Click to select multiple periods. Periods are based on the selected dataset.</div>
                                     </div>
                                 </div>
 
@@ -739,13 +870,13 @@ class DHIS2SyncApp {
                             </form>
 
                             <div class="mt-3 d-flex gap-2 align-items-center">
-                                <button class="btn btn-primary" onclick="app.startCompletenessAssessment()" id="comp-run-btn" type="button">
+                                <button class="btn btn-primary" onclick="app.startCompletenessAssessment()" id="comp-run-btn" type="button" data-tooltip="comp_run_assessment">
                                     <i class="bi bi-play-circle me-1"></i>Run Assessment
                                 </button>
-                                <button class="btn btn-outline-primary" id="comp-export-json" onclick="app.exportCompleteness('json')" disabled>
+                                <button class="btn btn-outline-primary" id="comp-export-json" onclick="app.exportCompleteness('json')" disabled data-tooltip="comp_export_json">
                                     <i class="bi bi-filetype-json me-1"></i>Export JSON
                                 </button>
-                                <button class="btn btn-outline-secondary" id="comp-export-csv" onclick="app.exportCompleteness('csv')" disabled>
+                                <button class="btn btn-outline-secondary" id="comp-export-csv" onclick="app.exportCompleteness('csv')" disabled data-tooltip="comp_export_csv">
                                     <i class="bi bi-filetype-csv me-1"></i>Export CSV
                                 </button>
                             </div>
@@ -835,8 +966,29 @@ class DHIS2SyncApp {
      */
     async loadDashboard() {
         console.log('Loading dashboard...');
+        this.checkWelcomeBanner();
         await this.refreshJobHistory();
         await this.updateSystemStatus();
+    }
+
+    checkWelcomeBanner() {
+        const banner = document.getElementById('welcome-banner');
+        if (banner) {
+            const dismissed = localStorage.getItem('dhis2sync_welcome_dismissed');
+            if (dismissed === 'true') {
+                banner.style.display = 'none';
+            } else {
+                banner.style.display = 'block';
+            }
+        }
+    }
+
+    dismissWelcome() {
+        const banner = document.getElementById('welcome-banner');
+        if (banner) {
+            banner.style.display = 'none';
+            localStorage.setItem('dhis2sync_welcome_dismissed', 'true');
+        }
     }
 
     /**
@@ -1324,6 +1476,7 @@ class DHIS2SyncApp {
 
         if (!this.currentProfile) {
             destSelect.innerHTML = '<option value="">No profile selected - go to Settings</option>';
+            this.destDatasets = [];
             return;
         }
 
@@ -1331,12 +1484,16 @@ class DHIS2SyncApp {
             destSelect.innerHTML = '<option value="">Loading datasets...</option>';
             const datasets = await App.ListDatasets(this.currentProfile.id, 'dest');
 
+            // Cache for later ID lookup
+            this.destDatasets = datasets || [];
+
             if (!datasets || datasets.length === 0) {
                 destSelect.innerHTML = '<option value="">No datasets found</option>';
                 return;
             }
 
-            destSelect.innerHTML = '<option value="">Match source dataset</option>';
+            // Build options - empty value means "use source dataset ID"
+            destSelect.innerHTML = '<option value="">Same as source (by ID)</option>';
             datasets.forEach(ds => {
                 const option = document.createElement('option');
                 option.value = ds.id;
@@ -1354,9 +1511,11 @@ class DHIS2SyncApp {
         } catch (error) {
             console.error('Failed to load destination datasets:', error);
             destSelect.innerHTML = '<option value="">Error loading datasets</option>';
+            this.destDatasets = [];
             toast.error(`Failed to load destination datasets: ${error} `);
         }
     }
+
 
     /**
      * Load dataset info and show period selection
@@ -1591,30 +1750,54 @@ class DHIS2SyncApp {
 
         mappingSection.style.display = 'block';
 
-        if (sourceId === destId) {
-            mappingInfo.innerHTML = `
-                <div class="alert alert-info">
-                    <i class="bi bi-info-circle me-2"></i>
-                    <strong>Direct Mapping:</strong> Source and destination datasets are the same. 
-                    Data elements will be mapped by ID (or Code/Name if ID mapping fails).
-                </div>
-            `;
+        // Check if source ID exists in destination datasets
+        const sourceExistsInDest = this.destDatasets && this.destDatasets.some(ds => ds.id === sourceId);
+
+        // If destId is empty, use sourceId (direct mapping)
+        const effectiveDestId = destId || sourceId;
+        const isDirectMapping = (effectiveDestId === sourceId);
+
+        if (isDirectMapping) {
+            if (sourceExistsInDest) {
+                // Same ID exists in both - perfect match by ID
+                mappingInfo.innerHTML = `
+                    <div class="alert alert-success mb-0">
+                        <i class="bi bi-check-circle me-2"></i>
+                        <strong>Direct Match:</strong> Dataset exists in destination with the same ID. 
+                        Data will be transferred directly without mapping.
+                    </div>
+                `;
+            } else {
+                // Source ID doesn't exist in destination - user needs to pick
+                mappingInfo.innerHTML = `
+                    <div class="alert alert-warning mb-0">
+                        <i class="bi bi-exclamation-triangle me-2"></i>
+                        <strong>Dataset Not Found:</strong> The source dataset ID does not exist in the destination instance.
+                        <div class="mt-2 small">
+                            Please select a destination dataset from the dropdown, or the transfer will fail.
+                        </div>
+                    </div>
+                `;
+            }
         } else {
+            // Cross-dataset mapping
             const sourceName = sourceDatasetSelect.options[sourceDatasetSelect.selectedIndex]?.text || sourceId;
             const destName = destDatasetSelect.options[destDatasetSelect.selectedIndex]?.text || destId;
 
             mappingInfo.innerHTML = `
-                <div class="alert alert-warning">
-                    <i class="bi bi-exclamation-triangle me-2"></i>
-                    <strong>Cross-Dataset Mapping:</strong> 
-                    Transferring from <strong>${this.escapeHtml(sourceName)}</strong> to <strong>${this.escapeHtml(destName)}</strong>.
+                <div class="alert alert-info mb-0">
+                    <i class="bi bi-arrow-right me-2"></i>
+                    <strong>Cross-Dataset Transfer:</strong> 
+                    <span class="text-primary">${this.escapeHtml(sourceName)}</span> → 
+                    <span class="text-success">${this.escapeHtml(destName)}</span>
                     <div class="mt-2 small">
-                        Data elements will be matched by Code or Name. Elements that cannot be matched will be ignored.
+                        Data elements and category option combos will be matched by Code or Name.
                     </div>
                 </div>
             `;
         }
     }
+
 
     /**
      * Start data transfer
@@ -1634,8 +1817,8 @@ class DHIS2SyncApp {
 
         // Get selected org units from picker (if any)
         let selectedOrgUnits = [];
-        if (this.dataOUPicker) {
-            selectedOrgUnits = this.dataOUPicker.getSelectedOrgUnits();
+        if (this.dataOUPicker && typeof this.dataOUPicker.getSelectedIds === 'function') {
+            selectedOrgUnits = this.dataOUPicker.getSelectedIds();
         }
 
         if (!this.currentProfile) {
@@ -1661,10 +1844,11 @@ class DHIS2SyncApp {
 
             // Build transfer request
             const aocSelect = document.getElementById('attribute-option-combo');
+            const destDatasetId = destDatasetSelect?.value || datasetId;
             const request = {
                 profile_id: this.currentProfile.id,
                 source_dataset: datasetId,
-                dest_dataset: destDatasetSelect?.value || datasetId,
+                dest_dataset: destDatasetId,
                 periods: selectedPeriods,
                 mark_complete: markComplete,
                 attribute_option_combo_id: aocSelect?.value || ''
@@ -1675,7 +1859,23 @@ class DHIS2SyncApp {
                 request.org_units = selectedOrgUnits;
             }
 
+            // Build COC mapping if datasets differ
+            if (datasetId !== destDatasetId) {
+                try {
+                    toast.info('Building CategoryOptionCombo mapping...');
+                    const cocMapping = await App.BuildCOCMapping(this.currentProfile.id, datasetId, destDatasetId);
+                    if (cocMapping && Object.keys(cocMapping).length > 0) {
+                        request.coc_mapping = cocMapping;
+                        console.log(`Built COC mapping with ${Object.keys(cocMapping).length} entries`);
+                    }
+                } catch (cocErr) {
+                    console.warn('Failed to build COC mapping:', cocErr);
+                    // Continue without mapping - backend will handle it
+                }
+            }
+
             const taskId = await App.StartTransfer(request);
+
 
             const progressSection = document.getElementById('transfer-progress-section');
             if (progressSection) {
@@ -3058,6 +3258,7 @@ class DHIS2SyncApp {
                 runBtn.disabled = true;
             }
             this.completenessRunning = true;
+            this.completenessThreshold = threshold; // Store threshold for rendering
             this.setCompletenessExportState(false);
 
             const request = {
@@ -3157,7 +3358,18 @@ class DHIS2SyncApp {
                 elements_present: info.elements_present || 0,
                 elements_required: info.elements_required || 0,
                 has_data: info.has_data || false,
-                compliant: (info.compliance_percentage || 0) >= 100
+                // Use mismatch_type to determine compliance - backend respects threshold
+                // If mismatch_type is 'ok' or 'compliant_incomplete', it's compliant
+                // If mismatch_type is 'noncompliant_complete' or empty, check if it was in compliant list
+                compliant: info.mismatch_type === 'ok' || info.mismatch_type === 'compliant_incomplete' ||
+                    (info.compliance_percentage || 0) >= (this.completenessThreshold || 100),
+                // Completion status from DHIS2
+                is_completed: info.is_completed || false,
+                completed_by: info.completed_by || '',
+                completed_date: info.completed_date || '',
+                attribute_option_combo: info.attribute_option_combo || '',
+                attribute_option_combo_name: info.attribute_option_combo_name || '',
+                mismatch_type: info.mismatch_type || ''
             }));
         } else if (results.hierarchy && Object.keys(results.hierarchy).length > 0) {
             for (const [parentId, hierarchyResult] of Object.entries(results.hierarchy)) {
@@ -3186,28 +3398,51 @@ class DHIS2SyncApp {
         // Show results card
         if (resultsCard) resultsCard.style.display = 'block';
 
-        // Update summary in header  
+        // Calculate counts
         const compliantCount = orgUnits.filter(ou => ou.compliant).length;
         const nonCompliantCount = orgUnits.filter(ou => !ou.compliant).length;
         const totalCount = compliantCount + nonCompliantCount;
         const complianceRate = totalCount > 0 ? (compliantCount / totalCount * 100).toFixed(1) : 0;
 
+        // NEW: Calculate mismatch counts
+        const compliantButIncomplete = results.compliant_but_incomplete ||
+            orgUnits.filter(ou => ou.mismatch_type === 'compliant_incomplete').length;
+        const nonCompliantButComplete = results.non_compliant_but_complete ||
+            orgUnits.filter(ou => ou.mismatch_type === 'noncompliant_complete').length;
+
+        // Update summary with mismatch cards
         const summaryDiv = document.getElementById('comp-results-summary');
         if (summaryDiv) {
             summaryDiv.innerHTML = `
-                <div class="progress" style="width: 150px; height: 20px;">
-                    <div class="progress-bar bg-success" style="width: ${complianceRate}%">${complianceRate}%</div>
+                <div class="d-flex gap-3 align-items-center flex-wrap">
+                    <div class="progress" style="width: 150px; height: 20px;">
+                        <div class="progress-bar bg-success" style="width: ${complianceRate}%">${complianceRate}%</div>
+                    </div>
+                    ${nonCompliantButComplete > 0 ? `
+                        <span class="badge bg-warning text-dark" title="Non-compliant but marked complete - Data quality issue">
+                            <i class="bi bi-exclamation-triangle me-1"></i>${nonCompliantButComplete} Quality Issues
+                        </span>
+                    ` : ''}
+                    ${compliantButIncomplete > 0 ? `
+                        <span class="badge bg-info" title="Compliant but not marked complete - Ready to mark">
+                            <i class="bi bi-info-circle me-1"></i>${compliantButIncomplete} Ready to Mark
+                        </span>
+                    ` : ''}
                 </div>
             `;
         }
 
-        // Update filter counts
+        // Update filter counts (add mismatch filters)
         const countAll = document.getElementById('comp-count-all');
         const countCompliant = document.getElementById('comp-count-compliant');
         const countNoncompliant = document.getElementById('comp-count-noncompliant');
         if (countAll) countAll.textContent = totalCount;
         if (countCompliant) countCompliant.textContent = compliantCount;
         if (countNoncompliant) countNoncompliant.textContent = nonCompliantCount;
+
+        // Update mismatch filter counts if elements exist
+        const countMismatches = document.getElementById('comp-count-mismatches');
+        if (countMismatches) countMismatches.textContent = compliantButIncomplete + nonCompliantButComplete;
 
         // Show bulk actions
         const bulkActions = document.getElementById('comp-bulk-actions');
@@ -3217,12 +3452,19 @@ class DHIS2SyncApp {
         this.renderCompletenessTable(orgUnits);
     }
 
+
     renderCompletenessTable(orgUnits) {
         const resultsDiv = document.getElementById('comp-results');
         if (!resultsDiv) return;
 
         const allSelected = orgUnits.length > 0 && this.completenessSelectedIds &&
             orgUnits.every(ou => this.completenessSelectedIds.has(ou.id));
+
+        // Get sort indicator
+        const sortIcon = (col) => {
+            if (this.completenessSort?.column !== col) return '';
+            return this.completenessSort.dir === 'asc' ? ' ↑' : ' ↓';
+        };
 
         let html = `
             <table class="table table-sm table-hover mb-0">
@@ -3233,35 +3475,70 @@ class DHIS2SyncApp {
                                 ${allSelected ? 'checked' : ''} 
                                 onchange="app.toggleAllCompletenessSelection(this.checked)">
                         </th>
-                        <th>Organization Unit</th>
-                        <th class="text-center" style="width: 120px;">Data Present</th>
-                        <th class="text-center" style="width: 100px;">Compliance</th>
-                        <th class="text-center" style="width: 100px;">Status</th>
+                        <th style="cursor: pointer;" onclick="app.sortCompletenessResults('name')">
+                            Organization Unit${sortIcon('name')}
+                        </th>
+                        <th class="text-center" style="width: 100px;">Data</th>
+                        <th class="text-center" style="width: 90px; cursor: pointer;" onclick="app.sortCompletenessResults('compliance')">
+                            Compliance${sortIcon('compliance')}
+                        </th>
+                        <th class="text-center" style="width: 90px; cursor: pointer;" onclick="app.sortCompletenessResults('registered')">
+                            Registered${sortIcon('registered')}
+                        </th>
+                        <th style="width: 140px;">AOC</th>
+                        <th class="text-center" style="width: 80px;">Status</th>
                     </tr>
                 </thead>
                 <tbody>`;
+
 
         orgUnits.forEach(ou => {
             const compliancePercent = ou.compliance_percentage !== undefined
                 ? ou.compliance_percentage.toFixed(0)
                 : (ou.elements_required > 0 ? (ou.elements_present / ou.elements_required * 100).toFixed(0) : '0');
 
-            const statusBadge = ou.compliant
-                ? '<span class="badge bg-success">Complete</span>'
-                : '<span class="badge bg-danger">Incomplete</span>';
+            // Compliance status badge
+            const complianceBadge = ou.compliant
+                ? '<span class="badge bg-success">Compliant</span>'
+                : '<span class="badge bg-danger">Non-Compliant</span>';
+
+            // DHIS2 Registration status badge (simplified - AOC now in own column)
+            const registrationBadge = ou.is_completed
+                ? '<span class="badge bg-primary"><i class="bi bi-check-circle me-1"></i>Complete</span>'
+                : '<span class="badge bg-secondary"><i class="bi bi-circle me-1"></i>Incomplete</span>';
+
+            // AOC name for dedicated column
+            const aocId = ou.attribute_option_combo || '';
+            const aocName = ou.attribute_option_combo_name || '';
+            const isDefaultAOC = !aocId || aocName === 'default' || aocName.toLowerCase() === 'default' || aocId === 'HllvX50cXC0';
+            const aocDisplay = isDefaultAOC ? '<span class="text-muted">-</span>' : this.escapeHtml(aocName || aocId);
+
+            // Mismatch indicator
+            let mismatchIndicator = '';
+            if (ou.mismatch_type === 'noncompliant_complete') {
+                mismatchIndicator = '<i class="bi bi-exclamation-triangle-fill text-warning ms-1" title="Non-compliant but marked as complete - Data quality issue"></i>';
+            } else if (ou.mismatch_type === 'compliant_incomplete') {
+                mismatchIndicator = '<i class="bi bi-info-circle-fill text-info ms-1" title="Compliant but not marked complete - Ready to mark"></i>';
+            }
 
             const isSelected = this.completenessSelectedIds && this.completenessSelectedIds.has(ou.id);
             const progressColor = ou.compliant ? 'bg-success' : 'bg-danger';
 
+            // Row highlight for mismatches
+            let rowClass = isSelected ? 'table-active' : '';
+            if (ou.mismatch_type === 'noncompliant_complete') {
+                rowClass += ' table-warning';
+            }
+
             html += `
-                <tr class="${isSelected ? 'table-active' : ''}" data-ou-id="${ou.id}" data-compliant="${ou.compliant}">
+                <tr class="${rowClass}" data-ou-id="${ou.id}" data-compliant="${ou.compliant}" data-mismatch="${ou.mismatch_type || ''}">
                     <td>
                         <input type="checkbox" class="form-check-input comp-row-check" value="${ou.id}"
                             ${isSelected ? 'checked' : ''} 
                             onchange="app.toggleCompletenessSelection('${ou.id}', this.checked)">
                     </td>
                     <td>
-                        <div class="fw-medium">${this.escapeHtml(ou.name || 'Unknown')}</div>
+                        <div class="fw-medium">${this.escapeHtml(ou.name || 'Unknown')}${mismatchIndicator}</div>
                         <small class="text-muted">${ou.id}</small>
                     </td>
                     <td class="text-center">
@@ -3274,7 +3551,9 @@ class DHIS2SyncApp {
                             </div>
                         </div>
                     </td>
-                    <td class="text-center">${statusBadge}</td>
+                    <td class="text-center">${registrationBadge}</td>
+                    <td><small>${aocDisplay}</small></td>
+                    <td class="text-center">${complianceBadge}</td>
                 </tr>`;
         });
 
@@ -3287,6 +3566,7 @@ class DHIS2SyncApp {
 
         resultsDiv.innerHTML = html;
     }
+
 
     filterCompletenessResults(filterType) {
         if (filterType) {
@@ -3307,6 +3587,18 @@ class DHIS2SyncApp {
             filtered = filtered.filter(ou => ou.compliant);
         } else if (this.completenessFilter === 'non-compliant') {
             filtered = filtered.filter(ou => !ou.compliant);
+        } else if (this.completenessFilter === 'mismatches') {
+            // Show all mismatches (both types)
+            filtered = filtered.filter(ou =>
+                ou.mismatch_type === 'compliant_incomplete' ||
+                ou.mismatch_type === 'noncompliant_complete'
+            );
+        } else if (this.completenessFilter === 'quality-issues') {
+            // Show non-compliant but marked complete (data quality issues)
+            filtered = filtered.filter(ou => ou.mismatch_type === 'noncompliant_complete');
+        } else if (this.completenessFilter === 'ready-to-mark') {
+            // Show compliant but not marked complete
+            filtered = filtered.filter(ou => ou.mismatch_type === 'compliant_incomplete');
         }
 
         // Apply search filter
@@ -3319,6 +3611,41 @@ class DHIS2SyncApp {
 
         this.renderCompletenessTable(filtered);
     }
+
+    /**
+     * Sort completeness results by column  
+     */
+    sortCompletenessResults(column) {
+        // Toggle direction if same column, otherwise default to asc
+        if (this.completenessSort?.column === column) {
+            this.completenessSort.dir = this.completenessSort.dir === 'asc' ? 'desc' : 'asc';
+        } else {
+            this.completenessSort = { column, dir: 'asc' };
+        }
+
+        // Sort the org units
+        if (this.completenessOrgUnits) {
+            this.completenessOrgUnits.sort((a, b) => {
+                let cmp = 0;
+                switch (column) {
+                    case 'name':
+                        cmp = (a.name || '').localeCompare(b.name || '');
+                        break;
+                    case 'compliance':
+                        cmp = (a.compliance_percentage || 0) - (b.compliance_percentage || 0);
+                        break;
+                    case 'registered':
+                        cmp = (a.is_completed ? 1 : 0) - (b.is_completed ? 1 : 0);
+                        break;
+                }
+                return this.completenessSort.dir === 'asc' ? cmp : -cmp;
+            });
+        }
+
+        // Re-apply current filter and render
+        this.filterCompletenessResults();
+    }
+
 
     toggleCompletenessSelection(ouId, selected) {
         if (!this.completenessSelectedIds) {
@@ -3388,13 +3715,14 @@ class DHIS2SyncApp {
             toast.info(`Marking ${orgUnitIds.length} org units as complete...`);
 
             const taskId = await App.StartCompletenessBulkAction({
-                profile_id: this.currentProfile,
+                profile_id: this.currentProfile?.id || this.currentProfile,
                 dataset_id: dataset,
                 org_units: orgUnitIds,
                 periods: periods,
                 action: 'complete',
                 instance: instance
             });
+
 
             // Track progress
             progressTracker.track(taskId, 'bulk-action', {
@@ -3434,13 +3762,14 @@ class DHIS2SyncApp {
             toast.info(`Marking ${orgUnitIds.length} org units as incomplete...`);
 
             const taskId = await App.StartCompletenessBulkAction({
-                profile_id: this.currentProfile,
+                profile_id: this.currentProfile?.id || this.currentProfile,
                 dataset_id: dataset,
                 org_units: orgUnitIds,
                 periods: periods,
                 action: 'incomplete',
                 instance: instance
             });
+
 
             progressTracker.track(taskId, 'bulk-action', {
                 progressContainer: document.getElementById('comp-progress'),

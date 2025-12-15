@@ -109,12 +109,20 @@ func (s *Service) ExportResults(taskID, format string, limit int) (string, error
 		var buf strings.Builder
 		writer := csv.NewWriter(&buf)
 
-		writer.Write([]string{"orgUnitId", "name", "compliance_percentage", "elements_present", "elements_required"})
+		// Include completion status columns
+		writer.Write([]string{
+			"orgUnitId", "name", "compliance_percentage", "elements_present", "elements_required",
+			"is_completed", "completed_by", "completed_date", "mismatch_type",
+		})
 
 		count := 0
 		for ouID, info := range results.ComplianceDetails {
 			if limit > 0 && count >= limit {
 				break
+			}
+			completedStr := "No"
+			if info.IsCompleted {
+				completedStr = "Yes"
 			}
 			writer.Write([]string{
 				ouID,
@@ -122,6 +130,10 @@ func (s *Service) ExportResults(taskID, format string, limit int) (string, error
 				fmt.Sprintf("%.1f", info.CompliancePercentage),
 				fmt.Sprintf("%d", info.ElementsPresent),
 				fmt.Sprintf("%d", info.ElementsRequired),
+				completedStr,
+				info.CompletedBy,
+				info.CompletedDate,
+				info.MismatchType,
 			})
 			count++
 		}
@@ -296,7 +308,16 @@ func (s *Service) assessPeriod(client *api.Client, parentOrgUnits []string, peri
 		}
 		log.Printf("Fetched %d org units in hierarchy for %s", len(orgUnits), parentName)
 
-		// Step 2: Fetch data values for the entire subtree
+		// Step 2: Fetch completion registrations for the period
+		log.Printf("Fetching completion registrations for parent: %s", parentName)
+		completionStatus, err := s.fetchCompletionRegistrations(client, datasetID, period, parentOU)
+		if err != nil {
+			log.Printf("Warning: Failed to fetch completion registrations: %v (continuing without)", err)
+			completionStatus = make(map[string]*CompletionInfo)
+		}
+		log.Printf("Fetched %d completion registrations for %s", len(completionStatus), parentName)
+
+		// Step 3: Fetch data values for the entire subtree
 		log.Printf("Fetching data values for parent: %s", parentName)
 		resp, err := client.Get("/api/dataValueSets", map[string]string{
 			"dataSet":  datasetID,
@@ -338,7 +359,7 @@ func (s *Service) assessPeriod(client *api.Client, parentOrgUnits []string, peri
 		compliantUnits := []*OrgUnitComplianceInfo{}
 		nonCompliantUnits := []*OrgUnitComplianceInfo{}
 
-		// Step 3: Iterate over ALL organisation units in the hierarchy
+		// Step 4: Iterate over ALL organisation units in the hierarchy
 		for _, ou := range orgUnits {
 			// Skip parent if requested
 			if ou.ID == parentOU && !includeParents {
@@ -362,19 +383,48 @@ func (s *Service) assessPeriod(client *api.Client, parentOrgUnits []string, peri
 				compliancePercentage = float64(presentCount) / float64(len(requiredElements)) * 100
 			}
 
+			// Check completion status
+			isCompliant := compliancePercentage >= float64(threshold)
+			completion := completionStatus[ou.ID]
+			isCompleted := completion != nil && completion.IsCompleted
+
+			// Determine mismatch type
+			var mismatchType string
+			if isCompliant && !isCompleted {
+				mismatchType = "compliant_incomplete"
+				results.CompliantButIncomplete++
+			} else if !isCompliant && isCompleted {
+				mismatchType = "noncompliant_complete"
+				results.NonCompliantButComplete++
+			} else if isCompliant && isCompleted {
+				mismatchType = "ok"
+			} else {
+				mismatchType = "" // Not compliant, not complete - expected state
+			}
+
 			info := &OrgUnitComplianceInfo{
 				ID:                   ou.ID,
 				Name:                 ou.Name,
 				CompliancePercentage: compliancePercentage,
 				ElementsPresent:      presentCount,
 				ElementsRequired:     len(requiredElements),
-				HasData:              elementsWithData != nil && len(elementsWithData) > 0,
+				HasData:              len(elementsWithData) > 0,
 				TotalEntries:         len(elementsWithData),
+				IsCompleted:          isCompleted,
+				MismatchType:         mismatchType,
+			}
+
+			// Add completion details if available
+			if completion != nil {
+				info.CompletedBy = completion.CompletedBy
+				info.CompletedDate = completion.CompletedDate
+				info.AttributeOptionCombo = completion.AttributeOptionCombo
+				info.AttributeOptionComboName = completion.AttributeOptionComboName
 			}
 
 			results.ComplianceDetails[ou.ID] = info
 
-			if compliancePercentage >= float64(threshold) {
+			if isCompliant {
 				compliantUnits = append(compliantUnits, info)
 				results.TotalCompliant++
 			} else {
@@ -383,7 +433,8 @@ func (s *Service) assessPeriod(client *api.Client, parentOrgUnits []string, peri
 			}
 		}
 
-		log.Printf("Assessment result for %s: %d compliant, %d non-compliant", parentName, len(compliantUnits), len(nonCompliantUnits))
+		log.Printf("Assessment result for %s: %d compliant, %d non-compliant, %d compliant-but-incomplete, %d non-compliant-but-complete",
+			parentName, len(compliantUnits), len(nonCompliantUnits), results.CompliantButIncomplete, results.NonCompliantButComplete)
 
 		results.Hierarchy[parentOU] = &HierarchyResult{
 			Name:         parentName,
@@ -421,6 +472,132 @@ func (s *Service) fetchOrgUnitHierarchy(client *api.Client, parentID string) ([]
 	return result.OrganisationUnits, nil
 }
 
+// CompletionInfo holds the completion registration info for an org unit
+type CompletionInfo struct {
+	IsCompleted              bool
+	CompletedBy              string
+	CompletedDate            string
+	AttributeOptionCombo     string
+	AttributeOptionComboName string
+}
+
+// fetchCompletionRegistrations gets completion status for dataset/period/orgUnits
+func (s *Service) fetchCompletionRegistrations(client *api.Client, datasetID, period, parentOrgUnit string) (map[string]*CompletionInfo, error) {
+	resp, err := client.Get("/api/completeDataSetRegistrations", map[string]string{
+		"dataSet":  datasetID,
+		"period":   period,
+		"orgUnit":  parentOrgUnit,
+		"children": "true",
+	})
+
+	if err != nil {
+		return nil, err
+	}
+
+	// Check for non-success status
+	if !resp.IsSuccess() {
+		// 404 or empty is fine - just means no completions registered
+		if resp.StatusCode() == 404 {
+			return make(map[string]*CompletionInfo), nil
+		}
+		return nil, fmt.Errorf("API returned status %d", resp.StatusCode())
+	}
+
+	var data struct {
+		CompleteDataSetRegistrations []struct {
+			OrganisationUnit     string `json:"organisationUnit"`
+			Period               string `json:"period"`
+			DataSet              string `json:"dataSet"`
+			Date                 string `json:"date"`
+			StoredBy             string `json:"storedBy"`
+			Completed            bool   `json:"completed"`
+			AttributeOptionCombo string `json:"attributeOptionCombo"`
+		} `json:"completeDataSetRegistrations"`
+	}
+
+	if err := json.Unmarshal(resp.Body(), &data); err != nil {
+		// Empty response is fine
+		return make(map[string]*CompletionInfo), nil
+	}
+
+	// First pass: collect completions and unique AOC IDs
+	result := make(map[string]*CompletionInfo)
+	aocIDs := make(map[string]bool)
+	for _, reg := range data.CompleteDataSetRegistrations {
+		if reg.Completed {
+			result[reg.OrganisationUnit] = &CompletionInfo{
+				IsCompleted:          true,
+				CompletedBy:          reg.StoredBy,
+				CompletedDate:        reg.Date,
+				AttributeOptionCombo: reg.AttributeOptionCombo,
+			}
+			if reg.AttributeOptionCombo != "" {
+				aocIDs[reg.AttributeOptionCombo] = true
+			}
+		}
+	}
+
+	// Second pass: fetch AOC names (batch lookup)
+	aocNames := s.fetchAOCNames(client, aocIDs)
+	for _, info := range result {
+		if name, ok := aocNames[info.AttributeOptionCombo]; ok {
+			info.AttributeOptionComboName = name
+		}
+	}
+
+	log.Printf("Fetched %d completion registrations for period %s", len(result), period)
+	return result, nil
+}
+
+// fetchAOCNames fetches AttributeOptionCombo names for given IDs
+func (s *Service) fetchAOCNames(client *api.Client, aocIDs map[string]bool) map[string]string {
+	result := make(map[string]string)
+	if len(aocIDs) == 0 {
+		return result
+	}
+
+	// Build comma-separated list of IDs
+	ids := make([]string, 0, len(aocIDs))
+	for id := range aocIDs {
+		ids = append(ids, id)
+	}
+
+	// Fetch AOCs with names
+	resp, err := client.Get("/api/categoryOptionCombos", map[string]string{
+		"filter": "id:in:[" + strings.Join(ids, ",") + "]",
+		"fields": "id,name,displayName",
+		"paging": "false",
+	})
+	if err != nil {
+		log.Printf("Warning: Failed to fetch AOC names: %v", err)
+		return result
+	}
+
+	var data struct {
+		CategoryOptionCombos []struct {
+			ID          string `json:"id"`
+			Name        string `json:"name"`
+			DisplayName string `json:"displayName"`
+		} `json:"categoryOptionCombos"`
+	}
+
+	if err := json.Unmarshal(resp.Body(), &data); err != nil {
+		log.Printf("Warning: Failed to parse AOC names: %v", err)
+		return result
+	}
+
+	for _, aoc := range data.CategoryOptionCombos {
+		name := aoc.DisplayName
+		if name == "" {
+			name = aoc.Name
+		}
+		result[aoc.ID] = name
+	}
+
+	log.Printf("Fetched %d AOC names", len(result))
+	return result
+}
+
 func (s *Service) performBulkAction(taskID string, profile *models.ConnectionProfile, req BulkActionRequest) {
 	defer func() {
 		if r := recover(); r != nil {
@@ -437,22 +614,48 @@ func (s *Service) performBulkAction(taskID string, profile *models.ConnectionPro
 	totalSteps := len(req.OrgUnits) * len(req.Periods)
 	processed := 0
 
+	log.Printf("[BulkAction] Starting bulk %s for %d org units, %d periods (total=%d)", req.Action, len(req.OrgUnits), len(req.Periods), totalSteps)
+
 	for _, ouID := range req.OrgUnits {
 		for _, period := range req.Periods {
 			key := fmt.Sprintf("%s:%s", ouID, period)
 
-			payload := map[string]interface{}{
-				"completeDataSetRegistrations": []map[string]interface{}{
-					{
-						"dataSet":          req.DatasetID,
-						"period":           period,
-						"organisationUnit": ouID,
-						"completed":        req.Action == "complete",
+			var err error
+			var resp interface{}
+			if req.Action == "complete" {
+				// POST to mark as complete
+				payload := map[string]interface{}{
+					"completeDataSetRegistrations": []map[string]interface{}{
+						{
+							"dataSet":          req.DatasetID,
+							"period":           period,
+							"organisationUnit": ouID,
+							"completed":        true,
+						},
 					},
-				},
+				}
+				log.Printf("[BulkAction] POST /api/completeDataSetRegistrations ds=%s, pe=%s, ou=%s", req.DatasetID, period, ouID)
+				resp, err = client.Post("/api/completeDataSetRegistrations", payload)
+				if err != nil {
+					log.Printf("[BulkAction] POST error: %v", err)
+				} else {
+					log.Printf("[BulkAction] POST success for %s", key)
+				}
+			} else {
+				// DELETE to mark as incomplete
+				log.Printf("[BulkAction] DELETE /api/completeDataSetRegistrations ds=%s, pe=%s, ou=%s", req.DatasetID, period, ouID)
+				resp, err = client.Delete("/api/completeDataSetRegistrations", map[string]string{
+					"ds": req.DatasetID,
+					"pe": period,
+					"ou": ouID,
+				})
+				if err != nil {
+					log.Printf("[BulkAction] DELETE error: %v", err)
+				} else {
+					log.Printf("[BulkAction] DELETE success for %s", key)
+				}
 			}
-
-			_, err := client.Post("/api/completeDataSetRegistrations", payload)
+			_ = resp // Suppress unused variable warning
 
 			s.bulkActionMu.Lock()
 			if p, exists := s.bulkActionStore[taskID]; exists && p.Results != nil {

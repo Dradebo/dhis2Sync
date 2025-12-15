@@ -415,6 +415,11 @@ func (a *App) GetOrgUnitsByLevelBatch(profileID string, sourceOrDest string, max
 	return a.transferService.GetOrgUnitsByLevelBatch(profileID, sourceOrDest, maxLevel)
 }
 
+// BuildCOCMapping builds a CategoryOptionCombo mapping between source and destination datasets
+func (a *App) BuildCOCMapping(profileID, sourceDatasetID, destDatasetID string) (map[string]string, error) {
+	return a.transferService.BuildCOCMapping(profileID, sourceDatasetID, destDatasetID)
+}
+
 // Metadata Service Methods
 
 // GetMetadataSummary fetches metadata summaries for selected types

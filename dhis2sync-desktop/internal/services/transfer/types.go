@@ -9,6 +9,7 @@ type TransferRequest struct {
 	OrgUnitSelectionMode   string            `json:"org_unit_selection_mode"` // "all", "selected", "discovered"
 	OrgUnitIDs             []string          `json:"org_unit_ids"`            // Used when mode is "selected"
 	ElementMapping         map[string]string `json:"element_mapping"`         // source element ID -> dest element ID
+	COCMapping             map[string]string `json:"coc_mapping"`             // source COC ID -> dest COC ID (for CategoryOptionCombo)
 	Resolutions            []Resolution      `json:"resolutions"`             // User-defined resolutions for missing items
 	MarkComplete           bool              `json:"mark_complete"`           // Mark dataset as complete after transfer
 	AttributeOptionComboID string            `json:"attribute_option_combo_id"`

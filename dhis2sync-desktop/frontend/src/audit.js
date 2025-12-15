@@ -33,21 +33,32 @@ export class AuditModule {
                 <div class="card-body">
                     <!-- Configuration Section -->
                     <div id="audit-config">
-                        <div class="alert alert-info border-0 bg-light">
-                            <i class="bi bi-info-circle me-2"></i>
-                            <strong>Pre-flight Check:</strong> Scan your source data to identify missing metadata and data quality issues before transferring.
+                        <!-- Audit Help Panel -->
+                        <div class="help-panel" id="audit-help-panel">
+                            <a class="help-panel-trigger" data-bs-toggle="collapse" href="#auditHelpContent" role="button" aria-expanded="false" aria-controls="auditHelpContent">
+                                <i class="bi bi-info-circle"></i> What is Data Audit?
+                            </a>
+                            <div class="collapse" id="auditHelpContent">
+                                <div class="help-panel-content">
+                                    <p>Scan your source data to identify issues before transferring:</p>
+                                    <ul>
+                                        <li><strong>Missing Metadata:</strong> Finds org units or category options in data that don't exist in the destination.</li>
+                                        <li><strong>Resolution:</strong> Allows you to map missing items to existing ones or skip them.</li>
+                                    </ul>
+                                </div>
+                            </div>
                         </div>
                         
                         <div class="row g-3 mb-3">
-                            <div class="col-md-6">
+                            <div class="col-md-6 field-required">
                                 <label class="form-label fw-medium">Dataset</label>
-                                <select id="audit_dataset_id" class="form-select" onchange="window.auditModule.onDatasetChange()">
+                                <select id="audit_dataset_id" class="form-select" onchange="window.auditModule.onDatasetChange()" data-tooltip="audit_dataset">
                                     <option value="">Choose a dataset...</option>
                                 </select>
                             </div>
-                            <div class="col-md-6">
+                            <div class="col-md-6 field-required">
                                 <label class="form-label fw-medium">Select Periods</label>
-                                <select id="audit_period_dropdown" class="form-select">
+                                <select id="audit_period_dropdown" class="form-select" data-tooltip="audit_period_select">
                                     <option value="">Select dataset first...</option>
                                 </select>
                                 <div class="form-text" id="period-help-text">Click a period to add it</div>
@@ -63,7 +74,7 @@ export class AuditModule {
                         </div>
 
                         <div class="d-flex justify-content-end">
-                            <button class="btn btn-primary" onclick="window.auditModule.startAudit()" id="btn-start-audit" disabled>
+                            <button class="btn btn-primary" onclick="window.auditModule.startAudit()" id="btn-start-audit" disabled data-tooltip="audit_start_btn">
                                 <i class="bi bi-play-fill me-1"></i>Start Audit
                             </button>
                         </div>

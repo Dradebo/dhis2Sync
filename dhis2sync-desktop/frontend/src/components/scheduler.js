@@ -90,6 +90,23 @@ export class SchedulerManager {
                     <i class="bi bi-plus-lg me-1"></i>New Job
                 </button>
             </div>
+
+            <!-- Scheduler Help Panel -->
+            <div class="help-panel" id="scheduler-help-panel">
+                <a class="help-panel-trigger" data-bs-toggle="collapse" href="#schedulerHelpContent" role="button" aria-expanded="false" aria-controls="schedulerHelpContent">
+                    <i class="bi bi-info-circle"></i> What is Scheduling?
+                </a>
+                <div class="collapse" id="schedulerHelpContent">
+                    <div class="help-panel-content">
+                        <p>Scheduling allows you to automate recurring tasks:</p>
+                        <ul>
+                            <li><strong>Automated Transfers:</strong> Sync data every night to keep your instances aligned.</li>
+                            <li><strong>Completeness Checks:</strong> Run weekly data quality audits and get notified of gaps.</li>
+                        </ul>
+                        <p class="mb-0"><strong>Note:</strong> The application must be running for scheduled jobs to execute.</p>
+                    </div>
+                </div>
+            </div>
             <div class="table-responsive">
                 <table class="table table-hover align-middle mb-0">
                     <thead class="bg-surface-200 text-secondary small text-uppercase">
@@ -188,17 +205,17 @@ export class SchedulerManager {
                                     </div>
                                 </div>
 
-                                <div class="mb-3">
+                                <div class="mb-3 field-required">
                                     <label class="form-label">Schedule (Cron Expression)</label>
                                     <div class="input-group">
-                                        <select class="form-select" style="max-width: 150px;" onchange="document.getElementById('job-cron').value = this.value">
+                                        <select class="form-select" style="max-width: 150px;" onchange="document.getElementById('job-cron').value = this.value" data-tooltip="job_cron">
                                             <option value="">Presets...</option>
-                                            <option value="0 * * * *">Hourly</option>
-                                            <option value="0 0 * * *">Daily (Midnight)</option>
-                                            <option value="0 0 * * 0">Weekly (Sunday)</option>
-                                            <option value="0 0 1 * *">Monthly (1st)</option>
+                                            <option value="0 * * * *" data-tooltip="cron_preset_hourly">Hourly</option>
+                                            <option value="0 0 * * *" data-tooltip="cron_preset_daily">Daily (Midnight)</option>
+                                            <option value="0 0 * * 0" data-tooltip="cron_preset_weekly">Weekly (Sunday)</option>
+                                            <option value="0 0 1 * *" data-tooltip="cron_preset_monthly">Monthly (1st)</option>
                                         </select>
-                                        <input type="text" class="form-control font-monospace" id="job-cron" value="${cron}" placeholder="* * * * *" required>
+                                        <input type="text" class="form-control font-monospace" id="job-cron" value="${cron}" placeholder="* * * * *" required data-tooltip="job_cron">
                                     </div>
                                     <div class="form-text">Format: Minute Hour Day Month Weekday</div>
                                 </div>
@@ -247,55 +264,55 @@ export class SchedulerManager {
 
         if (type === 'transfer') {
             container.innerHTML = `
-                <div class="mb-3">
+                <div class="mb-3 field-required">
                     <label class="form-label">Dataset</label>
-                    <select class="form-select" id="pl-dataset" required>
+                    <select class="form-select" id="pl-dataset" required data-tooltip="scheduler_dataset">
                         <option value="">Loading datasets...</option>
                     </select>
                     <div class="form-text">Select the dataset to transfer</div>
                 </div>
                 <div class="mb-3">
-                    <label class="form-label">Organization Units (Optional)</label>
+                    <label class="form-label">Organization Units <span class="optional-badge">Optional</span></label>
                     <div id="scheduler-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 200px; overflow-y: auto;">
                         <div class="text-muted small">Loading...</div>
                     </div>
                     <div class="form-text">Leave empty to transfer all org units</div>
                 </div>
                 <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="pl-mark-complete" ${values.mark_complete ? 'checked' : ''}>
+                    <input class="form-check-input" type="checkbox" id="pl-mark-complete" ${values.mark_complete ? 'checked' : ''} data-tooltip="scheduler_mark_complete">
                     <label class="form-check-label">Mark complete in destination</label>
                 </div>
             `;
         } else {
             container.innerHTML = `
-                <div class="mb-3">
+                <div class="mb-3 field-required">
                     <label class="form-label">Dataset</label>
-                    <select class="form-select" id="pl-dataset" required>
+                    <select class="form-select" id="pl-dataset" required data-tooltip="scheduler_dataset">
                         <option value="">Loading datasets...</option>
                     </select>
                 </div>
                 <div class="mb-3">
-                    <label class="form-label">Organization Units (Optional)</label>
+                    <label class="form-label">Organization Units <span class="optional-badge">Optional</span></label>
                     <div id="scheduler-ou-picker-container" class="border rounded p-2 bg-light" style="max-height: 200px; overflow-y: auto;">
                         <div class="text-muted small">Loading...</div>
                     </div>
                     <div class="form-text">Leave empty to assess all org units</div>
                 </div>
                 <div class="row">
-                    <div class="col-md-6 mb-3">
+                    <div class="col-md-6 mb-3 field-required">
                         <label class="form-label">Threshold (%)</label>
-                        <input type="number" class="form-control" id="pl-threshold" value="${values.threshold || 100}" min="0" max="100">
+                        <input type="number" class="form-control" id="pl-threshold" value="${values.threshold || 100}" min="0" max="100" data-tooltip="scheduler_threshold">
                     </div>
-                    <div class="col-md-6 mb-3">
+                    <div class="col-md-6 mb-3 field-required">
                         <label class="form-label">Instance</label>
-                        <select class="form-select" id="pl-instance">
+                        <select class="form-select" id="pl-instance" data-tooltip="scheduler_instance">
                             <option value="source" ${values.instance === 'source' ? 'selected' : ''}>Source</option>
                             <option value="destination" ${values.instance === 'destination' ? 'selected' : ''}>Destination</option>
                         </select>
                     </div>
                 </div>
                 <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="pl-include-parents" ${values.include_parents ? 'checked' : ''}>
+                    <input class="form-check-input" type="checkbox" id="pl-include-parents" ${values.include_parents ? 'checked' : ''} data-tooltip="scheduler_include_parents">
                     <label class="form-check-label">Include parent org units</label>
                 </div>
             `;

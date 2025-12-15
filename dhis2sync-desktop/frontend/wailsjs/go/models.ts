@@ -159,6 +159,12 @@ export namespace completeness {
 	    missing_elements: string[];
 	    has_data: boolean;
 	    total_entries: number;
+	    is_completed: boolean;
+	    completed_by: string;
+	    completed_date: string;
+	    attribute_option_combo: string;
+	    attribute_option_combo_name: string;
+	    mismatch_type: string;
 	
 	    static createFrom(source: any = {}) {
 	        return new OrgUnitComplianceInfo(source);
@@ -174,6 +180,12 @@ export namespace completeness {
 	        this.missing_elements = source["missing_elements"];
 	        this.has_data = source["has_data"];
 	        this.total_entries = source["total_entries"];
+	        this.is_completed = source["is_completed"];
+	        this.completed_by = source["completed_by"];
+	        this.completed_date = source["completed_date"];
+	        this.attribute_option_combo = source["attribute_option_combo"];
+	        this.attribute_option_combo_name = source["attribute_option_combo_name"];
+	        this.mismatch_type = source["mismatch_type"];
 	    }
 	}
 	export class HierarchyResult {
@@ -222,6 +234,8 @@ export namespace completeness {
 	    total_errors: number;
 	    hierarchy: Record<string, HierarchyResult>;
 	    compliance_details: Record<string, OrgUnitComplianceInfo>;
+	    compliant_but_incomplete: number;
+	    non_compliant_but_complete: number;
 	
 	    static createFrom(source: any = {}) {
 	        return new AssessmentResult(source);
@@ -234,6 +248,8 @@ export namespace completeness {
 	        this.total_errors = source["total_errors"];
 	        this.hierarchy = this.convertValues(source["hierarchy"], HierarchyResult, true);
 	        this.compliance_details = this.convertValues(source["compliance_details"], OrgUnitComplianceInfo, true);
+	        this.compliant_but_incomplete = source["compliant_but_incomplete"];
+	        this.non_compliant_but_complete = source["non_compliant_but_complete"];
 	    }
 	
 		convertValues(a: any, classs: any, asMap: boolean = false): any {
@@ -1564,6 +1580,7 @@ export namespace transfer {
 	    org_unit_selection_mode: string;
 	    org_unit_ids: string[];
 	    element_mapping: Record<string, string>;
+	    coc_mapping: Record<string, string>;
 	    resolutions: Resolution[];
 	    mark_complete: boolean;
 	    attribute_option_combo_id: string;
@@ -1581,6 +1598,7 @@ export namespace transfer {
 	        this.org_unit_selection_mode = source["org_unit_selection_mode"];
 	        this.org_unit_ids = source["org_unit_ids"];
 	        this.element_mapping = source["element_mapping"];
+	        this.coc_mapping = source["coc_mapping"];
 	        this.resolutions = this.convertValues(source["resolutions"], Resolution);
 	        this.mark_complete = source["mark_complete"];
 	        this.attribute_option_combo_id = source["attribute_option_combo_id"];

@@ -30,6 +30,9 @@ type AssessmentResult struct {
 	TotalErrors       int                               `json:"total_errors"`
 	Hierarchy         map[string]*HierarchyResult       `json:"hierarchy"`          // parentOrgUnitID -> results
 	ComplianceDetails map[string]*OrgUnitComplianceInfo `json:"compliance_details"` // orgUnitID -> compliance info
+	// Mismatch summaries for quick identification of issues
+	CompliantButIncomplete  int `json:"compliant_but_incomplete"`   // Ready to mark complete
+	NonCompliantButComplete int `json:"non_compliant_but_complete"` // Data quality issues
 }
 
 // HierarchyResult contains compliance results for a parent org unit hierarchy
@@ -52,6 +55,14 @@ type OrgUnitComplianceInfo struct {
 	MissingElements      []string `json:"missing_elements"`
 	HasData              bool     `json:"has_data"`
 	TotalEntries         int      `json:"total_entries"` // Total data elements with values
+	// Completion registration status from DHIS2
+	IsCompleted              bool   `json:"is_completed"`                // True if registered as complete in DHIS2
+	CompletedBy              string `json:"completed_by"`                // Username who marked complete
+	CompletedDate            string `json:"completed_date"`              // Date marked complete
+	AttributeOptionCombo     string `json:"attribute_option_combo"`      // AOC ID used for completion
+	AttributeOptionComboName string `json:"attribute_option_combo_name"` // AOC name for display
+	// Mismatch indicator for quick filtering
+	MismatchType string `json:"mismatch_type"` // "compliant_incomplete", "noncompliant_complete", "ok", ""
 }
 
 // ExportRequest represents a request to export assessment results
