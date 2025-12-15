@@ -1584,6 +1584,7 @@ export namespace transfer {
 	    resolutions: Resolution[];
 	    mark_complete: boolean;
 	    attribute_option_combo_id: string;
+	    dry_run: boolean;
 	
 	    static createFrom(source: any = {}) {
 	        return new TransferRequest(source);
@@ -1602,6 +1603,7 @@ export namespace transfer {
 	        this.resolutions = this.convertValues(source["resolutions"], Resolution);
 	        this.mark_complete = source["mark_complete"];
 	        this.attribute_option_combo_id = source["attribute_option_combo_id"];
+	        this.dry_run = source["dry_run"];
 	    }
 	
 		convertValues(a: any, classs: any, asMap: boolean = false): any {

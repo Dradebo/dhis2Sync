@@ -764,7 +764,7 @@ func (s *Service) performTransfer(taskID string, req TransferRequest) {
 				s.updateProgress(taskID, "running", newProgress, msg)
 			}
 
-			summaries, err := s.importDataValuesBulkAsync(destClient, sanitizedValues, 1000, onProgress)
+			summaries, err := s.importDataValuesBulkAsync(destClient, sanitizedValues, 1000, req.DryRun, onProgress)
 			if err != nil {
 				s.updateProgress(taskID, "running", int(ouEndProgress), fmt.Sprintf("⚠ Import failed for %s: %v", ouName, err))
 				continue
@@ -1299,7 +1299,8 @@ func (s *Service) importDataValuesBulk(client *api.Client, allDataValues []DataV
 // This is THE RECOMMENDED approach for large imports (>1000 values)
 // Uses async=true parameter to avoid connection timeouts during server processing
 // Returns after ALL async jobs complete successfully
-func (s *Service) importDataValuesBulkAsync(client *api.Client, allDataValues []DataValue, chunkSize int, onProgress func(progress float64, message string)) ([]*ImportSummary, error) {
+// If dryRun is true, validates data without actually importing it
+func (s *Service) importDataValuesBulkAsync(client *api.Client, allDataValues []DataValue, chunkSize int, dryRun bool, onProgress func(progress float64, message string)) ([]*ImportSummary, error) {
 	if len(allDataValues) == 0 {
 		return nil, fmt.Errorf("no data values to import")
 	}
@@ -1347,7 +1348,12 @@ func (s *Service) importDataValuesBulkAsync(client *api.Client, allDataValues []
 		var resp []byte
 
 		retryErr := retryWithBackoff("async_submit", func() error {
-			r, e := client.Post("api/dataValueSets?async=true&preheatCache=true", payload)
+			// Build URL with dryRun parameter if enabled
+			url := "api/dataValueSets?async=true&preheatCache=true"
+			if dryRun {
+				url += "&dryRun=true"
+			}
+			r, e := client.Post(url, payload)
 			if e != nil {
 				return e
 			}
@@ -2133,26 +2139,74 @@ func (s *Service) DiscoverOrgUnitsWithData(profileID string, sourceOrDest string
 		}
 	}
 
-	// Fetch names for all discovered org units
+	if len(orgUnitIDs) == 0 {
+		return make(map[string]string), nil
+	}
+
+	// Batch fetch names for all discovered org units (avoid N+1 query problem)
 	discoveredOUs := make(map[string]string)
+
+	// Build list of IDs for batch query
+	ids := make([]string, 0, len(orgUnitIDs))
 	for ouID := range orgUnitIDs {
-		// Fetch org unit details to get name
-		ouResp, err := client.Get(fmt.Sprintf("api/organisationUnits/%s.json", ouID), map[string]string{
+		ids = append(ids, ouID)
+	}
+
+	// DHIS2 has URL length limits, so we need to batch in chunks of ~100 IDs
+	const batchSize = 100
+	for i := 0; i < len(ids); i += batchSize {
+		end := i + batchSize
+		if end > len(ids) {
+			end = len(ids)
+		}
+		batch := ids[i:end]
+
+		// Use filter=id:in:[id1,id2,...] for batch lookup
+		filterValue := "id:in:[" + strings.Join(batch, ",") + "]"
+		ouResp, err := client.Get("api/organisationUnits.json", map[string]string{
+			"filter": filterValue,
 			"fields": "id,name,displayName",
+			"paging": "false",
 		})
 
-		if err == nil && ouResp.IsSuccess() {
-			var ouData OrgUnit
-			if err := json.Unmarshal(ouResp.Body(), &ouData); err == nil {
-				name := ouData.DisplayName
-				if name == "" {
-					name = ouData.Name
-				}
-				discoveredOUs[ouID] = name
+		if err != nil || !ouResp.IsSuccess() {
+			log.Printf("[Discovery] Warning: Batch org unit lookup failed: %v", err)
+			// Fallback to using IDs as names
+			for _, ouID := range batch {
+				discoveredOUs[ouID] = ouID
 			}
+			continue
+		}
+
+		var ouData struct {
+			OrganisationUnits []struct {
+				ID          string `json:"id"`
+				Name        string `json:"name"`
+				DisplayName string `json:"displayName"`
+			} `json:"organisationUnits"`
+		}
+
+		if err := json.Unmarshal(ouResp.Body(), &ouData); err != nil {
+			log.Printf("[Discovery] Warning: Failed to parse org unit batch: %v", err)
+			for _, ouID := range batch {
+				discoveredOUs[ouID] = ouID
+			}
+			continue
+		}
+
+		for _, ou := range ouData.OrganisationUnits {
+			name := ou.DisplayName
+			if name == "" {
+				name = ou.Name
+			}
+			if name == "" {
+				name = ou.ID
+			}
+			discoveredOUs[ou.ID] = name
 		}
 	}
 
+	log.Printf("[Discovery] Batch fetched names for %d org units with data", len(discoveredOUs))
 	return discoveredOUs, nil
 }
 

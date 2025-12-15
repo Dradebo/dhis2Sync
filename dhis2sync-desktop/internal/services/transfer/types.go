@@ -13,6 +13,7 @@ type TransferRequest struct {
 	Resolutions            []Resolution      `json:"resolutions"`             // User-defined resolutions for missing items
 	MarkComplete           bool              `json:"mark_complete"`           // Mark dataset as complete after transfer
 	AttributeOptionComboID string            `json:"attribute_option_combo_id"`
+	DryRun                 bool              `json:"dry_run"` // If true, validate but don't import
 }
 
 // Resolution represents a user decision for a missing item
