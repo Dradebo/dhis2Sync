@@ -13,6 +13,8 @@ export function BuildCOCMapping(arg1:string,arg2:string,arg3:string):Promise<Rec
 
 export function BuildMetadataPayloadPreview(arg1:string,arg2:Array<metadata.MetadataType>,arg3:Record<metadata.MetadataType, Record<string, string>>):Promise<metadata.PayloadPreviewResponse>;
 
+export function CancelTransfer(arg1:string):Promise<void>;
+
 export function CreateProfile(arg1:main.CreateProfileRequest):Promise<void>;
 
 export function DeleteProfile(arg1:string):Promise<void>;

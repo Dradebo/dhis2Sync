@@ -362,6 +362,11 @@ func (a *App) GetTransferProgress(taskID string) (*transfer.TransferProgress, er
 	return a.transferService.GetTransferProgress(taskID)
 }
 
+// CancelTransfer cancels a running transfer task
+func (a *App) CancelTransfer(taskID string) error {
+	return a.transferService.CancelTransfer(taskID)
+}
+
 // ResolveUnmappedValues handles user's decision on unmapped data values
 // action: "create_mappings", "skip_unmapped", or "cancel"
 // newMappings: map of source element ID → destination element ID (only used for "create_mappings" action)

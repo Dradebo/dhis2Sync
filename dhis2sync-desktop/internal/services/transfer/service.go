@@ -608,10 +608,20 @@ func (s *Service) performTransfer(taskID string, req TransferRequest) {
 
 		// 1. Discover Org Units with Data (Smart Batching)
 		// This prevents fetching massive payloads by breaking it down by Org Unit
-		s.updateProgress(taskID, "running", currentPeriodProgress, fmt.Sprintf("Scanning for data in period %s...", period))
 
-		// Discover OUs with data for the current period, under the root OU
-		discoveredOUs, err := s.DiscoverOrgUnitsWithData(req.ProfileID, "source", req.SourceDatasetID, period, rootOU.ID)
+		var discoveredOUs map[string]string
+		var err error
+
+		if len(req.OrgUnitIDs) > 0 {
+			// User selected specific org units - use them directly
+			s.updateProgress(taskID, "running", currentPeriodProgress, fmt.Sprintf("Using %d selected org units for period %s...", len(req.OrgUnitIDs), period))
+			discoveredOUs, err = s.ResolveOrgUnitNames(req.ProfileID, "source", req.OrgUnitIDs)
+		} else {
+			// Auto-discovery mode - find all OUs with data under root
+			s.updateProgress(taskID, "running", currentPeriodProgress, fmt.Sprintf("Scanning for data in period %s...", period))
+			discoveredOUs, err = s.DiscoverOrgUnitsWithData(req.ProfileID, "source", req.SourceDatasetID, period, rootOU.ID)
+		}
+
 		if err != nil {
 			s.updateProgress(taskID, "running", currentPeriodProgress, fmt.Sprintf("⚠ Failed to scan period %s: %v", period, err))
 			continue
@@ -2207,6 +2217,84 @@ func (s *Service) DiscoverOrgUnitsWithData(profileID string, sourceOrDest string
 	}
 
 	log.Printf("[Discovery] Batch fetched names for %d org units with data", len(discoveredOUs))
+	return discoveredOUs, nil
+}
+
+// ResolveOrgUnitNames fetches names for a list of organization unit IDs
+func (s *Service) ResolveOrgUnitNames(profileID string, sourceOrDest string, orgUnitIDs []string) (map[string]string, error) {
+	if len(orgUnitIDs) == 0 {
+		return make(map[string]string), nil
+	}
+
+	// Get profile and client
+	db := database.GetDB()
+	var profile models.ConnectionProfile
+	if err := db.Where("id = ?", profileID).First(&profile).Error; err != nil {
+		return nil, fmt.Errorf("profile not found: %w", err)
+	}
+
+	client, err := s.getAPIClient(&profile, sourceOrDest)
+	if err != nil {
+		return nil, err
+	}
+
+	// Batch fetch names
+	discoveredOUs := make(map[string]string)
+
+	// Process in chunks to avoid URL length limits
+	const batchSize = 100
+	for i := 0; i < len(orgUnitIDs); i += batchSize {
+		end := i + batchSize
+		if end > len(orgUnitIDs) {
+			end = len(orgUnitIDs)
+		}
+		batch := orgUnitIDs[i:end]
+
+		// Use filter=id:in:[id1,id2,...] for batch lookup
+		filterValue := "id:in:[" + strings.Join(batch, ",") + "]"
+		ouResp, err := client.Get("api/organisationUnits.json", map[string]string{
+			"filter": filterValue,
+			"fields": "id,name,displayName",
+			"paging": "false",
+		})
+
+		if err != nil || !ouResp.IsSuccess() {
+			log.Printf("[ResolveNames] Warning: Batch org unit lookup failed: %v", err)
+			// Fallback to using IDs as names
+			for _, ouID := range batch {
+				discoveredOUs[ouID] = ouID
+			}
+			continue
+		}
+
+		var ouData struct {
+			OrganisationUnits []struct {
+				ID          string `json:"id"`
+				Name        string `json:"name"`
+				DisplayName string `json:"displayName"`
+			} `json:"organisationUnits"`
+		}
+
+		if err := json.Unmarshal(ouResp.Body(), &ouData); err != nil {
+			log.Printf("[ResolveNames] Warning: Failed to parse org unit batch: %v", err)
+			for _, ouID := range batch {
+				discoveredOUs[ouID] = ouID
+			}
+			continue
+		}
+
+		for _, ou := range ouData.OrganisationUnits {
+			name := ou.DisplayName
+			if name == "" {
+				name = ou.Name
+			}
+			if name == "" {
+				name = ou.ID
+			}
+			discoveredOUs[ou.ID] = name
+		}
+	}
+
 	return discoveredOUs, nil
 }
 

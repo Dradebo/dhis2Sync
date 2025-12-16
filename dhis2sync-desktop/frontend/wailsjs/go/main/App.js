@@ -10,6 +10,10 @@ export function BuildMetadataPayloadPreview(arg1, arg2, arg3) {
   return window['go']['main']['App']['BuildMetadataPayloadPreview'](arg1, arg2, arg3);
 }
 
+export function CancelTransfer(arg1) {
+  return window['go']['main']['App']['CancelTransfer'](arg1);
+}
+
 export function CreateProfile(arg1) {
   return window['go']['main']['App']['CreateProfile'](arg1);
 }

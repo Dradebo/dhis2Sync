@@ -587,6 +587,14 @@ class DHIS2SyncApp {
                                                             </label>
                                                     </div>
 
+                                                    <div class="form-check mb-3">
+                                                        <input class="form-check-input" type="checkbox" id="dry-run-checkbox">
+                                                            <label class="form-check-label" for="dry-run-checkbox">
+                                                                Dry Run
+                                                                <small class="text-muted d-block">Validate transfer without importing data</small>
+                                                            </label>
+                                                    </div>
+
                                                     <button type="button" class="btn btn-success" onclick="app.startDataTransfer()" id="start-transfer-btn" disabled data-tooltip="start_transfer_btn">
                                                         <i class="bi bi-play me-1"></i>Start Transfer
                                                     </button>
@@ -601,6 +609,9 @@ class DHIS2SyncApp {
                                                     <h6 class="mb-0">
                                                         <i class="bi bi-hourglass-split me-2"></i>Transfer in Progress
                                                     </h6>
+                                                    <button class="btn btn-sm btn-outline-danger float-end" onclick="app.cancelTransfer()" id="cancel-transfer-btn">
+                                                        <i class="bi bi-x-circle me-1"></i>Cancel
+                                                    </button>
                                                 </div>
                                                 <div class="card-body">
                                                     <div id="transfer-progress-content"></div>
@@ -1842,6 +1853,10 @@ class DHIS2SyncApp {
             const markCompleteCheckbox = document.getElementById('mark-complete-checkbox');
             const markComplete = markCompleteCheckbox ? markCompleteCheckbox.checked : false;
 
+            // Get checkbox value for dry run
+            const dryRunCheckbox = document.getElementById('dry-run-checkbox');
+            const dryRun = dryRunCheckbox ? dryRunCheckbox.checked : false;
+
             // Build transfer request
             const aocSelect = document.getElementById('attribute-option-combo');
             const destDatasetId = destDatasetSelect?.value || datasetId;
@@ -1851,12 +1866,16 @@ class DHIS2SyncApp {
                 dest_dataset: destDatasetId,
                 periods: selectedPeriods,
                 mark_complete: markComplete,
-                attribute_option_combo_id: aocSelect?.value || ''
+                attribute_option_combo_id: aocSelect?.value || '',
+                dry_run: dryRun
             };
 
             // Add org units if selected (otherwise backend uses auto-discovery)
             if (selectedOrgUnits.length > 0) {
-                request.org_units = selectedOrgUnits;
+                request.org_unit_ids = selectedOrgUnits;
+                request.org_unit_selection_mode = 'selected';
+            } else {
+                request.org_unit_selection_mode = 'discovered';
             }
 
             // Build COC mapping if datasets differ
@@ -1875,15 +1894,22 @@ class DHIS2SyncApp {
             }
 
             const taskId = await App.StartTransfer(request);
-
+            this.currentTransferTaskId = taskId; // Store for cancellation
 
             const progressSection = document.getElementById('transfer-progress-section');
             if (progressSection) {
                 progressSection.style.display = 'block';
             }
+            // Reset cancel button
+            const cancelBtn = document.getElementById('cancel-transfer-btn');
+            if (cancelBtn) {
+                cancelBtn.disabled = false;
+                cancelBtn.innerHTML = '<i class="bi bi-x-circle me-1"></i>Cancel';
+            }
+
             const progressUI = this.mountProgressUI('transfer-progress-content', {
-                title: 'Transfer in Progress',
-                icon: 'bi bi-hourglass-split'
+                title: dryRun ? 'Dry-Run in Progress' : 'Transfer in Progress',
+                icon: dryRun ? 'bi bi-clipboard-check' : 'bi bi-hourglass-split'
             });
 
             this.updateTransferStepper('transfer');
@@ -1928,7 +1954,39 @@ class DHIS2SyncApp {
             if (startBtn) {
                 startBtn.disabled = false;
             }
-            toast.error(`Failed to start transfer: ${error} `);
+            toast.error('Failed to start transfer: ' + (error.message || 'Unknown error'));
+        }
+    }
+
+    /**
+     * Cancel the current transfer
+     */
+    async cancelTransfer() {
+        if (!this.currentTransferTaskId) {
+            return;
+        }
+
+        if (!confirm('Are you sure you want to cancel the transfer?')) {
+            return;
+        }
+
+        try {
+            const cancelBtn = document.getElementById('cancel-transfer-btn');
+            if (cancelBtn) {
+                cancelBtn.disabled = true;
+                cancelBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-1"></span>Cancelling...';
+            }
+
+            await App.CancelTransfer(this.currentTransferTaskId);
+            toast.info('Cancellation requested...');
+        } catch (err) {
+            console.error('Failed to cancel transfer:', err);
+            toast.error('Failed to cancel transfer');
+            const cancelBtn = document.getElementById('cancel-transfer-btn');
+            if (cancelBtn) {
+                cancelBtn.disabled = false;
+                cancelBtn.innerHTML = '<i class="bi bi-x-circle me-1"></i>Cancel';
+            }
         }
     }
 
