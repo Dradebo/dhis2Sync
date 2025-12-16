@@ -73,6 +73,10 @@ export function MetadataDryRun(arg1:string,arg2:Record<metadata.MetadataType, Ar
 
 export function PreviewTrackerEvents(arg1:tracker.PreviewRequest):Promise<tracker.PreviewResponse>;
 
+export function ResetAudit(arg1:string):Promise<void>;
+
+export function ResolveAuditMapping(arg1:audit.ResolveRequest):Promise<audit.ResolveResponse>;
+
 export function ResolveUnmappedValues(arg1:string,arg2:string,arg3:Record<string, string>):Promise<void>;
 
 export function SaveMetadataMappings(arg1:string,arg2:Array<metadata.MappingPair>):Promise<metadata.SaveMappingsResponse>;

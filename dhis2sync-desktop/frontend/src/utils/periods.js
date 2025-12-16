@@ -52,6 +52,76 @@ export function generatePeriods(periodType, count = 6, referenceDate = new Date(
     }
 }
 
+function getWeekStartDayFromType(periodType) {
+    switch (periodType) {
+        case 'WeeklyWednesday':
+            return 3;
+        case 'WeeklyThursday':
+            return 4;
+        case 'WeeklySaturday':
+            return 6;
+        case 'WeeklySunday':
+            return 0;
+        default:
+            return 1; // Weekly and other defaults start on Monday
+    }
+}
+
+export function generatePeriodsBetween(periodType, startDate, endDate) {
+    const start = new Date(startDate);
+    const end = new Date(endDate);
+    if (isNaN(start.getTime()) || isNaN(end.getTime()) || start > end) {
+        return [];
+    }
+
+    if (periodType === 'Daily') {
+        const periods = [];
+        const cursor = new Date(start);
+        while (cursor <= end) {
+            const year = cursor.getFullYear();
+            const month = String(cursor.getMonth() + 1).padStart(2, '0');
+            const day = String(cursor.getDate()).padStart(2, '0');
+            periods.push({
+                id: `${year}${month}${day}`,
+                name: cursor.toLocaleDateString('en-US', {
+                    year: 'numeric',
+                    month: 'short',
+                    day: 'numeric'
+                })
+            });
+            cursor.setDate(cursor.getDate() + 1);
+        }
+        return periods;
+    }
+
+    if (periodType.startsWith('Weekly')) {
+        const startDay = getWeekStartDayFromType(periodType);
+        const periods = [];
+        const cursor = new Date(start);
+        const diff = (cursor.getDay() + 7 - startDay) % 7;
+        cursor.setDate(cursor.getDate() - diff);
+
+        while (cursor <= end) {
+            const weekStart = new Date(cursor);
+            const year = weekStart.getFullYear();
+            const weekNumber = getWeekNumber(weekStart, startDay);
+            const weekEnd = new Date(weekStart);
+            weekEnd.setDate(weekStart.getDate() + 6);
+
+            periods.push({
+                id: `${year}W${weekNumber}`,
+                name: `Week ${weekNumber} ${year} (${formatShortDate(weekStart)} - ${formatShortDate(weekEnd)})`
+            });
+
+            cursor.setDate(cursor.getDate() + 7);
+        }
+
+        return periods;
+    }
+
+    return [];
+}
+
 /**
  * Generate daily periods (format: YYYYMMDD)
  */

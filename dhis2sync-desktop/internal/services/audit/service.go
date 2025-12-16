@@ -2,16 +2,20 @@ package audit
 
 import (
 	"context"
+	"encoding/json"
+	"fmt"
+	"regexp"
+	"strings"
+	"sync"
+
 	"dhis2sync-desktop/internal/api"
 	"dhis2sync-desktop/internal/crypto"
 	"dhis2sync-desktop/internal/database"
 	"dhis2sync-desktop/internal/models"
-	"encoding/json"
-	"fmt"
-	"strings"
-	"sync"
+	progressstore "dhis2sync-desktop/internal/services/progress"
 
 	"github.com/google/uuid"
+	"gorm.io/gorm"
 )
 
 // Service handles metadata audit operations
@@ -65,6 +69,28 @@ type DataIssue struct {
 	Count         int    `json:"count"`
 }
 
+// ResolveRequest describes a manual mapping submitted from the UI.
+type ResolveRequest struct {
+	ProfileID string `json:"profile_id"`
+	ItemType  string `json:"item_type"` // orgUnit or coc
+	SourceID  string `json:"source_id"`
+	DestID    string `json:"dest_id"`
+}
+
+// ResolveResponse contains information about the saved mapping.
+type ResolveResponse struct {
+	ProfileID string `json:"profile_id"`
+	ItemType  string `json:"item_type"`
+	SourceID  string `json:"source_id"`
+	DestID    string `json:"dest_id"`
+	DestName  string `json:"dest_name"`
+}
+
+var (
+	emailRegex = regexp.MustCompile(`^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$`)
+	phoneRegex = regexp.MustCompile(`^[0-9]{7,20}$`)
+)
+
 // StartAudit initiates a background audit
 func (s *Service) StartAudit(profileID string, datasetID string, periods []string) (string, error) {
 	taskID := "audit-" + uuid.New().String()
@@ -79,6 +105,15 @@ func (s *Service) StartAudit(profileID string, datasetID string, periods []strin
 	s.taskMu.Lock()
 	s.taskStore[taskID] = progress
 	s.taskMu.Unlock()
+
+	payload := map[string]interface{}{
+		"profile_id": profileID,
+		"dataset_id": datasetID,
+		"periods":    periods,
+	}
+	if err := progressstore.CreateTask(database.GetDB(), taskID, "audit", "starting", 0, progress.Messages, payload); err != nil {
+		return "", fmt.Errorf("failed to initialize audit task: %w", err)
+	}
 
 	go s.performAudit(taskID, profileID, datasetID, periods)
 
@@ -127,6 +162,11 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 		return
 	}
 	destClient := api.NewClient(profile.DestURL, profile.DestUsername, destPwd)
+
+	valueTypes := s.fetchDataElementValueTypes(sourceClient, datasetID)
+	dataIssueAccumulator := make(map[string]*DataIssue)
+
+	resolvedOrgUnits, resolvedCOCs := loadStoredMappings(profileID)
 
 	// 1. Scan Source for unique OUs and COCs
 	s.updateProgress(taskID, "running", 15, "Scanning source data...")
@@ -197,7 +237,9 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 			for _, dv := range dataValueSet.DataValues {
 				uniqueOUs[dv.OrgUnit] = true
 				uniqueCOCs[dv.CategoryOptionCombo] = true
-				// TODO: Check for data quality issues here
+				if issueType := detectDataIssue(valueTypes[dv.DataElement], dv.Value); issueType != "" {
+					recordDataIssue(dataIssueAccumulator, dv.DataElement, dv.Value, issueType)
+				}
 			}
 		}
 	}
@@ -234,6 +276,9 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 	// Identify missing items
 	missingOUs := []MissingItem{}
 	for _, id := range ouIDs {
+		if _, ok := resolvedOrgUnits[id]; ok {
+			continue
+		}
 		if !foundOUs[id] {
 			missingOUs = append(missingOUs, MissingItem{ID: id, Type: "orgUnit"})
 		}
@@ -241,6 +286,9 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 
 	missingCOCs := []MissingItem{}
 	for _, id := range cocIDs {
+		if _, ok := resolvedCOCs[id]; ok {
+			continue
+		}
 		if !foundCOCs[id] {
 			missingCOCs = append(missingCOCs, MissingItem{ID: id, Type: "categoryOptionCombo"})
 		}
@@ -298,11 +346,18 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 		}
 	}
 
+	dataIssues := make([]DataIssue, 0, len(dataIssueAccumulator))
+	for _, issue := range dataIssueAccumulator {
+		if issue != nil {
+			dataIssues = append(dataIssues, *issue)
+		}
+	}
+
 	// Save results
 	result := &AuditResult{
 		MissingOrgUnits: missingOUs,
 		MissingCOCs:     missingCOCs,
-		// DataIssues: ...
+		DataIssues:      dataIssues,
 	}
 
 	s.taskMu.Lock()
@@ -313,6 +368,8 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 		p.Messages = append(p.Messages, "Audit complete")
 	}
 	s.taskMu.Unlock()
+
+	progressstore.SaveResults(database.GetDB(), taskID, result)
 }
 
 func (s *Service) resolveCOCByStructure(sourceClient, destClient *api.Client, srcID, srcName string) (*MatchSuggestion, error) {
@@ -515,4 +572,194 @@ func (s *Service) updateProgress(taskID, status string, progress int, msg string
 			p.Messages = append(p.Messages, msg)
 		}
 	}
+
+	progressstore.UpdateTask(database.GetDB(), taskID, status, progress, msg)
+}
+
+// ResetTask removes cached progress for an audit task.
+func (s *Service) ResetTask(taskID string) error {
+	s.taskMu.Lock()
+	defer s.taskMu.Unlock()
+	delete(s.taskStore, taskID)
+	return nil
+}
+
+// ResolveMapping persists a manual mapping for a missing item.
+func (s *Service) ResolveMapping(req ResolveRequest) (*ResolveResponse, error) {
+	if req.ProfileID == "" || req.ItemType == "" || req.SourceID == "" || req.DestID == "" {
+		return nil, fmt.Errorf("profile_id, item_type, source_id, and dest_id are required")
+	}
+
+	itemType := strings.ToLower(req.ItemType)
+	if itemType != "orgunit" && itemType != "coc" && itemType != "categoryoptioncombo" {
+		return nil, fmt.Errorf("invalid item_type: %s", req.ItemType)
+	}
+
+	db := database.GetDB()
+	var profile models.ConnectionProfile
+	if err := db.Where("id = ?", req.ProfileID).First(&profile).Error; err != nil {
+		return nil, fmt.Errorf("profile not found: %w", err)
+	}
+
+	destPwd, err := crypto.DecryptPassword(profile.DestPasswordEnc)
+	if err != nil {
+		return nil, fmt.Errorf("failed to decrypt destination password: %w", err)
+	}
+
+	destClient := api.NewClient(profile.DestURL, profile.DestUsername, destPwd)
+
+	var endpoint string
+	switch itemType {
+	case "orgunit":
+		endpoint = fmt.Sprintf("api/organisationUnits/%s?fields=id,name,displayName", req.DestID)
+	default:
+		endpoint = fmt.Sprintf("api/categoryOptionCombos/%s?fields=id,name", req.DestID)
+		itemType = "coc"
+	}
+
+	resp, err := destClient.Get(endpoint, nil)
+	if err != nil {
+		return nil, fmt.Errorf("failed to verify destination item: %w", err)
+	}
+	if !resp.IsSuccess() {
+		return nil, fmt.Errorf("destination item not found (HTTP %d)", resp.StatusCode())
+	}
+
+	var destData struct {
+		ID          string `json:"id"`
+		Name        string `json:"name"`
+		DisplayName string `json:"displayName"`
+	}
+	if err := json.Unmarshal(resp.Body(), &destData); err != nil {
+		return nil, fmt.Errorf("failed to parse destination item: %w", err)
+	}
+	destName := destData.Name
+	if destName == "" {
+		destName = destData.DisplayName
+	}
+	if destName == "" {
+		destName = destData.ID
+	}
+
+	var existing models.AuditMapping
+	findErr := db.Where("profile_id = ? AND object_type = ? AND source_id = ?",
+		req.ProfileID, itemType, req.SourceID).First(&existing).Error
+
+	if findErr != nil {
+		if findErr == gorm.ErrRecordNotFound {
+			mapping := models.AuditMapping{
+				ProfileID:  req.ProfileID,
+				ObjectType: itemType,
+				SourceID:   req.SourceID,
+				DestID:     req.DestID,
+			}
+			if err := db.Create(&mapping).Error; err != nil {
+				return nil, err
+			}
+		}
+		return nil, findErr
+	}
+
+	existing.DestID = req.DestID
+	if err := db.Save(&existing).Error; err != nil {
+		return nil, err
+	}
+
+	return &ResolveResponse{
+		ProfileID: req.ProfileID,
+		ItemType:  itemType,
+		SourceID:  req.SourceID,
+		DestID:    req.DestID,
+		DestName:  destName,
+	}, nil
+}
+
+func loadStoredMappings(profileID string) (map[string]string, map[string]string) {
+	orgMappings := make(map[string]string)
+	cocMappings := make(map[string]string)
+
+	db := database.GetDB()
+	var rows []models.AuditMapping
+	if err := db.Where("profile_id = ?", profileID).Find(&rows).Error; err != nil {
+		return orgMappings, cocMappings
+	}
+
+	for _, row := range rows {
+		switch strings.ToLower(strings.TrimSpace(row.ObjectType)) {
+		case "orgunit":
+			orgMappings[row.SourceID] = row.DestID
+		case "coc", "categoryoptioncombo":
+			cocMappings[row.SourceID] = row.DestID
+		}
+	}
+
+	return orgMappings, cocMappings
+}
+
+func (s *Service) fetchDataElementValueTypes(client *api.Client, datasetID string) map[string]string {
+	valueTypes := make(map[string]string)
+
+	resp, err := client.Get(fmt.Sprintf("api/dataSets/%s.json", datasetID), map[string]string{
+		"fields": "dataSetElements[dataElement[id,valueType]]",
+	})
+	if err != nil || !resp.IsSuccess() {
+		return valueTypes
+	}
+
+	var data struct {
+		DataSetElements []struct {
+			DataElement struct {
+				ID        string `json:"id"`
+				ValueType string `json:"valueType"`
+			} `json:"dataElement"`
+		} `json:"dataSetElements"`
+	}
+
+	if err := json.Unmarshal(resp.Body(), &data); err != nil {
+		return valueTypes
+	}
+
+	for _, dse := range data.DataSetElements {
+		if dse.DataElement.ID != "" {
+			valueTypes[dse.DataElement.ID] = dse.DataElement.ValueType
+		}
+	}
+
+	return valueTypes
+}
+
+func recordDataIssue(acc map[string]*DataIssue, dataElementID, value, issueType string) {
+	if acc == nil {
+		return
+	}
+	key := fmt.Sprintf("%s:%s:%s", dataElementID, issueType, value)
+	if existing, ok := acc[key]; ok {
+		existing.Count++
+	} else {
+		acc[key] = &DataIssue{
+			DataElementID: dataElementID,
+			Value:         value,
+			IssueType:     issueType,
+			Count:         1,
+		}
+	}
+}
+
+func detectDataIssue(valueType, value string) string {
+	if valueType == "" || value == "" {
+		return ""
+	}
+
+	switch strings.ToUpper(valueType) {
+	case "EMAIL":
+		if !emailRegex.MatchString(strings.TrimSpace(value)) {
+			return "invalid_email"
+		}
+	case "PHONE_NUMBER":
+		cleaned := strings.NewReplacer(" ", "", "-", "", "(", "", ")", "").Replace(value)
+		if !phoneRegex.MatchString(cleaned) {
+			return "invalid_phone"
+		}
+	}
+	return ""
 }

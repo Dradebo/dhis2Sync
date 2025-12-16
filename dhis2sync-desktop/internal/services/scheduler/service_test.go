@@ -283,8 +283,9 @@ func TestServiceCreation(t *testing.T) {
 		// This will create a service without a database
 		// We're just testing the struct initialization
 		service := &Service{
-			ctx:  ctx,
-			jobs: make(map[string]cron.EntryID),
+			ctx:        ctx,
+			schedulers: make(map[string]*cron.Cron),
+			jobs:       make(map[string]*scheduledEntry),
 		}
 
 		assert.NotNil(t, service)
@@ -325,5 +326,30 @@ func TestPayloadHandling(t *testing.T) {
 		}
 
 		assert.IsType(t, "", req.Payload)
+	})
+}
+
+func TestBuildTransferRequestFromPayload(t *testing.T) {
+	t.Run("Should map legacy payload fields", func(t *testing.T) {
+		payload := map[string]interface{}{
+			"profile_id":              "profile-1",
+			"dataset_id":              "src-ds",
+			"dest_dataset_id":         "dest-ds",
+			"periods":                 []interface{}{"202401"},
+			"parent_org_units":        []interface{}{"ou123"},
+			"mark_complete":           true,
+			"org_unit_selection_mode": "selected",
+		}
+
+		req, err := buildTransferRequestFromPayload(payload)
+		require.NoError(t, err)
+
+		assert.Equal(t, "profile-1", req.ProfileID)
+		assert.Equal(t, "src-ds", req.SourceDatasetID)
+		assert.Equal(t, "dest-ds", req.DestDatasetID)
+		assert.Equal(t, []string{"202401"}, req.Periods)
+		assert.Equal(t, []string{"ou123"}, req.OrgUnitIDs)
+		assert.Equal(t, "selected", req.OrgUnitSelectionMode)
+		assert.True(t, req.MarkComplete)
 	})
 }

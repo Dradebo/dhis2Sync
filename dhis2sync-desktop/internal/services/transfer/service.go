@@ -468,6 +468,11 @@ func (s *Service) StartTransfer(req TransferRequest) (string, error) {
 	// Generate task ID
 	taskID := uuid.New().String()
 
+	payloadBytes, err := json.Marshal(req)
+	if err != nil {
+		return "", fmt.Errorf("failed to serialize transfer request: %w", err)
+	}
+
 	// Initialize progress tracking
 	progress := &TransferProgress{
 		TaskID:    taskID,
@@ -489,11 +494,27 @@ func (s *Service) StartTransfer(req TransferRequest) (string, error) {
 		Status:   "starting",
 		Progress: 0,
 		Messages: s.marshalMessages(progress.Messages),
+		Payload:  string(payloadBytes),
 	}
 
 	db := database.GetDB()
 	if err := db.Create(taskProgress).Error; err != nil {
 		return "", fmt.Errorf("failed to create task record: %w", err)
+	}
+
+	orgMap, cocMap, err := loadAuditMappingsForProfile(req.ProfileID)
+	if err != nil {
+		log.Printf("WARNING: failed to load audit mappings: %v", err)
+	}
+	req.auditOrgUnitMappings = orgMap
+	req.auditCOCMappings = cocMap
+	if req.COCMapping == nil {
+		req.COCMapping = make(map[string]string)
+	}
+	for src, dest := range cocMap {
+		if _, exists := req.COCMapping[src]; !exists {
+			req.COCMapping[src] = dest
+		}
 	}
 
 	// Start background goroutine
@@ -661,7 +682,7 @@ func (s *Service) performTransfer(taskID string, req TransferRequest) {
 			}
 
 			// Find matching org unit in destination
-			destOUID, err := s.FindMatchingOrgUnit(req.ProfileID, ouID, ouName)
+			destOUID, err := s.FindMatchingOrgUnit(req.ProfileID, ouID, ouName, req.auditOrgUnitMappings)
 			if err != nil {
 				// Log warning but don't fail entire transfer
 				log.Printf("No matching org unit found in destination for %s (%s): %v", ouName, ouID, err)
@@ -1771,6 +1792,32 @@ func retryWithBackoff(taskID string, operation func() error, maxAttempts int, ta
 	return fmt.Errorf("failed after %d attempts: %w", maxAttempts, lastErr)
 }
 
+func loadAuditMappingsForProfile(profileID string) (map[string]string, map[string]string, error) {
+	orgMap := make(map[string]string)
+	cocMap := make(map[string]string)
+
+	if profileID == "" {
+		return orgMap, cocMap, nil
+	}
+
+	db := database.GetDB()
+	var mappings []models.AuditMapping
+	if err := db.Where("profile_id = ?", profileID).Find(&mappings).Error; err != nil {
+		return orgMap, cocMap, err
+	}
+
+	for _, mapping := range mappings {
+		switch strings.ToLower(mapping.ObjectType) {
+		case "orgunit":
+			orgMap[mapping.SourceID] = mapping.DestID
+		case "coc", "categoryoptioncombo":
+			cocMap[mapping.SourceID] = mapping.DestID
+		}
+	}
+
+	return orgMap, cocMap, nil
+}
+
 // updateProgress updates the progress of a transfer task
 func (s *Service) updateProgress(taskID, status string, progress int, message string) {
 	// Update in-memory store and capture messages array
@@ -2299,8 +2346,14 @@ func (s *Service) ResolveOrgUnitNames(profileID string, sourceOrDest string, org
 }
 
 // FindMatchingOrgUnit finds a matching org unit in the destination based on source org unit
-// Tries exact ID match first, then falls back to case-insensitive name match
-func (s *Service) FindMatchingOrgUnit(profileID string, sourceOrgUnitID string, sourceOrgUnitName string) (string, error) {
+// Tries stored mappings first, then exact ID match, then case-insensitive name match
+func (s *Service) FindMatchingOrgUnit(profileID string, sourceOrgUnitID string, sourceOrgUnitName string, auditMappings map[string]string) (string, error) {
+	if auditMappings != nil {
+		if mapped, ok := auditMappings[sourceOrgUnitID]; ok && mapped != "" {
+			return mapped, nil
+		}
+	}
+
 	// Get profile from database
 	db := database.GetDB()
 	var profile models.ConnectionProfile
@@ -2448,6 +2501,10 @@ func (s *Service) CancelTransfer(taskID string) error {
 
 // RetryWithNewMappings applies new mappings and retries import for previously unmapped values
 func (s *Service) RetryWithNewMappings(taskID string, newMappings map[string]string) error {
+	if len(newMappings) == 0 {
+		return fmt.Errorf("no mappings provided")
+	}
+
 	s.taskMu.Lock()
 	progress, exists := s.taskStore[taskID]
 	if !exists {
@@ -2465,18 +2522,201 @@ func (s *Service) RetryWithNewMappings(taskID string, newMappings map[string]str
 		return fmt.Errorf("no unmapped values to retry")
 	}
 
-	// Get unmapped values before releasing lock
-	unmappedValuesCopy := make(map[string][]DataValue)
+	// Copy unmapped values to avoid mutating shared state outside the goroutine.
+	unmappedValuesCopy := make(map[string][]DataValue, len(progress.UnmappedValues))
 	for key, values := range progress.UnmappedValues {
-		unmappedValuesCopy[key] = values
+		cloned := make([]DataValue, len(values))
+		copy(cloned, values)
+		unmappedValuesCopy[key] = cloned
 	}
 	s.taskMu.Unlock()
 
-	// Update status to running
-	s.updateProgress(taskID, "running", 95, "Retrying import with new mappings...")
+	db := database.GetDB()
+	var taskRecord models.TaskProgress
+	if err := db.Where("id = ?", taskID).First(&taskRecord).Error; err != nil {
+		return fmt.Errorf("failed to load task: %w", err)
+	}
 
-	// Get profile and create API client
-	// Note: We need to extract profileID, datasetID, etc from the original request
-	// For now, return error - this needs more context from the original transfer
-	return fmt.Errorf("retry with new mappings not yet fully implemented - requires storing original transfer request")
+	if taskRecord.Payload == "" {
+		return fmt.Errorf("original transfer request missing from task payload")
+	}
+
+	var originalReq TransferRequest
+	if err := json.Unmarshal([]byte(taskRecord.Payload), &originalReq); err != nil {
+		return fmt.Errorf("failed to parse original transfer request: %w", err)
+	}
+
+	if originalReq.ElementMapping == nil {
+		originalReq.ElementMapping = make(map[string]string)
+	}
+	for src, dest := range newMappings {
+		originalReq.ElementMapping[src] = dest
+	}
+
+	// Persist updated request for future retries
+	if payloadBytes, err := json.Marshal(originalReq); err == nil {
+		taskRecord.Payload = string(payloadBytes)
+		if err := db.Save(&taskRecord).Error; err != nil {
+			log.Printf("WARNING: failed to persist updated transfer payload: %v", err)
+		}
+	} else {
+		log.Printf("WARNING: failed to marshal updated transfer payload: %v", err)
+	}
+
+	s.updateProgress(taskID, "running", 95, "Retrying transfer with new mappings...")
+
+	go s.retryUnmappedValues(taskID, &originalReq, unmappedValuesCopy)
+	return nil
+}
+
+// retryUnmappedValues attempts to import previously-unmapped values with updated mappings.
+func (s *Service) retryUnmappedValues(taskID string, req *TransferRequest, unmapped map[string][]DataValue) {
+	defer func() {
+		if r := recover(); r != nil {
+			s.updateProgress(taskID, "error", 0, fmt.Sprintf("panic during retry: %v", r))
+		}
+	}()
+
+	db := database.GetDB()
+	var profile models.ConnectionProfile
+	if err := db.Where("id = ?", req.ProfileID).First(&profile).Error; err != nil {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("failed to load profile: %v", err))
+		return
+	}
+
+	destClient, err := s.getAPIClient(&profile, "destination")
+	if err != nil {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("failed to create destination client: %v", err))
+		return
+	}
+
+	sanitizedValues := make([]DataValue, 0)
+	stillUnmapped := make(map[string][]DataValue)
+
+	for key, values := range unmapped {
+		mapped, remaining := s.applyMapping(values, req.ElementMapping)
+		if len(remaining) > 0 {
+			stillUnmapped[key] = remaining
+		}
+
+		if len(mapped) == 0 {
+			continue
+		}
+
+		sanitized, skipped := s.applyResolutions(mapped, req.Resolutions)
+		if skipped > 0 {
+			log.Printf("Retry skipped %d values for %s based on resolutions", skipped, key)
+		}
+
+		sanitized = s.applyCOCMapping(sanitized, req.COCMapping)
+		sanitizedValues = append(sanitizedValues, sanitized...)
+	}
+
+	if len(stillUnmapped) > 0 {
+		s.taskMu.Lock()
+		if progress, ok := s.taskStore[taskID]; ok {
+			progress.UnmappedValues = stillUnmapped
+		}
+		s.taskMu.Unlock()
+
+		message := fmt.Sprintf("⚠️ %d values still lack mappings. Please map remaining elements.", len(stillUnmapped))
+		s.updateProgress(taskID, "awaiting_user_decision", 95, message)
+		return
+	}
+
+	if len(sanitizedValues) == 0 {
+		s.updateProgress(taskID, "completed", 100, "No values remained after applying new mappings.")
+		return
+	}
+
+	onProgress := func(p float64, msg string) {
+		percent := 95
+		if p >= 0 {
+			percent = 95 + int(p*5)
+			if percent > 99 {
+				percent = 99
+			}
+		}
+		s.updateProgress(taskID, "running", percent, msg)
+	}
+
+	summaries, err := s.importDataValuesBulkAsync(destClient, sanitizedValues, 1000, req.DryRun, onProgress)
+	if err != nil {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("retry import failed: %v", err))
+		return
+	}
+
+	aggregated := ImportSummary{
+		Status: "SUCCESS",
+		ImportCount: ImportCount{
+			Imported: 0,
+			Updated:  0,
+			Ignored:  0,
+			Deleted:  0,
+		},
+	}
+
+	for _, summary := range summaries {
+		aggregated.ImportCount.Imported += summary.ImportCount.Imported
+		aggregated.ImportCount.Updated += summary.ImportCount.Updated
+		aggregated.ImportCount.Ignored += summary.ImportCount.Ignored
+		aggregated.ImportCount.Deleted += summary.ImportCount.Deleted
+		aggregated.Conflicts = append(aggregated.Conflicts, summary.Conflicts...)
+	}
+
+	aggregated.Description = fmt.Sprintf("Retry imported=%d, updated=%d, ignored=%d",
+		aggregated.ImportCount.Imported,
+		aggregated.ImportCount.Updated,
+		aggregated.ImportCount.Ignored,
+	)
+
+	var summaryToPersist *ImportSummary
+
+	s.taskMu.Lock()
+	if progress, ok := s.taskStore[taskID]; ok {
+		if progress.ImportSummary == nil {
+			copySummary := aggregated
+			progress.ImportSummary = &copySummary
+			summaryToPersist = progress.ImportSummary
+		} else {
+			progress.ImportSummary.ImportCount.Imported += aggregated.ImportCount.Imported
+			progress.ImportSummary.ImportCount.Updated += aggregated.ImportCount.Updated
+			progress.ImportSummary.ImportCount.Ignored += aggregated.ImportCount.Ignored
+			progress.ImportSummary.ImportCount.Deleted += aggregated.ImportCount.Deleted
+			progress.ImportSummary.Conflicts = append(progress.ImportSummary.Conflicts, aggregated.Conflicts...)
+			progress.ImportSummary.Description = aggregated.Description
+			summaryToPersist = progress.ImportSummary
+		}
+		progress.UnmappedValues = nil
+		progress.CompletedAt = time.Now().Format(time.RFC3339)
+	}
+	s.taskMu.Unlock()
+
+	s.updateProgress(taskID, "completed", 100, "🎉 Transfer retry complete after applying new mappings.")
+	s.persistImportSummary(taskID, summaryToPersist)
+}
+
+// persistImportSummary stores the final import summary JSON for the given task.
+func (s *Service) persistImportSummary(taskID string, summary *ImportSummary) {
+	if summary == nil {
+		return
+	}
+
+	db := database.GetDB()
+	var taskRecord models.TaskProgress
+	if err := db.Where("id = ?", taskID).First(&taskRecord).Error; err != nil {
+		log.Printf("WARNING: failed to load task for summary persistence: %v", err)
+		return
+	}
+
+	data, err := json.Marshal(summary)
+	if err != nil {
+		log.Printf("WARNING: failed to marshal import summary for task %s: %v", taskID, err)
+		return
+	}
+
+	taskRecord.Results = string(data)
+	if err := db.Save(&taskRecord).Error; err != nil {
+		log.Printf("WARNING: failed to save import summary for task %s: %v", taskID, err)
+	}
 }

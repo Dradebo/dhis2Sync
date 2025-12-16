@@ -1,4 +1,6 @@
 import * as App from '../wailsjs/go/main/App';
+import { PeriodPicker } from './components/period-picker';
+import { toast } from './toast';
 
 export class AuditModule {
     constructor(appInstance) {
@@ -8,6 +10,7 @@ export class AuditModule {
         this.auditResults = null;
         this.datasets = [];
         this.selectedPeriods = [];
+        this.periodPicker = null;
     }
 
     render() {
@@ -61,7 +64,9 @@ export class AuditModule {
                                 <select id="audit_period_dropdown" class="form-select" data-tooltip="audit_period_select">
                                     <option value="">Select dataset first...</option>
                                 </select>
-                                <div class="form-text" id="period-help-text">Click a period to add it</div>
+                                <div class="form-text" id="period-help-text">Choose a dataset to load recent periods.</div>
+                                <div id="audit-period-calendar" class="mt-2" style="display: none;"></div>
+                                <small class="text-muted">For daily or weekly periods you can add a custom range using the calendar.</small>
                             </div>
                         </div>
 
@@ -101,9 +106,10 @@ export class AuditModule {
 
                     <!-- Results Section (Resolution Wizard) -->
                     <div id="audit-results-container" style="display: none;" class="mt-4">
-                        <div class="d-flex align-items-center mb-3">
-                            <h6 class="mb-0 me-3">Findings</h6>
-                            <ul class="nav nav-pills nav-sm" id="auditResultTabs" role="tablist">
+                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                            <div class="d-flex align-items-center gap-3 flex-wrap">
+                                <h6 class="mb-0">Findings</h6>
+                                <ul class="nav nav-pills nav-sm" id="auditResultTabs" role="tablist">
                                 <li class="nav-item" role="presentation">
                                     <button class="nav-link active py-1 px-3" id="tab-missing-ou" data-bs-toggle="tab" data-bs-target="#pane-missing-ou" type="button" role="tab">
                                         Missing Org Units <span id="badge-missing-ou" class="badge bg-white text-danger ms-1 border">0</span>
@@ -115,6 +121,10 @@ export class AuditModule {
                                     </button>
                                 </li>
                             </ul>
+                            </div>
+                            <button class="btn btn-outline-secondary btn-sm" onclick="window.auditModule.backToConfig()">
+                                <i class="bi bi-arrow-left-circle me-1"></i>Back to Configuration
+                            </button>
                         </div>
 
                         <div class="tab-content border rounded p-3 bg-light" id="auditResultContent" style="min-height: 300px;">
@@ -185,57 +195,60 @@ export class AuditModule {
         this.selectedPeriods = [];
 
         await this.loadDatasets();
-        this.setupPeriodDropdownListener();
+        this.initPeriodPicker();
+        this.updateStartButtonState();
     }
 
-    setupPeriodDropdownListener() {
+    initPeriodPicker() {
         const dropdown = document.getElementById('audit_period_dropdown');
-        if (!dropdown) return;
-
-        dropdown.addEventListener('change', () => {
-            const period = dropdown.value;
-            if (period && !this.selectedPeriods.includes(period)) {
-                this.selectedPeriods.push(period);
-                this.renderSelectedPeriods();
-                this.updateStartButtonState();
-            }
-            // Reset dropdown
-            dropdown.value = '';
-        });
-    }
-
-    renderSelectedPeriods() {
-        const container = document.getElementById('audit-selected-periods');
-        if (!container) return;
-
-        if (this.selectedPeriods.length === 0) {
-            container.innerHTML = '<small class="text-muted">No periods selected</small>';
+        const selectedContainer = document.getElementById('audit-selected-periods');
+        if (!dropdown || !selectedContainer) {
             return;
         }
 
-        container.innerHTML = this.selectedPeriods.map(period => `
-            <span class="badge bg-primary me-2 mb-2 d-inline-flex align-items-center" style="font-size: 0.9rem; padding: 0.5rem 0.75rem;">
-                ${period}
-                <button type="button" class="btn-close btn-close-white ms-2" 
-                        style="font-size: 0.7rem;" 
-                        onclick="window.auditModule.removePeriod('${period}')"
-                        aria-label="Remove ${period}"></button>
-            </span>
-        `).join('');
+        this.periodPicker = new PeriodPicker({
+            dropdown,
+            selectedContainer,
+            helpText: document.getElementById('period-help-text'),
+            calendarContainer: document.getElementById('audit-period-calendar'),
+            onChange: (ids) => {
+                this.selectedPeriods = ids;
+                this.updateStartButtonState();
+            }
+        });
+
+        dropdown.disabled = true;
+        this.resetPeriodPickerPlaceholder();
     }
 
-    removePeriod(period) {
-        this.selectedPeriods = this.selectedPeriods.filter(p => p !== period);
-        this.renderSelectedPeriods();
-        this.updateStartButtonState();
+    resetPeriodPickerPlaceholder() {
+        if (!this.periodPicker) return;
+        if (this.periodPicker.dropdown) {
+            this.periodPicker.dropdown.innerHTML = '<option value="">Select dataset first...</option>';
+        }
+        if (this.periodPicker.helpText) {
+            this.periodPicker.helpText.textContent = 'Choose a dataset to load recent periods.';
+        }
+        if (this.periodPicker.calendarContainer) {
+            this.periodPicker.calendarContainer.innerHTML = '';
+            this.periodPicker.calendarContainer.style.display = 'none';
+        }
+        this.periodPicker.clear();
+    }
+
+    getSelectedPeriods() {
+        return this.periodPicker ? this.periodPicker.getSelectedIds() : [];
+    }
+
+    canStartAudit() {
+        const datasetID = document.getElementById('audit_dataset_id')?.value;
+        return !!(datasetID && this.getSelectedPeriods().length > 0);
     }
 
     updateStartButtonState() {
         const btn = document.getElementById('btn-start-audit');
-        const datasetID = document.getElementById('audit_dataset_id')?.value;
-
         if (btn) {
-            btn.disabled = !datasetID || this.selectedPeriods.length === 0;
+            btn.disabled = !this.canStartAudit();
         }
     }
 
@@ -264,84 +277,29 @@ export class AuditModule {
         const select = document.getElementById('audit_dataset_id');
         const datasetID = select.value;
 
-        // Reset periods when dataset changes
         this.selectedPeriods = [];
-        this.renderSelectedPeriods();
+        if (this.periodPicker) {
+            this.periodPicker.clear();
+        }
 
         if (!datasetID) {
-            document.getElementById('audit_period_dropdown').innerHTML = '<option value="">Select dataset first...</option>';
+            if (this.periodPicker?.dropdown) {
+                this.periodPicker.dropdown.disabled = true;
+            }
+            this.resetPeriodPickerPlaceholder();
             this.updateStartButtonState();
             return;
         }
 
         const dataset = this.datasets.find(ds => ds.id === datasetID);
-        if (dataset) {
-            this.loadPeriods(dataset.periodType || 'Monthly');
+        if (dataset && this.periodPicker) {
+            if (this.periodPicker.dropdown) {
+                this.periodPicker.dropdown.disabled = false;
+            }
+            this.periodPicker.setPeriodType(dataset.periodType || 'Monthly');
         }
 
         this.updateStartButtonState();
-    }
-
-    loadPeriods(periodType = 'Monthly') {
-        const dropdown = document.getElementById('audit_period_dropdown');
-        if (!dropdown) return;
-
-        let periods = [];
-        const date = new Date();
-        const year = date.getFullYear();
-
-        // Helper to format date
-        const pad = (n) => String(n).padStart(2, '0');
-
-        switch (periodType) {
-            case 'Daily':
-                // Last 30 days
-                for (let i = 0; i < 30; i++) {
-                    const d = new Date(date);
-                    d.setDate(d.getDate() - i);
-                    periods.push(`${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`);
-                }
-                break;
-            case 'Weekly':
-                // Last 12 weeks
-                for (let i = 0; i < 12; i++) {
-                    const weekNum = 52 - i;
-                    periods.push(`${year}W${weekNum}`);
-                }
-                break;
-            case 'Monthly':
-            default:
-                // Last 24 months
-                for (let i = 0; i < 24; i++) {
-                    const d = new Date(year, date.getMonth() - i, 1);
-                    periods.push(`${d.getFullYear()}${pad(d.getMonth() + 1)}`);
-                }
-                break;
-            case 'Quarterly':
-                // Last 8 quarters
-                const quarters = ['Q1', 'Q2', 'Q3', 'Q4'];
-                for (let i = 0; i < 8; i++) {
-                    const qYear = year - Math.floor(i / 4);
-                    const qNum = 4 - (i % 4);
-                    periods.push(`${qYear}${quarters[qNum - 1]}`);
-                }
-                break;
-            case 'Yearly':
-                // Last 5 years
-                for (let i = 0; i < 5; i++) {
-                    periods.push(`${year - i}`);
-                }
-                break;
-        }
-
-        dropdown.innerHTML = '<option value="">Click to select a period...</option>' +
-            periods.map(p => `<option value="${p}">${p}</option>`).join('');
-
-        // Update help text
-        const helpText = document.getElementById('period-help-text');
-        if (helpText) {
-            helpText.textContent = `Showing ${periodType} periods`;
-        }
     }
 
     async startAudit() {
@@ -352,10 +310,12 @@ export class AuditModule {
             return;
         }
 
-        if (this.selectedPeriods.length === 0) {
+        const periods = this.getSelectedPeriods();
+        if (periods.length === 0) {
             alert("Please select at least one period");
             return;
         }
+        this.selectedPeriods = periods;
 
         document.getElementById('audit-config').style.opacity = '0.5';
         document.getElementById('btn-start-audit').disabled = true;
@@ -365,7 +325,7 @@ export class AuditModule {
         try {
             // Get current profile ID from app
             const profileID = this.app.currentProfile.id;
-            this.activeTaskID = await App.StartAudit(profileID, datasetID, this.selectedPeriods);
+            this.activeTaskID = await App.StartAudit(profileID, datasetID, periods);
             this.pollProgress();
         } catch (err) {
             console.error(err);
@@ -439,9 +399,7 @@ export class AuditModule {
         document.getElementById('audit-progress-container').style.display = 'none';
         document.getElementById('audit-results-container').style.display = 'block';
 
-        // Update badges
-        document.getElementById('badge-missing-ou').textContent = results.missing_org_units?.length || 0;
-        document.getElementById('badge-missing-coc').textContent = results.missing_cocs?.length || 0;
+        this.updateResultBadges();
 
         // Render tables
         this.renderMissingOUs(results.missing_org_units || []);
@@ -457,28 +415,27 @@ export class AuditModule {
             return;
         }
 
-        tbody.innerHTML = items.map(item => `
-            <tr>
-                <td class="ps-3">
-                    <div class="fw-medium">${item.name || item.id}</div>
-                    <small class="text-muted">${item.id}</small>
-                </td>
-                <td>
-                    ${item.suggestion ? `
-                        <div class="text-success">
-                            <i class="bi bi-check-circle me-1"></i>${item.suggestion.name}
-                            <small class="text-muted">(${item.suggestion.score}% match)</small>
-                        </div>
-                    ` : '<span class="text-muted">No match found</span>'}
-                </td>
-                <td class="pe-3 text-end">
-                    <select class="form-select form-select-sm action-select" data-id="${item.id}" data-type="orgUnit" style="width: 150px;">
-                        <option value="skip">Skip</option>
-                        ${item.suggestion ? `<option value="map:${item.suggestion.id}">Map to Suggestion</option>` : ''}
-                    </select>
-                </td>
-            </tr>
-        `).join('');
+        tbody.innerHTML = items.map(item => {
+            const suggestion = item.suggestion ? `
+                <div class="text-success">
+                    <i class="bi bi-check-circle me-1"></i>${this.safeText(item.suggestion.name)}
+                    <small class="text-muted">(${item.suggestion.score}% match)</small>
+                </div>
+            ` : '<span class="text-muted">No match found</span>';
+
+            return `
+                <tr>
+                    <td class="ps-3">
+                        <div class="fw-medium">${this.safeText(item.name || item.id)}</div>
+                        <small class="text-muted">${this.safeText(item.id)}</small>
+                    </td>
+                    <td>${suggestion}</td>
+                    <td class="pe-3 text-end">
+                        ${this.renderActionControls(item, 'orgUnit')}
+                    </td>
+                </tr>
+            `;
+        }).join('');
     }
 
     renderMissingCOCs(items) {
@@ -490,29 +447,151 @@ export class AuditModule {
             return;
         }
 
-        // Backend returns 'suggestion' not 'structural_match' - same as org units
-        tbody.innerHTML = items.map(item => `
-            <tr>
-                <td class="ps-3">
-                    <div class="fw-medium">${item.name || item.id}</div>
-                    <small class="text-muted">${item.id}</small>
-                </td>
-                <td>
-                    ${item.suggestion ? `
-                        <div class="text-success">
-                            <i class="bi bi-check-circle me-1"></i>${item.suggestion.name}
-                            <small class="text-muted">(Structural match - ${item.suggestion.score}%)</small>
-                        </div>
-                    ` : '<span class="text-muted">No match found</span>'}
-                </td>
-                <td class="pe-3 text-end">
-                    <select class="form-select form-select-sm action-select" data-id="${item.id}" data-type="coc" style="width: 150px;">
-                        <option value="skip">Skip</option>
-                        ${item.suggestion ? `<option value="map:${item.suggestion.id}">Map to Match</option>` : ''}
-                    </select>
-                </td>
-            </tr>
-        `).join('');
+        tbody.innerHTML = items.map(item => {
+            const suggestion = item.suggestion ? `
+                <div class="text-success">
+                    <i class="bi bi-check-circle me-1"></i>${this.safeText(item.suggestion.name)}
+                    <small class="text-muted">(Structural match - ${item.suggestion.score}%)</small>
+                </div>
+            ` : '<span class="text-muted">No match found</span>';
+
+            return `
+                <tr>
+                    <td class="ps-3">
+                        <div class="fw-medium">${this.safeText(item.name || item.id)}</div>
+                        <small class="text-muted">${this.safeText(item.id)}</small>
+                    </td>
+                    <td>${suggestion}</td>
+                    <td class="pe-3 text-end">
+                        ${this.renderActionControls(item, 'coc')}
+                    </td>
+                </tr>
+            `;
+        }).join('');
+    }
+
+    renderActionControls(item, type) {
+        const suggestionOption = item.suggestion
+            ? `<option value="map:${item.suggestion.id}">Map to Suggestion</option>`
+            : '';
+        const placeholder = type === 'orgUnit'
+            ? 'Destination Org Unit UID'
+            : 'Destination COC UID';
+
+        return `
+            <div class="d-flex flex-column gap-2 align-items-stretch">
+                <select class="form-select form-select-sm action-select" data-id="${item.id}" data-type="${type}" style="min-width: 180px;">
+                    <option value="skip">Skip</option>
+                    ${suggestionOption}
+                </select>
+                ${this.renderManualResolveSection(type, item.id, placeholder)}
+            </div>
+        `;
+    }
+
+    renderManualResolveSection(type, sourceId, placeholder) {
+        const key = this.getResolveKey(type, sourceId);
+        return `
+            <div class="input-group input-group-sm">
+                <input type="text" class="form-control" placeholder="${placeholder}" data-resolve-input="${key}">
+                <button class="btn btn-outline-secondary" type="button" data-resolve-btn="${key}"
+                    onclick="window.auditModule.resolveMissingItem('${type}','${sourceId}')">
+                    Apply
+                </button>
+            </div>
+            <small class="text-muted d-block" id="resolve-status-${key}">Paste a UID and click Apply to store the mapping.</small>
+        `;
+    }
+
+    getResolveKey(type, sourceId) {
+        return `${type}-${sourceId}`.replace(/[^A-Za-z0-9_-]/g, '_');
+    }
+
+    safeText(value) {
+        if (!value) return '';
+        if (window.app && typeof window.app.escapeHtml === 'function') {
+            return window.app.escapeHtml(value);
+        }
+        const div = document.createElement('div');
+        div.textContent = value;
+        return div.innerHTML;
+    }
+
+    updateResultBadges() {
+        const ouCount = this.auditResults?.missing_org_units?.length || 0;
+        const cocCount = this.auditResults?.missing_cocs?.length || 0;
+        const ouBadge = document.getElementById('badge-missing-ou');
+        const cocBadge = document.getElementById('badge-missing-coc');
+        if (ouBadge) ouBadge.textContent = ouCount;
+        if (cocBadge) cocBadge.textContent = cocCount;
+    }
+
+    markItemResolved(itemType, sourceId) {
+        if (!this.auditResults) return;
+        const listKey = itemType === 'orgUnit' ? 'missing_org_units' : 'missing_cocs';
+        const remaining = (this.auditResults[listKey] || []).filter(item => item.id !== sourceId);
+        this.auditResults[listKey] = remaining;
+        this.updateResultBadges();
+        this.renderMissingOUs(this.auditResults.missing_org_units || []);
+        this.renderMissingCOCs(this.auditResults.missing_cocs || []);
+    }
+
+    async resolveMissingItem(itemType, sourceId) {
+        const key = this.getResolveKey(itemType, sourceId);
+        const input = document.querySelector(`[data-resolve-input="${key}"]`);
+        const status = document.getElementById(`resolve-status-${key}`);
+        const button = document.querySelector(`[data-resolve-btn="${key}"]`);
+
+        if (!input) return;
+        const destID = (input.value || '').trim();
+        if (!destID) {
+            if (status) {
+                status.textContent = 'Enter a destination UID first.';
+                status.classList.remove('text-muted', 'text-success');
+                status.classList.add('text-danger');
+            }
+            return;
+        }
+
+        if (!this.app?.currentProfile) {
+            alert('No active profile selected.');
+            return;
+        }
+
+        try {
+            if (button) button.disabled = true;
+            if (status) {
+                status.textContent = 'Validating UID...';
+                status.classList.remove('text-danger', 'text-success');
+                status.classList.add('text-muted');
+            }
+
+            const response = await App.ResolveAuditMapping({
+                profile_id: this.app.currentProfile.id,
+                item_type: itemType,
+                source_id: sourceId,
+                dest_id: destID
+            });
+
+            if (status) {
+                status.textContent = `Mapped to ${response.dest_name || response.dest_id}`;
+                status.classList.remove('text-muted', 'text-danger');
+                status.classList.add('text-success');
+            }
+            input.value = '';
+            this.markItemResolved(itemType, sourceId);
+            toast.success('Mapping saved. Future transfers will reuse this destination.');
+        } catch (err) {
+            console.error('Failed to resolve mapping:', err);
+            if (status) {
+                status.textContent = `Failed to map UID: ${err}`;
+                status.classList.remove('text-muted', 'text-success');
+                status.classList.add('text-danger');
+            }
+            toast.error(`Failed to map UID: ${err}`);
+        } finally {
+            if (button) button.disabled = false;
+        }
     }
 
     async applyResolutions() {
@@ -573,6 +652,23 @@ export class AuditModule {
         }
     }
 
+    async backToConfig() {
+        if (this.pollInterval) {
+            clearInterval(this.pollInterval);
+            this.pollInterval = null;
+        }
+
+        if (this.activeTaskID) {
+            try {
+                await App.ResetAudit(this.activeTaskID);
+            } catch (err) {
+                console.warn('Failed to reset audit task:', err);
+            }
+        }
+
+        this.resetUI();
+    }
+
     showTransferProgress(taskID) {
         // Hide audit results
         document.getElementById('audit-results-container').style.display = 'none';
@@ -612,15 +708,33 @@ export class AuditModule {
     }
 
     resetUI() {
-        document.getElementById('audit-config').style.opacity = '1';
-        document.getElementById('audit-config').style.display = 'block';
-        document.getElementById('btn-start-audit').disabled = false;
-        document.getElementById('audit-progress-container').style.display = 'none';
-        document.getElementById('audit-results-container').style.display = 'none';
+        const config = document.getElementById('audit-config');
+        if (config) {
+            config.style.opacity = '1';
+            config.style.display = 'block';
+        }
+
+        const startBtn = document.getElementById('btn-start-audit');
+        if (startBtn) {
+            startBtn.disabled = !this.canStartAudit();
+        }
+
+        const progress = document.getElementById('audit-progress-container');
+        if (progress) {
+            progress.style.display = 'none';
+        }
+
+        const results = document.getElementById('audit-results-container');
+        if (results) {
+            results.style.display = 'none';
+        }
 
         if (this.pollInterval) {
             clearInterval(this.pollInterval);
             this.pollInterval = null;
         }
+
+        this.activeTaskID = null;
+        this.auditResults = null;
     }
 }

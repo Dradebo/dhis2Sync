@@ -132,6 +132,7 @@ func AutoMigrate(db *gorm.DB) error {
 		&models.ConnectionProfile{},
 		&models.ScheduledJob{},
 		&models.TaskProgress{},
+		&models.AuditMapping{},
 	)
 }
 

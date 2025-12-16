@@ -13,10 +13,8 @@ import (
 	"github.com/robfig/cron/v3"
 	"gorm.io/gorm"
 
-	"dhis2sync-desktop/internal/api"
-	"dhis2sync-desktop/internal/crypto"
-	"dhis2sync-desktop/internal/models"
 	"dhis2sync-desktop/internal/services/completeness"
+	"dhis2sync-desktop/internal/services/transfer"
 )
 
 // CompletenessServiceInterface defines the interface for completeness service integration
@@ -25,27 +23,37 @@ type CompletenessServiceInterface interface {
 	GetAssessmentProgress(taskID string) (*completeness.AssessmentProgress, error)
 }
 
+type scheduledEntry struct {
+	cron     *cron.Cron
+	entryID  cron.EntryID
+	timezone string
+}
+
+// TransferServiceInterface defines transfer operations used by the scheduler
+type TransferServiceInterface interface {
+	StartTransfer(req transfer.TransferRequest) (string, error)
+}
+
 // Service handles scheduled job management and execution
 type Service struct {
 	db                  *gorm.DB
 	ctx                 context.Context
-	cron                *cron.Cron
-	jobs                map[string]cron.EntryID // jobID -> cron entry ID
+	schedulers          map[string]*cron.Cron
+	jobs                map[string]*scheduledEntry // jobID -> cron entry details
 	jobsMu              sync.RWMutex
 	completenessService CompletenessServiceInterface
+	transferService     TransferServiceInterface
 }
 
 // NewService creates a new scheduler service
-func NewService(db *gorm.DB, ctx context.Context, completenessService CompletenessServiceInterface) *Service {
-	// Create cron scheduler with seconds support
-	c := cron.New(cron.WithSeconds())
-
+func NewService(db *gorm.DB, ctx context.Context, completenessService CompletenessServiceInterface, transferService TransferServiceInterface) *Service {
 	return &Service{
 		db:                  db,
 		ctx:                 ctx,
-		cron:                c,
-		jobs:                make(map[string]cron.EntryID),
+		schedulers:          make(map[string]*cron.Cron),
+		jobs:                make(map[string]*scheduledEntry),
 		completenessService: completenessService,
+		transferService:     transferService,
 	}
 }
 
@@ -57,10 +65,6 @@ func (s *Service) Start() error {
 	if err := s.db.AutoMigrate(&ScheduledJob{}); err != nil {
 		return fmt.Errorf("failed to migrate scheduled_jobs table: %w", err)
 	}
-
-	// Start the cron scheduler
-	s.cron.Start()
-	log.Println("Cron scheduler started")
 
 	// Load all enabled jobs from database
 	var jobs []ScheduledJob
@@ -82,11 +86,20 @@ func (s *Service) Start() error {
 
 // Stop gracefully stops the scheduler
 func (s *Service) Stop() {
-	if s.cron != nil {
-		ctx := s.cron.Stop()
+	s.jobsMu.Lock()
+	defer s.jobsMu.Unlock()
+
+	for tz, scheduler := range s.schedulers {
+		if scheduler == nil {
+			continue
+		}
+		ctx := scheduler.Stop()
 		<-ctx.Done()
-		log.Println("Scheduler stopped")
+		log.Printf("Scheduler stopped for timezone %s", tz)
 	}
+
+	s.schedulers = make(map[string]*cron.Cron)
+	s.jobs = make(map[string]*scheduledEntry)
 }
 
 // ListJobs retrieves all scheduled jobs
@@ -197,8 +210,10 @@ func (s *Service) UpsertJob(req UpsertJobRequest) (string, error) {
 func (s *Service) DeleteJob(jobID string) error {
 	// Remove from cron if exists
 	s.jobsMu.Lock()
-	if entryID, exists := s.jobs[jobID]; exists {
-		s.cron.Remove(entryID)
+	if entry, exists := s.jobs[jobID]; exists {
+		if entry != nil && entry.cron != nil {
+			entry.cron.Remove(entry.entryID)
+		}
 		delete(s.jobs, jobID)
 	}
 	s.jobsMu.Unlock()
@@ -219,13 +234,16 @@ func (s *Service) scheduleJob(job *ScheduledJob) error {
 
 	// Remove existing entry if present
 	s.jobsMu.Lock()
-	if entryID, exists := s.jobs[job.ID]; exists {
-		s.cron.Remove(entryID)
+	if entry, exists := s.jobs[job.ID]; exists && entry != nil && entry.cron != nil {
+		entry.cron.Remove(entry.entryID)
+		delete(s.jobs, job.ID)
 	}
 	s.jobsMu.Unlock()
 
+	scheduler := s.getScheduler(job.Timezone)
+
 	// Add job to cron
-	entryID, err := s.cron.AddFunc(job.Cron, func() {
+	entryID, err := scheduler.AddFunc(job.Cron, func() {
 		s.executeJob(job.ID)
 	})
 
@@ -234,10 +252,41 @@ func (s *Service) scheduleJob(job *ScheduledJob) error {
 	}
 
 	s.jobsMu.Lock()
-	s.jobs[job.ID] = entryID
+	s.jobs[job.ID] = &scheduledEntry{
+		cron:     scheduler,
+		entryID:  entryID,
+		timezone: job.Timezone,
+	}
 	s.jobsMu.Unlock()
 
 	return nil
+}
+
+func (s *Service) getScheduler(timezone string) *cron.Cron {
+	if timezone == "" {
+		timezone = "UTC"
+	}
+
+	loc, err := time.LoadLocation(timezone)
+	if err != nil {
+		log.Printf("WARNING: invalid timezone '%s', defaulting to UTC", timezone)
+		timezone = "UTC"
+		loc = time.UTC
+	}
+
+	s.jobsMu.Lock()
+	if scheduler, exists := s.schedulers[timezone]; exists {
+		s.jobsMu.Unlock()
+		return scheduler
+	}
+
+	scheduler := cron.New(cron.WithSeconds(), cron.WithLocation(loc))
+	s.schedulers[timezone] = scheduler
+	s.jobsMu.Unlock()
+
+	scheduler.Start()
+	log.Printf("Started scheduler for timezone %s", timezone)
+	return scheduler
 }
 
 // rescheduleJob reloads a job from database and reschedules it
@@ -248,7 +297,9 @@ func (s *Service) rescheduleJob(jobID string) error {
 			// Job was deleted, remove from cron
 			s.jobsMu.Lock()
 			if entryID, exists := s.jobs[jobID]; exists {
-				s.cron.Remove(entryID)
+				if entryID != nil && entryID.cron != nil {
+					entryID.cron.Remove(entryID.entryID)
+				}
 				delete(s.jobs, jobID)
 			}
 			s.jobsMu.Unlock()
@@ -428,170 +479,31 @@ func (s *Service) runCompletenessJob(payload map[string]interface{}) {
 	log.Printf("Completeness job initiated for dataset %s", datasetID)
 }
 
-// runTransferJob executes a data transfer job
+// runTransferJob executes a data transfer job using the transfer service
 func (s *Service) runTransferJob(payload map[string]interface{}) {
-	// Extract parameters
-	profileID, _ := payload["profile_id"].(string)
-	datasetID, _ := payload["dataset_id"].(string)
-	destDatasetID, _ := payload["dest_dataset_id"].(string)
-	if destDatasetID == "" {
-		destDatasetID = datasetID
+	if s.transferService == nil {
+		log.Printf("WARNING: Transfer service not configured; cannot run scheduled transfer")
+		return
 	}
 
-	periods := []string{}
-	if p, ok := payload["periods"].([]interface{}); ok {
-		for _, period := range p {
-			if ps, ok := period.(string); ok {
-				periods = append(periods, ps)
-			}
-		}
+	req, err := buildTransferRequestFromPayload(payload)
+	if err != nil {
+		log.Printf("WARNING: Invalid transfer payload: %v", err)
+		return
 	}
 
-	parentOrgUnits := []string{}
-	if p, ok := payload["parent_org_units"].([]interface{}); ok {
-		for _, ou := range p {
-			if ous, ok := ou.(string); ok {
-				parentOrgUnits = append(parentOrgUnits, ous)
-			}
-		}
-	}
-
-	markComplete := false
-	if mc, ok := payload["mark_complete"].(bool); ok {
-		markComplete = mc
-	}
-
-	if profileID == "" || datasetID == "" || len(periods) == 0 {
+	if req.ProfileID == "" || req.SourceDatasetID == "" || len(req.Periods) == 0 {
 		log.Printf("WARNING: Incomplete transfer job payload")
 		return
 	}
 
-	// Get profile
-	var profile models.ConnectionProfile
-	if err := s.db.First(&profile, "id = ?", profileID).Error; err != nil {
-		log.Printf("ERROR: Failed to get profile: %v", err)
+	taskID, err := s.transferService.StartTransfer(req)
+	if err != nil {
+		log.Printf("ERROR: Failed to start scheduled transfer: %v", err)
 		return
 	}
 
-	srcClient, err := s.getAPIClient(&profile, "source")
-	if err != nil {
-		log.Printf("ERROR: Failed to create source client: %v", err)
-		return
-	}
-
-	destClient, err := s.getAPIClient(&profile, "dest")
-	if err != nil {
-		log.Printf("ERROR: Failed to create dest client: %v", err)
-		return
-	}
-
-	// Execute transfer for each period and org unit
-	for _, period := range periods {
-		orgUnits := parentOrgUnits
-		if len(orgUnits) == 0 {
-			orgUnits = []string{""}
-		}
-
-		for _, parentOU := range orgUnits {
-			params := map[string]string{
-				"dataSet":  datasetID,
-				"period":   period,
-				"children": "true",
-			}
-			if parentOU != "" {
-				params["orgUnit"] = parentOU
-			}
-
-			resp, err := srcClient.Get("/api/dataValueSets", params)
-			if err != nil {
-				log.Printf("WARNING: Failed to fetch data: %v", err)
-				continue
-			}
-
-			var data map[string]interface{}
-			if err := json.Unmarshal(resp.Body(), &data); err != nil {
-				log.Printf("WARNING: Failed to parse response: %v", err)
-				continue
-			}
-
-			dataValues, _ := data["dataValues"].([]interface{})
-			if len(dataValues) == 0 {
-				continue
-			}
-
-			// Ensure period is set on each data value
-			for _, dv := range dataValues {
-				if dvMap, ok := dv.(map[string]interface{}); ok {
-					if _, hasPeriod := dvMap["period"]; !hasPeriod {
-						dvMap["period"] = period
-					}
-				}
-			}
-
-			// Post to destination
-			postPayload := map[string]interface{}{
-				"dataValues": dataValues,
-			}
-
-			if _, err := destClient.Post("/api/dataValueSets", postPayload); err != nil {
-				log.Printf("WARNING: Failed to post data values: %v", err)
-				continue
-			}
-
-			// Mark complete if requested
-			if markComplete {
-				ouIDs := make(map[string]bool)
-				for _, dv := range dataValues {
-					if dvMap, ok := dv.(map[string]interface{}); ok {
-						if ouID, ok := dvMap["orgUnit"].(string); ok && ouID != "" {
-							ouIDs[ouID] = true
-						}
-					}
-				}
-
-				if len(ouIDs) > 0 {
-					registrations := []map[string]interface{}{}
-					for ouID := range ouIDs {
-						registrations = append(registrations, map[string]interface{}{
-							"dataSet":          destDatasetID,
-							"period":           period,
-							"organisationUnit": ouID,
-							"completed":        true,
-						})
-					}
-
-					completePayload := map[string]interface{}{
-						"completeDataSetRegistrations": registrations,
-					}
-
-					if _, err := destClient.Post("/api/completeDataSetRegistrations", completePayload); err != nil {
-						log.Printf("WARNING: Failed to mark complete: %v", err)
-					}
-				}
-			}
-		}
-	}
-}
-
-func (s *Service) getAPIClient(profile *models.ConnectionProfile, instance string) (*api.Client, error) {
-	var url, username, encPassword string
-
-	if instance == "source" {
-		url = profile.SourceURL
-		username = profile.SourceUsername
-		encPassword = profile.SourcePasswordEnc
-	} else {
-		url = profile.DestURL
-		username = profile.DestUsername
-		encPassword = profile.DestPasswordEnc
-	}
-
-	password, err := crypto.DecryptPassword(encPassword)
-	if err != nil {
-		return nil, fmt.Errorf("failed to decrypt password: %w", err)
-	}
-
-	return api.NewClient(url, username, password), nil
+	log.Printf("Scheduled transfer started with task ID %s (profile: %s, dataset: %s)", taskID, req.ProfileID, req.SourceDatasetID)
 }
 
 // normalizeCron converts 5-field cron to 6-field format by prepending seconds
@@ -649,4 +561,84 @@ func (s *Service) toJobListResponse(job *ScheduledJob) JobListResponse {
 	}
 
 	return resp
+}
+
+func buildTransferRequestFromPayload(payload map[string]interface{}) (transfer.TransferRequest, error) {
+	req := transfer.TransferRequest{}
+	if payload == nil {
+		return req, fmt.Errorf("payload is empty")
+	}
+
+	if data, err := json.Marshal(payload); err == nil {
+		_ = json.Unmarshal(data, &req)
+	}
+
+	if req.ProfileID == "" {
+		req.ProfileID, _ = payload["profile_id"].(string)
+	}
+	if req.SourceDatasetID == "" {
+		req.SourceDatasetID, _ = payload["dataset_id"].(string)
+	}
+	if req.DestDatasetID == "" {
+		if val, ok := payload["dest_dataset_id"].(string); ok && val != "" {
+			req.DestDatasetID = val
+		} else {
+			req.DestDatasetID = req.SourceDatasetID
+		}
+	}
+
+	if len(req.Periods) == 0 {
+		if raw, ok := payload["periods"].([]interface{}); ok {
+			req.Periods = toStringSlice(raw)
+		}
+	}
+
+	if len(req.OrgUnitIDs) == 0 {
+		if raw, ok := payload["org_unit_ids"].([]interface{}); ok {
+			req.OrgUnitIDs = toStringSlice(raw)
+		} else if raw, ok := payload["parent_org_units"].([]interface{}); ok {
+			req.OrgUnitIDs = toStringSlice(raw)
+		}
+	}
+
+	if req.OrgUnitSelectionMode == "" {
+		if mode, ok := payload["org_unit_selection_mode"].(string); ok && mode != "" {
+			req.OrgUnitSelectionMode = mode
+		} else if len(req.OrgUnitIDs) > 0 {
+			req.OrgUnitSelectionMode = "selected"
+		} else {
+			req.OrgUnitSelectionMode = "discovered"
+		}
+	}
+
+	if req.ElementMapping == nil {
+		req.ElementMapping = map[string]string{}
+	}
+	if req.COCMapping == nil {
+		req.COCMapping = map[string]string{}
+	}
+
+	if req.AttributeOptionComboID == "" {
+		if val, ok := payload["attribute_option_combo_id"].(string); ok {
+			req.AttributeOptionComboID = val
+		}
+	}
+	if val, ok := payload["mark_complete"].(bool); ok {
+		req.MarkComplete = val
+	}
+	if val, ok := payload["dry_run"].(bool); ok {
+		req.DryRun = val
+	}
+
+	return req, nil
+}
+
+func toStringSlice(values []interface{}) []string {
+	result := make([]string, 0, len(values))
+	for _, v := range values {
+		if str, ok := v.(string); ok && str != "" {
+			result = append(result, str)
+		}
+	}
+	return result
 }

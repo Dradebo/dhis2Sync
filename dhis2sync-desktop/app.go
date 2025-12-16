@@ -86,7 +86,7 @@ func (a *App) startup(ctx context.Context) {
 	a.auditService = audit.NewService(ctx)
 	log.Println("Audit service initialized")
 
-	a.schedulerService = scheduler.NewService(db, ctx, a.completenessService)
+	a.schedulerService = scheduler.NewService(db, ctx, a.completenessService, a.transferService)
 	if err := a.schedulerService.Start(); err != nil {
 		log.Printf("WARNING: Failed to start scheduler: %v", err)
 	} else {
@@ -127,6 +127,16 @@ func (a *App) StartAudit(profileID string, datasetID string, periods []string) (
 // GetAuditProgress retrieves audit progress
 func (a *App) GetAuditProgress(taskID string) (*audit.AuditProgress, error) {
 	return a.auditService.GetAuditProgress(taskID)
+}
+
+// ResolveAuditMapping persists a manual resolution for audit findings
+func (a *App) ResolveAuditMapping(req audit.ResolveRequest) (*audit.ResolveResponse, error) {
+	return a.auditService.ResolveMapping(req)
+}
+
+// ResetAudit clears cached state for an audit task
+func (a *App) ResetAudit(taskID string) error {
+	return a.auditService.ResetTask(taskID)
 }
 
 // shutdown is called when the app is closing

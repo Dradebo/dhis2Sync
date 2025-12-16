@@ -130,6 +130,14 @@ export function PreviewTrackerEvents(arg1) {
   return window['go']['main']['App']['PreviewTrackerEvents'](arg1);
 }
 
+export function ResetAudit(arg1) {
+  return window['go']['main']['App']['ResetAudit'](arg1);
+}
+
+export function ResolveAuditMapping(arg1) {
+  return window['go']['main']['App']['ResolveAuditMapping'](arg1);
+}
+
 export function ResolveUnmappedValues(arg1, arg2, arg3) {
   return window['go']['main']['App']['ResolveUnmappedValues'](arg1, arg2, arg3);
 }

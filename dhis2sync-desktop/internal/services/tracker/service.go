@@ -14,6 +14,7 @@ import (
 	"dhis2sync-desktop/internal/api"
 	"dhis2sync-desktop/internal/crypto"
 	"dhis2sync-desktop/internal/models"
+	progressstore "dhis2sync-desktop/internal/services/progress"
 )
 
 // Service handles tracker event operations
@@ -244,6 +245,10 @@ func (s *Service) StartTransfer(req TransferRequest) (string, error) {
 	s.transferStore[taskID] = progress
 	s.transferMu.Unlock()
 
+	if err := progressstore.CreateTask(s.db, taskID, "tracker", "starting", 0, progress.Messages, req); err != nil {
+		return "", fmt.Errorf("failed to initialize tracker task: %w", err)
+	}
+
 	// Emit initial state for frontend
 	s.emitTransferEvent(taskID)
 
@@ -447,6 +452,7 @@ func (s *Service) performTransfer(taskID string, profile *models.ConnectionProfi
 
 func (s *Service) finalizeTransfer(taskID string, fetched, sent, batches int, dryRun, partial bool) {
 	s.transferMu.Lock()
+	var result *TransferResult
 	if p, exists := s.transferStore[taskID]; exists {
 		p.Status = "completed"
 		p.Progress = 100
@@ -457,6 +463,7 @@ func (s *Service) finalizeTransfer(taskID string, fetched, sent, batches int, dr
 			DryRun:       dryRun,
 			Partial:      partial,
 		}
+		result = p.Results
 		p.CompletedAt = time.Now().Unix()
 
 		msg := fmt.Sprintf("Done. Fetched %d events, sent %d across %d batches", fetched, sent, batches)
@@ -466,6 +473,8 @@ func (s *Service) finalizeTransfer(taskID string, fetched, sent, batches int, dr
 		p.Messages = append(p.Messages, msg)
 	}
 	s.transferMu.Unlock()
+
+	progressstore.SaveResults(s.db, taskID, result)
 
 	s.emitTransferEvent(taskID)
 }
@@ -483,6 +492,8 @@ func (s *Service) updateProgress(taskID, status string, progress int, message st
 		}
 		updated = true
 	}
+
+	progressstore.UpdateTask(s.db, taskID, status, progress, message)
 
 	if updated {
 		go s.emitTransferEvent(taskID)
@@ -502,6 +513,8 @@ func (s *Service) appendMessage(taskID, message string) {
 		}
 		appended = true
 	}
+
+	progressstore.UpdateTask(s.db, taskID, "", -1, message)
 
 	if appended {
 		go s.emitTransferEvent(taskID)

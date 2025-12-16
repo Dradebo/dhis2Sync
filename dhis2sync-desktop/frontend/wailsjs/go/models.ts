@@ -145,6 +145,45 @@ export namespace audit {
 	
 	
 	
+	
+	export class ResolveRequest {
+	    profile_id: string;
+	    item_type: string;
+	    source_id: string;
+	    dest_id: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new ResolveRequest(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.profile_id = source["profile_id"];
+	        this.item_type = source["item_type"];
+	        this.source_id = source["source_id"];
+	        this.dest_id = source["dest_id"];
+	    }
+	}
+	export class ResolveResponse {
+	    profile_id: string;
+	    item_type: string;
+	    source_id: string;
+	    dest_id: string;
+	    dest_name: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new ResolveResponse(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.profile_id = source["profile_id"];
+	        this.item_type = source["item_type"];
+	        this.source_id = source["source_id"];
+	        this.dest_id = source["dest_id"];
+	        this.dest_name = source["dest_name"];
+	    }
+	}
 
 }
 

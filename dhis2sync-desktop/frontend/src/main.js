@@ -14,6 +14,7 @@ import { progressTracker } from './progress-tracker';
 import { toast } from './toast';
 import { renderStepper, renderSectionState } from './components';
 import { generatePeriods } from './utils/periods';
+import { PeriodPicker } from './components/period-picker';
 import { SchedulerManager } from './components/scheduler';
 // CompletenessModule removed - was dead code, all functionality consolidated in main.js
 import { AuditModule } from './audit.js';
@@ -32,6 +33,8 @@ class DHIS2SyncApp {
         this.completenessPeriods = new Set();
         this.completenessRunning = false;
         this.profileFormStep = 1;
+        this.transferPeriodPicker = null;
+        this.completenessPeriodPicker = null;
 
         // Initialize components
         this.scheduler = new SchedulerManager('scheduler-content');
@@ -567,10 +570,18 @@ class DHIS2SyncApp {
 
                                                     <div class="mb-3 field-required">
                                                         <label for="period-select" class="form-label">Select Periods</label>
-                                                        <select class="form-select" id="period-select" multiple size="6" data-tooltip="period_select">
-                                                            <option value="">No periods available</option>
+                                                        <select class="form-select" id="period-select" data-tooltip="period_select">
+                                                            <option value="">Select dataset first...</option>
                                                         </select>
-                                                        <div class="form-text keyboard-hint"><kbd>Ctrl</kbd> + Click to select multiple</div>
+                                                        <div class="form-text" id="transfer-period-help">Choose a dataset to load available periods.</div>
+                                                        <div id="transfer-period-calendar" class="mt-2" style="display: none;"></div>
+                                                    </div>
+
+                                                    <div class="mb-3">
+                                                        <label class="form-label">Selected Periods</label>
+                                                        <div id="transfer-selected-periods" class="border rounded p-2 bg-white" style="min-height: 48px;">
+                                                            <small class="text-muted">No periods selected</small>
+                                                        </div>
                                                     </div>
 
                                                     <div class="alert alert-info">
@@ -870,8 +881,20 @@ class DHIS2SyncApp {
                                 <div class="row g-3 mt-2">
                                     <div class="col-md-12 field-required">
                                         <label class="form-label">Periods <small class="text-muted" id="comp-period-type-hint"></small></label>
-                                        <select id="comp-period-select" class="form-select" multiple size="5" data-tooltip="comp_period_select"></select>
-                                        <div class="form-text keyboard-hint"><kbd>Ctrl</kbd> + Click to select multiple periods. Periods are based on the selected dataset.</div>
+                                        <select id="comp-period-select" class="form-select" data-tooltip="comp_period_select">
+                                            <option value="">Select dataset first...</option>
+                                        </select>
+                                        <div class="form-text" id="comp-period-help">Choose a dataset to load applicable periods.</div>
+                                        <div id="comp-period-calendar" class="mt-2" style="display: none;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3 mt-1">
+                                    <div class="col-md-12">
+                                        <label class="form-label">Selected Periods</label>
+                                        <div id="comp-selected-periods" class="border rounded p-2 bg-white" style="min-height: 48px;">
+                                            <small class="text-muted">No periods selected</small>
+                                        </div>
                                     </div>
                                 </div>
 
@@ -1399,6 +1422,7 @@ class DHIS2SyncApp {
      * Load Transfer tab - populate datasets and programs
      */
     async loadTransferTab() {
+        this.initTransferPeriodPicker();
         await this.loadDatasets();
         await this.loadDestinationDatasets();
         await this.loadTrackerPrograms();
@@ -1525,6 +1549,27 @@ class DHIS2SyncApp {
             this.destDatasets = [];
             toast.error(`Failed to load destination datasets: ${error} `);
         }
+    }
+
+    initTransferPeriodPicker() {
+        if (this.transferPeriodPicker) {
+            return;
+        }
+        const dropdown = document.getElementById('period-select');
+        const selectedContainer = document.getElementById('transfer-selected-periods');
+        if (!dropdown || !selectedContainer) {
+            return;
+        }
+
+        this.transferPeriodPicker = new PeriodPicker({
+            dropdown,
+            selectedContainer,
+            helpText: document.getElementById('transfer-period-help'),
+            calendarContainer: document.getElementById('transfer-period-calendar'),
+            onChange: () => this.handlePeriodSelectionChange()
+        });
+
+        dropdown.disabled = true;
     }
 
 
@@ -1678,66 +1723,28 @@ class DHIS2SyncApp {
      */
     updatePeriodPicker(periodType) {
         const periodTypeSelect = document.getElementById('period-type');
-        const periodSelect = document.getElementById('period-select');
-
-        if (!periodSelect) return;
-
         const type = periodType || periodTypeSelect?.value;
-        if (!type) {
-            periodSelect.innerHTML = '<option value="">Select period type first</option>';
+
+        if (!this.transferPeriodPicker) {
             return;
         }
 
-        try {
-            // Import periods utility
-            import('./utils/periods.js').then(module => {
-                // Use a larger history window for shorter periods to allow more flexible selection
-                let count = 12;
-                switch (type) {
-                    case 'Daily':
-                        count = 90; // roughly last 3 months
-                        break;
-                    case 'Weekly':
-                    case 'WeeklyWednesday':
-                    case 'WeeklyThursday':
-                    case 'WeeklySaturday':
-                    case 'WeeklySunday':
-                    case 'BiWeekly':
-                        count = 52; // roughly last year of weeks/biweeks
-                        break;
-                    case 'Monthly':
-                        count = 24; // last 2 years of months
-                        break;
-                    default:
-                        count = 12; // keep sensible default for longer periods
-                }
-
-                const periods = module.generatePeriods(type, count);
-
-                periodSelect.innerHTML = '';
-                periods.forEach(period => {
-                    const option = document.createElement('option');
-                    option.value = period.id;
-                    option.textContent = period.name;
-                    periodSelect.appendChild(option);
-                });
-
-                // Make list taller when many periods are available
-                if (count > 20) {
-                    periodSelect.size = 10;
-                }
-
-                if (!periodSelect.dataset.listenerAdded) {
-                    periodSelect.addEventListener('change', () => this.handlePeriodSelectionChange());
-                    periodSelect.dataset.listenerAdded = 'true';
-                }
-
-                this.handlePeriodSelectionChange();
-            });
-        } catch (error) {
-            console.error('Failed to generate periods:', error);
-            periodSelect.innerHTML = '<option value="">Error generating periods</option>';
+        const dropdown = this.transferPeriodPicker.dropdown;
+        if (!type) {
+            if (dropdown) {
+                dropdown.innerHTML = '<option value="">Select period type first</option>';
+                dropdown.disabled = true;
+            }
+            this.transferPeriodPicker.clear();
+            return;
         }
+
+        if (dropdown) {
+            dropdown.disabled = false;
+        }
+        this.transferPeriodPicker.setPeriodType(type);
+        this.transferPeriodPicker.clear();
+        this.handlePeriodSelectionChange();
     }
 
     /**
@@ -1815,11 +1822,10 @@ class DHIS2SyncApp {
      */
     async startDataTransfer() {
         const datasetSelect = document.getElementById('source_dataset');
-        const periodSelect = document.getElementById('period-select');
         const destDatasetSelect = document.getElementById('dest_dataset');
 
         const datasetId = datasetSelect?.value;
-        const selectedPeriods = Array.from(periodSelect?.selectedOptions || []).map(opt => opt.value);
+        const selectedPeriods = this.transferPeriodPicker ? this.transferPeriodPicker.getSelectedIds() : [];
 
         if (!datasetId || selectedPeriods.length === 0) {
             toast.warning('Please select dataset and periods');
@@ -2716,18 +2722,7 @@ class DHIS2SyncApp {
     }
 
     handlePeriodSelectionChange() {
-        const periodSelect = document.getElementById('period-select');
-        const selected = Array.from(periodSelect?.selectedOptions || []).map(opt => ({
-            id: opt.value,
-            name: opt.textContent || opt.value
-        })).filter(p => p.id);
-
-        const display = document.getElementById('selected-periods-display');
-        if (display) {
-            display.innerHTML = selected.length
-                ? selected.map(period => `<span class="badge bg-light text-dark me-1 mb-1" > ${this.escapeHtml(period.name)}</span> `).join('')
-                : '<small class="text-muted">No periods selected</small>';
-        }
+        const selected = this.transferPeriodPicker ? this.transferPeriodPicker.getSelected() : [];
 
         const transferBtn = document.getElementById('start-transfer-btn');
         if (transferBtn) {
@@ -2757,8 +2752,8 @@ class DHIS2SyncApp {
             return;
         }
 
-        const periodSelect = document.getElementById('period-select');
-        const selected = Array.from(periodSelect?.selectedOptions || []).map(opt => opt.textContent || opt.value).filter(Boolean);
+        const selectedEntries = this.transferPeriodPicker ? this.transferPeriodPicker.getSelected() : [];
+        const selected = selectedEntries.map(entry => entry.name || entry.id).filter(Boolean);
 
         const elementCount = this.currentDatasetInfo.dataElements?.length || 0;
         const orgCount = this.currentDatasetInfo.organisationUnits?.length || 0;
@@ -2835,32 +2830,32 @@ class DHIS2SyncApp {
     }
 
     initCompletenessPeriodControls() {
-        const chipsContainer = document.getElementById('comp-period-chips');
-        if (chipsContainer && !chipsContainer.dataset.initialized) {
-            chipsContainer.querySelectorAll('[data-period-chip]').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const key = btn.getAttribute('data-period-chip');
-                    this.applyQuickCompletenessPeriod(key);
-                });
-            });
-            chipsContainer.dataset.initialized = 'true';
+        const select = document.getElementById('comp-period-select');
+        const selectedContainer = document.getElementById('comp-selected-periods');
+        if (!select || !selectedContainer) {
+            return;
         }
 
-        const select = document.getElementById('comp-period-select');
-        if (select && !select.dataset.initialized) {
-            const monthlyOptions = generatePeriods('Monthly', 18);
-            select.innerHTML = monthlyOptions.map(period => `<option value= "${period.id}" > ${period.name}</option> `).join('');
-            select.addEventListener('change', () => {
-                this.completenessPeriods = new Set(Array.from(select.selectedOptions || []).map(opt => opt.value));
-                this.updateCompletenessPeriodSummary();
+        if (!this.completenessPeriodPicker) {
+            this.completenessPeriodPicker = new PeriodPicker({
+                dropdown: select,
+                selectedContainer,
+                helpText: document.getElementById('comp-period-help'),
+                calendarContainer: document.getElementById('comp-period-calendar'),
+                onChange: (ids) => {
+                    this.completenessPeriods = new Set(ids);
+                    this.updateCompletenessPeriodSummary();
+                    this.updateCompletenessRunButtonState();
+                }
             });
-            select.dataset.initialized = 'true';
+            select.disabled = true;
         }
 
         if (!this.completenessPeriods || this.completenessPeriods.size === 0) {
             this.applyQuickCompletenessPeriod('last-month');
-        } else {
-            this.updateCompletenessPeriodSummary();
+        } else if (this.completenessPeriodPicker) {
+            const presets = Array.from(this.completenessPeriods).map(id => ({ id }));
+            this.completenessPeriodPicker.setSelectedPeriods(presets);
         }
     }
 
@@ -2868,53 +2863,54 @@ class DHIS2SyncApp {
         const now = new Date();
         let reference = new Date(now);
         let periods = [];
+        let inferredType = 'Monthly';
 
         switch (key) {
             case 'this-month':
+                inferredType = 'Monthly';
                 periods = generatePeriods('Monthly', 1, reference);
                 break;
             case 'last-month':
+                inferredType = 'Monthly';
                 reference = new Date(now.getFullYear(), now.getMonth() - 1, 1);
                 periods = generatePeriods('Monthly', 1, reference);
                 break;
             case 'last-quarter':
+                inferredType = 'Quarterly';
                 reference = new Date(now.getFullYear(), now.getMonth() - 3, 1);
                 periods = generatePeriods('Quarterly', 1, reference);
                 break;
             case 'this-year':
+                inferredType = 'Yearly';
                 periods = generatePeriods('Yearly', 1, reference);
                 break;
             default:
                 periods = [];
         }
 
-        this.completenessPeriods = new Set(periods.map(p => p.id));
-
-        const select = document.getElementById('comp-period-select');
-        if (select) {
-            Array.from(select.options).forEach(option => {
-                option.selected = this.completenessPeriods.has(option.value);
-            });
+        if (!this.completenessPeriodPicker) {
+            return;
         }
 
-        this.updateCompletenessPeriodSummary();
+        this.completenessPeriodPicker.setPeriodType(inferredType);
+        if (periods.length > 0) {
+            this.completenessPeriodPicker.setSelectedPeriods(periods);
+        } else {
+            this.completenessPeriodPicker.clear();
+        }
     }
 
     updateCompletenessPeriodSummary() {
         const summaryDiv = document.getElementById('comp-period-summary');
         const runBtn = document.getElementById('comp-run-btn');
-        const selectedCount = this.completenessPeriods ? this.completenessPeriods.size : 0;
+        const selectedEntries = this.completenessPeriodPicker ? this.completenessPeriodPicker.getSelected() : [];
+        const selectedCount = selectedEntries.length;
 
         if (summaryDiv) {
             if (!selectedCount) {
                 summaryDiv.innerHTML = '<div class="text-warning small">Select at least one period to run the assessment.</div>';
             } else {
-                const select = document.getElementById('comp-period-select');
-                const labels = select
-                    ? Array.from(select.options)
-                        .filter(opt => this.completenessPeriods.has(opt.value))
-                        .map(opt => opt.textContent)
-                    : [];
+                const labels = selectedEntries.map(entry => entry.name || entry.id);
                 summaryDiv.innerHTML = `
             <div class="small text-muted" > Selected periods(${selectedCount}): ${labels.slice(0, 4).join(', ')}${labels.length > 4 ? '…' : ''}</div>
                 `;
@@ -2934,62 +2930,38 @@ class DHIS2SyncApp {
         const hint = document.getElementById('comp-period-type-hint');
 
         if (hint) {
-            hint.textContent = `(${periodType})`;
+            hint.textContent = periodType ? `(${periodType})` : '';
         }
 
-        if (!select) return;
-
-        // Determine how many periods to generate based on type
-        let count = 12;
-        switch (periodType) {
-            case 'Daily':
-                count = 90;
-                break;
-            case 'Weekly':
-            case 'WeeklyWednesday':
-            case 'WeeklyThursday':
-            case 'WeeklySaturday':
-            case 'WeeklySunday':
-            case 'BiWeekly':
-                count = 52;
-                break;
-            case 'Monthly':
-                count = 24;
-                break;
-            case 'Quarterly':
-                count = 12;
-                break;
-            case 'Yearly':
-                count = 5;
-                break;
-            default:
-                count = 12;
+        if (!this.completenessPeriodPicker) {
+            this.initCompletenessPeriodControls();
         }
 
-        const periods = generatePeriods(periodType, count);
-
-        select.innerHTML = '';
-        periods.forEach(period => {
-            const option = document.createElement('option');
-            option.value = period.id;
-            option.textContent = period.name;
-            select.appendChild(option);
-        });
-
-        // Reset selection
-        this.completenessPeriods = new Set();
-
-        // Add change listener if not already added
-        if (!select.dataset.periodListenerAdded) {
-            select.addEventListener('change', () => {
-                this.completenessPeriods = new Set(Array.from(select.selectedOptions || []).map(opt => opt.value));
-                this.updateCompletenessPeriodSummary();
-                this.updateCompletenessRunButtonState();
-            });
-            select.dataset.periodListenerAdded = 'true';
+        if (!this.completenessPeriodPicker) {
+            return;
         }
 
-        this.updateCompletenessPeriodSummary();
+        if (!periodType) {
+            if (select) {
+                select.innerHTML = '<option value="">Select dataset first...</option>';
+                select.disabled = true;
+            }
+            this.completenessPeriodPicker.clear();
+            return;
+        }
+
+        if (select) {
+            select.disabled = false;
+        }
+        this.completenessPeriodPicker.setPeriodType(periodType);
+        this.completenessPeriodPicker.clear();
+    }
+
+    getCompletenessPeriodIds() {
+        if (this.completenessPeriodPicker) {
+            return this.completenessPeriodPicker.getSelectedIds();
+        }
+        return this.completenessPeriods ? Array.from(this.completenessPeriods) : [];
     }
 
     setCompletenessExportState(enabled) {
@@ -3247,6 +3219,21 @@ class DHIS2SyncApp {
                     } catch (error) {
                         console.error('[Completeness] Failed to get dataset info for period type:', error);
                     }
+                } else if (this.completenessPeriodPicker) {
+                    this.completenessPeriodPicker.clear();
+                    const dropdown = this.completenessPeriodPicker.dropdown;
+                    if (dropdown) {
+                        dropdown.innerHTML = '<option value="">Select dataset first...</option>';
+                        dropdown.disabled = true;
+                    }
+                    const help = document.getElementById('comp-period-help');
+                    if (help) {
+                        help.textContent = 'Choose a dataset to load applicable periods.';
+                    }
+                    const hint = document.getElementById('comp-period-type-hint');
+                    if (hint) {
+                        hint.textContent = '';
+                    }
                 }
 
                 this.updateCompletenessRunButtonState();
@@ -3294,7 +3281,9 @@ class DHIS2SyncApp {
             return;
         }
 
-        if (!this.completenessPeriods || this.completenessPeriods.size === 0) {
+        const periodIds = this.getCompletenessPeriodIds();
+
+        if (!periodIds.length) {
             toast.warning('Select at least one period');
             return;
         }
@@ -3324,7 +3313,7 @@ class DHIS2SyncApp {
                 instance: instance,
                 dataset_id: datasetId,
                 parent_org_units: orgUnits,
-                periods: Array.from(this.completenessPeriods),
+                periods: periodIds,
                 required_elements: this.dataElementPicker ? this.dataElementPicker.getSelectedIds() : [],
                 compliance_threshold: threshold,
                 include_parents: includeParents
@@ -3762,7 +3751,7 @@ class DHIS2SyncApp {
         const orgUnitIds = Array.from(this.completenessSelectedIds);
         const dataset = document.getElementById('comp_dataset_id')?.value;
         const instance = document.getElementById('comp_instance')?.value || 'source';
-        const periods = this.completenessPeriods ? Array.from(this.completenessPeriods) : [];
+        const periods = this.getCompletenessPeriodIds();
 
         if (!dataset || periods.length === 0) {
             toast.error('Missing dataset or periods');
@@ -3809,7 +3798,7 @@ class DHIS2SyncApp {
         const orgUnitIds = Array.from(this.completenessSelectedIds);
         const dataset = document.getElementById('comp_dataset_id')?.value;
         const instance = document.getElementById('comp_instance')?.value || 'source';
-        const periods = this.completenessPeriods ? Array.from(this.completenessPeriods) : [];
+        const periods = this.getCompletenessPeriodIds();
 
         if (!dataset || periods.length === 0) {
             toast.error('Missing dataset or periods');
@@ -3983,6 +3972,20 @@ class DHIS2SyncApp {
         const infoDisplay = document.getElementById('dataset-info-display');
         if (infoDisplay) {
             infoDisplay.innerHTML = '<div class="text-muted">Select a dataset to configure the transfer.</div>';
+        }
+        if (this.transferPeriodPicker) {
+            this.transferPeriodPicker.clear();
+            if (this.transferPeriodPicker.dropdown) {
+                this.transferPeriodPicker.dropdown.innerHTML = '<option value="">Select dataset first...</option>';
+                this.transferPeriodPicker.dropdown.disabled = true;
+            }
+            if (this.transferPeriodPicker.helpText) {
+                this.transferPeriodPicker.helpText.textContent = 'Choose a dataset to load available periods.';
+            }
+            if (this.transferPeriodPicker.calendarContainer) {
+                this.transferPeriodPicker.calendarContainer.innerHTML = '';
+                this.transferPeriodPicker.calendarContainer.style.display = 'none';
+            }
         }
         this.handlePeriodSelectionChange();
         this.updateTransferStepper('dataset');
@@ -4482,4 +4485,3 @@ window.addEventListener('DOMContentLoaded', () => {
         loadingScreen.style.display = 'none';
     }
 });
-

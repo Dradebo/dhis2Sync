@@ -17,6 +17,7 @@ import (
 	"dhis2sync-desktop/internal/api"
 	"dhis2sync-desktop/internal/crypto"
 	"dhis2sync-desktop/internal/models"
+	progressstore "dhis2sync-desktop/internal/services/progress"
 )
 
 // Service handles completeness assessment operations
@@ -58,6 +59,10 @@ func (s *Service) StartAssessment(req AssessmentRequest) (string, error) {
 	s.assessmentMu.Lock()
 	s.assessmentStore[taskID] = progress
 	s.assessmentMu.Unlock()
+
+	if err := progressstore.CreateTask(s.db, taskID, "completeness", "starting", 0, progress.Messages, req); err != nil {
+		return "", fmt.Errorf("failed to initialize task progress: %w", err)
+	}
 
 	// Emit initial state for frontend progress tracker
 	s.emitAssessmentEvent(taskID)
@@ -173,6 +178,10 @@ func (s *Service) StartBulkAction(req BulkActionRequest) (string, error) {
 	s.bulkActionStore[taskID] = progress
 	s.bulkActionMu.Unlock()
 
+	if err := progressstore.CreateTask(s.db, taskID, "bulk_completeness", "starting", 0, progress.Messages, req); err != nil {
+		return "", fmt.Errorf("failed to initialize bulk task progress: %w", err)
+	}
+
 	go s.performBulkAction(taskID, profile, req)
 
 	return taskID, nil
@@ -280,6 +289,8 @@ func (s *Service) performAssessment(taskID string, profile *models.ConnectionPro
 		p.CompletedAt = time.Now().Unix()
 	}
 	s.assessmentMu.Unlock()
+
+	progressstore.SaveResults(s.db, taskID, results)
 
 	// This will emit with results included via emitAssessmentEvent
 	s.updateProgress(taskID, "completed", 100, "Assessment complete")
@@ -676,10 +687,14 @@ func (s *Service) performBulkAction(taskID string, profile *models.ConnectionPro
 	}
 
 	s.bulkActionMu.Lock()
+	var results *BulkActionResult
 	if p, exists := s.bulkActionStore[taskID]; exists {
 		p.CompletedAt = time.Now().Unix()
+		results = p.Results
 	}
 	s.bulkActionMu.Unlock()
+
+	progressstore.SaveResults(s.db, taskID, results)
 
 	s.updateBulkProgress(taskID, "completed", 100, "Bulk action complete")
 
@@ -728,6 +743,8 @@ func (s *Service) updateProgress(taskID, status string, progress int, message st
 		updated = true
 	}
 
+	progressstore.UpdateTask(s.db, taskID, status, progress, message)
+
 	if updated {
 		go s.emitAssessmentEvent(taskID)
 	}
@@ -742,6 +759,8 @@ func (s *Service) appendMessage(taskID, message string) {
 		p.Messages = append(p.Messages, message)
 		appended = true
 	}
+
+	progressstore.UpdateTask(s.db, taskID, "", -1, message)
 
 	if appended {
 		go s.emitAssessmentEvent(taskID)
@@ -789,4 +808,6 @@ func (s *Service) updateBulkProgress(taskID, status string, progress int, messag
 			p.Messages = append(p.Messages, message)
 		}
 	}
+
+	progressstore.UpdateTask(s.db, taskID, status, progress, message)
 }
