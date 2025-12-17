@@ -8,6 +8,7 @@ type TransferRequest struct {
 	Periods                []string          `json:"periods"`                 // e.g., ["202401", "202402"]
 	OrgUnitSelectionMode   string            `json:"org_unit_selection_mode"` // "all", "selected", "discovered"
 	OrgUnitIDs             []string          `json:"org_unit_ids"`            // Used when mode is "selected"
+	IncludeDescendants     bool              `json:"include_descendants"`     // Request server-side expansion of selected parents
 	ElementMapping         map[string]string `json:"element_mapping"`         // source element ID -> dest element ID
 	COCMapping             map[string]string `json:"coc_mapping"`             // source COC ID -> dest COC ID (for CategoryOptionCombo)
 	Resolutions            []Resolution      `json:"resolutions"`             // User-defined resolutions for missing items

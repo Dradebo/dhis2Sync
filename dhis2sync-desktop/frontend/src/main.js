@@ -169,26 +169,49 @@ class DHIS2SyncApp {
                         
                         <!-- Welcome Banner -->
                         <div class="welcome-banner mb-4" id="welcome-banner">
-                            <div class="d-flex justify-content-between align-items-start">
-                                <div>
-                                    <h4 class="fw-bold mb-2">Welcome to DHIS2 Sync</h4>
-                                    <p class="mb-3 text-muted">Your premium tool for seamless data and metadata transfer between DHIS2 instances.</p>
-                                    <div class="d-flex gap-4 welcome-steps">
-                                        <div class="d-flex align-items-center">
-                                            <div class="step-circle">1</div>
-                                            <span class="ms-2">Connect Instances</span>
-                                        </div>
-                                        <div class="d-flex align-items-center">
-                                            <div class="step-circle">2</div>
-                                            <span class="ms-2">Select Data</span>
-                                        </div>
-                                        <div class="d-flex align-items-center">
-                                            <div class="step-circle">3</div>
-                                            <span class="ms-2">Start Transfer</span>
-                                        </div>
+                            <div class="d-flex flex-column flex-lg-row justify-content-between gap-4">
+                                <div class="flex-grow-1">
+                                    <div class="step-indicator text-uppercase small ls-1">Getting Started</div>
+                                    <h4 class="welcome-banner-title">Sync DHIS2 environments with confidence</h4>
+                                    <p class="mb-4 text-muted">
+                                        DHIS2 Sync guides you from connection profiles to dry-run validation so you can move data safely between instances.
+                                        Follow these quick steps the first time you launch the app.
+                                    </p>
+                                    <ul class="welcome-banner-steps">
+                                        <li>
+                                            <span class="step-number">1</span>
+                                            <div>
+                                                <strong>Connect your profiles</strong>
+                                                <div>Add both source and destination credentials on the <em>Connections</em> tab so DHIS2 Sync can reach each instance.</div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="step-number">2</span>
+                                            <div>
+                                                <strong>Review datasets & periods</strong>
+                                                <div>Use the <em>Transfer</em> tab to inspect datasets, refine period ranges, and pick the org units involved.</div>
+                                            </div>
+                                        </li>
+                                        <li class="mb-0">
+                                            <span class="step-number">3</span>
+                                            <div>
+                                                <strong>Run a dry transfer</strong>
+                                                <div>Start with a dry run to confirm mappings, then promote the same setup to a live transfer once satisfied.</div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <button class="btn btn-primary" onclick="app.switchToTab('settings-tab')">
+                                            <i class="bi bi-hdd-network me-2"></i>Open Connections
+                                        </button>
+                                        <button class="btn btn-outline-secondary" onclick="app.switchToTab('transfer-tab')">
+                                            <i class="bi bi-arrow-left-right me-2"></i>Plan First Transfer
+                                        </button>
                                     </div>
                                 </div>
-                                <button type="button" class="btn-close btn-close-white" aria-label="Close" onclick="app.dismissWelcome()"></button>
+                                <div class="d-flex justify-content-end">
+                                    <button type="button" class="btn-close btn-close-white" aria-label="Close" onclick="app.dismissWelcome()"></button>
+                                </div>
                             </div>
                         </div>
 
@@ -578,6 +601,16 @@ class DHIS2SyncApp {
                                                     </div>
 
                                                     <div class="mb-3">
+                                                        <label class="form-label">Quick Ranges</label>
+                                                        <div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="Quick period selections">
+                                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyTransferPeriodPreset('this-month')">This Month</button>
+                                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyTransferPeriodPreset('last-month')">Last Month</button>
+                                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyTransferPeriodPreset('last-quarter')">Last Quarter</button>
+                                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyTransferPeriodPreset('this-year')">This Year</button>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="mb-3">
                                                         <label class="form-label">Selected Periods</label>
                                                         <div id="transfer-selected-periods" class="border rounded p-2 bg-white" style="min-height: 48px;">
                                                             <small class="text-muted">No periods selected</small>
@@ -591,19 +624,19 @@ class DHIS2SyncApp {
                                                     </div>
 
                                                     <div class="form-check mb-3">
-                                                        <input class="form-check-input" type="checkbox" id="mark-complete-checkbox" data-tooltip="mark_complete_checkbox">
-                                                            <label class="form-check-label" for="mark-complete-checkbox">
-                                                                Mark datasets as complete after transfer
-                                                                <small class="text-muted d-block">Registers completion in destination instance</small>
-                                                            </label>
+                                                        <input class="form-check-input" type="checkbox" id="mark-complete-checkbox" data-tooltip="mark_complete_checkbox" aria-describedby="mark-complete-help">
+                                                        <label class="form-check-label" for="mark-complete-checkbox">
+                                                            Mark datasets as complete after transfer
+                                                        </label>
+                                                        <div class="form-text" id="mark-complete-help">Automatically completes the dataset on the destination after a successful transfer (requires completion permission).</div>
                                                     </div>
 
                                                     <div class="form-check mb-3">
-                                                        <input class="form-check-input" type="checkbox" id="dry-run-checkbox">
-                                                            <label class="form-check-label" for="dry-run-checkbox">
-                                                                Dry Run
-                                                                <small class="text-muted d-block">Validate transfer without importing data</small>
-                                                            </label>
+                                                        <input class="form-check-input" type="checkbox" id="dry-run-checkbox" aria-describedby="dry-run-help">
+                                                        <label class="form-check-label" for="dry-run-checkbox">
+                                                            Dry run (validate without importing)
+                                                        </label>
+                                                        <div class="form-text" id="dry-run-help">Fetches and validates the data but does not write anything to the destination instance.</div>
                                                     </div>
 
                                                     <button type="button" class="btn btn-success" onclick="app.startDataTransfer()" id="start-transfer-btn" disabled data-tooltip="start_transfer_btn">
@@ -666,7 +699,7 @@ class DHIS2SyncApp {
                                                     <div class="d-flex flex-wrap gap-2">
                                                         <div class="form-check">
                                                             <input class="form-check-input" type="checkbox" value="organisationUnits" id="md_ou" checked data-tooltip="metadata_scope_ou">
-                                                                <label class="form-check-label" for="md_ou">Organisation Units</label>
+                                                                <label class="form-check-label" for="md_ou">Organization Units</label>
                                                         </div>
                                                         <div class="form-check">
                                                             <input class="form-check-input" type="checkbox" value="categories" id="md_cat" checked data-tooltip="metadata_scope_cat">
@@ -859,8 +892,9 @@ class DHIS2SyncApp {
                                     </div>
                                     <div class="col-md-3 d-flex align-items-end">
                                         <div class="form-check">
-                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" data-tooltip="comp_include_parents"/>
-                                            <label class="form-check-label" for="comp_include_parents">Include Parents</label>
+                                            <input id="comp_include_parents" class="form-check-input" type="checkbox" data-tooltip="comp_include_parents" aria-describedby="comp-include-parents-help"/>
+                                            <label class="form-check-label" for="comp_include_parents">Include parent org units</label>
+                                            <div class="form-text" id="comp-include-parents-help">Add the ancestors of any selected org unit to the assessment scope.</div>
                                         </div>
                                     </div>
                                 </div>
@@ -886,6 +920,18 @@ class DHIS2SyncApp {
                                         </select>
                                         <div class="form-text" id="comp-period-help">Choose a dataset to load applicable periods.</div>
                                         <div id="comp-period-calendar" class="mt-2" style="display: none;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3 mt-1">
+                                    <div class="col-md-12">
+                                        <label class="form-label">Quick Ranges</label>
+                                        <div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="Quick completeness period selections">
+                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyQuickCompletenessPeriod('this-month')">This Month</button>
+                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyQuickCompletenessPeriod('last-month')">Last Month</button>
+                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyQuickCompletenessPeriod('last-quarter')">Last Quarter</button>
+                                            <button type="button" class="btn btn-outline-secondary" onclick="app.applyQuickCompletenessPeriod('this-year')">This Year</button>
+                                        </div>
                                     </div>
                                 </div>
 
@@ -1572,6 +1618,22 @@ class DHIS2SyncApp {
         dropdown.disabled = true;
     }
 
+    applyTransferPeriodPreset(key) {
+        if (!this.transferPeriodPicker) {
+            this.initTransferPeriodPicker();
+        }
+        if (!this.transferPeriodPicker) {
+            return;
+        }
+        const preset = this.getPresetPeriods(key);
+        if (!preset) {
+            toast.info('Preset not available.');
+            return;
+        }
+        this.transferPeriodPicker.setPeriodType(preset.type);
+        this.transferPeriodPicker.setSelectedPeriods(preset.periods);
+    }
+
 
     /**
      * Load dataset info and show period selection
@@ -1833,9 +1895,20 @@ class DHIS2SyncApp {
         }
 
         // Get selected org units from picker (if any)
+        let directSelectedOrgUnits = [];
         let selectedOrgUnits = [];
-        if (this.dataOUPicker && typeof this.dataOUPicker.getSelectedIds === 'function') {
-            selectedOrgUnits = this.dataOUPicker.getSelectedIds();
+        let backendShouldExpand = false;
+        if (this.dataOUPicker) {
+            if (typeof this.dataOUPicker.getSelectedIds === 'function') {
+                directSelectedOrgUnits = this.dataOUPicker.getSelectedIds();
+            }
+            const canExpandInUI = typeof this.dataOUPicker.getSelectedScope === 'function';
+            if (canExpandInUI) {
+                selectedOrgUnits = await this.dataOUPicker.getSelectedScope({ includeDescendants: true });
+            } else {
+                selectedOrgUnits = directSelectedOrgUnits;
+            }
+            backendShouldExpand = directSelectedOrgUnits.length > 0 && selectedOrgUnits.length === directSelectedOrgUnits.length;
         }
 
         if (!this.currentProfile) {
@@ -1843,14 +1916,27 @@ class DHIS2SyncApp {
             return;
         }
 
+        if (selectedOrgUnits.length > 1000) {
+            toast.error('Too many organisation units selected. Narrow down to 1000 or fewer.');
+            return;
+        }
+
+        const startBtn = document.getElementById('start-transfer-btn');
+
         try {
-            const startBtn = document.getElementById('start-transfer-btn');
             if (startBtn) {
                 startBtn.disabled = true;
             }
 
             if (selectedOrgUnits.length > 0) {
-                toast.info(`Starting transfer for ${selectedOrgUnits.length} selected org unit(s)...`);
+                const directCount = directSelectedOrgUnits.length;
+                let label = `${selectedOrgUnits.length} org unit${selectedOrgUnits.length === 1 ? '' : 's'}`;
+                if (directCount > 0 && selectedOrgUnits.length > directCount) {
+                    label += ` (${directCount} selection${directCount === 1 ? '' : 's'})`;
+                } else if (backendShouldExpand && directCount > 0) {
+                    label += ` (${directCount} parent selection${directCount === 1 ? '' : 's'})`;
+                }
+                toast.info(`Starting transfer for ${label}...`);
             } else {
                 toast.info('Starting transfer with auto-discovery (all accessible org units)...');
             }
@@ -1880,8 +1966,10 @@ class DHIS2SyncApp {
             if (selectedOrgUnits.length > 0) {
                 request.org_unit_ids = selectedOrgUnits;
                 request.org_unit_selection_mode = 'selected';
+                request.include_descendants = backendShouldExpand;
             } else {
                 request.org_unit_selection_mode = 'discovered';
+                request.include_descendants = false;
             }
 
             // Build COC mapping if datasets differ
@@ -1972,7 +2060,13 @@ class DHIS2SyncApp {
             return;
         }
 
-        if (!confirm('Are you sure you want to cancel the transfer?')) {
+        const confirmed = await this.confirmAction({
+            title: 'Cancel transfer',
+            message: 'Canceling stops the current transfer and discards any data collected so far.',
+            confirmLabel: 'Cancel transfer',
+            confirmVariant: 'danger'
+        });
+        if (!confirmed) {
             return;
         }
 
@@ -2203,7 +2297,7 @@ class DHIS2SyncApp {
      */
     openSuggestionReview() {
         if (!window.mdResults) {
-            alert('No results yet. Run an assessment first.');
+            toast.info('Run a metadata assessment to view suggestions.');
             return;
         }
 
@@ -2269,7 +2363,7 @@ class DHIS2SyncApp {
     async saveSelectedMappings() {
         const checks = Array.from(document.querySelectorAll('#md-suggest-list .form-check-input:checked'));
         if (checks.length === 0) {
-            alert('Select at least one suggestion to save');
+            toast.info('Select at least one suggestion to save.');
             return;
         }
 
@@ -2281,11 +2375,10 @@ class DHIS2SyncApp {
 
         try {
             const saved = await App.SaveMetadataMappings(this.currentProfile.id, pairs);
-            alert(`Saved ${saved} mapping(s).`);
-            toast.success(`Saved ${saved} mapping(s).`);
+            toast.success(`Saved ${saved} mapping${saved === 1 ? '' : 's'}.`);
         } catch (error) {
             console.error('Failed to save mappings:', error);
-            alert(`Failed to save mappings: ${error} `);
+            toast.error(`Failed to save mappings: ${error}`);
         }
     }
 
@@ -2342,7 +2435,13 @@ class DHIS2SyncApp {
      * Apply metadata import
      */
     async applyMetadataImport() {
-        if (!confirm('Are you sure you want to apply metadata changes to the destination? Make sure you ran a dry-run and reviewed the report.')) {
+        const confirmed = await this.confirmAction({
+            title: 'Apply metadata changes',
+            message: 'This will write metadata to the destination instance. Run a dry-run first and review the report.',
+            confirmLabel: 'Apply metadata',
+            confirmVariant: 'danger'
+        });
+        if (!confirmed) {
             return;
         }
 
@@ -2642,8 +2741,16 @@ class DHIS2SyncApp {
             return;
         }
 
-        if (!dryRun && !confirm('Are you sure you want to start the tracker transfer? This will push events to the destination instance.')) {
-            return;
+        if (!dryRun) {
+            const confirmed = await this.confirmAction({
+                title: 'Start tracker transfer',
+                message: 'This will push tracker events to the destination instance.',
+                confirmLabel: 'Start transfer',
+                confirmVariant: 'primary'
+            });
+            if (!confirmed) {
+                return;
+            }
         }
 
         try {
@@ -2860,44 +2967,25 @@ class DHIS2SyncApp {
     }
 
     applyQuickCompletenessPeriod(key) {
-        const now = new Date();
-        let reference = new Date(now);
-        let periods = [];
-        let inferredType = 'Monthly';
-
-        switch (key) {
-            case 'this-month':
-                inferredType = 'Monthly';
-                periods = generatePeriods('Monthly', 1, reference);
-                break;
-            case 'last-month':
-                inferredType = 'Monthly';
-                reference = new Date(now.getFullYear(), now.getMonth() - 1, 1);
-                periods = generatePeriods('Monthly', 1, reference);
-                break;
-            case 'last-quarter':
-                inferredType = 'Quarterly';
-                reference = new Date(now.getFullYear(), now.getMonth() - 3, 1);
-                periods = generatePeriods('Quarterly', 1, reference);
-                break;
-            case 'this-year':
-                inferredType = 'Yearly';
-                periods = generatePeriods('Yearly', 1, reference);
-                break;
-            default:
-                periods = [];
-        }
-
         if (!this.completenessPeriodPicker) {
+            this.initCompletenessPeriodControls();
+        }
+        const preset = this.getPresetPeriods(key);
+        if (!preset) {
             return;
         }
-
-        this.completenessPeriodPicker.setPeriodType(inferredType);
-        if (periods.length > 0) {
-            this.completenessPeriodPicker.setSelectedPeriods(periods);
+        if (this.completenessPeriodPicker) {
+            this.completenessPeriodPicker.setPeriodType(preset.type);
+            if (preset.periods.length) {
+                this.completenessPeriodPicker.setSelectedPeriods(preset.periods);
+            } else {
+                this.completenessPeriodPicker.clear();
+            }
         } else {
-            this.completenessPeriodPicker.clear();
+            this.completenessPeriods = new Set(preset.periods.map(p => p.id));
         }
+        this.updateCompletenessPeriodSummary();
+        this.updateCompletenessRunButtonState();
     }
 
     updateCompletenessPeriodSummary() {
@@ -2962,6 +3050,25 @@ class DHIS2SyncApp {
             return this.completenessPeriodPicker.getSelectedIds();
         }
         return this.completenessPeriods ? Array.from(this.completenessPeriods) : [];
+    }
+
+    getPresetPeriods(key) {
+        const now = new Date();
+        let reference = new Date(now);
+        switch (key) {
+            case 'this-month':
+                return { type: 'Monthly', periods: generatePeriods('Monthly', 1, reference) };
+            case 'last-month':
+                reference = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+                return { type: 'Monthly', periods: generatePeriods('Monthly', 1, reference) };
+            case 'last-quarter':
+                reference = new Date(now.getFullYear(), now.getMonth() - 3, 1);
+                return { type: 'Quarterly', periods: generatePeriods('Quarterly', 1, reference) };
+            case 'this-year':
+                return { type: 'Yearly', periods: generatePeriods('Yearly', 1, reference) };
+            default:
+                return null;
+        }
     }
 
     setCompletenessExportState(enabled) {
@@ -3504,36 +3611,58 @@ class DHIS2SyncApp {
         const resultsDiv = document.getElementById('comp-results');
         if (!resultsDiv) return;
 
+        if (!orgUnits.length) {
+            resultsDiv.innerHTML = `
+                <div class="empty-state">
+                    <i class="bi bi-inboxes"></i>
+                    <p class="mb-0">No organization units match the current filters.</p>
+                </div>`;
+            return;
+        }
+
         const allSelected = orgUnits.length > 0 && this.completenessSelectedIds &&
             orgUnits.every(ou => this.completenessSelectedIds.has(ou.id));
 
-        // Get sort indicator
+        const sortState = (col) => {
+            if (this.completenessSort?.column !== col) return 'none';
+            return this.completenessSort.dir === 'asc' ? 'ascending' : 'descending';
+        };
+
         const sortIcon = (col) => {
-            if (this.completenessSort?.column !== col) return '';
-            return this.completenessSort.dir === 'asc' ? ' ↑' : ' ↓';
+            if (this.completenessSort?.column !== col) return '<span class="text-muted sort-icon" aria-hidden="true">↕</span>';
+            return this.completenessSort.dir === 'asc'
+                ? '<span class="text-muted sort-icon" aria-hidden="true">↑</span>'
+                : '<span class="text-muted sort-icon" aria-hidden="true">↓</span>';
         };
 
         let html = `
             <table class="table table-sm table-hover mb-0">
                 <thead class="table-light sticky-top">
                     <tr>
-                        <th style="width: 40px;">
+                        <th scope="col" style="width: 40px;">
                             <input type="checkbox" class="form-check-input" id="comp-select-all" 
                                 ${allSelected ? 'checked' : ''} 
+                                aria-label="Select all visible organization units"
                                 onchange="app.toggleAllCompletenessSelection(this.checked)">
                         </th>
-                        <th style="cursor: pointer;" onclick="app.sortCompletenessResults('name')">
-                            Organization Unit${sortIcon('name')}
+                        <th scope="col" aria-sort="${sortState('name')}">
+                            <button type="button" class="table-sort-btn" onclick="app.sortCompletenessResults('name')">
+                                Organization Unit ${sortIcon('name')}
+                            </button>
                         </th>
-                        <th class="text-center" style="width: 100px;">Data</th>
-                        <th class="text-center" style="width: 90px; cursor: pointer;" onclick="app.sortCompletenessResults('compliance')">
-                            Compliance${sortIcon('compliance')}
+                        <th scope="col" class="text-center" style="width: 100px;">Data</th>
+                        <th scope="col" class="text-center" style="width: 120px;" aria-sort="${sortState('compliance')}">
+                            <button type="button" class="table-sort-btn" onclick="app.sortCompletenessResults('compliance')">
+                                Compliance ${sortIcon('compliance')}
+                            </button>
                         </th>
-                        <th class="text-center" style="width: 90px; cursor: pointer;" onclick="app.sortCompletenessResults('registered')">
-                            Registered${sortIcon('registered')}
+                        <th scope="col" class="text-center" style="width: 110px;" aria-sort="${sortState('registered')}">
+                            <button type="button" class="table-sort-btn" onclick="app.sortCompletenessResults('registered')">
+                                Registered ${sortIcon('registered')}
+                            </button>
                         </th>
-                        <th style="width: 140px;">AOC</th>
-                        <th class="text-center" style="width: 80px;">Status</th>
+                        <th scope="col" style="width: 140px;">AOC</th>
+                        <th scope="col" class="text-center" style="width: 80px;">Status</th>
                     </tr>
                 </thead>
                 <tbody>`;
@@ -3577,11 +3706,13 @@ class DHIS2SyncApp {
                 rowClass += ' table-warning';
             }
 
+            const checkboxLabel = this.escapeHtml(`Select ${ou.name || 'organization unit'}`);
             html += `
                 <tr class="${rowClass}" data-ou-id="${ou.id}" data-compliant="${ou.compliant}" data-mismatch="${ou.mismatch_type || ''}">
                     <td>
                         <input type="checkbox" class="form-check-input comp-row-check" value="${ou.id}"
                             ${isSelected ? 'checked' : ''} 
+                            aria-label="${checkboxLabel}"
                             onchange="app.toggleCompletenessSelection('${ou.id}', this.checked)">
                     </td>
                     <td>
@@ -4002,6 +4133,58 @@ class DHIS2SyncApp {
     }
 
     /**
+     * Accessible confirmation dialog
+     */
+    confirmAction({ title = 'Confirm action', message, confirmLabel = 'Confirm', cancelLabel = 'Cancel', confirmVariant = 'primary' } = {}) {
+        return new Promise((resolve) => {
+            const modalId = `confirm-modal-${Date.now()}`;
+            const container = document.createElement('div');
+            container.className = 'modal fade';
+            container.id = modalId;
+            container.tabIndex = -1;
+            container.innerHTML = `
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">${this.escapeHtml(title)}</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p class="mb-0">${this.escapeHtml(message || 'Are you sure?')}</p>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">${this.escapeHtml(cancelLabel)}</button>
+                            <button type="button" class="btn btn-${confirmVariant}" id="${modalId}-confirm">${this.escapeHtml(confirmLabel)}</button>
+                        </div>
+                    </div>
+                </div>`;
+
+            document.body.appendChild(container);
+            const modal = new bootstrap.Modal(container);
+            let resolved = false;
+
+            const cleanup = () => {
+                container.remove();
+            };
+
+            container.querySelector(`#${modalId}-confirm`).addEventListener('click', () => {
+                resolved = true;
+                resolve(true);
+                modal.hide();
+            });
+
+            container.addEventListener('hidden.bs.modal', () => {
+                if (!resolved) {
+                    resolve(false);
+                }
+                cleanup();
+            });
+
+            modal.show();
+        });
+    }
+
+    /**
      * Show add profile form
      */
     showAddProfileForm() {
@@ -4416,7 +4599,13 @@ class DHIS2SyncApp {
      * Delete a profile
      */
     async deleteProfile(profileId, profileName = '') {
-        if (!window.confirm(`Are you sure you want to delete "${profileName || 'this profile'}"?`)) {
+        const confirmed = await this.confirmAction({
+            title: 'Delete profile',
+            message: `Delete "${profileName || 'this profile'}"? This cannot be undone.`,
+            confirmLabel: 'Delete',
+            confirmVariant: 'danger'
+        });
+        if (!confirmed) {
             return;
         }
 

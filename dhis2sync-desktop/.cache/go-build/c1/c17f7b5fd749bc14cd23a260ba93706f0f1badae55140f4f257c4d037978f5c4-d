@@ -1,0 +1,5 @@
+./audit_mapping.go
+./connection_profile.go
+./organisation_unit.go
+./scheduled_job.go
+./task_progress.go

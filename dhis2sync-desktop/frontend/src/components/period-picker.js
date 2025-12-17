@@ -1,4 +1,5 @@
 import { generatePeriods, generatePeriodsBetween } from '../utils/periods';
+import { toast } from '../toast';
 
 let pickerCounter = 0;
 
@@ -28,6 +29,15 @@ export class PeriodPicker {
             });
         }
         this.renderSelected();
+        if (this.selectedContainer) {
+            this.selectedContainer.addEventListener('click', (event) => {
+                const button = event.target.closest('[data-period-remove]');
+                if (button) {
+                    event.preventDefault();
+                    this.removePeriod(button.getAttribute('data-period-remove'));
+                }
+            });
+        }
         this.renderCalendar();
     }
 
@@ -101,13 +111,13 @@ export class PeriodPicker {
         if (!startInput || !endInput) return;
 
         if (!startInput.value || !endInput.value) {
-            alert('Please select both start and end dates');
+            toast.warning('Select both start and end dates to add a custom range.');
             return;
         }
 
         const periods = generatePeriodsBetween(this.periodType, startInput.value, endInput.value);
         if (!periods.length) {
-            alert('No periods found for the selected range');
+            toast.info('No periods match the selected range.');
             return;
         }
         periods.forEach(period => this.addPeriod(period));
@@ -144,14 +154,10 @@ export class PeriodPicker {
             <span class="badge bg-primary me-2 mb-2 d-inline-flex align-items-center" style="font-size: 0.9rem; padding: 0.4rem 0.65rem;">
                 ${period.name || period.id}
                 <button type="button" class="btn-close btn-close-white ms-2" style="font-size: 0.7rem;"
-                    onclick="document.dispatchEvent(new CustomEvent('${this.idPrefix}-remove', { detail: '${period.id}' }))"
+                    data-period-remove="${period.id}"
                     aria-label="Remove ${period.id}"></button>
             </span>
         `).join('');
-
-        document.addEventListener(`${this.idPrefix}-remove`, (event) => {
-            this.removePeriod(event.detail);
-        }, { once: true });
     }
 
     notifyChange() {

@@ -109,8 +109,20 @@
 }
 
 .btn:disabled {
-    opacity: 0.7;
+    opacity: 1;
     cursor: not-allowed;
+    background-color: var(--surface-200);
+    color: var(--text-secondary);
+    border-color: var(--surface-border);
+    box-shadow: none;
+}
+
+.btn-primary:disabled,
+.btn-success:disabled,
+.btn-outline-primary:disabled {
+    background-color: var(--surface-300);
+    border-color: var(--surface-border);
+    color: var(--text-main);
 }
 
 .btn-primary {
@@ -197,6 +209,70 @@
     border-color: var(--primary);
     box-shadow: 0 0 0 3px var(--primary-light);
     outline: none;
+}
+
+.form-check-input {
+    width: 1.15rem;
+    height: 1.15rem;
+    border: 2px solid rgba(15, 23, 42, 0.75);
+    border-radius: 0.35rem;
+    cursor: pointer;
+    transition: var(--transition-base);
+    background-color: #eef2ff;
+    box-shadow: inset 0 1px 1px rgba(15, 23, 42, 0.18), 0 0 0 2px rgba(255, 255, 255, 0.65);
+    accent-color: var(--primary);
+}
+
+.form-check-input:hover {
+    border-color: var(--primary-hover);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.form-check-input:checked {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+
+.form-check-input:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.form-check-label {
+    cursor: pointer;
+}
+
+.table-sort-btn {
+    border: none;
+    background: transparent;
+    color: inherit;
+    font-weight: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0;
+}
+
+.table-sort-btn:focus-visible {
+    outline: 2px solid var(--primary);
+    border-radius: 0.25rem;
+}
+
+.sort-icon {
+    font-size: 0.8rem;
+}
+
+.empty-state {
+    padding: 2rem;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.empty-state i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
 }
 
 .form-label {

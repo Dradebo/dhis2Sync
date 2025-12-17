@@ -359,6 +359,15 @@ func (a *App) GetDatasetInfo(profileIDRaw interface{}, datasetID string, sourceO
 
 // StartTransfer initiates a data transfer operation
 func (a *App) StartTransfer(req transfer.TransferRequest) (string, error) {
+	if req.IncludeDescendants && len(req.OrgUnitIDs) > 0 {
+		expanded, err := a.transferService.ExpandOrgUnits(req.ProfileID, "source", req.OrgUnitIDs)
+		if err != nil {
+			return "", fmt.Errorf("failed to expand selected organisation units: %w", err)
+		}
+		req.OrgUnitIDs = expanded
+		req.IncludeDescendants = false
+	}
+
 	// Validate request
 	if err := transfer.ValidateTransferRequest(&req); err != nil {
 		return "", fmt.Errorf("validation failed: %w", err)

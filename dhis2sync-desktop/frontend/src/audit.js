@@ -165,6 +165,12 @@ export class AuditModule {
                             </div>
                         </div>
 
+                        <div class="mt-3" id="audit-resolved-log" style="display: none;">
+                            <h6 class="mb-1">Manual mappings saved</h6>
+                            <div class="text-muted small mb-2">New mappings are stored for this profile and applied automatically in future transfers.</div>
+                            <div id="audit-resolved-items" class="d-flex flex-column gap-2"></div>
+                        </div>
+
                         <div class="d-flex justify-content-end mt-3">
                             <button class="btn btn-success" onclick="window.auditModule.applyResolutions()">
                                 <i class="bi bi-check-lg me-1"></i>Apply Resolutions & Proceed
@@ -306,13 +312,13 @@ export class AuditModule {
         const datasetID = document.getElementById('audit_dataset_id').value;
 
         if (!datasetID) {
-            alert("Please select a dataset");
+            toast.warning('Select a dataset before running an audit.');
             return;
         }
 
         const periods = this.getSelectedPeriods();
         if (periods.length === 0) {
-            alert("Please select at least one period");
+            toast.warning('Select at least one period to audit.');
             return;
         }
         this.selectedPeriods = periods;
@@ -329,7 +335,7 @@ export class AuditModule {
             this.pollProgress();
         } catch (err) {
             console.error(err);
-            alert("Failed to start audit: " + err);
+            toast.error(`Failed to start audit: ${err}`);
             this.resetUI();
         }
     }
@@ -347,7 +353,7 @@ export class AuditModule {
                     this.showResults(progress.results);
                 } else if (progress.status === 'failed') {
                     clearInterval(this.pollInterval);
-                    alert("Audit failed: " + progress.message);
+                    toast.error(`Audit failed: ${progress.message || 'Unknown error'}`);
                     this.resetUI();
                 }
             } catch (err) {
@@ -536,6 +542,25 @@ export class AuditModule {
         this.renderMissingCOCs(this.auditResults.missing_cocs || []);
     }
 
+    logManualResolution(itemType, sourceId, destName) {
+        const logContainer = document.getElementById('audit-resolved-log');
+        const list = document.getElementById('audit-resolved-items');
+        if (!logContainer || !list) return;
+        logContainer.style.display = 'block';
+        const badge = itemType === 'orgUnit' ? 'Org Unit' : 'COC';
+        const safeDest = this.safeText(destName || '');
+        const entry = document.createElement('div');
+        entry.className = 'alert alert-success mb-0 py-2 px-3 d-flex justify-content-between align-items-center';
+        entry.innerHTML = `
+            <span><span class="badge bg-primary me-2">${badge}</span><code>${this.safeText(sourceId)}</code> → <strong>${safeDest || 'Unknown'}</strong></span>
+            <small class="text-muted">Saved</small>
+        `;
+        list.prepend(entry);
+        while (list.childElementCount > 5) {
+            list.lastElementChild?.remove();
+        }
+    }
+
     async resolveMissingItem(itemType, sourceId) {
         const key = this.getResolveKey(itemType, sourceId);
         const input = document.querySelector(`[data-resolve-input="${key}"]`);
@@ -554,7 +579,7 @@ export class AuditModule {
         }
 
         if (!this.app?.currentProfile) {
-            alert('No active profile selected.');
+            toast.error('No active profile selected. Select a connection profile first.');
             return;
         }
 
@@ -580,6 +605,7 @@ export class AuditModule {
             }
             input.value = '';
             this.markItemResolved(itemType, sourceId);
+            this.logManualResolution(itemType, sourceId, response.dest_name || response.dest_id);
             toast.success('Mapping saved. Future transfers will reuse this destination.');
         } catch (err) {
             console.error('Failed to resolve mapping:', err);
@@ -609,13 +635,15 @@ export class AuditModule {
         const datasetID = document.getElementById('audit_dataset_id').value;
 
         if (!datasetID) {
-            alert("Dataset context lost. Please restart audit.");
+            toast.error('Dataset context was lost. Re-run the audit to resolve.');
+            return;
+        }
+        if (!resolutions.length) {
+            toast.info('Select at least one action before proceeding to transfer.');
             return;
         }
 
-        if (!confirm(`Apply ${resolutions.length} resolutions and start transfer?`)) {
-            return;
-        }
+        toast.info(`Applying ${resolutions.length} resolution${resolutions.length === 1 ? '' : 's'} before starting transfer…`);
 
         // Show loading state
         const btn = document.querySelector('button[onclick="window.auditModule.applyResolutions()"]');
@@ -646,7 +674,7 @@ export class AuditModule {
 
         } catch (err) {
             console.error("Failed to start transfer:", err);
-            alert("Failed to start transfer: " + err);
+            toast.error(`Failed to start transfer: ${err}`);
             btn.disabled = false;
             btn.innerHTML = originalText;
         }
@@ -694,11 +722,11 @@ export class AuditModule {
 
                 if (progress.status === 'completed') {
                     clearInterval(this.pollInterval);
-                    alert("Transfer completed successfully!");
+                    toast.success('Transfer completed successfully.');
                     this.resetUI();
                 } else if (progress.status === 'failed') {
                     clearInterval(this.pollInterval);
-                    alert("Transfer failed: " + progress.message);
+                    toast.error(`Transfer failed: ${progress.message || 'Unknown error'}`);
                     this.resetUI();
                 }
             } catch (err) {
@@ -736,5 +764,14 @@ export class AuditModule {
 
         this.activeTaskID = null;
         this.auditResults = null;
+
+        const resolvedLog = document.getElementById('audit-resolved-log');
+        const resolvedItems = document.getElementById('audit-resolved-items');
+        if (resolvedLog) {
+            resolvedLog.style.display = 'none';
+        }
+        if (resolvedItems) {
+            resolvedItems.innerHTML = '';
+        }
     }
 }

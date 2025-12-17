@@ -504,6 +504,51 @@ export class OrgUnitTreePicker {
     }
 
     /**
+     * Get selected org units, optionally including all descendants for each selected parent
+     * @param {{ includeDescendants?: boolean }} options
+     * @returns {Promise<string[]>}
+     */
+    async getSelectedScope(options = {}) {
+        const includeDescendants = options.includeDescendants || false;
+        if (!includeDescendants) {
+            return this.getSelectedIds();
+        }
+
+        const expandedSelection = new Set(this.selectedIds);
+        for (const id of this.selectedIds) {
+            await this.collectDescendants(id, expandedSelection);
+        }
+        return Array.from(expandedSelection);
+    }
+
+    /**
+     * Recursively collect descendant org unit IDs into the provided accumulator set
+     * @param {string} parentId
+     * @param {Set<string>} accumulator
+     */
+    async collectDescendants(parentId, accumulator) {
+        if (!parentId) {
+            return;
+        }
+
+        let children = this.childrenCache.get(parentId);
+        if (!children) {
+            children = await this.loadChildren(parentId);
+        }
+
+        if (!children || children.length === 0) {
+            return;
+        }
+
+        for (const child of children) {
+            if (!accumulator.has(child.id)) {
+                accumulator.add(child.id);
+                await this.collectDescendants(child.id, accumulator);
+            }
+        }
+    }
+
+    /**
      * Update selection count display
      */
     updateSelectionCount() {

@@ -623,6 +623,9 @@ func buildTransferRequestFromPayload(payload map[string]interface{}) (transfer.T
 			req.AttributeOptionComboID = val
 		}
 	}
+	if val, ok := payload["include_descendants"].(bool); ok {
+		req.IncludeDescendants = val
+	}
 	if val, ok := payload["mark_complete"].(bool); ok {
 		req.MarkComplete = val
 	}

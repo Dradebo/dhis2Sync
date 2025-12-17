@@ -590,6 +590,11 @@ func (s *Service) performTransfer(taskID string, req TransferRequest) {
 		return
 	}
 
+	if len(req.OrgUnitIDs) > 0 && req.IncludeDescendants {
+		req.OrgUnitIDs = s.expandOrgUnitsWithClient(sourceClient, req.OrgUnitIDs)
+		req.IncludeDescendants = false
+	}
+
 	// Get user's root org unit from source instance
 	s.updateProgress(taskID, "running", 10, "Getting user's root organization unit...")
 	rootOU, err := s.GetUserRootOrgUnit(req.ProfileID, "source")
@@ -634,6 +639,7 @@ func (s *Service) performTransfer(taskID string, req TransferRequest) {
 		var err error
 
 		if len(req.OrgUnitIDs) > 0 {
+			log.Printf("[Transfer] Using %d selected org units for manual scope", len(req.OrgUnitIDs))
 			// User selected specific org units - use them directly
 			s.updateProgress(taskID, "running", currentPeriodProgress, fmt.Sprintf("Using %d selected org units for period %s...", len(req.OrgUnitIDs), period))
 			discoveredOUs, err = s.ResolveOrgUnitNames(req.ProfileID, "source", req.OrgUnitIDs)
@@ -1974,6 +1980,83 @@ func (s *Service) GetOrgUnitChildren(profileID string, sourceOrDest string, pare
 	}
 
 	return result.OrgUnits, nil
+}
+
+// ExpandOrgUnits expands the provided org units to include all descendants
+func (s *Service) ExpandOrgUnits(profileID string, sourceOrDest string, orgUnitIDs []string) ([]string, error) {
+	if len(orgUnitIDs) == 0 {
+		return []string{}, nil
+	}
+
+	db := database.GetDB()
+	var profile models.ConnectionProfile
+	if err := db.Where("id = ?", profileID).First(&profile).Error; err != nil {
+		return nil, fmt.Errorf("profile not found: %w", err)
+	}
+
+	client, err := s.getAPIClient(&profile, sourceOrDest)
+	if err != nil {
+		return nil, err
+	}
+
+	return s.expandOrgUnitsWithClient(client, orgUnitIDs), nil
+}
+
+// expandOrgUnitsWithClient walks every selected org unit and queues its descendants
+func (s *Service) expandOrgUnitsWithClient(client *api.Client, orgUnitIDs []string) []string {
+	if client == nil || len(orgUnitIDs) == 0 {
+		return orgUnitIDs
+	}
+
+	visited := make(map[string]bool, len(orgUnitIDs))
+	queue := make([]string, 0, len(orgUnitIDs))
+	queue = append(queue, orgUnitIDs...)
+	expanded := make([]string, 0, len(orgUnitIDs))
+
+	for len(queue) > 0 {
+		id := queue[0]
+		queue = queue[1:]
+		if id == "" || visited[id] {
+			continue
+		}
+
+		visited[id] = true
+		expanded = append(expanded, id)
+
+		resp, err := client.Get("api/organisationUnits.json", map[string]string{
+			"fields": "id",
+			"filter": fmt.Sprintf("parent.id:eq:%s", id),
+			"paging": "false",
+		})
+		if err != nil {
+			log.Printf("[OrgUnitExpand] Failed to fetch children for %s: %v", id, err)
+			continue
+		}
+
+		if !resp.IsSuccess() {
+			log.Printf("[OrgUnitExpand] Children fetch for %s returned HTTP %d", id, resp.StatusCode())
+			continue
+		}
+
+		var data struct {
+			OrganisationUnits []struct {
+				ID string `json:"id"`
+			} `json:"organisationUnits"`
+		}
+		if err := json.Unmarshal(resp.Body(), &data); err != nil {
+			log.Printf("[OrgUnitExpand] Failed to parse children for %s: %v", id, err)
+			continue
+		}
+
+		for _, child := range data.OrganisationUnits {
+			if child.ID == "" || visited[child.ID] {
+				continue
+			}
+			queue = append(queue, child.ID)
+		}
+	}
+
+	return expanded
 }
 
 // GetOrgUnitsByLevelBatch fetches all org units grouped by level in parallel

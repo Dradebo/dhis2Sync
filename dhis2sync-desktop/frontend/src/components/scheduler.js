@@ -379,7 +379,19 @@ export class SchedulerManager {
     }
 
     async deleteJob(id) {
-        if (!confirm('Are you sure you want to delete this job?')) return;
+        let confirmed = true;
+        if (window.app?.confirmAction) {
+            confirmed = await window.app.confirmAction({
+                title: 'Delete scheduled job',
+                message: 'This scheduled job will be permanently removed.',
+                confirmLabel: 'Delete job',
+                confirmVariant: 'danger'
+            });
+        } else {
+            toast.error('Confirmation service unavailable. Try again.');
+            confirmed = false;
+        }
+        if (!confirmed) return;
 
         try {
             await App.DeleteScheduledJob(id);

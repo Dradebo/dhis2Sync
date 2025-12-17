@@ -1,0 +1,5 @@
+./app.go
+./main.go
+_cgo_gotypes.go
+cgo_darwin.cgo1.go
+_cgo_import.go

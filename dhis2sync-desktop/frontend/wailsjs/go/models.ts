@@ -1618,6 +1618,7 @@ export namespace transfer {
 	    periods: string[];
 	    org_unit_selection_mode: string;
 	    org_unit_ids: string[];
+	    include_descendants: boolean;
 	    element_mapping: Record<string, string>;
 	    coc_mapping: Record<string, string>;
 	    resolutions: Resolution[];
@@ -1637,6 +1638,7 @@ export namespace transfer {
 	        this.periods = source["periods"];
 	        this.org_unit_selection_mode = source["org_unit_selection_mode"];
 	        this.org_unit_ids = source["org_unit_ids"];
+	        this.include_descendants = source["include_descendants"];
 	        this.element_mapping = source["element_mapping"];
 	        this.coc_mapping = source["coc_mapping"];
 	        this.resolutions = this.convertValues(source["resolutions"], Resolution);
