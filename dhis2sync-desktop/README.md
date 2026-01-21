@@ -76,6 +76,35 @@ wails build -platform windows/amd64       # Windows 64-bit
 wails build -platform linux/amd64         # Linux 64-bit
 ```
 
+#### macOS distributable bundle
+
+When you need an immediately sharable macOS `.app` without relying on the Wails packager, you can assemble the bundle manually:
+
+```bash
+# Build the binary (use a project-local Go cache to avoid macOS sandbox prompts)
+export GOCACHE=$PWD/.cache/go-build
+go build -buildvcs=false \
+  -tags desktop,wv2runtime.download,production \
+  -ldflags "-w -s" \
+  -o build/bin/dhis2sync-desktop
+
+# Create the .app structure and copy assets
+mkdir -p build/bin/dhis2sync-desktop.app/Contents/{MacOS,Resources}
+cp build/bin/dhis2sync-desktop build/bin/dhis2sync-desktop.app/Contents/MacOS/dhis2sync-desktop
+cp build/darwin/Info.plist build/bin/dhis2sync-desktop.app/Contents/Info.plist
+cp build/appicon.png build/bin/dhis2sync-desktop.app/Contents/Resources/appicon.png
+
+# Zip for distribution
+cd build/bin
+zip -r dhis2sync-desktop-macos.zip dhis2sync-desktop.app
+```
+
+Share `build/bin/dhis2sync-desktop-macos.zip` with end users. After unzipping, they can move `dhis2sync-desktop.app` into `/Applications` and (if necessary) clear the quarantine bit with:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/dhis2sync-desktop.app
+```
+
 ## Project Structure
 
 ```

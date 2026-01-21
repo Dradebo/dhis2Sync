@@ -10,10 +10,25 @@ __pycache__/
 venv/
 ENV/
 
-# Env files
+# Env / secrets (keep templates only)
 .env
 .env.*
 !.env.example
+.envrc
+*.env.local
+*.local
+*.local.*
+*.secret*
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.keystore
+*.jks
 
 # Databases
 app.db
@@ -26,6 +41,7 @@ build/
 dist/
 *.egg-info/
 .eggs/
+*.whl
 
 # Tests/coverage
 .pytest_cache/
@@ -46,6 +62,15 @@ logs/
 *.iml
 .DS_Store
 Thumbs.db
+.cursor/
+.fleet/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.old
+.env.backup
 
 # Scripts
 *.sh
@@ -62,17 +87,21 @@ Thumbs.db
 .augment/rules/byterover-rules.md
 CLAUDE_INTEGRATION_GUIDE.md
 deployment-info.txt
-*.txt
-!requirements.txt
+notes/**/*.txt
 
 # ===================================
 # Desktop App Specific (Wails/Go/JS)
 # ===================================
 
+# Desktop app caches
+dhis2sync-desktop/.cache/
+
 # Wails build artifacts
 dhis2sync-desktop/build/
 dhis2sync-desktop/frontend/dist/
 dhis2sync-desktop/frontend/node_modules/
+dhis2sync-desktop/frontend/.vite/
+dhis2sync-desktop/frontend/.eslintcache
 
 # Go
 dhis2sync-desktop/*.exe
@@ -87,6 +116,10 @@ package-lock.json
 yarn.lock
 .npm/
 .yarn/
+pnpm-lock.yaml
+*.tsbuildinfo
+coverage/
+coverage-*
 
 # ===================================
 # Data Files (LARGE FILES)
@@ -96,6 +129,9 @@ yarn.lock
 dataValueSets*.json
 *.json.gz
 *.csv.gz
+
+# Runtime/progress data
+PythonComplete/resume.json
 
 # Exclude data directories
 data/
@@ -109,3 +145,7 @@ tmp/
 # ===================================
 .gemini/
 .antigravity/
+
+# Local reports
+coc_mapping_verification.txt
+missing_metadata_report.txt
