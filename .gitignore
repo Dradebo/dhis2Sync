@@ -51,6 +51,8 @@ htmlcov/
 .tox/
 .mypy_cache/
 .ruff_cache/
+qa*.json
+qa*.csv
 
 # Logs
 *.log

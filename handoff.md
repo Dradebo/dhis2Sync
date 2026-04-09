@@ -1,0 +1,462 @@
+# Handoff
+
+## Date
+
+- April 8, 2026 (new ultrasound tracker created on QA and stage section alignment completed)
+- March 26, 2026 (event review rendering investigation and failed repair attempts logged)
+- March 25, 2026 (documentation package synchronized to latest live state)
+- March 24, 2026 (this handoff)
+- March 23, 2026 (aggregate recovery baseline)
+- March 13, 2026 (earlier tracker/survey work)
+
+## Project
+
+- Repo: `/Users/sean/Documents/GitHub/dhis2Sync`
+- Live QA instance: `https://dev-dhis2.seedglobalhealth.org`
+- Source of truth: live QA instance, not older local payloads
+
+## Current Status
+
+- April 8, 2026 current state:
+  - a new separate ultrasound tracker now exists on the live QA instance:
+    - program `lJj7Mehwwdg` `POC - Ultrasound Patient Tracker`
+    - tracked entity type `ixhzvloogMw` `POC - Ultrasound Patient`
+    - repeatable stage `dx45RwFv7CA` `Ultrasound Scan Visit`
+  - the original ultrasound event program remains untouched:
+    - program `Ks8KD6s1E2M`
+    - stage `VnJpYVszysY`
+  - tracker registration/search model now uses:
+    - `POCUS - Name`
+    - `POC - US Patient - Gravida`
+    - `POC - US Patient - Parity`
+    - `POC - US Patient - Address`
+    - `POCUS - Age`
+    - `POC - US Patient - Composite key`
+  - tracker stage `dx45RwFv7CA` now has `21` linked program stage data elements and `7` persisted sections
+  - ultrasound event data has now been ported into the new tracker on QA:
+    - `19` TEIs
+    - `19` enrollments
+    - `19` repeatable scan events
+  - tracker landing behavior note:
+    - the ultrasound tracker initially opened into search without a visible front-page line list
+    - this was later corrected on QA by the user
+    - if the issue appears again, check the program's front-page list behavior before assuming the tracker data is missing
+  - tracker section grouping was aligned to the live ultrasound event-stage structure, excluding only patient demographics because those fields moved to TEAs:
+    - `Scanner Details`
+    - `Pregnancy details`
+    - `Scan Details`
+    - `Complications Found on Ultrasound`
+    - `Management of complications identified`
+    - `Other information`
+    - `Comments`
+  - important DHIS2 behavior discovered during this work:
+    - `ProgramStageSection` dry-run is not safe on this instance
+    - a section import sent with `dryRun=true` persisted test sections during diagnosis
+    - section changes should therefore be treated as backup-first, apply-only operations with direct post-write verification
+  - accountability artifacts for this tracker leg:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_section_repair_backup_2026-04-08T10-45-03Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_section_repair_payload_2026-04-08T10-45-03Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_section_repair_apply_2026-04-08T10-45-03Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_direct_repair_report_2026-04-08T10-34-32Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_port_backup_2026-04-08T11-03-57Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_port_apply_2026-04-08T11-03-57Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_port_plan_2026-04-08T11-06-36Z.json`
+
+- March 26, 2026 current state:
+  - Q1 dummy data was seeded for non-tracker tools at Bo Government Hospital `GZhFMFsLCxH`.
+  - aggregate analytics were later refreshed manually by the user and are considered fine for now.
+  - the remaining blocker is saved-event review rendering for non-qualitative event programs.
+  - qualitative surveys remain the only event programs where saved review state appears acceptable.
+  - non-qualitative event data is actually being saved in DHIS2:
+    - Quantitative Patient event `UzH765SsdcU` has `41` saved `dataValues`
+    - Quantitative Midwife event `hMbhMgAHBhv` has `32` saved `dataValues`
+    - IPDCF event `wWm1MeAgNFc` has `47` saved `dataValues`
+    - Course Assessment events `MOOYbhcaUwY` and `UapeBizNqIE` both have saved `dataValues`
+  - the unresolved defect is presentation in Capture review mode:
+    - checkbox/radio/Likert proxy controls still render as if blank or inert until `Edit event` is opened
+    - this makes saved events look empty or ambiguous even though the API proves values are stored
+  - root-cause findings from live Capture on March 26, 2026:
+    - review mode renders the true stored answer inside the native DHIS2 `entryfield` container
+    - Capture review mode does not run the custom form JS that powers the proxy widgets
+    - review-specific CSS and later inline-hide attempts were not honored reliably for those proxy widgets
+    - edit mode does run the custom JS, so the proxy controls visibly hydrate there
+  - current conclusion:
+    - this is not fake proxy data and not a save-through defect anymore
+    - it is a structural review-rendering problem caused by shipping decorative proxy widgets in HTML that review mode cannot reconcile
+
+- Event-program custom forms were the main live focus on March 24, 2026.
+  - qualitative surveys were left alone after reaching an accepted state.
+  - quantitative survey duplicate stages were removed from live programs:
+    - Quantitative Midwife program `qd0vN0vV8G1` now keeps only active stage `x1b6OtRwhHp`
+    - Quantitative Patient program `fkKwvjpL9lL` now keeps only active stage `u8uTN2UL2cC`
+  - event-program custom forms were republished to use real stage-attached DHIS2 inputs instead of broken placeholder-only markers.
+  - Course Assessment `uqS5woWHHXe`, IPDCF `i0YZ6nO0lVd`, Quantitative Midwife `iAx3uBlZHss`, and Quantitative Patient `SqSumwABrtB` are the forms touched most recently.
+  - IPDCF stage `tT75nSXNpoz` was missing the entire question `9` tail in stage metadata during iterative repairs.
+    - the stage now has `63` linked data elements again.
+    - question `9` yes/no plus all `9c` scan-location and management fields are reattached on live.
+  - quantitative section headers were softened on live:
+    - `Confidence`
+    - `Findings Identified`
+    - `Barriers`
+    - `Previous Pregnancy Conditions`
+  - quantitative question numbering/order still needs one deliberate tool-based cleanup pass. Do not assume it is finished.
+  - browser-level persistence testing on March 24, 2026 confirmed the problem had shifted from appearance to widget write-through:
+    - Quantitative Midwife custom controls now write to real DHIS2 event values after the latest script repair and republish.
+    - Course Assessment custom Likert controls still do not persist through save.
+    - IPDCF still needs one clean browser re-test after the latest republish to confirm question `9` persistence and reveal/hide behavior.
+  - the current event-form repair script now binds visible custom controls programmatically instead of relying on inline `onchange` handlers, because Capture strips those inline handlers from the rendered DOM.
+
+- Aggregate datasets and custom forms are now recovered and usable on the live QA instance (March 23, 2026):
+  - datasets `cvbuXhPaoXv` (Maternity Ward Logbook) and `kiRLtIkWxiT` (Ultrasound Logbook) had their `dataSetElements`
+    and section `dataElements` links wiped on the live instance during iterative metadata work.
+  - the Aggregate Data Entry app then crashed with:
+    - `TypeError: Cannot read properties of undefined (reading 'id')`
+  - dataset structure has since been restored and both datasets are back on `46` facility-level org units.
+  - MWLB custom form `imVxeoNYbsK` is now in an accepted state.
+  - USLB custom form `X8MJWt6fcjM` is now rebuilt to a compact single-matrix layout that preserves the current live
+    March 23 metadata model and location-specific ANC/MW cells.
+
+- Live verification on March 23, 2026 established a new source-of-truth baseline for tracker and event programs:
+  - restore-safe backup captured for event-program scope:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_program_restore_safe_backup_2026-03-23T18-05-13Z.json`
+  - consolidated live assessment written to:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/pocus-live-program-assessment-2026-03-23.md`
+  - active event-program custom forms still appear structurally intact for:
+    - Course Assessment
+    - IPDCF
+    - Qualitative Midwife Survey
+    - Qualitative Patient Survey
+    - active Quantitative Midwife stage `x1b6OtRwhHp`
+    - active Quantitative Patient stage `u8uTN2UL2cC`
+  - the duplicate-stage issue that was live on March 23 has been cleaned up on March 24:
+    - removed stale stage `ineqolLMBO2`
+    - removed stale stage `HN7mWOm3liV`
+  - tracker program currently reads back differently from the March 13, 2026 handoff:
+    - all three tracker stages currently read back without linked `dataEntryForm` objects
+    - tracker still has real live data:
+      - `27` completed `Course progress` events
+      - `23` completed `POC - OSCE Evaluation` events
+      - `0` live `POC - Test` events
+  - the ultrasound event program is now confirmed as fresh scope, not part of the older custom-form repair history:
+    - program `Ks8KD6s1E2M`
+    - stage `VnJpYVszysY`
+    - `26` stage data elements
+    - `8` program stage sections
+    - `1` live event with values
+    - no linked `dataEntryForm`
+    - should be treated as a fresh layout/design decision rather than an automatic rollback target
+- Private dashboards are live for the current user:
+  - `POC - Training Outcomes`
+  - `POC - Clinical Record Review`
+  - `POC - Survey Findings`
+  - `POC - Facility Logbook Review`
+
+## Read This First
+
+- Latest consolidated live assessment:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/pocus-live-program-assessment-2026-03-23.md`
+- Primary technical handoff:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-pocus-program-rules-indicators.md`
+- Operational checklist:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/live-status-checklist.md`
+- Session QA runbook:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/pocus-final-leg-qa-runbook.md`
+
+## What Changed Most Recently
+
+- April 8, 2026 ultrasound tracker creation + alignment:
+  - assessed the live ultrasound event program and confirmed it should remain untouched while a separate tracker is introduced
+  - created a new ultrasound tracker shell on QA:
+    - program `lJj7Mehwwdg`
+    - tracked entity type `ixhzvloogMw`
+    - repeatable scan stage `dx45RwFv7CA`
+  - reused existing TEAs where available to avoid duplication:
+    - `RfWNHJjZirX` `POCUS - Name`
+    - `ulCIV0LTRgR` `POCUS - Age`
+  - created only the additional ultrasound-specific TEAs needed for the new tracker:
+    - `yscVMd9U54I` `POC - US Patient - Gravida`
+    - `pn4yS4cYlmf` `POC - US Patient - Parity`
+    - `B3xiIToPsRD` `POC - US Patient - Address`
+    - `z4V6bt4pWwO` `POC - US Patient - Composite key`
+  - repaired the stage associations after the initial shell create so the new tracker now has:
+    - `6` tracked entity attributes linked at both TET and program level
+    - `21` scan-stage DE links
+  - aligned the tracker stage section grouping to the event-stage guide:
+    - moved `POC - US New Finding?` back under `Complications Found on Ultrasound`
+    - moved `POC - US First scan in pregnancy` back under `Other information`
+    - kept only `Gestational age` in `Pregnancy details` because `Gravida` and `Parity` are TEAs in the tracker
+    - intentionally omitted `Patient Demographics` from the stage because patient identity fields are registration attributes now
+  - added/updated local scripts for this leg:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/build_pocus_ultrasound_tracker_program.py`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/repair_pocus_ultrasound_tracker_sections.py`
+  - important instance-specific caution:
+    - do not trust `ProgramStageSection` dry-run semantics on this instance
+    - verify by direct readback from both:
+      - `programStages/{id}.json?fields=...programStageSections...`
+      - `programStageSections.json?filter=programStage.id:eq:{id}`
+  - ported current ultrasound event data into the new tracker using:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/port_pocus_ultrasound_events_to_tracker.py`
+  - migration outcome on QA:
+    - source events read: `19`
+    - TEIs created: `19`
+    - enrollments created: `19`
+    - scan events created: `19`
+    - post-port readback: `19` TEIs and `19` tracker events
+  - after porting, the ultrasound tracker landing behavior was corrected so the enrollment line list is visible when opening the tracker rather than dropping directly into search-only behavior
+  - hardened the migration script after live import so no-op rerun planning now correctly reports:
+    - `0` TEIs to create
+    - `0` enrollments to create
+    - `0` events to create
+  - important API nuance discovered during migration hardening:
+    - legacy `trackedEntityInstances.json` and `enrollments.json` on this instance can return empty objects when a `fields=` projection is used
+    - safer rerun detection uses the unprojected legacy readback endpoints instead
+
+- March 26, 2026 event review rendering investigation:
+  - verified live saved-event payloads directly through the API for Quantitative Patient, Quantitative Midwife, IPDCF, and Course Assessment
+  - confirmed that non-qualitative event values persist in DHIS2 even when saved-event review looks wrong
+  - republished in-scope event forms multiple times while testing review-mode fixes in:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/repair_in_scope_event_forms.py`
+  - attempted repair strategies included:
+    - review-mode value summaries appended near proxy widgets
+    - review-mode CSS overrides to unhide the native stored-answer container
+    - CSS-only attempts to hide proxy controls in review mode
+    - inline-style attempts to hide proxy controls by default and re-enable them in edit-mode JS
+  - these attempts did not fully close the issue because Capture review mode appears to strip or ignore the mechanisms used to control those proxies
+  - the most recent live accountability artifacts for this failed repair leg are:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_backup_2026-03-26T10-23-36Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-23-45Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_backup_2026-03-26T10-21-04Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-21-13Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_backup_2026-03-26T10-19-40Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-19-49Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_backup_2026-03-26T10-04-01Z.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-04-10Z.json`
+  - representative browser evidence was captured in Downloads during this session:
+    - `/Users/sean/Downloads/qps-event-review-opened-2026-03-26T10-00-58-952Z.png`
+    - `/Users/sean/Downloads/qps-edit-opened-2026-03-26T10-01-56-844Z.png`
+    - `/Users/sean/Downloads/qps-review-after-login-post-publish-2026-03-26T10-05-46-737Z.png`
+    - `/Users/sean/Downloads/course-review-current-check-2026-03-26T10-15-15-736Z.png`
+  - the next session should not spend time re-proving persistence; that is already established
+
+- March 25, 2026 documentation finalization sync:
+  - updated the formal documentation package to reflect the March 23-24 live state rather than stopping at March 13
+  - refreshed `docs/pocus-documentation/end-of-assignment-report.md`
+  - refreshed `docs/pocus-documentation/README.md`
+  - refreshed `docs/live-status-checklist.md`
+
+- March 24, 2026 tracker/event-form live cleanup:
+  - removed stale duplicate stages from both quantitative survey programs
+  - repaired event-form field attachments so live forms use stage-attached inputs again
+  - restored Course Assessment and both quantitative surveys away from broken placeholder-only states
+  - qualitative forms were intentionally left alone once they were accepted
+  - stripped visible `Midwife:` / `Patient:` scheme prefixes from the quantitative question text
+  - cleaned section headers on quantitative forms:
+    - `Confidence`
+    - `Findings Identified`
+    - `Barriers`
+    - `Previous Pregnancy Conditions`
+  - restored the IPDCF question `9` metadata tail to the live stage:
+    - `N1S9F9bfIST`
+    - `UxKnKEaTE2G`
+    - `t2HGLwwv1t4`
+    - `cxjKNvQ1hd9`
+    - `GthOFPrBAV0`
+    - `Py5iuZBDG1x`
+    - `P5Sk8gU2EQ2`
+    - `ZQGIgGjInHl`
+    - `xNvPJ34bxB0`
+    - `YXO6rU5Pdal`
+    - `MPGxINKBc4t`
+    - `hSSHkD4IwBJ`
+    - `sAk1WaAYwJo`
+    - `zHnSCNyjylc`
+    - `SRXG1bxZzsA`
+  - republished the IPDCF live form from the archived working layout so the bottom sections are no longer just headings with no fields
+  - current live verification after the March 24 repair:
+    - IPDCF `i0YZ6nO0lVd`: `63` attached stage fields
+    - Quantitative Midwife `iAx3uBlZHss`: `44` attached stage fields
+    - Quantitative Patient `SqSumwABrtB`: `52` attached stage fields
+  - most recent repair scripts for this leg:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/repair_event_form_labels_and_guidance_live.py`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/repair_ipdcf_and_quant_wording_live.py`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/repair_in_scope_event_forms.py`
+  - March 24, 2026 event-form persistence repair:
+    - republished in-scope event forms multiple times while moving from id-only fixes to actual widget-to-DHIS2 write-through fixes
+    - Quantitative Midwife browser QA now proves real save behavior for option-set controls:
+      - visible selection for `lUsnyJGT4nm` persisted to the event API on `mxtsQEoZZlh`
+    - Course Assessment remains open:
+      - visible custom Likert state can be changed in-browser, but event `UapeBizNqIE` still does not retain a saved `dataValue`
+    - a restore snapshot was captured before proof testing and reapplied afterward so QA events were not left dirty
+
+- March 23, 2026 aggregate recovery + form rebuild (live):
+  - restored aggregate dataset structure (`dataSetElements` + section `dataElements`) from backup
+  - repaired dataset org unit attachment so both aggregate datasets are back on `46` facility-level org units
+  - rebuilt aggregate custom form HTML as a hybrid restore:
+    - layout structure from the March 11 benchmark forms
+    - current live metadata model from March 23
+  - MWLB was simplified and accepted
+  - USLB was iterated to a compact single-table matrix:
+    - no card-grid layout
+    - referral to hospital moved to the top in question 2 and question 5
+    - distinct ANC/MW cells preserved where locations differ
+  - a beta Data Entry spot check confirmed the ultrasound form loads in the aggregate beta app for Mbale Regional Referral Hospital / 2026 February
+  - `rebuild_aggregate_custom_forms_hybrid.py` is now the primary aggregate form recovery script
+
+- March 23, 2026 live verification and handoff refresh:
+  - ran a fresh read-only live snapshot against the QA instance
+  - ran broad API-only QA:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/qa_summary.json`
+    - `/Users/sean/Documents/GitHub/dhis2Sync/qa_details.json`
+  - captured restore-safe event-program backup with sharing and object bodies:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_program_restore_safe_backup_2026-03-23T18-05-13Z.json`
+  - documented that the quantitative survey duplicate-stage issue is still live
+  - documented that tracker stages currently do not read back with linked `dataEntryForm` objects
+  - documented that the ultrasound event program is fresh scope and currently uses section-based default stage rendering
+  - wrote a consolidated assessment for tracker + event programs:
+    - `/Users/sean/Documents/GitHub/dhis2Sync/docs/pocus-live-program-assessment-2026-03-23.md`
+
+## Known Open Items
+
+- Non-qualitative event-program review rendering is still broken in Capture.
+  - affected scope:
+    - Quantitative Patient
+    - Quantitative Midwife
+    - IPDCF
+    - Course Assessment
+  - symptom:
+    - saved events look blank or visually ambiguous for radio/checkbox/Likert-backed questions until `Edit event` is opened
+  - confirmed non-issue:
+    - the underlying event `dataValues` are being saved
+  - do not continue trying small CSS patches first.
+  - the next viable engineering move is structural:
+    - stop shipping proxy checkbox/radio/Likert widgets as static review-mode HTML
+    - rebuild these forms so proxy controls are created only when edit-mode JS runs, or replace the custom proxy pattern with native DHIS2-compatible rendering that survives both review and edit
+  - first investigation target next session:
+    - take one quantitative form row and refactor it to render stored value only in review mode and interactive proxy only in edit mode, then generalize that pattern across the four forms
+
+- Quantitative survey numbering/order is still not fully aligned to the tool wording.
+  - current live forms are structurally usable again, but the next pass should be a deliberate tool-to-live reconciliation of numbering and grouping.
+  - do not start from scratch; start from current live HTML and the tool text in `docs/seed-extracted/from-downloads/POCUS-Quantitative Midwife Survey.txt` and `docs/seed-extracted/from-downloads/POCUS-Quantitative Patient Survey.txt`.
+- Quantitative Midwife persistence is now proven for the repaired custom controls, but Quantitative Patient still needs the same explicit save/reopen proof.
+- Course Assessment still has a functional write-through defect.
+  - the visible `ca_*` radio layer is present, but the underlying event value is not persisting on save.
+  - continue from `repair_in_scope_event_forms.py`; do not restart from older archived HTML assumptions.
+- IPDCF now has the missing fields back, but browser-side QA is still needed to confirm:
+  - question `9` yes/no actually persists through save
+  - question `9` subordinate rows reveal/hide correctly in the DHIS2 event app
+- Maternity Ward Logbook is queued for its next pass:
+  - use the updated tool in Downloads
+  - align existing DEs rather than inventing new ones unless required
+  - replicate the ultrasound-style modular table separation in the MWLB form
+- Ultrasound Logbook is close but still needs one final visual/layout confirmation on the live instance after the recent `Q1/Q2/Q3` restructuring and compact-grid work.
+
+- Aggregate entry app still needs one final end-to-end save smoke test post-recovery:
+  - enter 1 non-dummy value in each aggregate tool
+  - save, reopen, confirm persistence
+  - confirm Data Visualizer / analytics can see the imported and newly entered data
+- Dashboards: at least 2 referenced visualizations are present but missing configuration and need to be rebuilt or reconfigured:
+  - `OK7Oc8zflvl` `POC - Training Outcomes - Mean score improvement`
+  - `tRU1stBoC77` `POC - Training Outcomes - Trainees with score improvement`
+
+- Tracker and event-program customization leg still needs disciplined scoped mutation:
+  - tracker stages still need fresh object-level investigation because current live readback does not match the March 13 tracker form assumptions
+  - ultrasound event program needs an explicit product decision:
+    - keep section-based default rendering
+    - or design and introduce a curated custom form
+  - any future fix touching visible labels, section names, question order, layout, or form HTML requires explicit approval in-thread after fresh scoped backup
+- Capture-side browser QA is still needed for:
+  - tracker indicator visibility during data entry
+  - tracker test form behavior if tracker custom forms are meant to remain live
+  - tracker OSCE comment save behavior if tracker custom forms are meant to remain live
+  - ultrasound event-stage usability under default section rendering
+- Tracker pre/post improvement model is implemented, but current live tracker test data is still insufficient to populate the new improvement tiles yet.
+- Broader spec-to-live reconciliation remains unfinished for qualitative programs and some aggregate indicator ambitions.
+- The visible `POCUS` to `POC` rename pass was completed on March 13, 2026.
+
+## Key Scripts
+
+- `/Users/sean/Documents/GitHub/dhis2Sync/pocus_live_snapshot.py` (read-only live snapshot)
+- `/Users/sean/Documents/GitHub/dhis2Sync/pocus_restore_aggregate_datasets_from_backup.py` (restore aggregate dataset structure)
+- `/Users/sean/Documents/GitHub/dhis2Sync/pocus_restore_aggregate_custom_forms_from_backup.py` (rollback aggregate custom form HTML without touching datasets)
+- `/Users/sean/Documents/GitHub/dhis2Sync/pocus_repair_forms_and_ou.py` (form rebuild; now safer defaults for live)
+- `/Users/sean/Documents/GitHub/dhis2Sync/repair_aggregate_dataset_ous.py` (repair aggregate dataset org unit attachment)
+- `/Users/sean/Documents/GitHub/dhis2Sync/rebuild_aggregate_custom_forms_hybrid.py` (current hybrid aggregate form rebuild)
+- `/Users/sean/Documents/GitHub/dhis2Sync/rebuild_tracker_forms.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/poc_create_tracker_indicators.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/patch_tracker_osce_comments_and_indicator_display.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/rebuild_quantitative_forms.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/repair_event_form_labels_and_guidance_live.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/repair_ipdcf_and_quant_wording_live.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/repair_in_scope_event_forms.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/build_pocus_dashboards.py`
+- `/Users/sean/Documents/GitHub/dhis2Sync/enhance_tracker_pre_post_model.py`
+
+## Key Artifacts
+
+- Aggregate dataset structure backup (good reference):
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_dataset_backup_2026-03-23T14-50-08Z.json`
+- Aggregate dataset OU repair accountability:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_dataset_ou_repair_accountability_2026-03-23T16-14-38Z.json`
+- Aggregate form backup before latest apply:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_hybrid_form_backup_pre_apply_2026-03-23T17-41-54Z.json`
+- Aggregate form preview for latest live state:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_hybrid_form_preview_2026-03-23T17-41-54Z.json`
+- Aggregate form accountability for latest live state:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_hybrid_form_rebuild_accountability_2026-03-23T17-41-54Z.json`
+- Quantitative duplicate-stage cleanup:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/quantitative_duplicate_stage_cleanup_2026-03-24T12-21-22Z.json`
+- Event-form empty-entry backup:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_forms_empty_entry_backup_2026-03-24T12-28-33Z.json`
+- Event-form marker restore:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_form_marker_restore_result_2026-03-24T12-57-47Z.json`
+- Event-form input repair:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_form_input_repair_result_2026-03-24T13-13-35Z.json`
+- Event-form structure/layout repair:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_form_layout_repair_result_2026-03-24T13-51-04Z.json`
+- Quantitative label/IPDCF guidance pass:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_form_label_guidance_result_2026-03-24T14-10-18Z.json`
+- IPDCF stage restore + quantitative header wording cleanup:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/ipdcf_quant_repair_result_2026-03-24T14-27-06Z.json`
+- In-scope event-form repair results:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-23-45Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-21-13Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-19-49Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-26T10-04-10Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-24T17-09-18Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-24T17-13-19Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-24T17-15-43Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-24T17-22-17Z.json`
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/in_scope_event_forms_result_2026-03-24T17-24-45Z.json`
+- Event restore snapshot used for browser proof and cleanup:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/live_event_restore_snapshot_2026-03-24T17-10Z.json`
+- Final-leg QA results:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/pocus-final-leg-qa-results-2026-03-23.md`
+- Consolidated tracker + event-program assessment:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/pocus-live-program-assessment-2026-03-23.md`
+- Restore-safe event-program backup:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_program_restore_safe_backup_2026-03-23T18-05-13Z.json`
+- Broad QA summary:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/qa_summary.json`
+- Broad QA details:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/qa_details.json`
+
+- Tracker indicator create result:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_program_indicator_create_2026-03-12T12-24-33Z.json`
+- Tracker OSCE comments and indicator display result:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osce_comments_and_indicator_display_result_2026-03-12T12-43-49Z.json`
+- Tracker image-removal accountability:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_form_image_removal_accountability_2026-03-12T12-52-11Z.json`
+- Final-leg repair accountability:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_final_leg_repair_accountability_2026-03-13T08-50-49Z.json`
+- Dashboard final readback:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_dashboard_final_readback_2026-03-13T12-03-00Z.json`
+- Tracker pre/post model readback:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_prepost_model_readback_2026-03-13T12-41-00Z.json`
+- Remaining visible-text cleanup accountability:
+  - `/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/remaining_pocus_text_accountability_2026-03-13T21-08-26Z.json`
+
+## Suggested First Command
+
+```bash
+cd /Users/sean/Documents/GitHub/dhis2Sync && sed -n '1,260p' handoff.md
+```

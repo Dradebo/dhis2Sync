@@ -1,0 +1,27 @@
+{
+  "base_url": "https://dev-dhis2.seedglobalhealth.org/api",
+  "username": "sean.atibuni@gmail.com",
+  "password": "Seed@1234",
+  "prefix": "POCUS",
+  "naming": {
+    "prefix": "POCUS",
+    "severity": "BLOCKER",
+    "exempt_item_types": [
+      "ProgramStage"
+    ],
+    "exempt_item_ids": []
+  },
+  "program_uids": {
+    "quant_patient": "fkKwvjpL9lL",
+    "quant_midwife": "qd0vN0vV8G1",
+    "tracker": "l2ID8Y8XC3M"
+  },
+  "program_stage_uids": {
+    "patient": "u8uTN2UL2cC",
+    "midwife": "x1b6OtRwhHp"
+  },
+  "expected": {
+    "event_programs_min_stages": 1,
+    "event_programs_non_repeatable": true
+  }
+}
