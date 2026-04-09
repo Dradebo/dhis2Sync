@@ -1,0 +1,130 @@
+{
+  "issues": [
+    {
+      "severity": "BLOCKER",
+      "category": "ProgramStageForm",
+      "itemType": "ProgramStage",
+      "itemId": "ineqolLMBO2",
+      "itemName": "POC - Quantitative Midwife Survey",
+      "field": "dataEntryForm.id",
+      "expected": "non-empty",
+      "actual": "",
+      "details": "Program stage has no dataEntryForm linked"
+    },
+    {
+      "severity": "WARN",
+      "category": "ProgramStages",
+      "itemType": "Program",
+      "itemId": "qd0vN0vV8G1",
+      "itemName": "POC - Quantitative Midwife Survey",
+      "field": "programStages.length",
+      "expected": "1",
+      "actual": "2",
+      "details": "Event program has more than one stage"
+    },
+    {
+      "severity": "BLOCKER",
+      "category": "ProgramStageForm",
+      "itemType": "ProgramStage",
+      "itemId": "HN7mWOm3liV",
+      "itemName": "POC - Quantitative Patient Survey",
+      "field": "dataEntryForm.id",
+      "expected": "non-empty",
+      "actual": "",
+      "details": "Program stage has no dataEntryForm linked"
+    },
+    {
+      "severity": "WARN",
+      "category": "ProgramStages",
+      "itemType": "Program",
+      "itemId": "fkKwvjpL9lL",
+      "itemName": "POC - Quantitative Patient Survey",
+      "field": "programStages.length",
+      "expected": "1",
+      "actual": "2",
+      "details": "Event program has more than one stage"
+    },
+    {
+      "severity": "BLOCKER",
+      "category": "ProgramStageForm",
+      "itemType": "ProgramStage",
+      "itemId": "yaJ1Uy75WJH",
+      "itemName": "Course progress",
+      "field": "dataEntryForm.id",
+      "expected": "non-empty",
+      "actual": "",
+      "details": "Program stage has no dataEntryForm linked"
+    },
+    {
+      "severity": "BLOCKER",
+      "category": "ProgramStageForm",
+      "itemType": "ProgramStage",
+      "itemId": "PKSwRZ8G4B6",
+      "itemName": "POC - Test",
+      "field": "dataEntryForm.id",
+      "expected": "non-empty",
+      "actual": "",
+      "details": "Program stage has no dataEntryForm linked"
+    },
+    {
+      "severity": "BLOCKER",
+      "category": "ProgramStageForm",
+      "itemType": "ProgramStage",
+      "itemId": "ZqHWdbIE9f5",
+      "itemName": "POC - OSCE Evaluation",
+      "field": "dataEntryForm.id",
+      "expected": "non-empty",
+      "actual": "",
+      "details": "Program stage has no dataEntryForm linked"
+    },
+    {
+      "severity": "BLOCKER",
+      "category": "ProgramStageForm",
+      "itemType": "ProgramStage",
+      "itemId": "VnJpYVszysY",
+      "itemName": "POC- UltraSound logbook",
+      "field": "dataEntryForm.id",
+      "expected": "non-empty",
+      "actual": "",
+      "details": "Program stage has no dataEntryForm linked"
+    }
+  ],
+  "summary": {
+    "generatedAt": "2026-03-23T16:00:59.205319+00:00",
+    "baseUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+    "prefix": "POC",
+    "programsDiscovered": 8,
+    "dataElementsDiscovered": 288,
+    "trackedEntityAttributesDiscovered": 19,
+    "dataSetsDiscovered": 2,
+    "optionSetsDiscovered": 38,
+    "checks": {
+      "programsChecked": 8,
+      "programStagesChecked": 12,
+      "programStageDataElementsChecked": 12,
+      "programStageFormsChecked": 12,
+      "dataElementsChecked": 288,
+      "trackedEntityAttributesChecked": 19,
+      "dataSetsChecked": 2,
+      "dataSetFormsChecked": 2,
+      "optionSetsChecked": 25
+    },
+    "totals": {
+      "issues": 8,
+      "blockers": 6,
+      "warnings": 2
+    },
+    "status": "FAIL",
+    "topChecks": {
+      "programsWithMissing": 0,
+      "programsWithStageIssues": 0,
+      "deOptionIssues": 0,
+      "shortNameIssues": 0,
+      "namingIssues": 0,
+      "mappingIssues": 0,
+      "crossLinkIssues": 0,
+      "dataSetIssues": 0,
+      "optionSetIssues": 0
+    }
+  }
+}

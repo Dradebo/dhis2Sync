@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-04-08T11-13-47Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "program": {
+    "name": "POC - Ultrasound Patient Tracker",
+    "sharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {
+        "HelgVhgarLY": {
+          "displayName": "Daisy Kusiima",
+          "access": "rwrw----",
+          "id": "HelgVhgarLY"
+        },
+        "PWD8XIY98gh": {
+          "displayName": "Gaspar Mbita",
+          "access": "rwrw----",
+          "id": "PWD8XIY98gh"
+        },
+        "s46BZ8oU923": {
+          "displayName": "Sean Atibuni",
+          "access": "rwrw----",
+          "id": "s46BZ8oU923"
+        }
+      },
+      "userGroups": {},
+      "public": "rw------"
+    },
+    "shortName": "US Patient Tracker",
+    "enrollmentLabel": "Patient registration",
+    "orgUnitLabel": "Facility",
+    "programStageLabel": "Scan visit",
+    "programType": "WITH_REGISTRATION",
+    "displayIncidentDate": true,
+    "onlyEnrollOnce": false,
+    "selectEnrollmentDatesInFuture": false,
+    "selectIncidentDatesInFuture": false,
+    "trackedEntityType": {
+      "name": "POC - Ultrasound Patient",
+      "id": "ixhzvloogMw"
+    },
+    "skipOffline": false,
+    "displayFrontPageList": false,
+    "useFirstStageDuringRegistration": false,
+    "expiryDays": 0,
+    "completeEventsExpiryDays": 0,
+    "minAttributesRequiredToSearch": 1,
+    "maxTeiCountToReturn": 0,
+    "accessLevel": "OPEN",
+    "id": "lJj7Mehwwdg",
+    "organisationUnits": [
+      {
+        "name": "Bo Government Hospital",
+        "id": "GZhFMFsLCxH"
+      }
+    ],
+    "programStages": [
+      {
+        "name": "Ultrasound Scan Visit",
+        "id": "dx45RwFv7CA",
+        "repeatable": true
+      }
+    ],
+    "programTrackedEntityAttributes": [
+      {
+        "displayInList": true,
+        "mandatory": true,
+        "searchable": true,
+        "id": "VmvjALqeBr6",
+        "trackedEntityAttribute": {
+          "name": "POCUS - Name",
+          "id": "RfWNHJjZirX"
+        }
+      },
+      {
+        "displayInList": true,
+        "mandatory": false,
+        "searchable": true,
+        "id": "g4eklUYxo4W",
+        "trackedEntityAttribute": {
+          "name": "POC - US Patient - Gravida",
+          "id": "yscVMd9U54I"
+        }
+      },
+      {
+        "displayInList": true,
+        "mandatory": false,
+        "searchable": true,
+        "id": "U5GDOLJXw2N",
+        "trackedEntityAttribute": {
+          "name": "POC - US Patient - Parity",
+          "id": "pn4yS4cYlmf"
+        }
+      },
+      {
+        "displayInList": true,
+        "mandatory": false,
+        "searchable": true,
+        "id": "EI43QdetAs7",
+        "trackedEntityAttribute": {
+          "name": "POC - US Patient - Address",
+          "id": "B3xiIToPsRD"
+        }
+      },
+      {
+        "displayInList": false,
+        "mandatory": false,
+        "searchable": false,
+        "id": "m4dcqlmoo9N",
+        "trackedEntityAttribute": {
+          "name": "POCUS - Age",
+          "id": "ulCIV0LTRgR"
+        }
+      },
+      {
+        "displayInList": false,
+        "mandatory": false,
+        "searchable": true,
+        "id": "HdZaJ6uDxiJ",
+        "trackedEntityAttribute": {
+          "name": "POC - US Patient - Composite key",
+          "id": "z4V6bt4pWwO"
+        }
+      }
+    ]
+  }
+}

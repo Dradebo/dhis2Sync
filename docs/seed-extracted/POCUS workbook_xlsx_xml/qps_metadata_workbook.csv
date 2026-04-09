@@ -1,0 +1,53 @@
+sortOrder,dataElementId,valueType,name,formName,optionSet,status
+1,mGahk4g2iHc,TEXT,POC - Patient: Town or village,,,live
+2,uN9lssdFEMK,INTEGER_POSITIVE,POC - Patient: Age (years),,,live
+3,QH6s7aODUXU,TEXT,POC - Patient: Education level,,POCUS - Education level,live
+4,wQVGeYMLlDq,TEXT,POC - Patient: Referred from another facility,,POCUS - Referral status,live
+5,uIMTxvPdj0W,TEXT,POC - Patient: Referred from where,,,live
+6,QVtTnBXGi2i,TEXT,POC - Patient: ANC visits this pregnancy,,POCUS - ANC visits,live
+7,uU0Y5FwAi5u,LONG_TEXT,POC - Patient: Referral reason,,,live
+8,kjsOvqITJ5e,BOOLEAN,POC - Patient: Consent given,,,live
+9,mtJ570YqKqH,TEXT,POC - Patient: Gestation category,,POCUS - Gestation category,live
+10,vS19AKfhbNI,BOOLEAN,POC - Patient: First pregnancy,,,live
+11,OVZ0x7XHGu0,INTEGER_POSITIVE,POC - Patient: Times pregnant previously,,,live
+12,EHw9d8qz6i6,LONG_TEXT,POC - Patient: Reason for cesarean section,,,live
+13,Ex5shgqYTqj,TEXT,POC - Patient: Had ultrasound in previous pregnancies,,POCUS - Referral status,live
+14,EtZxnzJFZd8,INTEGER_POSITIVE,POC - Patient: # pregnancies with ultrasound,,,live
+15,DXZVtsim6k7,TEXT,POC - Patient: Ultrasounds per pregnancy (avg),,POCUS - Ultrasounds per pregnancy,live
+16,fU8i7fuTY3P,LONG_TEXT,POC - Patient: Other complication description,,,live
+17,N8CAAoSGEfv,TRUE_ONLY,POC - Patient: Outcome don't know,,,live
+18,Wto8bU992P4,INTEGER_POSITIVE,POC - Patient: Outcome count: Cesarean sections,,,live
+19,CGe8XCgExu7,INTEGER_POSITIVE,POC - Patient: Outcome count: Miscarriage or stillbirth,,,live
+20,bUMiYTxdXZl,INTEGER_POSITIVE,POC - Patient: Outcome count: Preterm deliveries,,,live
+21,D6miecvR9xd,INTEGER_POSITIVE,POC - Patient: Outcome count: Term deliveries,,,live
+22,cYsIlqPfwPb,TRUE_ONLY,POC - Patient: Previous condition: Twins/multiple gestation,,,live
+23,azfrN8VRjkz,TRUE_ONLY,POC - Patient: Previous condition: Breech delivery,,,live
+24,a8CelKG5UyC,TRUE_ONLY,POC - Patient: Previous condition: Preterm delivery,,,live
+25,o5KAwVxjZKu,TRUE_ONLY,POC - Patient: Previous condition: Placenta problems,,,live
+26,sjZBgRAdx06,TRUE_ONLY,POC - Patient: Previous condition: Needed cesarean section,,,live
+27,csB2iEj0LF5,TRUE_ONLY,POC - Patient: Previous condition: Other complication,,,live
+28,VozSus0Qmgt,TRUE_ONLY,POC - Patient: Reason for prior ultrasound: Don't know,,,live
+29,OnoQsW50KqU,TRUE_ONLY,POC - Patient: Reason for prior ultrasound: Dating,,,live
+30,wbSnK680AE5,TRUE_ONLY,POC - Patient: Reason for prior ultrasound: Fetal concern,,,live
+31,T3pCvu44RYm,TRUE_ONLY,POC - Patient: Reason for prior ultrasound: Placental concern,,,live
+32,AsW0C97dMhj,TRUE_ONLY,POC - Patient: Reason for prior ultrasound: Labor complication,,,live
+33,F39LDdgu4Z9,TRUE_ONLY,POC - Patient: Reason for prior ultrasound: Other,,,live
+34,X2ANqaniodo,LONG_TEXT,POC - Patient: Reason for prior ultrasound - other description,,,live
+35,tsXQVzWJvig,TEXT,POC - Patient: Satisfaction with ultrasound today,,POCUS - Satisfaction 5-point,live
+36,TkNnAJOLgUV,TEXT,POC - Patient: Anxiety before scan,,POCUS - Anxiety scale,live
+37,o0UXITZ8Wpd,TEXT,POC - Patient: Anxiety during scan,,POCUS - Anxiety scale,live
+38,sFLYNiY2RjF,BOOLEAN,POC - Patient: Scan made patient uncomfortable,,,live
+39,JO0zC81s1is,BOOLEAN,POC - Patient: Worried scan may harm baby,,,live
+40,a3z6SbidS0L,BOOLEAN,POC - Patient: Still worried after scan,,,live
+41,YDU9IGSw45c,BOOLEAN,POC - Patient: Able to see ultrasound screen,,,live
+42,lqgNATTnvTI,BOOLEAN,POC - Patient: Screen explained by midwife,,,live
+43,waV4vVj6IIg,TEXT,POC - Patient: Ultrasound results told,,POCUS - Ultrasound results,live
+44,MR4xYjkNTkk,LONG_TEXT,POC - Patient: Concern described,,,live
+45,pzZEOWfnjeN,TEXT,POC - Patient: Confidence pregnancy healthy,,POCUS - Confidence pregnancy healthy,live
+46,TO3zUxztktZ,TEXT,POC - Patient: Belief: improves safe delivery,,POCUS - Confidence 4-point,live
+47,cfdJCKRNwYH,TEXT,POC - Patient: Belief: improves healthy baby,,POCUS - Confidence 4-point,live
+48,axQdnB0Tej1,TEXT,POC - Patient: Care improved by today's scan,,POCUS - Confidence 4-point,live
+49,Vjinc9cECxr,BOOLEAN,POC - Patient: Would return for future ultrasound,,,live
+50,Mo2jOTUSJjc,TEXT,POC - Patient: Recommend ultrasound to family/friends,,POCUS - Recommend likelihood 5-point,live
+51,Cfi212r3T10,TEXT,POC - Patient: Satisfaction with care today,,POCUS - Satisfaction 5-point,live
+52,YnPKamSG9S5,BOOLEAN,POC - Patient: Procedure explained before scan,,,live

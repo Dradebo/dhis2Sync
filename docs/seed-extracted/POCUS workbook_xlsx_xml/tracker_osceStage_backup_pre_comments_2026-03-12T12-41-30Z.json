@@ -1,0 +1,136 @@
+{
+  "name": "POCUS - OSCE Evaluation",
+  "programStageDataElements": [
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Chooses correct preset",
+        "id": "HI6eScfUW4E"
+      },
+      "compulsory": true,
+      "sortOrder": 1,
+      "allowFutureDate": false,
+      "id": "doh7j6875ip"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Optimizes image depth",
+        "id": "NN145Rb0kk6"
+      },
+      "compulsory": true,
+      "sortOrder": 2,
+      "allowFutureDate": false,
+      "id": "KU1HpolxQTV"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Optimizes image gain",
+        "id": "WuIorkr3xtI"
+      },
+      "compulsory": true,
+      "sortOrder": 3,
+      "allowFutureDate": false,
+      "id": "RcZbjffGIRg"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Obtains and identifies fetal head correctly",
+        "id": "KHzGaRgmgMf"
+      },
+      "compulsory": true,
+      "sortOrder": 4,
+      "allowFutureDate": false,
+      "id": "r98NIuhJYLF"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately determines correct fetal number",
+        "id": "nGK1h39c5pF"
+      },
+      "compulsory": true,
+      "sortOrder": 5,
+      "allowFutureDate": false,
+      "id": "EmDI0O2F5xR"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly performs Overview scan",
+        "id": "S4nOKkPO3gt"
+      },
+      "compulsory": true,
+      "sortOrder": 6,
+      "allowFutureDate": false,
+      "id": "BNzGlj1LNYL"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately interprets fetal presentation",
+        "id": "jBKNlDjFR5z"
+      },
+      "compulsory": true,
+      "sortOrder": 7,
+      "allowFutureDate": false,
+      "id": "tWBtQH1cssu"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Obtains image of fetal heart (centered on screen, zoomed in)",
+        "id": "D1I6ylyJ7fm"
+      },
+      "compulsory": true,
+      "sortOrder": 8,
+      "allowFutureDate": false,
+      "id": "bHdAsTVpfAJ"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately measures FHR using M-mode",
+        "id": "viVxP3PCaa1"
+      },
+      "compulsory": true,
+      "sortOrder": 9,
+      "allowFutureDate": false,
+      "id": "oJWCPkQAW3Y"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately measures SDP without any obstructing structures",
+        "id": "v3aDWtmOelT"
+      },
+      "compulsory": true,
+      "sortOrder": 10,
+      "allowFutureDate": false,
+      "id": "Nc6aEHGOBNy"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly locates single deepest pocket with probe held vertically",
+        "id": "G3URMq2VXBC"
+      },
+      "compulsory": true,
+      "sortOrder": 11,
+      "allowFutureDate": false,
+      "id": "jqPWFGOPC7i"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly locates and identifies placenta",
+        "id": "F7P1A9dIC93"
+      },
+      "compulsory": true,
+      "sortOrder": 12,
+      "allowFutureDate": false,
+      "id": "FMh52KsgQ0c"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately determines presence/absence of placenta previa/low-lying placenta",
+        "id": "uR121g9mbss"
+      },
+      "compulsory": true,
+      "sortOrder": 13,
+      "allowFutureDate": false,
+      "id": "fFudMc7TiHs"
+    }
+  ],
+  "id": "ZqHWdbIE9f5"
+}

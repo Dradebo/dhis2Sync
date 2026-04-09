@@ -1,0 +1,55 @@
+{
+  "timestamp_utc": "2026-03-13T21-08-26Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "object_types_touched": [
+    "dataElements",
+    "eventCharts",
+    "programIndicators"
+  ],
+  "object_ids_touched": {
+    "dataElements": [
+      "UU1DatgAJTn",
+      "Ryi8GxT6GOP",
+      "SlfoyUw1AKK",
+      "ykMSX6R2akz",
+      "rrssrDQ8KC0",
+      "BVvqcw1caJl",
+      "jKxQpw5Cj7t",
+      "PpIDauMRg4j",
+      "p0A0SFcicat",
+      "uD1qEUDuxUJ"
+    ],
+    "programIndicators": [
+      "vgEm9JDy1P5"
+    ],
+    "eventCharts": [
+      "Re8yXWY5Pku"
+    ]
+  },
+  "backup_artifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/remaining_pocus_text_backup_2026-03-13T21-08-26Z.json",
+  "apply_artifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/remaining_pocus_text_apply_2026-03-13T21-08-26Z.json",
+  "readback_artifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/remaining_pocus_text_readback_2026-03-13T21-08-26Z.json",
+  "mutation_summary": {
+    "dataElements": 10,
+    "programIndicators": 1,
+    "eventCharts": 1
+  },
+  "verification_summary": {
+    "dataElements": 10,
+    "programIndicators": 1,
+    "eventCharts": 1
+  },
+  "sharing_verification_summary": {
+    "dataElements": true,
+    "programIndicators": true,
+    "eventCharts": true
+  },
+  "protected_surfaces_touched": true,
+  "protected_surface_scope": [
+    "question wording in formName",
+    "visible data-element names",
+    "indicator title text",
+    "event-chart title text"
+  ],
+  "user_approval_obtained": true
+}

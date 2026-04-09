@@ -1,0 +1,58 @@
+{
+  "result": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 1,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 1
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "accountability": {
+    "timestampUtc": "2026-03-25T11-15-43Z",
+    "instance": "https://dev-dhis2.seedglobalhealth.org",
+    "objectIdsTouched": [
+      "uqS5woWHHXe"
+    ],
+    "backupArtifactPath": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/course_assessment_form_backup_2026-03-25T11-15-43Z.json",
+    "mutationSummary": "Republished Course Assessment form with strengthened hidden-field binding logic for Likert persistence.",
+    "verificationSummary": {
+      "lastUpdated": "2026-03-25T11:15:47.499",
+      "hasCourseWidgets": true,
+      "hasReactBindingSupport": true,
+      "sharingPreserved": {
+        "publicAccess": null,
+        "externalAccess": null,
+        "userGroupAccesses": [],
+        "userAccesses": []
+      }
+    },
+    "sharingBackupEmbedded": true,
+    "protectedSurfacesTouched": [
+      "custom form HTML",
+      "custom form CSS",
+      "entry field presentation/widget type"
+    ],
+    "userApprovalInThread": true
+  }
+}

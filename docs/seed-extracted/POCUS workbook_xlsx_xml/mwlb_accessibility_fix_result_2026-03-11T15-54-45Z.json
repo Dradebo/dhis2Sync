@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "response": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ObjectReport",
+      "uid": "imVxeoNYbsK",
+      "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+      "errorReports": []
+    }
+  },
+  "verify": {
+    "id": "imVxeoNYbsK",
+    "name": "POCUS - Form - POCUS - Maternity Ward Logbook",
+    "lastUpdated": "2026-03-11T15:54:46.584",
+    "htmlSnippet": "<div class=\"pocus-form\">\n<style type=\"text/css\">\n    /* Core Typography and Spacing */\n    .pocus-form { font-family: Arial, sans-serif; line-height: 1.45; color: #111827; max-width: 900px; margin: 0 auto; }\n    .pocus-head { margin: 0 0 6px 0; font-size: 20px; }\n    .pocus-sub { margin: 0 0 14px 0; color: #4b5563; font-size: 12px; }\n    \n    /* Section and Table Styling */\n    .pocus-sec { margin: 0 0 14px 0; border: 1px solid #d1d5db; border-radius: 8px; overflow: hidden; background: #fff; }\n    .pocus-sec h3 { margin: 0; padding: 10px 12px; background: #f3f4f6; font-size: 14px; border-bottom: 1px solid #e5e7eb; }\n    .pocus-instr { font-size: 12px; color: #4b5563; margin: 8px 12px; }\n    \n    .pocus-table { width: 100%; border-collapse: collapse; }\n    .pocus-table td, .pocus-table th { padding: 10px 12px; border-top: 1px solid #eceff3; vertical-align: middle; }\n    .pocus-table th { font-size: 12px; background: #fafafa; text-align: left; }\n    \n    .pocus-table tbody tr:not(.pocus-group-header):hover td { \n        background-color: #e2e8f0; \n        transition: background-color 0.15s ease-in-out; \n    }\n    \n    .col-question { width: 75%; }\n    .col-response { width: 25%; text-align: right; }\n    \n    .pocus-q { display: flex; gap: 8px; align-items: baseline; font-size: 13px; font-weight: 600; }\n    .pocus-qprefix { display: inline-block; min-width: 16px; color: #6b7280; font-weight: 700; }\n    \n    .pocus-group-header td { background: #f8fafc; border-top: 2px solid #e5e7eb; pointer-events: none; }\n    .pocus-sub-item td:first-child { padding-left: 40px; font-size: 13px; color: #374151; }\n    \n    .entryfield { width: 80px; min-height: 28px; padding: 4px 6px; border: 1px solid #cbd5e1; border-radius: 6px; text-align: center; }\n</style>\n\n<h2 class=\"pocus-head\">POCUS - Maternity Ward Logbook</h2>\n<p class=\"pocus-sub\">POCUS - Dataset data collection tool</p>\n\n<section class=\"pocus-sec\">\n    <h3>Regarding the review period</h3>\n    <div class=\"pocus-instr\">Enter values according to each question layout below.</div>\n\n    <table class=\"pocus-table\">\n        <thead>\n            <tr>\n                <th class=\"col-question\">Question</th>\n                <th class=\"col-response\" style=\"text-align: left;\">Response</th>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>\n                    <div class=\"pocus-q\"><span class=\"pocus-qprefix\">1.</span><span>How many vaginal deliveries were performed?</span></div>\n                "
+  }
+}

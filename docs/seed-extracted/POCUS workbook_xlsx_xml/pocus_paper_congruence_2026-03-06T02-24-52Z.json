@@ -1,0 +1,95 @@
+{
+  "timestamp_utc": "2026-03-06T02-24-52Z",
+  "summary": [
+    {
+      "name": "POCUS - Course Assessment",
+      "ownerType": "stage",
+      "liveQuestions": 12,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Individual Patient Data Collection Form",
+      "ownerType": "stage",
+      "liveQuestions": 48,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Qualitative Midwife Survey",
+      "ownerType": "stage",
+      "liveQuestions": 2,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Qualitative Patient Survey",
+      "ownerType": "stage",
+      "liveQuestions": 6,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 50.0
+    },
+    {
+      "name": "POCUS - Quantitative Midwife Survey",
+      "ownerType": "stage",
+      "liveQuestions": 44,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Quantitative Patient Survey",
+      "ownerType": "stage",
+      "liveQuestions": 52,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Pretest",
+      "ownerType": "stage",
+      "liveQuestions": 10,
+      "requiredTotal": 10,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - OSCE Evaluation",
+      "ownerType": "stage",
+      "liveQuestions": 16,
+      "requiredTotal": 16,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 93.8
+    },
+    {
+      "name": "POCUS - Post-test",
+      "ownerType": "stage",
+      "liveQuestions": 10,
+      "requiredTotal": 10,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Maternity Ward Logbook",
+      "ownerType": "dataset",
+      "liveQuestions": 6,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    },
+    {
+      "name": "POCUS - Ultrasound Logbook",
+      "ownerType": "dataset",
+      "liveQuestions": 14,
+      "requiredTotal": 0,
+      "requiredMissing": 0,
+      "physicalLexicalCoveragePct": 100.0
+    }
+  ],
+  "requiredIssues": [],
+  "crossFormIssues": []
+}

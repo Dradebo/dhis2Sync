@@ -1,11 +1,19 @@
 package tracker
 
+// TransferMode determines whether to run event-only or full tracker transfers.
+type TransferMode string
+
+const (
+	TransferModeEventOnly   TransferMode = "event_only"
+	TransferModeFullTracker TransferMode = "full_tracker"
+)
+
 // Program represents a DHIS2 program (tracker or event)
 type Program struct {
-	ID           string         `json:"id"`
-	DisplayName  string         `json:"displayName"`
-	ProgramType  string         `json:"programType"` // WITH_REGISTRATION or WITHOUT_REGISTRATION
-	Version      int            `json:"version"`
+	ID            string         `json:"id"`
+	DisplayName   string         `json:"displayName"`
+	ProgramType   string         `json:"programType"` // WITH_REGISTRATION or WITHOUT_REGISTRATION
+	Version       int            `json:"version"`
 	ProgramStages []ProgramStage `json:"programStages,omitempty"`
 }
 
@@ -17,41 +25,43 @@ type ProgramStage struct {
 
 // PreviewRequest represents a request to preview events before transfer
 type PreviewRequest struct {
-	ProfileID    string   `json:"profile_id"`
-	Instance     string   `json:"instance"` // "source" or "dest"
-	ProgramID    string   `json:"program_id"`
-	OrgUnits     []string `json:"org_units"`
-	StartDate    string   `json:"start_date"` // YYYY-MM-DD
-	EndDate      string   `json:"end_date"`   // YYYY-MM-DD
-	ProgramStage string   `json:"program_stage,omitempty"`
-	Status       string   `json:"status,omitempty"` // ACTIVE, COMPLETED, SCHEDULE, etc.
-	PreviewCap   int      `json:"preview_cap"`      // Maximum events to preview
-	PageSize     int      `json:"page_size"`        // Events per API call
+	ProfileID    string       `json:"profile_id"`
+	Instance     string       `json:"instance"` // "source" or "dest"
+	ProgramID    string       `json:"program_id"`
+	OrgUnits     []string     `json:"org_units"`
+	StartDate    string       `json:"start_date"` // YYYY-MM-DD
+	EndDate      string       `json:"end_date"`   // YYYY-MM-DD
+	ProgramStage string       `json:"program_stage,omitempty"`
+	Status       string       `json:"status,omitempty"` // ACTIVE, COMPLETED, SCHEDULE, etc.
+	PreviewCap   int          `json:"preview_cap"`      // Maximum events to preview
+	PageSize     int          `json:"page_size"`        // Events per API call
+	Mode         TransferMode `json:"mode,omitempty"`
 }
 
 // PreviewResponse contains event preview results
 type PreviewResponse struct {
-	ProgramID     string           `json:"program_id"`
-	OrgUnits      []string         `json:"org_units"`
-	StartDate     string           `json:"start_date"`
-	EndDate       string           `json:"end_date"`
-	EstimateTotal int              `json:"estimate_total"`
+	ProgramID     string                   `json:"program_id"`
+	OrgUnits      []string                 `json:"org_units"`
+	StartDate     string                   `json:"start_date"`
+	EndDate       string                   `json:"end_date"`
+	EstimateTotal int                      `json:"estimate_total"`
 	Sample        []map[string]interface{} `json:"sample"` // Sample events
 }
 
 // TransferRequest represents a request to transfer events between instances
 type TransferRequest struct {
-	ProfileID         string   `json:"profile_id"`
-	ProgramID         string   `json:"program_id"`
-	OrgUnits          []string `json:"org_units"`
-	StartDate         string   `json:"start_date"` // YYYY-MM-DD
-	EndDate           string   `json:"end_date"`   // YYYY-MM-DD
-	ProgramStage      string   `json:"program_stage,omitempty"`
-	Status            string   `json:"status,omitempty"`
-	DryRun            bool     `json:"dry_run"`
-	BatchSize         int      `json:"batch_size"`          // Events per batch (default: 200)
-	MaxPages          int      `json:"max_pages"`           // Max pages to fetch per OU (default: 500)
-	MaxRuntimeSeconds int      `json:"max_runtime_seconds"` // Max runtime in seconds (default: 1500)
+	ProfileID         string       `json:"profile_id"`
+	ProgramID         string       `json:"program_id"`
+	OrgUnits          []string     `json:"org_units"`
+	StartDate         string       `json:"start_date"` // YYYY-MM-DD
+	EndDate           string       `json:"end_date"`   // YYYY-MM-DD
+	ProgramStage      string       `json:"program_stage,omitempty"`
+	Status            string       `json:"status,omitempty"`
+	Mode              TransferMode `json:"mode,omitempty"` // event_only or full_tracker
+	DryRun            bool         `json:"dry_run"`
+	BatchSize         int          `json:"batch_size"`          // Events per batch (default: 200)
+	MaxPages          int          `json:"max_pages"`           // Max pages to fetch per OU (default: 500)
+	MaxRuntimeSeconds int          `json:"max_runtime_seconds"` // Max runtime in seconds (default: 1500)
 }
 
 // TransferProgress tracks the progress of an event transfer task
@@ -91,9 +101,48 @@ type Event struct {
 
 // DataValue represents a data element value within an event
 type DataValue struct {
-	DataElement        string `json:"dataElement"`
-	Value              string `json:"value"`
-	ProvidedElsewhere  bool   `json:"providedElsewhere,omitempty"`
+	DataElement       string `json:"dataElement"`
+	Value             string `json:"value"`
+	ProvidedElsewhere bool   `json:"providedElsewhere,omitempty"`
+}
+
+// TrackerEntity represents a TEI bundle for tracker import/export.
+type TrackerEntity struct {
+	TrackedEntity     string              `json:"trackedEntity,omitempty"`
+	TrackedEntityType string              `json:"trackedEntityType,omitempty"`
+	OrgUnit           string              `json:"orgUnit,omitempty"`
+	Attributes        []TrackerAttribute  `json:"attributes,omitempty"`
+	Enrollments       []TrackerEnrollment `json:"enrollments,omitempty"`
+}
+
+type TrackerAttribute struct {
+	Attribute string `json:"attribute"`
+	Value     string `json:"value"`
+}
+
+type TrackerEnrollment struct {
+	Enrollment     string         `json:"enrollment,omitempty"`
+	Program        string         `json:"program,omitempty"`
+	OrgUnit        string         `json:"orgUnit,omitempty"`
+	IncidentDate   string         `json:"incidentDate,omitempty"`
+	EnrollmentDate string         `json:"enrollmentDate,omitempty"`
+	Status         string         `json:"status,omitempty"`
+	Events         []TrackerEvent `json:"events,omitempty"`
+}
+
+type TrackerEvent struct {
+	Event                string                   `json:"event,omitempty"`
+	ProgramStage         string                   `json:"programStage,omitempty"`
+	OrgUnit              string                   `json:"orgUnit,omitempty"`
+	EventDate            string                   `json:"eventDate,omitempty"`
+	OccurredAt           string                   `json:"occurredAt,omitempty"`
+	Status               string                   `json:"status,omitempty"`
+	CompletedDate        string                   `json:"completedDate,omitempty"`
+	AttributeOptionCombo string                   `json:"attributeOptionCombo,omitempty"`
+	Coordinate           *Coordinate              `json:"coordinate,omitempty"`
+	Geometry             map[string]interface{}   `json:"geometry,omitempty"`
+	DataValues           []DataValue              `json:"dataValues,omitempty"`
+	Notes                []map[string]interface{} `json:"notes,omitempty"`
 }
 
 // Coordinate represents geographic coordinates

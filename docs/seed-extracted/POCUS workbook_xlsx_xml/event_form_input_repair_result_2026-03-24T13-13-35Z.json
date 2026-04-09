@@ -1,0 +1,70 @@
+{
+  "backup": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/event_form_input_repair_backup_2026-03-24T13-13-21Z.json",
+  "result": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 6,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 6
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 0,
+            "updated": 6,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 6
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "verify": {
+    "uqS5woWHHXe": {
+      "name": "POC - Form - POC - Course Assessment",
+      "markers": 0,
+      "entryfields": 15,
+      "lastUpdated": "2026-03-24T13:13:31.788"
+    },
+    "i0YZ6nO0lVd": {
+      "name": "POC - Form - POC - Individual Patient Data Collection Form",
+      "markers": 0,
+      "entryfields": 55,
+      "lastUpdated": "2026-03-24T13:13:31.788"
+    },
+    "uRIxNh34kd5": {
+      "name": "POC - Form - POC - Qualitative Midwife Survey",
+      "markers": 0,
+      "entryfields": 5,
+      "lastUpdated": "2026-03-24T13:13:31.788"
+    },
+    "v2bOOZ2WfiL": {
+      "name": "POC - Form - POC - Qualitative Patient Survey",
+      "markers": 0,
+      "entryfields": 9,
+      "lastUpdated": "2026-03-24T13:13:31.788"
+    },
+    "iAx3uBlZHss": {
+      "name": "POC - Form - POC - Quantitative Midwife Survey",
+      "markers": 0,
+      "entryfields": 47,
+      "lastUpdated": "2026-03-24T13:13:31.788"
+    },
+    "SqSumwABrtB": {
+      "name": "POC - Form - POC - Quantitative Patient Survey",
+      "markers": 0,
+      "entryfields": 55,
+      "lastUpdated": "2026-03-24T13:13:31.788"
+    }
+  }
+}

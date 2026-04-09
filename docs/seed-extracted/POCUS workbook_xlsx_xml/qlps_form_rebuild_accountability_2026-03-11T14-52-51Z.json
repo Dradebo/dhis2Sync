@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-03-11T14:52:51Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+  "objectIdsTouched": [
+    "v2bOOZ2WfiL"
+  ],
+  "backupArtifactPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/qlps_form_backup_pre_rebuild_2026-03-11T14-52-08Z.json",
+  "mutationSummary": "Rebuilt the qualitative patient survey live form to reflect the true two-question hierarchy, nesting the scan comparison prompts under question 1 while preserving all six data elements and the no-scroll input benchmark.",
+  "verificationSummary": {
+    "readbackPath": "/dataEntryForms/v2bOOZ2WfiL",
+    "lastUpdated": "2026-03-11T14:52:51.894",
+    "cacheBustingUsed": true,
+    "question1Once": true,
+    "question2Once": true,
+    "subPromptsPresent": [
+      "i)",
+      "a)",
+      "b)"
+    ],
+    "flatNumberingRemoved": true,
+    "allSixTokensPresent": true
+  },
+  "protectedSurfacesTouched": true,
+  "userApprovalObtained": true
+}

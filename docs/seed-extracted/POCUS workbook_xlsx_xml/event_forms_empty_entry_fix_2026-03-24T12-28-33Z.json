@@ -1,0 +1,97 @@
+{
+  "timestampUtc": "2026-03-24T12-28-33Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+  "backupArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/event_forms_empty_entry_backup_2026-03-24T12-28-33Z.json",
+  "formsTouched": [
+    "uqS5woWHHXe",
+    "i0YZ6nO0lVd",
+    "uRIxNh34kd5",
+    "v2bOOZ2WfiL"
+  ],
+  "dryRun": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 4,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 4
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 4,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 4
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 4,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 4
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 4,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 4
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "verification": {
+    "uqS5woWHHXe": {
+      "placeholderValues": 0,
+      "emptyValues": 12,
+      "entryfields": 12
+    },
+    "i0YZ6nO0lVd": {
+      "placeholderValues": 0,
+      "emptyValues": 48,
+      "entryfields": 48
+    },
+    "uRIxNh34kd5": {
+      "placeholderValues": 0,
+      "emptyValues": 2,
+      "entryfields": 2
+    },
+    "v2bOOZ2WfiL": {
+      "placeholderValues": 0,
+      "emptyValues": 6,
+      "entryfields": 6
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-03-12T11:11:10Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "object_ids": [
+    "SqSumwABrtB",
+    "iAx3uBlZHss"
+  ],
+  "backup_artifact_paths": [
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qps_form_backup_pre_widget_rebuild_2026-03-12T11-10-33Z.json",
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qmws_form_backup_pre_widget_rebuild_2026-03-12T11-10-34Z.json"
+  ],
+  "mutation_summary": "Removed redundant visual technical labels from checkbox rows in the two live quantitative survey custom forms; checkbox rows now show the paper-tool label on the left and checkbox only on the right.",
+  "verification_summary": {
+    "SqSumwABrtB": {
+      "lastUpdated": "2026-03-12T11:10:36.510",
+      "visual_technical_checkbox_label_removed": true,
+      "aria_label_retained": true,
+      "paper_label_still_visible": true
+    },
+    "iAx3uBlZHss": {
+      "lastUpdated": "2026-03-12T11:10:36.510",
+      "visual_technical_checkbox_label_removed": true,
+      "aria_label_retained": true,
+      "paper_label_still_visible": true
+    }
+  },
+  "protected_surfaces_touched": true,
+  "user_approval_obtained": true
+}

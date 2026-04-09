@@ -1,0 +1,13 @@
+dataSet-id,dataSet-name,shortName,code,periodType,categoryCombo,expiryDays,openFuturePeriods
+jzzffLdFnoW,POCUS Maternity Ward Summary,POCUS Mat Ward,DS_MAT,MONTHLY,default,0,0
+zipWewP9XWu,POCUS Ultrasound Summary,POCUS Ultrasound,DS_US,MONTHLY,default,0,0
+
+dataSet-id,dataElement-code,compulsory,sortOrder
+jzzffLdFnoW,DE_MAT_SVD,false,1
+jzzffLdFnoW,DE_MAT_CS,false,2
+jzzffLdFnoW,DE_MAT_AST,false,3
+jzzffLdFnoW,DE_MAT_PPH,false,4
+jzzffLdFnoW,DE_MAT_NICU,false,5
+zipWewP9XWu,DE_US_SCAN,false,1
+zipWewP9XWu,DE_US_COMP,false,2
+zipWewP9XWu,DE_US_INT,false,3

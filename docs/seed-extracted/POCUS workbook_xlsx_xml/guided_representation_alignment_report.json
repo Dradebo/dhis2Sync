@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-03-05T21:35:24.159092Z",
+    "forms_updated": 11,
+    "import_http": 200,
+    "import_status": "OK",
+    "import_stats": {
+      "created": 0,
+      "updated": 11,
+      "deleted": 0,
+      "ignored": 0,
+      "total": 11
+    },
+    "blockers": 0
+  },
+  "issues": [],
+  "design_basis": "Adapted from extracted seed forms in docs/seed-extracted; preserves DHIS2 entry binding while using guided section/matrix representation."
+}

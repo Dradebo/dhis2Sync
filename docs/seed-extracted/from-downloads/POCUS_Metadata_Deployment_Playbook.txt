@@ -1,0 +1,83 @@
+POCUS Metadata Deployment Playbook (DHIS2)
+Purpose
+This playbook provides a repeatable framework for deploying POCUS study metadata into DHIS2 environments using CSV loaders and API verification. It extends the standard SOP with investigation tools, UID management, and troubleshooting strategies.
+Deployment Architecture
+POCUS study metadata follows this structure:
+- Option Sets
+- Data Elements
+- Event Programs
+- Program Stages
+- Program Stage Data Elements
+- Capture Form Layout (optional sections)
+- Sharing configuration
+Standard Metadata Deployment Order
+Always deploy metadata in the following order:
+1. Option Sets
+2. Data Elements
+3. Event Programs
+4. Program Stages
+5. Program Stage Data Elements
+6. Program Stage Sections (optional)
+7. Sharing settings
+UID Management Rules
+DHIS2 UID format:
+- 11 characters
+- Alphanumeric
+- First character must be a letter
+UIDs should be pre-generated and documented before metadata import.
+Naming Convention
+All study objects should follow the naming prefix:
+POCUS - <category>: <description>
+Examples:
+POCUS - Midwife: Confidence: Adjusting gain and depth
+POCUS - Patient: Anxiety level
+API Investigation Queries
+Check existing option sets:
+/api/optionSets?filter=name:ilike:POCUS&fields=id,name
+Check data elements:
+/api/dataElements?filter=name:ilike:POCUS&fields=id,name,shortName
+Check programs:
+/api/programs?filter=name:ilike:POCUS&fields=id,name
+Check program stages:
+/api/programStages?filter=name:ilike:POCUS&fields=id,name,program[id,name]
+Conflict Detection
+Typical metadata conflicts include:
+- Duplicate shortName across data elements
+- Reused UID values
+- Option names not globally unique
+- Option set referenced by name instead of UID
+Bulk Import Strategy
+For large metadata deployments:
+- Use CSV loaders
+- Perform dry runs first
+- Validate errors before full commit
+- Break imports into logical stages
+Event Program Loader Hierarchy
+When mapping data elements to a program stage:
+- First row includes Program + Stage + Data Element
+- Subsequent rows include only Data Element UID
+This prevents duplicate program creation.
+Verification Checklist
+After deployment verify:
+- Event programs visible in Capture
+- Program stages exist
+- Data elements appear correctly
+- Option sets render as dropdown/radio
+- Boolean fields behave correctly
+Metadata Export for Backup
+Export deployed metadata using:
+/api/metadata?programs=<UID>&dataElements=true&optionSets=true
+Store this export with project documentation.
+Recommended Repository Structure
+POCUS_metadata/
+├── optionSets.csv
+├── dataElements.csv
+├── eventPrograms.csv
+├── programStageMapping.csv
+├── SOP.docx
+└── DeploymentPlaybook.docx
+Future Study Scaling
+This playbook can be reused for additional studies by:
+- Updating naming prefixes
+- Generating new UIDs
+- Reusing the same loader templates

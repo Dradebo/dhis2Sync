@@ -1,0 +1,318 @@
+{
+  "dashboards": [
+    {
+      "name": "Continuous Quality Improvement - Uganda",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          }
+        },
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "displayName": "Continuous Quality Improvement - Uganda",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "CMoF4n4xzcJ"
+    },
+    {
+      "name": "Global Dashboard",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "r-------"
+      },
+      "displayName": "Global Dashboard",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "QfORhjqCj2E"
+    },
+    {
+      "name": "Maturity Progress Assessment",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "displayName": "Maturity Progress Assessment",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "FxvaupmyQCU"
+    },
+    {
+      "name": "Neonatal Health",
+      "sharing": {
+        "owner": "vlDASoK1iQj",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "rw------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "rw------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "displayName": "Neonatal Health",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "AZjDXN3V0uM"
+    },
+    {
+      "name": "Save lives: Improve health outcomes",
+      "sharing": {
+        "owner": "vlDASoK1iQj",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "rw------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "rw------",
+            "id": "VUPPgc1O914"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "displayName": "Save lives: Improve health outcomes",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "PJYTn6LKljK"
+    },
+    {
+      "name": "Targets Vs Actuals - Malawi",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "qiC2pmxmK6D": {
+            "displayName": "Malawi",
+            "access": "r-------",
+            "id": "qiC2pmxmK6D"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "displayName": "Targets Vs Actuals - Malawi",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "zSe78D8eoNo"
+    },
+    {
+      "name": "Targets Vs Actuals - Sierra Leone",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "KQzthFZxFsB": {
+            "displayName": "Sierra Leone",
+            "access": "r-------",
+            "id": "KQzthFZxFsB"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "displayName": "Targets Vs Actuals - Sierra Leone",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "EakxzeV9B17"
+    },
+    {
+      "name": "Targets Vs Actuals - Uganda",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "QIsnzxSUpi4": {
+            "displayName": "Uganda",
+            "access": "r-------",
+            "id": "QIsnzxSUpi4"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "displayName": "Targets Vs Actuals - Uganda",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "sUPpKMog0qA"
+    },
+    {
+      "name": "Targets Vs Actuals - Zambia",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "nyYGS1sDzcG": {
+            "displayName": "Zambia",
+            "access": "r-------",
+            "id": "nyYGS1sDzcG"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "displayName": "Targets Vs Actuals - Zambia",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "paq9vFdSQXd"
+    }
+  ]
+}

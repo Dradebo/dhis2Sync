@@ -1,0 +1,132 @@
+{
+  "results": [
+    {
+      "name": "POC - IPDCF - Mean prenatal visits",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "ZmW3f6SGCHD",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "ZmW3f6SGCHD"
+    },
+    {
+      "name": "POC - IPDCF - Mean previous pregnancies",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "Ru3K1c0pj8J",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "Ru3K1c0pj8J"
+    },
+    {
+      "name": "POC - IPDCF - Mean previous cesareans",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "qcdwtUfzDDW",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "qcdwtUfzDDW"
+    },
+    {
+      "name": "POC - IPDCF - Records with pregnancy-related ultrasound received",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "EpTfHeelQ29",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "EpTfHeelQ29"
+    },
+    {
+      "name": "POC - IPDCF - Records with gestational diabetes in most recent pregnancy",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "onYCCUJGqZk",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "onYCCUJGqZk"
+    },
+    {
+      "name": "POC - IPDCF - Records with placenta previa in most recent pregnancy",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "RZUNH5eoh5J",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "RZUNH5eoh5J"
+    },
+    {
+      "name": "POC - IPDCF - Planned cesarean deliveries among reviewed records",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "AoWAitAsA2F",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "AoWAitAsA2F"
+    },
+    {
+      "name": "POC - IPDCF - Emergent cesarean deliveries among reviewed records",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "ZLtQr6b4anV",
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "errorReports": []
+        }
+      },
+      "id": "ZLtQr6b4anV"
+    }
+  ]
+}

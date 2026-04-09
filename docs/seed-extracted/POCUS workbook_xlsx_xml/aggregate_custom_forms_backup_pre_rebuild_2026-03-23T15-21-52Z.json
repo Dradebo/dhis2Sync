@@ -1,0 +1,64 @@
+{
+  "generatedAtUtc": "2026-03-23T15-21-52Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "scope": {
+    "dataSets": [
+      "cvbuXhPaoXv",
+      "kiRLtIkWxiT"
+    ],
+    "dataEntryForms": [
+      "imVxeoNYbsK",
+      "X8MJWt6fcjM"
+    ]
+  },
+  "dataSets": [
+    {
+      "name": "POC - Maternity Ward Logbook",
+      "lastUpdated": "2026-03-23T15:17:15.704",
+      "dataEntryForm": {
+        "name": "POC - Form - POC - Maternity Ward Logbook",
+        "lastUpdated": "2026-03-23T15:02:08.214",
+        "id": "imVxeoNYbsK"
+      },
+      "id": "cvbuXhPaoXv"
+    },
+    {
+      "name": "POC - Ultrasound Logbook",
+      "lastUpdated": "2026-03-23T15:17:15.706",
+      "dataEntryForm": {
+        "name": "POC - Form - POC - Ultrasound Logbook",
+        "lastUpdated": "2026-03-23T15:02:08.214",
+        "id": "X8MJWt6fcjM"
+      },
+      "id": "kiRLtIkWxiT"
+    }
+  ],
+  "dataEntryForms": [
+    {
+      "name": "POC - Form - POC - Maternity Ward Logbook",
+      "lastUpdated": "2026-03-23T15:02:08.214",
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "htmlCode": "<div class='pocus-form'>\n<style>\n.pocus-form{font-family:Arial,sans-serif;line-height:1.45;color:#111827}\n.pocus-head{margin:0 0 6px 0;font-size:20px}\n.pocus-sub{margin:0 0 14px 0;color:#4b5563;font-size:12px}\n.pocus-sec{margin:0 0 14px 0;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;background:#fff}\n.pocus-sec h3{margin:0;padding:10px 12px;background:#f3f4f6;font-size:14px;border-bottom:1px solid #e5e7eb}\n.pocus-table-wrap{overflow-x:auto}\n.pocus-table{width:100%;min-width:980px;border-collapse:collapse}\n.pocus-table td,.pocus-table th{padding:8px 10px;border-top:1px solid #eceff3;vertical-align:top}\n.pocus-table th{font-size:12px;background:#fafafa;text-align:left}\n.pocus-col{min-width:170px}\n.pocus-q{font-size:13px;font-weight:600}\n.pocus-subq{font-size:12px;color:#4b5563;margin-top:2px}\n.entryfield{width:98%;min-height:28px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px}\n.pocus-instr{font-size:12px;color:#4b5563;margin:8px 12px}\n.pocus-empty{background:#f8fafc}\n\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n\n</style>\n<h2 class='pocus-head'>POC - Maternity Ward Logbook</h2>\n<p class='pocus-sub'>POCUS - Dataset data collection tool</p>\n<section class='pocus-sec'>\n<h3>Questions</h3>\n<div class='pocus-instr'>Enter values according to each question layout below.</div>\n<table class='pocus-table'><tr><th>Question</th><th>Response</th></tr></table>\n</section>\n</div>",
+      "id": "imVxeoNYbsK"
+    },
+    {
+      "name": "POC - Form - POC - Ultrasound Logbook",
+      "lastUpdated": "2026-03-23T15:02:08.214",
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "htmlCode": "<div class='pocus-form'>\n<style>\n.pocus-form{font-family:Arial,sans-serif;line-height:1.45;color:#111827}\n.pocus-head{margin:0 0 6px 0;font-size:20px}\n.pocus-sub{margin:0 0 14px 0;color:#4b5563;font-size:12px}\n.pocus-sec{margin:0 0 14px 0;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;background:#fff}\n.pocus-sec h3{margin:0;padding:10px 12px;background:#f3f4f6;font-size:14px;border-bottom:1px solid #e5e7eb}\n.pocus-table-wrap{overflow-x:auto}\n.pocus-table{width:100%;min-width:980px;border-collapse:collapse}\n.pocus-table td,.pocus-table th{padding:8px 10px;border-top:1px solid #eceff3;vertical-align:top}\n.pocus-table th{font-size:12px;background:#fafafa;text-align:left}\n.pocus-col{min-width:170px}\n.pocus-q{font-size:13px;font-weight:600}\n.pocus-subq{font-size:12px;color:#4b5563;margin-top:2px}\n.entryfield{width:98%;min-height:28px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px}\n.pocus-instr{font-size:12px;color:#4b5563;margin:8px 12px}\n.pocus-empty{background:#f8fafc}\n\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n\n</style>\n<h2 class='pocus-head'>POC - Ultrasound Logbook</h2>\n<p class='pocus-sub'>POCUS - Dataset data collection tool</p>\n<section class='pocus-sec'>\n<h3>Questions</h3>\n<div class='pocus-instr'>Enter values according to each question layout below.</div>\n<table class='pocus-table'><tr><th>Question</th><th>Response</th></tr></table>\n</section>\n</div>",
+      "id": "X8MJWt6fcjM"
+    }
+  ]
+}

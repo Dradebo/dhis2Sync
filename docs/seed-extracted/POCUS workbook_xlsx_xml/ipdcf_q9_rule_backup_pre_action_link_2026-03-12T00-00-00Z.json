@@ -1,0 +1,6 @@
+{
+  "name": "IPDCF hide ultrasound follow-up when pregnancy-related ultrasound not received",
+  "programRuleActions": [],
+  "condition": "!#{PRV_IPDCF_Q9_ULTRASOUND_RECEIVED} || #{PRV_IPDCF_Q9_ULTRASOUND_RECEIVED} == 'No'",
+  "id": "TIBJy0o3SxZ"
+}

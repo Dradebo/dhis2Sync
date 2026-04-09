@@ -215,7 +215,7 @@ func (s *Service) PreviewEvents(req PreviewRequest) (*PreviewResponse, error) {
 	}, nil
 }
 
-// StartTransfer initiates a background event transfer
+// StartTransfer initiates a background transfer (event-only or full tracker)
 func (s *Service) StartTransfer(req TransferRequest) (string, error) {
 	profile, err := s.getProfile(req.ProfileID)
 	if err != nil {
@@ -232,13 +232,16 @@ func (s *Service) StartTransfer(req TransferRequest) (string, error) {
 	if req.MaxRuntimeSeconds <= 0 {
 		req.MaxRuntimeSeconds = 1500 // 25 minutes
 	}
+	if req.Mode == "" {
+		req.Mode = TransferModeEventOnly
+	}
 
 	taskID := uuid.New().String()
 	progress := &TransferProgress{
 		TaskID:   taskID,
 		Status:   "starting",
 		Progress: 0,
-		Messages: []string{"Starting tracker event transfer..."},
+		Messages: []string{fmt.Sprintf("Starting %s transfer...", req.Mode)},
 	}
 
 	s.transferMu.Lock()
@@ -253,7 +256,11 @@ func (s *Service) StartTransfer(req TransferRequest) (string, error) {
 	s.emitTransferEvent(taskID)
 
 	// Run in background goroutine
-	go s.performTransfer(taskID, profile, req)
+	if req.Mode == TransferModeFullTracker {
+		go s.performTrackerTransfer(taskID, profile, req)
+	} else {
+		go s.performEventTransfer(taskID, profile, req)
+	}
 
 	return taskID, nil
 }
@@ -300,14 +307,14 @@ func (s *Service) getAPIClient(profile *models.ConnectionProfile, instance strin
 	return api.NewClient(url, username, password), nil
 }
 
-func (s *Service) performTransfer(taskID string, profile *models.ConnectionProfile, req TransferRequest) {
+func (s *Service) performEventTransfer(taskID string, profile *models.ConnectionProfile, req TransferRequest) {
 	defer func() {
 		if r := recover(); r != nil {
 			s.updateProgress(taskID, "error", 0, fmt.Sprintf("Panic: %v", r))
 		}
 	}()
 
-	s.updateProgress(taskID, "running", 5, "Creating API clients...")
+	s.updateProgress(taskID, "running", 5, "Creating API clients (event-only)...")
 
 	srcClient, err := s.getAPIClient(profile, "source")
 	if err != nil {
@@ -450,6 +457,138 @@ func (s *Service) performTransfer(taskID string, profile *models.ConnectionProfi
 	s.finalizeTransfer(taskID, totalFetched, totalSent, batchesSent, req.DryRun, false)
 }
 
+func (s *Service) performTrackerTransfer(taskID string, profile *models.ConnectionProfile, req TransferRequest) {
+	defer func() {
+		if r := recover(); r != nil {
+			s.updateProgress(taskID, "error", 0, fmt.Sprintf("Panic: %v", r))
+		}
+	}()
+
+	s.updateProgress(taskID, "running", 5, "Creating API clients (full tracker)...")
+
+	srcClient, err := s.getAPIClient(profile, "source")
+	if err != nil {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("Failed to create source client: %v", err))
+		return
+	}
+
+	destClient, err := s.getAPIClient(profile, "dest")
+	if err != nil {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("Failed to create destination client: %v", err))
+		return
+	}
+
+	programType, err := fetchProgramType(srcClient, req.ProgramID)
+	if err != nil {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("Failed to resolve program type: %v", err))
+		return
+	}
+	if programType != "WITH_REGISTRATION" {
+		s.updateProgress(taskID, "error", 0, fmt.Sprintf("Program %s is not a tracker program (programType=%s)", req.ProgramID, programType))
+		return
+	}
+
+	pageSize := req.BatchSize
+	if pageSize < 50 {
+		pageSize = 50
+	}
+	if pageSize > 200 {
+		pageSize = 200
+	}
+
+	totalFetched := 0
+	totalUpdated := 0
+	totalCreated := 0
+	startTime := time.Now()
+
+	for idx, orgUnit := range req.OrgUnits {
+		s.appendMessage(taskID, fmt.Sprintf("Processing OU %d/%d: %s", idx+1, len(req.OrgUnits), orgUnit))
+		page := 1
+		for {
+			if time.Since(startTime).Seconds() > float64(req.MaxRuntimeSeconds) {
+				s.appendMessage(taskID, "Max runtime reached; finishing early with partial results")
+				s.finalizeTransfer(taskID, totalFetched, totalUpdated+totalCreated, 0, req.DryRun, true)
+				return
+			}
+
+			entities, pageCount, err := fetchTrackerEntities(srcClient, req.ProgramID, orgUnit, req.StartDate, req.EndDate, page, pageSize)
+			if err != nil {
+				s.appendMessage(taskID, fmt.Sprintf("Fetch failed for %s page %d: %v", orgUnit, page, err))
+				break
+			}
+			if len(entities) == 0 {
+				break
+			}
+
+			totalFetched += len(entities)
+
+			createPayload := make([]TrackerEntity, 0, len(entities))
+			updatePayload := make([]TrackerEntity, 0, len(entities))
+
+			for _, entity := range entities {
+				if entity.TrackedEntity == "" {
+					s.appendMessage(taskID, "Skipping TEI without trackedEntity id")
+					continue
+				}
+
+				destEntity, err := fetchTrackerEntityDetail(destClient, entity.TrackedEntity)
+				if err != nil {
+					createPayload = append(createPayload, entity)
+					continue
+				}
+
+				merged := mergeTrackedEntity(entity, *destEntity)
+				updatePayload = append(updatePayload, merged)
+			}
+
+			if req.DryRun {
+				s.appendMessage(taskID, fmt.Sprintf("Dry-run: would create %d TEIs and update %d TEIs (OU %s, page %d)", len(createPayload), len(updatePayload), orgUnit, page))
+			} else {
+				if len(createPayload) > 0 {
+					payload := map[string]interface{}{
+						"trackedEntities": createPayload,
+					}
+					if _, err := destClient.Post("/api/tracker", payload); err != nil {
+						s.appendMessage(taskID, fmt.Sprintf("✗ Failed to create TEIs (OU %s, page %d): %v", orgUnit, page, err))
+					} else {
+						totalCreated += len(createPayload)
+						s.appendMessage(taskID, fmt.Sprintf("✓ Created %d TEIs (OU %s, page %d)", len(createPayload), orgUnit, page))
+					}
+				}
+				if len(updatePayload) > 0 {
+					payload := map[string]interface{}{
+						"trackedEntities": updatePayload,
+					}
+					if _, err := destClient.Put("/api/tracker", payload); err != nil {
+						s.appendMessage(taskID, fmt.Sprintf("✗ Failed to update TEIs (OU %s, page %d): %v", orgUnit, page, err))
+					} else {
+						totalUpdated += len(updatePayload)
+						s.appendMessage(taskID, fmt.Sprintf("✓ Updated %d TEIs (OU %s, page %d)", len(updatePayload), orgUnit, page))
+					}
+				}
+			}
+
+			s.transferMu.Lock()
+			if p, exists := s.transferStore[taskID]; exists {
+				p.Progress = min(95, p.Progress+2)
+				if len(p.Messages) > 500 {
+					p.Messages = p.Messages[len(p.Messages)-500:]
+				}
+			}
+			s.transferMu.Unlock()
+
+			time.Sleep(10 * time.Millisecond)
+
+			if page >= pageCount {
+				break
+			}
+			page++
+		}
+	}
+
+	s.finalizeTransfer(taskID, totalFetched, totalUpdated+totalCreated, 0, req.DryRun, false)
+}
+
 func (s *Service) finalizeTransfer(taskID string, fetched, sent, batches int, dryRun, partial bool) {
 	s.transferMu.Lock()
 	var result *TransferResult
@@ -466,7 +605,12 @@ func (s *Service) finalizeTransfer(taskID string, fetched, sent, batches int, dr
 		result = p.Results
 		p.CompletedAt = time.Now().Unix()
 
-		msg := fmt.Sprintf("Done. Fetched %d events, sent %d across %d batches", fetched, sent, batches)
+		msg := ""
+		if batches > 0 {
+			msg = fmt.Sprintf("Done. Fetched %d events, sent %d across %d batches", fetched, sent, batches)
+		} else {
+			msg = fmt.Sprintf("Done. Fetched %d items, sent %d", fetched, sent)
+		}
 		if partial {
 			msg += " (partial - stopped due to runtime limit)"
 		}

@@ -1,0 +1,107 @@
+{
+  "timestampUtc": "2026-03-24T12-21-22Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+  "backupArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/quantitative_duplicate_stage_backup_2026-03-24T12-21-22Z.json",
+  "programsTouched": [
+    "qd0vN0vV8G1",
+    "fkKwvjpL9lL"
+  ],
+  "stagesDetached": [
+    "ineqolLMBO2",
+    "HN7mWOm3liV"
+  ],
+  "dryRun": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 2,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 2
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.program.Program",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 2,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 2
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.program.Program",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "verification": {
+    "qd0vN0vV8G1": {
+      "name": "POC - Quantitative Midwife Survey",
+      "id": "qd0vN0vV8G1",
+      "programStages": [
+        {
+          "name": "POC - Quantitative Midwife Survey",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Quantitative Midwife Survey",
+            "id": "iAx3uBlZHss"
+          },
+          "id": "x1b6OtRwhHp"
+        }
+      ]
+    },
+    "fkKwvjpL9lL": {
+      "name": "POC - Quantitative Patient Survey",
+      "id": "fkKwvjpL9lL",
+      "programStages": [
+        {
+          "name": "POC - Quantitative Patient Survey",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Quantitative Patient Survey",
+            "id": "SqSumwABrtB"
+          },
+          "id": "u8uTN2UL2cC"
+        }
+      ]
+    }
+  }
+}

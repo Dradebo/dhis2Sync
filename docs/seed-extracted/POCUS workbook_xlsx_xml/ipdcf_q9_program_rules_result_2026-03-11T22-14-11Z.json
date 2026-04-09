@@ -1,0 +1,126 @@
+{
+  "dryRun": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 20,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 20
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleAction",
+          "stats": {
+            "created": 18,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 18
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleVariable",
+          "stats": {
+            "created": 1,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRule",
+          "stats": {
+            "created": 1,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "apply": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 20,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 20
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleAction",
+          "stats": {
+            "created": 0,
+            "updated": 18,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 18
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleVariable",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRule",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "variableId": "aIUqP2DRdds",
+  "ruleId": "TIBJy0o3SxZ",
+  "actionIds": [
+    "NVSSrARpJpR",
+    "qLbnv9qr4eX",
+    "IxZndYe3pQv",
+    "PNMGaaCVJsc",
+    "rxcLGoSsvSY",
+    "WnZ7jiopQmQ",
+    "eTq93Yhjf0f",
+    "Dcs1qA3Cv7z",
+    "iCkLeWa5kii",
+    "oTB8RgsQfJQ",
+    "QtB5bPgujIL",
+    "EOiybuLrAZp",
+    "cx9bzAZPUCJ",
+    "OV0b3Jpqanx",
+    "BUa6Ie9FcTo",
+    "zfDCTuCQmP9",
+    "s3oXuDf5z6T",
+    "nXh9FEmxcEy"
+  ]
+}

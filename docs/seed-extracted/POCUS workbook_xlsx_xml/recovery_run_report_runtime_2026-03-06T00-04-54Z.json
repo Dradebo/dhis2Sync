@@ -1,0 +1,291 @@
+{
+  "timestamp_utc": "2026-03-06T00-04-54Z",
+  "payload_path": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/recovery_payload_runtime_2026-03-06T00-04-54Z.json",
+  "counts_from_artifacts": {
+    "programStages": {
+      "PKSwRZ8G4B6": 10,
+      "P6RW7ZCku9T": 10,
+      "ZqHWdbIE9f5": 3
+    },
+    "dataSets": {
+      "cvbuXhPaoXv": 6,
+      "kiRLtIkWxiT": 14
+    }
+  },
+  "dry_run": {
+    "http": 409,
+    "response": {
+      "httpStatus": "Conflict",
+      "httpStatusCode": 409,
+      "status": "WARNING",
+      "message": "One or more errors occurred, please see full details in import report.",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "ERROR",
+        "stats": {
+          "created": 0,
+          "updated": 0,
+          "deleted": 0,
+          "ignored": 8,
+          "total": 8
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 0,
+              "deleted": 0,
+              "ignored": 2,
+              "total": 2
+            },
+            "objectReports": [
+              {
+                "klass": "org.hisp.dhis.dataset.DataSet",
+                "index": 0,
+                "uid": "cvbuXhPaoXv",
+                "errorReports": [
+                  {
+                    "message": "Missing required property `name`",
+                    "args": [
+                      "name"
+                    ],
+                    "mainKlass": "org.hisp.dhis.dataset.DataSet",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "name",
+                    "errorProperties": [
+                      "name"
+                    ]
+                  },
+                  {
+                    "message": "Missing required property `shortName`",
+                    "args": [
+                      "shortName"
+                    ],
+                    "mainKlass": "org.hisp.dhis.dataset.DataSet",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "shortName",
+                    "errorProperties": [
+                      "shortName"
+                    ]
+                  },
+                  {
+                    "message": "Missing required property `periodType`",
+                    "args": [
+                      "periodType"
+                    ],
+                    "mainKlass": "org.hisp.dhis.dataset.DataSet",
+                    "errorCode": "E4000",
+                    "errorKlass": "org.hisp.dhis.period.PeriodType",
+                    "errorProperty": "periodType",
+                    "errorProperties": [
+                      "periodType"
+                    ]
+                  }
+                ]
+              },
+              {
+                "klass": "org.hisp.dhis.dataset.DataSet",
+                "index": 1,
+                "uid": "kiRLtIkWxiT",
+                "errorReports": [
+                  {
+                    "message": "Missing required property `name`",
+                    "args": [
+                      "name"
+                    ],
+                    "mainKlass": "org.hisp.dhis.dataset.DataSet",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "name",
+                    "errorProperties": [
+                      "name"
+                    ]
+                  },
+                  {
+                    "message": "Missing required property `shortName`",
+                    "args": [
+                      "shortName"
+                    ],
+                    "mainKlass": "org.hisp.dhis.dataset.DataSet",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "shortName",
+                    "errorProperties": [
+                      "shortName"
+                    ]
+                  },
+                  {
+                    "message": "Missing required property `periodType`",
+                    "args": [
+                      "periodType"
+                    ],
+                    "mainKlass": "org.hisp.dhis.dataset.DataSet",
+                    "errorCode": "E4000",
+                    "errorKlass": "org.hisp.dhis.period.PeriodType",
+                    "errorProperty": "periodType",
+                    "errorProperties": [
+                      "periodType"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "klass": "org.hisp.dhis.program.ProgramStage",
+            "stats": {
+              "created": 0,
+              "updated": 0,
+              "deleted": 0,
+              "ignored": 6,
+              "total": 6
+            },
+            "objectReports": [
+              {
+                "klass": "org.hisp.dhis.program.ProgramStage",
+                "index": 0,
+                "uid": "PKSwRZ8G4B6",
+                "errorReports": [
+                  {
+                    "message": "Missing required property `name`",
+                    "args": [
+                      "name"
+                    ],
+                    "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "name",
+                    "errorProperties": [
+                      "name"
+                    ]
+                  },
+                  {
+                    "message": "Program stage `PKSwRZ8G4B6` must reference a program",
+                    "args": [
+                      "PKSwRZ8G4B6"
+                    ],
+                    "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                    "errorCode": "E4053",
+                    "errorProperties": [
+                      "PKSwRZ8G4B6"
+                    ]
+                  }
+                ]
+              },
+              {
+                "klass": "org.hisp.dhis.program.ProgramStage",
+                "index": 1,
+                "uid": "P6RW7ZCku9T",
+                "errorReports": [
+                  {
+                    "message": "Missing required property `name`",
+                    "args": [
+                      "name"
+                    ],
+                    "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "name",
+                    "errorProperties": [
+                      "name"
+                    ]
+                  },
+                  {
+                    "message": "Program stage `P6RW7ZCku9T` must reference a program",
+                    "args": [
+                      "P6RW7ZCku9T"
+                    ],
+                    "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                    "errorCode": "E4053",
+                    "errorProperties": [
+                      "P6RW7ZCku9T"
+                    ]
+                  }
+                ]
+              },
+              {
+                "klass": "org.hisp.dhis.program.ProgramStage",
+                "index": 2,
+                "uid": "ZqHWdbIE9f5",
+                "errorReports": [
+                  {
+                    "message": "Missing required property `name`",
+                    "args": [
+                      "name"
+                    ],
+                    "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                    "errorCode": "E4000",
+                    "errorKlass": "java.lang.String",
+                    "errorProperty": "name",
+                    "errorProperties": [
+                      "name"
+                    ]
+                  },
+                  {
+                    "message": "Program stage `ZqHWdbIE9f5` must reference a program",
+                    "args": [
+                      "ZqHWdbIE9f5"
+                    ],
+                    "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                    "errorCode": "E4053",
+                    "errorProperties": [
+                      "ZqHWdbIE9f5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": null,
+    "response": null
+  },
+  "verification": {
+    "programStages": [
+      {
+        "id": "PKSwRZ8G4B6",
+        "http": 200,
+        "name": "POCUS - Pretest",
+        "formId": null,
+        "deCount": 0
+      },
+      {
+        "id": "P6RW7ZCku9T",
+        "http": 200,
+        "name": "POCUS - Post-test",
+        "formId": null,
+        "deCount": 0
+      },
+      {
+        "id": "ZqHWdbIE9f5",
+        "http": 200,
+        "name": "POCUS - OSCE Evaluation",
+        "formId": null,
+        "deCount": 0
+      }
+    ],
+    "dataSets": [
+      {
+        "id": "cvbuXhPaoXv",
+        "http": 200,
+        "name": "POCUS - Maternity Ward Logbook",
+        "formId": null,
+        "deCount": 0
+      },
+      {
+        "id": "kiRLtIkWxiT",
+        "http": 200,
+        "name": "POCUS - Ultrasound Logbook",
+        "formId": null,
+        "deCount": 0
+      }
+    ]
+  }
+}

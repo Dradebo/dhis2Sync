@@ -1,0 +1,8 @@
+Program name,Program Short Name,Program UID,Program Type,Tracked Entity UID,Display front page list,First stage on registration,Enrollment Date Description,Show incidence
+"POCUS - Course Assessment","POCUS - Course Assessment","vIlDkm2XZ47","WITHOUT_REGISTRATION","","false","false","","true"
+"POCUS - Individual Patient Data Collection Form","POCUS - Individual Patient Data Collection Form","sRT2req8SUi","WITHOUT_REGISTRATION","","false","false","","true"
+"POCUS - Qualitative Midwife Survey","POCUS - Qualitative Midwife Survey","ZAoGcrlSMJ8","WITHOUT_REGISTRATION","","false","false","","true"
+"POCUS - Qualitative Patient Survey","POCUS - Qualitative Patient Survey","UbTzr1GOEvp","WITHOUT_REGISTRATION","","false","false","","true"
+"POCUS - Quantitative Midwife Survey","POCUS Qt Midwife","qd0vN0vV8G1","WITHOUT_REGISTRATION","","false","false","","true"
+"POCUS - Quantitative Patient Survey","POCUS Qt Patient","fkKwvjpL9lL","WITHOUT_REGISTRATION","","false","false","","true"
+"POCUS Trainee Progress Tracker","POCUS","l2ID8Y8XC3M","WITH_REGISTRATION","BZOAyUmkoue","true","false","","false"

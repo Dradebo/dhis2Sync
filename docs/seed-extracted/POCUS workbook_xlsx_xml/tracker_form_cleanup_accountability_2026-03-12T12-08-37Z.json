@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-03-12T12-08-37Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "objectIdsTouched": {
+    "programStages": [
+      "PKSwRZ8G4B6",
+      "ZqHWdbIE9f5"
+    ],
+    "dataEntryForms": [
+      "FzoZ9yWlDNk",
+      "yQkP5ABjk4U"
+    ],
+    "programRulesAuditedOnly": true,
+    "programRuleIdsMutated": []
+  },
+  "backupArtifacts": {
+    "testForm": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_test_form_backup_pre_cleanup_2026-03-12T12-07-55Z.json",
+    "osceForm": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osce_form_backup_pre_cleanup_2026-03-12T12-07-55Z.json",
+    "testStage": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_testStage_backup_pre_cleanup_2026-03-12T12-00-30Z.json",
+    "osceStage": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osceStage_backup_pre_cleanup_2026-03-12T12-00-30Z.json",
+    "rules": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_rules_backup_pre_cleanup_2026-03-12T12-00-30Z.json",
+    "ruleVariables": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_ruleVariables_backup_pre_cleanup_2026-03-12T12-00-30Z.json"
+  },
+  "mutationSummary": [
+    "Rebuilt merged tracker test custom form using paper-tool prompts and answer options.",
+    "Added selector-driven pre-test/post-test guidance and custom radio widgets bound to hidden DHIS2 entry fields.",
+    "Rebuilt OSCE custom form into rubric sections with Mastered/Proficient/Unsatisfactory scoring columns.",
+    "Removed visible technical field labels and hidden legacy seed text from both forms."
+  ],
+  "verificationSummary": {
+    "importResult": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_form_rebuild_result_2026-03-12T12-07-57Z.json",
+    "readback": {
+      "FzoZ9yWlDNk": {
+        "lastUpdated": "2026-03-12T12:07:57.306",
+        "checks": {
+          "POCUS - Test title present": true,
+          "Selector prompt present": true,
+          "Motion (M) Mode option present": true,
+          "Raw legacy pre-test label absent": true,
+          "Legacy 3037 text absent": true,
+          "Technical seed placeholder absent": true
+        }
+      },
+      "yQkP5ABjk4U": {
+        "lastUpdated": "2026-03-12T12:07:57.306",
+        "checks": {
+          "POCUS - OSCE Evaluation title present": true,
+          "Mastered (2 points) header present": true,
+          "Overview Scan/Fetal Number heading present": true,
+          "Legacy 3037 text absent": true,
+          "Technical seed placeholder absent": true
+        }
+      }
+    },
+    "rulesAudit": "Existing two selector visibility rules retained; no rule mutation was required for this cleanup pass."
+  },
+  "protectedSurfacesTouched": true,
+  "userApprovalObtained": true
+}

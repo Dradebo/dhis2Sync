@@ -1,0 +1,3050 @@
+{
+  "timestamp_utc": "2026-03-24T15-34-18Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "prefix": "POC",
+  "stages": [
+    {
+      "ownerType": "stage",
+      "programId": "vIlDkm2XZ47",
+      "programName": "POC - Course Assessment",
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POC - Course Assessment",
+      "formId": "uqS5woWHHXe",
+      "dataElementCount": 12,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 12,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "kRroHkwRffs",
+            "deName": "POC - Course Assessment 1 I learned something new at this course.",
+            "parentLabel": "POC",
+            "subLabel": "Course Assessment 1 I learned something new at this course."
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "kRroHkwRffs",
+          "deName": "POC - Course Assessment 1 I learned something new at this course.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 1 I learned something new at this course."
+        },
+        {
+          "sortOrder": 2,
+          "deId": "Nmo0PLbBXhl",
+          "deName": "POC - Course Assessment 2 I felt supported as a participant in this course.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 2 I felt supported as a participant in this course."
+        },
+        {
+          "sortOrder": 3,
+          "deId": "n2M6fZwbTRW",
+          "deName": "POC - Course Assessment 3 The course material was appropriate for my level of training.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 3 The course material was appropriate for my level of training."
+        },
+        {
+          "sortOrder": 4,
+          "deId": "PH6ADpcukNw",
+          "deName": "POC - Course Assessment 4 The course material was relevant to my clinical practice.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 4 The course material was relevant to my clinical practice."
+        },
+        {
+          "sortOrder": 5,
+          "deId": "h76RXkPwezP",
+          "deName": "POC - Course Assessment 5 I had enough time to practice each new skill throughout the course.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 5 I had enough time to practice each new skill throughout the course."
+        },
+        {
+          "sortOrder": 6,
+          "deId": "YPdgusvbDuF",
+          "deName": "POC - Course Assessment 6 My questions were answered during the course.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 6 My questions were answered during the course."
+        },
+        {
+          "sortOrder": 7,
+          "deId": "F8Bq0Oq2Oc1",
+          "deName": "POC - Course Assessment 7 The course instructors were knowledgeable regarding the course material.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 7 The course instructors were knowledgeable regarding the course material."
+        },
+        {
+          "sortOrder": 8,
+          "deId": "JjQUjA2e3lB",
+          "deName": "POC - Course Assessment 8 The course instructors were encouraging and supportive.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 8 The course instructors were encouraging and supportive."
+        },
+        {
+          "sortOrder": 9,
+          "deId": "DqKjZpcHX8z",
+          "deName": "POC - Course Assessment 9 The course instructors taught the material effectively and in an understandable way.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 9 The course instructors taught the material effectively and in an understandable way."
+        },
+        {
+          "sortOrder": 10,
+          "deId": "VUCeNwCVNvT",
+          "deName": "POC - Course Assessment 10 I will change my clinical practice because of what I learned in this course.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 10 I will change my clinical practice because of what I learned in this course."
+        },
+        {
+          "sortOrder": 11,
+          "deId": "d1o8Qkv0m8B",
+          "deName": "POC - Course Assessment 11 The content I learned in this course will help me take better care of my patients.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 11 The content I learned in this course will help me take better care of my patients."
+        },
+        {
+          "sortOrder": 12,
+          "deId": "dpa3ZbBK9Ke",
+          "deName": "POC - Course Assessment 12 I believe my new skills with POCUS will lead to improved patient outcomes.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Course Assessment 12 I believe my new skills with POCUS will lead to improved patient outcomes."
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "sRT2req8SUi",
+      "programName": "POC - Individual Patient Data Collection Form",
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POC - Individual Patient Data Collection Form",
+      "formId": "i0YZ6nO0lVd",
+      "dataElementCount": 63,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 63,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "ba7lCMCocNt",
+            "deName": "POC - IPDCF - Patient study number",
+            "parentLabel": "POC",
+            "subLabel": "IPDCF - Patient study number"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "ba7lCMCocNt",
+          "deName": "POC - IPDCF - Patient study number",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - Patient study number"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "HwHsXzALoY2",
+          "deName": "POC - IPDCF - 1. Patient age",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 1. Patient age"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "bkmyj9gBH7v",
+          "deName": "POC - IPDCF - Reviewer name",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - Reviewer name"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "rFM7wki3kU9",
+          "deName": "POC - IPDCF - 2a. Previous pregnancies",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2a. Previous pregnancies"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "boEOdK3qNCp",
+          "deName": "POC - IPDCF - 2b. Living children",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2b. Living children"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "YbQFwMNP4t5",
+          "deName": "POC - IPDCF - 2c. Miscarriages",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2c. Miscarriages"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "lUjMglhUbUo",
+          "deName": "POC - IPDCF - 2d. Preterm deliveries",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2d. Preterm deliveries"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "PM4wENr5Y0B",
+          "deName": "POC - IPDCF - 2e. Vaginal deliveries",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2e. Vaginal deliveries"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "yQhkPguZUHa",
+          "deName": "POC - IPDCF - 2f. Cesarean deliveries",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2f. Cesarean deliveries"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "mRV4zDFtfBY",
+          "deName": "POC - IPDCF - 2f. i) Cesarean deliveries - planned",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2f. i) Cesarean deliveries - planned"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "YFr8WuCBsB6",
+          "deName": "POC - IPDCF - 2f. i) a) Cesarean deliveries - planned - narrative",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2f. i) a) Cesarean deliveries - planned - narrative"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "bRU1bVg4w3m",
+          "deName": "POC - IPDCF - 2f. ii) Cesarean deliveries - emergent",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2f. ii) Cesarean deliveries - emergent"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "ikeL7RSuIV3",
+          "deName": "POC - IPDCF - 2f. ii) a) Cesarean deliveries - emergent - narrative",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2f. ii) a) Cesarean deliveries - emergent - narrative"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "oGdGYjTKhcm",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Gestational diabetes",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Gestational diabetes"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "XuV7SYXKOyx",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Gestational hypertension",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Gestational hypertension"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "SHxIwQM5eap",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Preeclampsia (or eclampsia)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Preeclampsia (or eclampsia)"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "kbE2VJDkBXI",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Blood clot (leg or lung)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Blood clot (leg or lung)"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "zvnVT4YUDNT",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Placenta previa",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Placenta previa"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "n3auIolZ4JU",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Placental abruption",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Placental abruption"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "BdcJbbRPbVH",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Post-partum hemorrhage",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Post-partum hemorrhage"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "c6wP3d5MkKe",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Newborn baby required transfer to neonatal intensive care unit (NICU)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Newborn baby required transfer to neonatal intensive care unit (NICU)"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "yjQ2ogIyitx",
+          "deName": "POC - IPDCF - 2g. Conditions during pregnancy - Other complications of past pregnancy",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 2g. Conditions during pregnancy - Other complications of past pregnancy"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "RqrsstrADH8",
+          "deName": "POC - IPDCF - 3. Other medical history - Chronic hypertension (not pregnancy-associated)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 3. Other medical history - Chronic hypertension (not pregnancy-associated)"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "qmQ5s3rTka3",
+          "deName": "POC - IPDCF - 3. Other medical history - Diabetes (not pregnancy-associated)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 3. Other medical history - Diabetes (not pregnancy-associated)"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "zbccKoIO2YO",
+          "deName": "POC - IPDCF - 3. Other medical history - Tobacco use",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 3. Other medical history - Tobacco use"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "b2ZTz4fNDb7",
+          "deName": "POC - IPDCF - 3. Other medical history - Alcohol use",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 3. Other medical history - Alcohol use"
+        },
+        {
+          "sortOrder": 27,
+          "deId": "XpQc4gy8JgO",
+          "deName": "POC - IPDCF - 3. Other medical history - Other recreational drug use",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 3. Other medical history - Other recreational drug use"
+        },
+        {
+          "sortOrder": 28,
+          "deId": "JYOQAyCuOAV",
+          "deName": "POC - IPDCF - 3. Other medical history - Other chronic medical condition",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 3. Other medical history - Other chronic medical condition"
+        },
+        {
+          "sortOrder": 29,
+          "deId": "XcisSPcGyIw",
+          "deName": "POC - IPDCF - 4. Prenatal visits",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 4. Prenatal visits"
+        },
+        {
+          "sortOrder": 30,
+          "deId": "rROr1Y9FMBj",
+          "deName": "POC - IPDCF - 5a. Gestational diabetes",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5a. Gestational diabetes"
+        },
+        {
+          "sortOrder": 31,
+          "deId": "zbQdVH7ehpG",
+          "deName": "POC - IPDCF - 5b. Gestational hypertension",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5b. Gestational hypertension"
+        },
+        {
+          "sortOrder": 32,
+          "deId": "teUog6D2sLF",
+          "deName": "POC - IPDCF - 5c. Preeclampsia (or eclampsia)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5c. Preeclampsia (or eclampsia)"
+        },
+        {
+          "sortOrder": 33,
+          "deId": "vRLML4tslWe",
+          "deName": "POC - IPDCF - 5d. Blood clot (leg or lung)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5d. Blood clot (leg or lung)"
+        },
+        {
+          "sortOrder": 34,
+          "deId": "sLbVyZKEkTZ",
+          "deName": "POC - IPDCF - 5e. Placenta previa",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5e. Placenta previa"
+        },
+        {
+          "sortOrder": 35,
+          "deId": "DxwV3pPbawu",
+          "deName": "POC - IPDCF - 5f. Placental abruption",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5f. Placental abruption"
+        },
+        {
+          "sortOrder": 36,
+          "deId": "WszJZLXrSXj",
+          "deName": "POC - IPDCF - 5g. Other",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 5g. Other"
+        },
+        {
+          "sortOrder": 37,
+          "deId": "FW2tez1sZIT",
+          "deName": "POC - IPDCF - 6. Delivery gestational age (Weeks)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 6. Delivery gestational age (Weeks)"
+        },
+        {
+          "sortOrder": 38,
+          "deId": "U3sQtkriN9m",
+          "deName": "POC - IPDCF - 7. Mode of delivery - spontaneous vaginal",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 7. Mode of delivery - spontaneous vaginal"
+        },
+        {
+          "sortOrder": 39,
+          "deId": "WEVaSX4NCgn",
+          "deName": "POC - IPDCF - 7. Mode of delivery - induced vaginal",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 7. Mode of delivery - induced vaginal"
+        },
+        {
+          "sortOrder": 40,
+          "deId": "NCShMZGHwdH",
+          "deName": "POC - IPDCF - 7. Mode of delivery - planned cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 7. Mode of delivery - planned cesarean"
+        },
+        {
+          "sortOrder": 41,
+          "deId": "LmPhd0drmHt",
+          "deName": "POC - IPDCF - 7. Mode of delivery - emergent cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 7. Mode of delivery - emergent cesarean"
+        },
+        {
+          "sortOrder": 42,
+          "deId": "TVZjKFfvYeP",
+          "deName": "POC - IPDCF - 8a. Delivery complications - post-partum hemorrhage",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 8a. Delivery complications - post-partum hemorrhage"
+        },
+        {
+          "sortOrder": 43,
+          "deId": "UmV4wxeowN1",
+          "deName": "POC - IPDCF - 8b. Delivery complications - need for emergent cesarean (for any reason)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 8b. Delivery complications - need for emergent cesarean (for any reason)"
+        },
+        {
+          "sortOrder": 44,
+          "deId": "ALX9YJi8Bmt",
+          "deName": "POC - IPDCF - 8c. Delivery complications - need for baby to be transferred to neonatal intensive care unit (NICU)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 8c. Delivery complications - need for baby to be transferred to neonatal intensive care unit (NICU)"
+        },
+        {
+          "sortOrder": 45,
+          "deId": "N1S9F9bfIST",
+          "deName": "POC - IPDCF - 9. Pregnancy-related ultrasound received",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9. Pregnancy-related ultrasound received"
+        },
+        {
+          "sortOrder": 46,
+          "deId": "qbduZoODxGZ",
+          "deName": "POC - IPDCF - 9a. Number of ultrasound scans",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9a. Number of ultrasound scans"
+        },
+        {
+          "sortOrder": 47,
+          "deId": "ZJnwwVtlPCz",
+          "deName": "POC - IPDCF - 9b. Gestational age of the first ultrasound",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9b. Gestational age of the first ultrasound"
+        },
+        {
+          "sortOrder": 48,
+          "deId": "UxKnKEaTE2G",
+          "deName": "POC - IPDCF - 9c. Fetal malpresentation - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Fetal malpresentation - Scan location"
+        },
+        {
+          "sortOrder": 49,
+          "deId": "t2HGLwwv1t4",
+          "deName": "POC - IPDCF - 9c. Fetal malpresentation - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Fetal malpresentation - Complication management"
+        },
+        {
+          "sortOrder": 50,
+          "deId": "cxjKNvQ1hd9",
+          "deName": "POC - IPDCF - 9c. Placental previa - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Placental previa - Scan location"
+        },
+        {
+          "sortOrder": 51,
+          "deId": "GthOFPrBAV0",
+          "deName": "POC - IPDCF - 9c. Placental previa - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Placental previa - Complication management"
+        },
+        {
+          "sortOrder": 52,
+          "deId": "Py5iuZBDG1x",
+          "deName": "POC - IPDCF - 9c. Low-lying placenta - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Low-lying placenta - Scan location"
+        },
+        {
+          "sortOrder": 53,
+          "deId": "P5Sk8gU2EQ2",
+          "deName": "POC - IPDCF - 9c. Low-lying placenta - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Low-lying placenta - Complication management"
+        },
+        {
+          "sortOrder": 54,
+          "deId": "ZQGIgGjInHl",
+          "deName": "POC - IPDCF - 9c. Multiple gestations - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Multiple gestations - Scan location"
+        },
+        {
+          "sortOrder": 55,
+          "deId": "xNvPJ34bxB0",
+          "deName": "POC - IPDCF - 9c. Multiple gestations - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Multiple gestations - Complication management"
+        },
+        {
+          "sortOrder": 56,
+          "deId": "YXO6rU5Pdal",
+          "deName": "POC - IPDCF - 9c. Abnormal amniotic fluid volume - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Abnormal amniotic fluid volume - Scan location"
+        },
+        {
+          "sortOrder": 57,
+          "deId": "MPGxINKBc4t",
+          "deName": "POC - IPDCF - 9c. Abnormal amniotic fluid volume - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Abnormal amniotic fluid volume - Complication management"
+        },
+        {
+          "sortOrder": 58,
+          "deId": "hSSHkD4IwBJ",
+          "deName": "POC - IPDCF - 9c. Abnormal fetal heart rate - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Abnormal fetal heart rate - Scan location"
+        },
+        {
+          "sortOrder": 59,
+          "deId": "sAk1WaAYwJo",
+          "deName": "POC - IPDCF - 9c. Abnormal fetal heart rate - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Abnormal fetal heart rate - Complication management"
+        },
+        {
+          "sortOrder": 60,
+          "deId": "zHnSCNyjylc",
+          "deName": "POC - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Scan location",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Scan location"
+        },
+        {
+          "sortOrder": 61,
+          "deId": "SRXG1bxZzsA",
+          "deName": "POC - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Complication management",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Complication management"
+        },
+        {
+          "sortOrder": 62,
+          "deId": "chQmdIdv8DD",
+          "deName": "POC - IPDCF - 9d.i) Complication result - emergent cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9d.i) Complication result - emergent cesarean"
+        },
+        {
+          "sortOrder": 63,
+          "deId": "y2ChfxvkPyS",
+          "deName": "POC - IPDCF - 9d.ii) Complication result - planned cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "IPDCF - 9d.ii) Complication result - planned cesarean"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "ZAoGcrlSMJ8",
+      "programName": "POC - Qualitative Midwife Survey",
+      "stageId": "W59n2jjtC96",
+      "stageName": "POC - Qualitative Midwife Survey",
+      "formId": "uRIxNh34kd5",
+      "dataElementCount": 2,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 2,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "lIeqGN7ecnU",
+            "deName": "POC - QLMS - 1. Outcome Story",
+            "parentLabel": "POC",
+            "subLabel": "QLMS - 1. Outcome Story"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "lIeqGN7ecnU",
+          "deName": "POC - QLMS - 1. Outcome Story",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLMS - 1. Outcome Story"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "p0A0SFcicat",
+          "deName": "POC - QLMS - 2. POC Experience",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLMS - 2. POC Experience"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "UbTzr1GOEvp",
+      "programName": "POC - Qualitative Patient Survey",
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POC - Qualitative Patient Survey",
+      "formId": "v2bOOZ2WfiL",
+      "dataElementCount": 6,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 6,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "SPPllZS2AqH",
+            "deName": "POC - QLPS - 1. First Ultrasound?",
+            "parentLabel": "POC",
+            "subLabel": "QLPS - 1. First Ultrasound?"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "SPPllZS2AqH",
+          "deName": "POC - QLPS - 1. First Ultrasound?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLPS - 1. First Ultrasound?"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "V3R4D4CeSgM",
+          "deName": "POC - QLPS - 1. i) Scan comparison",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLPS - 1. i) Scan comparison"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "wVrUTg4Xll9",
+          "deName": "POC - QLPS - 1. i) a) Scan comparison",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLPS - 1. i) a) Scan comparison"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "tpgWsxWsQ6l",
+          "deName": "POC - QLPS - 1. i) b) Scan preference",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLPS - 1. i) b) Scan preference"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "ILOhYICcIBH",
+          "deName": "POC - QLPS - 1. i) b) Scan preference narrative",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLPS - 1. i) b) Scan preference narrative"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "uD1qEUDuxUJ",
+          "deName": "POC - QLPS - 2. POC Experience",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "QLPS - 2. POC Experience"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "qd0vN0vV8G1",
+      "programName": "POC - Quantitative Midwife Survey",
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POC - Quantitative Midwife Survey",
+      "formId": "iAx3uBlZHss",
+      "dataElementCount": 44,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 44,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "j1YyeFRToD3",
+            "deName": "POC - Midwife: Years worked since graduating",
+            "parentLabel": "POC",
+            "subLabel": "Midwife: Years worked since graduating"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "j1YyeFRToD3",
+          "deName": "POC - Midwife: Years worked since graduating",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Years worked since graduating"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "S00wH4v9CVu",
+          "deName": "POC - Midwife: Years served as preceptor",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Years served as preceptor"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "z8quhHnVlH5",
+          "deName": "POC - Midwife: Ultrasound scans performed prior to training",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Ultrasound scans performed prior to training"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "jKxQpw5Cj7t",
+          "deName": "POC - Midwife: Time using POC (weeks)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Time using POC (weeks)"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "ykMSX6R2akz",
+          "deName": "POC - Midwife: POC scans since initial training",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: POC scans since initial training"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "BVvqcw1caJl",
+          "deName": "POC - Midwife: Time using POC (months)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Time using POC (months)"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "lUsnyJGT4nm",
+          "deName": "POC - Midwife: Confidence: Turning device on/off",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Turning device on/off"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "JxtRC0JusvT",
+          "deName": "POC - Midwife: Confidence: Adjusting gain and depth",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Adjusting gain and depth"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "NbmthocPqcf",
+          "deName": "POC - Midwife: Confidence: Performing overview scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Performing overview scan"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "zM8QXfiJtMt",
+          "deName": "POC - Midwife: Confidence: Assessing fetal number",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Assessing fetal number"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "zhZf33s7iB3",
+          "deName": "POC - Midwife: Confidence: Assessing fetal position (cephalic, breech)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Assessing fetal position (cephalic, breech)"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "ZVoxsEIBeYL",
+          "deName": "POC - Midwife: Confidence: Locating the placenta",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Locating the placenta"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "kmsWd0N7MZM",
+          "deName": "POC - Midwife: Confidence: Identifying a placenta that is at risk for being low-lying or previa",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Identifying a placenta that is at risk for being low-lying or previa"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "E3gmC12zk8D",
+          "deName": "POC - Midwife: Confidence: Assessing amniotic fluid volume using single deepest pocket method",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Assessing amniotic fluid volume using single deepest pocket method"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "Ol4jdFC7HaY",
+          "deName": "POC - Midwife: Confidence: Assessing fetal heart rate using M-mode",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Assessing fetal heart rate using M-mode"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "OkC3I332Thz",
+          "deName": "POC - Midwife: Confidence: Estimating 1st trimester gestational age using crown-rump length",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Estimating 1st trimester gestational age using crown-rump length"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "IX85xb9uCX6",
+          "deName": "POC - Midwife: Confidence: Sharing images with other providers",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Sharing images with other providers"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "q3IjyS8dlla",
+          "deName": "POC - Midwife: Confidence: Cleaning the probe after use",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Cleaning the probe after use"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "qnWBp9vhvjG",
+          "deName": "POC - Midwife: Confidence: Charging the probe after use",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Confidence: Charging the probe after use"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "SlfoyUw1AKK",
+          "deName": "POC - Midwife: POC changed management frequency",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: POC changed management frequency"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "UU1DatgAJTn",
+          "deName": "POC - Midwife: Current POC use frequency",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Current POC use frequency"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "NFUiqLRWAb9",
+          "deName": "POC - Midwife: Finding frequency: Fetal distress",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Finding frequency: Fetal distress"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "uWLxmB8x8ls",
+          "deName": "POC - Midwife: Finding frequency: Malpresentation (breech or transverse lie)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Finding frequency: Malpresentation (breech or transverse lie)"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "nP2YW5lt6je",
+          "deName": "POC - Midwife: Finding frequency: Low-lying placenta or previa",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Finding frequency: Low-lying placenta or previa"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "NbINrdTngQb",
+          "deName": "POC - Midwife: Finding frequency: Multiple gestation",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Finding frequency: Multiple gestation"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "KgiMpLuHV33",
+          "deName": "POC - Midwife: Finding frequency: Other abnormalities",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Finding frequency: Other abnormalities"
+        },
+        {
+          "sortOrder": 27,
+          "deId": "grrO7grEuON",
+          "deName": "POC - Midwife: Barrier: Probe malfunction",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Probe malfunction"
+        },
+        {
+          "sortOrder": 28,
+          "deId": "IWbcqYHc2ag",
+          "deName": "POC - Midwife: Barrier: Probe not charged",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Probe not charged"
+        },
+        {
+          "sortOrder": 29,
+          "deId": "BDfYdJCiQxi",
+          "deName": "POC - Midwife: Barrier: Tablet malfunction",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Tablet malfunction"
+        },
+        {
+          "sortOrder": 30,
+          "deId": "apn4AU0UOls",
+          "deName": "POC - Midwife: Barrier: Tablet not charged",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Tablet not charged"
+        },
+        {
+          "sortOrder": 31,
+          "deId": "Rey3kWSNHbt",
+          "deName": "POC - Midwife: Barrier: Probe won\u2019t connect to tablet",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Probe won\u2019t connect to tablet"
+        },
+        {
+          "sortOrder": 32,
+          "deId": "D2IXq0SLZxK",
+          "deName": "POC - Midwife: Barrier: Probe overheating",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Probe overheating"
+        },
+        {
+          "sortOrder": 33,
+          "deId": "rzZFjTRZLuV",
+          "deName": "POC - Midwife: Barrier: Lack of internet to connect to Butterfly cloud",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Lack of internet to connect to Butterfly cloud"
+        },
+        {
+          "sortOrder": 34,
+          "deId": "QkEuVH11Dgb",
+          "deName": "POC - Midwife: Barrier: Lack of electricity to charge probe or tablet",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Lack of electricity to charge probe or tablet"
+        },
+        {
+          "sortOrder": 35,
+          "deId": "UDvtWagO3Rf",
+          "deName": "POC - Midwife: Barrier: Lack of gel",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Lack of gel"
+        },
+        {
+          "sortOrder": 36,
+          "deId": "UacQQLk1nEM",
+          "deName": "POC - Midwife: Barrier: Probe missing",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Probe missing"
+        },
+        {
+          "sortOrder": 37,
+          "deId": "IOyz6YqEaBy",
+          "deName": "POC - Midwife: Barrier: Tablet missing",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Tablet missing"
+        },
+        {
+          "sortOrder": 38,
+          "deId": "RLsMTjUyvSl",
+          "deName": "POC - Midwife: Barrier: Charger missing",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Charger missing"
+        },
+        {
+          "sortOrder": 39,
+          "deId": "bIUoBTssbYq",
+          "deName": "POC - Midwife: Barrier: Troubles with the Butterfly app:  won\u2019t open, can\u2019t login, no longer on tablet",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Troubles with the Butterfly app:  won\u2019t open, can\u2019t login, no longer on tablet"
+        },
+        {
+          "sortOrder": 40,
+          "deId": "INOBiwOCsNi",
+          "deName": "POC - Midwife: Barrier: Don\u2019t know how to perform needed scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Don\u2019t know how to perform needed scan"
+        },
+        {
+          "sortOrder": 41,
+          "deId": "EQoQcZzS7A5",
+          "deName": "POC - Midwife: Barrier: Don\u2019t know how to interpret images",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Don\u2019t know how to interpret images"
+        },
+        {
+          "sortOrder": 42,
+          "deId": "qM4RB87conb",
+          "deName": "POC - Midwife: Barrier: Other (description)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Barrier: Other (description)"
+        },
+        {
+          "sortOrder": 43,
+          "deId": "rrssrDQ8KC0",
+          "deName": "POC - Midwife: Recommend POC to colleague",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Recommend POC to colleague"
+        },
+        {
+          "sortOrder": 44,
+          "deId": "Ryi8GxT6GOP",
+          "deName": "POC - Midwife: Overall opinion of POC in practice",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Midwife: Overall opinion of POC in practice"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "fkKwvjpL9lL",
+      "programName": "POC - Quantitative Patient Survey",
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POC - Quantitative Patient Survey",
+      "formId": "SqSumwABrtB",
+      "dataElementCount": 52,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 52,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "mGahk4g2iHc",
+            "deName": "POC - Patient: Town or village",
+            "parentLabel": "POC",
+            "subLabel": "Patient: Town or village"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "mGahk4g2iHc",
+          "deName": "POC - Patient: Town or village",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Town or village"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "uN9lssdFEMK",
+          "deName": "POC - Patient: Age (years)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Age (years)"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "QH6s7aODUXU",
+          "deName": "POC - Patient: Education level",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Education level"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "wQVGeYMLlDq",
+          "deName": "POC - Patient: Referred from another facility",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Referred from another facility"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "uIMTxvPdj0W",
+          "deName": "POC - Patient: Referred from where",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Referred from where"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "QVtTnBXGi2i",
+          "deName": "POC - Patient: ANC visits this pregnancy",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: ANC visits this pregnancy"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "uU0Y5FwAi5u",
+          "deName": "POC - Patient: Referral reason",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Referral reason"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "kjsOvqITJ5e",
+          "deName": "POC - Patient: Consent given",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Consent given"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "mtJ570YqKqH",
+          "deName": "POC - Patient: Gestation category",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Gestation category"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "vS19AKfhbNI",
+          "deName": "POC - Patient: First pregnancy",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: First pregnancy"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "OVZ0x7XHGu0",
+          "deName": "POC - Patient: Times pregnant previously",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Times pregnant previously"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "EHw9d8qz6i6",
+          "deName": "POC - Patient: Reason for cesarean section",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for cesarean section"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "Ex5shgqYTqj",
+          "deName": "POC - Patient: Had ultrasound in previous pregnancies",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Had ultrasound in previous pregnancies"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "EtZxnzJFZd8",
+          "deName": "POC - Patient: # pregnancies with ultrasound",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: # pregnancies with ultrasound"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "DXZVtsim6k7",
+          "deName": "POC - Patient: Ultrasounds per pregnancy (avg)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Ultrasounds per pregnancy (avg)"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "fU8i7fuTY3P",
+          "deName": "POC - Patient: Other complication description",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Other complication description"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "N8CAAoSGEfv",
+          "deName": "POC - Patient: Outcome don't know",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Outcome don't know"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "Wto8bU992P4",
+          "deName": "POC - Patient: Outcome count: Cesarean sections",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Outcome count: Cesarean sections"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "CGe8XCgExu7",
+          "deName": "POC - Patient: Outcome count: Miscarriage or stillbirth",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Outcome count: Miscarriage or stillbirth"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "bUMiYTxdXZl",
+          "deName": "POC - Patient: Outcome count: Preterm deliveries",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Outcome count: Preterm deliveries"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "D6miecvR9xd",
+          "deName": "POC - Patient: Outcome count: Term deliveries",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Outcome count: Term deliveries"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "cYsIlqPfwPb",
+          "deName": "POC - Patient: Previous condition: Twins/multiple gestation",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Previous condition: Twins/multiple gestation"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "azfrN8VRjkz",
+          "deName": "POC - Patient: Previous condition: Breech delivery",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Previous condition: Breech delivery"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "a8CelKG5UyC",
+          "deName": "POC - Patient: Previous condition: Preterm delivery",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Previous condition: Preterm delivery"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "o5KAwVxjZKu",
+          "deName": "POC - Patient: Previous condition: Placenta problems",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Previous condition: Placenta problems"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "sjZBgRAdx06",
+          "deName": "POC - Patient: Previous condition: Needed cesarean section",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Previous condition: Needed cesarean section"
+        },
+        {
+          "sortOrder": 27,
+          "deId": "csB2iEj0LF5",
+          "deName": "POC - Patient: Previous condition: Other complication",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Previous condition: Other complication"
+        },
+        {
+          "sortOrder": 28,
+          "deId": "VozSus0Qmgt",
+          "deName": "POC - Patient: Reason for prior ultrasound: Don't know",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound: Don't know"
+        },
+        {
+          "sortOrder": 29,
+          "deId": "OnoQsW50KqU",
+          "deName": "POC - Patient: Reason for prior ultrasound: Dating",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound: Dating"
+        },
+        {
+          "sortOrder": 30,
+          "deId": "wbSnK680AE5",
+          "deName": "POC - Patient: Reason for prior ultrasound: Fetal concern",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound: Fetal concern"
+        },
+        {
+          "sortOrder": 31,
+          "deId": "T3pCvu44RYm",
+          "deName": "POC - Patient: Reason for prior ultrasound: Placental concern",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound: Placental concern"
+        },
+        {
+          "sortOrder": 32,
+          "deId": "AsW0C97dMhj",
+          "deName": "POC - Patient: Reason for prior ultrasound: Labor complication",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound: Labor complication"
+        },
+        {
+          "sortOrder": 33,
+          "deId": "F39LDdgu4Z9",
+          "deName": "POC - Patient: Reason for prior ultrasound: Other",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound: Other"
+        },
+        {
+          "sortOrder": 34,
+          "deId": "X2ANqaniodo",
+          "deName": "POC - Patient: Reason for prior ultrasound - other description",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Reason for prior ultrasound - other description"
+        },
+        {
+          "sortOrder": 35,
+          "deId": "tsXQVzWJvig",
+          "deName": "POC - Patient: Satisfaction with ultrasound today",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Satisfaction with ultrasound today"
+        },
+        {
+          "sortOrder": 36,
+          "deId": "TkNnAJOLgUV",
+          "deName": "POC - Patient: Anxiety before scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Anxiety before scan"
+        },
+        {
+          "sortOrder": 37,
+          "deId": "o0UXITZ8Wpd",
+          "deName": "POC - Patient: Anxiety during scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Anxiety during scan"
+        },
+        {
+          "sortOrder": 38,
+          "deId": "sFLYNiY2RjF",
+          "deName": "POC - Patient: Scan made patient uncomfortable",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Scan made patient uncomfortable"
+        },
+        {
+          "sortOrder": 39,
+          "deId": "JO0zC81s1is",
+          "deName": "POC - Patient: Worried scan may harm baby",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Worried scan may harm baby"
+        },
+        {
+          "sortOrder": 40,
+          "deId": "a3z6SbidS0L",
+          "deName": "POC - Patient: Still worried after scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Still worried after scan"
+        },
+        {
+          "sortOrder": 41,
+          "deId": "YDU9IGSw45c",
+          "deName": "POC - Patient: Able to see ultrasound screen",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Able to see ultrasound screen"
+        },
+        {
+          "sortOrder": 42,
+          "deId": "lqgNATTnvTI",
+          "deName": "POC - Patient: Screen explained by midwife",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Screen explained by midwife"
+        },
+        {
+          "sortOrder": 43,
+          "deId": "waV4vVj6IIg",
+          "deName": "POC - Patient: Ultrasound results told",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Ultrasound results told"
+        },
+        {
+          "sortOrder": 44,
+          "deId": "MR4xYjkNTkk",
+          "deName": "POC - Patient: Concern described",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Concern described"
+        },
+        {
+          "sortOrder": 45,
+          "deId": "pzZEOWfnjeN",
+          "deName": "POC - Patient: Confidence pregnancy healthy",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Confidence pregnancy healthy"
+        },
+        {
+          "sortOrder": 46,
+          "deId": "TO3zUxztktZ",
+          "deName": "POC - Patient: Belief: improves safe delivery",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Belief: improves safe delivery"
+        },
+        {
+          "sortOrder": 47,
+          "deId": "cfdJCKRNwYH",
+          "deName": "POC - Patient: Belief: improves healthy baby",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Belief: improves healthy baby"
+        },
+        {
+          "sortOrder": 48,
+          "deId": "axQdnB0Tej1",
+          "deName": "POC - Patient: Care improved by today's scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Care improved by today's scan"
+        },
+        {
+          "sortOrder": 49,
+          "deId": "Vjinc9cECxr",
+          "deName": "POC - Patient: Would return for future ultrasound",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Would return for future ultrasound"
+        },
+        {
+          "sortOrder": 50,
+          "deId": "Mo2jOTUSJjc",
+          "deName": "POC - Patient: Recommend ultrasound to family/friends",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Recommend ultrasound to family/friends"
+        },
+        {
+          "sortOrder": 51,
+          "deId": "Cfi212r3T10",
+          "deName": "POC - Patient: Satisfaction with care today",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Satisfaction with care today"
+        },
+        {
+          "sortOrder": 52,
+          "deId": "YnPKamSG9S5",
+          "deName": "POC - Patient: Procedure explained before scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Patient: Procedure explained before scan"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POC Trainee Progress Tracker",
+      "stageId": "rO64pTrwWox",
+      "stageName": "Post Test",
+      "formId": "",
+      "dataElementCount": 12,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 12,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "UgVFVyDJcKk",
+            "deName": "POC - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+            "parentLabel": "POC",
+            "subLabel": "Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "UgVFVyDJcKk",
+          "deName": "POC - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "vDdzgEPBzt0",
+          "deName": "POC - Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "kQpda0s7ZBW",
+          "deName": "POC - Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "GnsHwu4wnXq",
+          "deName": "POC - Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "ypYu1g25aZF",
+          "deName": "POC - Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI."
+        },
+        {
+          "sortOrder": 6,
+          "deId": "CK0EHBbMaX1",
+          "deName": "POC - Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "wOdsKuJXsSd",
+          "deName": "POC - Post-test Q7. What best describes fetal presentation?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q7. What best describes fetal presentation?"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "kVsC2ou7Ujg",
+          "deName": "POC - Post-test Q8. What structure is visible in blue and red in the image below?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q8. What structure is visible in blue and red in the image below?"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "gcAwhuAbYqa",
+          "deName": "POC - Post-test Q9. What best describes fetal lie?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q9. What best describes fetal lie?"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "CBOEKMU0KvX",
+          "deName": "POC - Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "aPvOM61qCA0",
+          "deName": "POC - Post-test Score",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Post-test Score"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "MthLfvvNGLd",
+          "deName": "POC - TT Change in test scores",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "TT Change in test scores"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POC Trainee Progress Tracker",
+      "stageId": "yaJ1Uy75WJH",
+      "stageName": "Course progress",
+      "formId": "",
+      "dataElementCount": 4,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 4,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "iEcZ5FymtyQ",
+            "deName": "POC - TT 1 Attended all 5-days of training course",
+            "parentLabel": "POC",
+            "subLabel": "TT 1 Attended all 5-days of training course"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "iEcZ5FymtyQ",
+          "deName": "POC - TT 1 Attended all 5-days of training course",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "TT 1 Attended all 5-days of training course"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "jHI8bOYEMWi",
+          "deName": "POC - TT 2 Attended all 5-days of training course, passed post test and OSCEs",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "TT 2 Attended all 5-days of training course, passed post test and OSCEs"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "Oxz8HCRSMMo",
+          "deName": "POC - TT 3 Completed a minimum of 25 supervised scans of each type",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "TT 3 Completed a minimum of 25 supervised scans of each type"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "g7D4XmjdyNF",
+          "deName": "POC - TT 4 Participated in whatsapp group, monthly case evals, continued scanning for 5 months post training",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "TT 4 Participated in whatsapp group, monthly case evals, continued scanning for 5 months post training"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POC Trainee Progress Tracker",
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "Pre-Test",
+      "formId": "",
+      "dataElementCount": 12,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 12,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "EdIWABOG6de",
+            "deName": "POC - Test - Is this the pre-test or post test?",
+            "parentLabel": "POC",
+            "subLabel": "Test - Is this the pre-test or post test?"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "EdIWABOG6de",
+          "deName": "POC - Test - Is this the pre-test or post test?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Test - Is this the pre-test or post test?"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "AHuMaKKhez8",
+          "deName": "POC - Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "QmNzObupIn1",
+          "deName": "POC - Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "uqKtqWs55rj",
+          "deName": "POC - Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "Yu8CodahFMn",
+          "deName": "POC - Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "gXm3hAhJuL1",
+          "deName": "POC - Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI."
+        },
+        {
+          "sortOrder": 7,
+          "deId": "G203pdKy1Hq",
+          "deName": "POC - Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "GcxBUorY0ju",
+          "deName": "POC - Pre-test Q7. What best describes fetal presentation?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q7. What best describes fetal presentation?"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "dUt8rh8V7YP",
+          "deName": "POC - Pre-test Q8. What structure is visible in blue and red in the image below?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q8. What structure is visible in blue and red in the image below?"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "yTVOlcI4j7J",
+          "deName": "POC - Pre-test Q9. What best describes fetal lie?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q9. What best describes fetal lie?"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "Ga2AQNKz3Wy",
+          "deName": "POC - Pre-test Q10 What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Q10 What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "S3Fcdu9leS1",
+          "deName": "POC - Pre-test Score",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "Pre-test Score"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POC Trainee Progress Tracker",
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "OSCE Evaluation",
+      "formId": "",
+      "dataElementCount": 23,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 23,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "HI6eScfUW4E",
+            "deName": "POC - OSCE - Chooses correct preset",
+            "parentLabel": "POC",
+            "subLabel": "OSCE - Chooses correct preset"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "HI6eScfUW4E",
+          "deName": "POC - OSCE - Chooses correct preset",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Chooses correct preset"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "NN145Rb0kk6",
+          "deName": "POC - OSCE - Optimizes image depth",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Optimizes image depth"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "WuIorkr3xtI",
+          "deName": "POC - OSCE - Optimizes image gain",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Optimizes image gain"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "NzLOtXN4CEu",
+          "deName": "POC - OSCE - Image optimization comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Image optimization comments"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "S4nOKkPO3gt",
+          "deName": "POC - OSCE - Correctly performs Overview scan",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Correctly performs Overview scan"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "nGK1h39c5pF",
+          "deName": "POC - OSCE - Accurately determines correct fetal number",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Accurately determines correct fetal number"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "tQOIrxA8nzY",
+          "deName": "POC - OSCE - Overview scan/fetal number comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Overview scan/fetal number comments"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "KHzGaRgmgMf",
+          "deName": "POC - OSCE - Obtains and identifies fetal head correctly",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Obtains and identifies fetal head correctly"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "jBKNlDjFR5z",
+          "deName": "POC - OSCE - Accurately interprets fetal presentation",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Accurately interprets fetal presentation"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "drAouJzreGf",
+          "deName": "POC - OSCE - Fetal presentation comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Fetal presentation comments"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "D1I6ylyJ7fm",
+          "deName": "POC - OSCE - Obtains image of fetal heart (centered on screen, zoomed in)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Obtains image of fetal heart (centered on screen, zoomed in)"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "viVxP3PCaa1",
+          "deName": "POC - OSCE - Accurately measures FHR using M-mode",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Accurately measures FHR using M-mode"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "vF7knzHkPkU",
+          "deName": "POC - OSCE - Fetal heart rate comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Fetal heart rate comments"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "F7P1A9dIC93",
+          "deName": "POC - OSCE - Correctly locates and identifies placenta",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Correctly locates and identifies placenta"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "uR121g9mbss",
+          "deName": "POC - OSCE - Accurately determines presence/absence of placenta previa/low-lying placenta",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Accurately determines presence/absence of placenta previa/low-lying placenta"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "XaP4A2UDbUy",
+          "deName": "POC - OSCE - Placental location comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Placental location comments"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "G3URMq2VXBC",
+          "deName": "POC - OSCE - Correctly locates single deepest pocket with probe held vertically",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Correctly locates single deepest pocket with probe held vertically"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "v3aDWtmOelT",
+          "deName": "POC - OSCE - Accurately measures SDP without any obstructing structures",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Accurately measures SDP without any obstructing structures"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "XQCBLscgLzj",
+          "deName": "POC - OSCE - Amniotic fluid assessment comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Amniotic fluid assessment comments"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "hpQc8tCsx6Z",
+          "deName": "POC - OSCE - Final comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Final comments"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "HmwnGtTXDjr",
+          "deName": "POC - OSCE - Final Score",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Final Score"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "st3j67nPXwS",
+          "deName": "POC - OSCE - Grade Pass/Fail",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Grade Pass/Fail"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "VPnH4R53hGM",
+          "deName": "POC - OSCE - Total number of completed scans from logbook",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "OSCE - Total number of completed scans from logbook"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "Ks8KD6s1E2M",
+      "programName": "POC- UltraSound logbook",
+      "stageId": "VnJpYVszysY",
+      "stageName": "POC- UltraSound logbook",
+      "formId": "",
+      "dataElementCount": 26,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 26,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "hdngAAEJnHS",
+            "deName": "POC - US - Address",
+            "parentLabel": "POC",
+            "subLabel": "US - Address"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "hdngAAEJnHS",
+          "deName": "POC - US - Address",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Address"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "ivDd2DvdAOL",
+          "deName": "POC - US - Age",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Age"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "IwIjFYFc4m8",
+          "deName": "POC - US - All ultrasound findings NORMAL",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - All ultrasound findings NORMAL"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "X2ZzOzjJXGh",
+          "deName": "POC - US - Designation",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Designation"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "tElgeMjECaR",
+          "deName": "POC - US - Location scan performed",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Location scan performed"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "Uu0zgcjwOQ6",
+          "deName": "POC - US - Name of Scanner",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Name of Scanner"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "ehiaUX7CdEW",
+          "deName": "POC - US - Name of patient",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Name of patient"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "w7lY7wb0Ige",
+          "deName": "POC - US - Reason scan performed",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US - Reason scan performed"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "JguMnNFruQq",
+          "deName": "POC - US Complications found on ultrasound - Abnormal fetal heart rate",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Abnormal fetal heart rate"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "slQUNUCM3XF",
+          "deName": "POC - US Complications found on ultrasound - Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "ydb1KFtvSoR",
+          "deName": "POC - US Complications found on ultrasound - Fetal malpresentation",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Fetal malpresentation"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "JTXkFUKkNPL",
+          "deName": "POC - US Complications found on ultrasound - Low-lying placenta",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Low-lying placenta"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "MA3bYzRV5mg",
+          "deName": "POC - US Complications found on ultrasound - Multiple gestation",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Multiple gestation"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "WViWptK0O14",
+          "deName": "POC - US Complications found on ultrasound - Placenta Previa",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Placenta Previa"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "cGnLmkpAOR7",
+          "deName": "POC - US First scan in pregnancy",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US First scan in pregnancy"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "nEj4hAlU3ue",
+          "deName": "POC - US Gestational age",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Gestational age"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "U7az32tvPfm",
+          "deName": "POC - US Gravida",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Gravida"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "kxUoA25t6Ts",
+          "deName": "POC - US Management of complications identified Emergent cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Management of complications identified Emergent cesarean"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "JbV9Q7CicAT",
+          "deName": "POC - US Management of complications identified Planned cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Management of complications identified Planned cesarean"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "xJENXeMABWR",
+          "deName": "POC - US Management of complications identified Referal for additional imaging",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Management of complications identified Referal for additional imaging"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "gaIPgIifKof",
+          "deName": "POC - US Management of complications identified Referal to Specialist Doctor/SACHO  at clinic",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Management of complications identified Referal to Specialist Doctor/SACHO  at clinic"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "RVnfpGxopAB",
+          "deName": "POC - US Management of complications identified Referal to hospital",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Management of complications identified Referal to hospital"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "Wilacs1NJHs",
+          "deName": "POC - US New Finding?",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US New Finding?"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "C4uSCKQOcR4",
+          "deName": "POC - US Parity",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Parity"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "wCppq6mZBeX",
+          "deName": "POC - US Comments",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Comments"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "JMpH00MPwYk",
+          "deName": "POC - US Complications found on ultrasound - Abnormal amniotic fluid volume",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "US Complications found on ultrasound - Abnormal amniotic fluid volume"
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "ownerType": "dataset",
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POC - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "dataElementCount": 5,
+      "defaultCategoryOptionComboCount": 1,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 5,
+          "categoryOptionComboCounts": [
+            1,
+            2,
+            6,
+            12
+          ],
+          "example": {
+            "deId": "Qt1gQGIBwdZ",
+            "deName": "POC - MWLB - 3. Reason for emergent cesarean",
+            "parentLabel": "POC",
+            "subLabel": "MWLB - 3. Reason for emergent cesarean"
+          }
+        }
+      ],
+      "items": [
+        {
+          "deId": "Qt1gQGIBwdZ",
+          "deName": "POC - MWLB - 3. Reason for emergent cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "MWLB - 3. Reason for emergent cesarean",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "xHwqzby5aqn",
+              "name": ""
+            },
+            {
+              "id": "YRO20vnpAoy",
+              "name": ""
+            },
+            {
+              "id": "ypzZEi8g6Nt",
+              "name": ""
+            },
+            {
+              "id": "ocPxYBF2qKC",
+              "name": ""
+            },
+            {
+              "id": "t0CYRpiifWZ",
+              "name": ""
+            },
+            {
+              "id": "UbPkQZ0IKsf",
+              "name": ""
+            },
+            {
+              "id": "qiGZ3eTvYTT",
+              "name": ""
+            },
+            {
+              "id": "PChCAxdDVYL",
+              "name": ""
+            },
+            {
+              "id": "FjG0ceMrEfy",
+              "name": ""
+            },
+            {
+              "id": "AtxUwayveg8",
+              "name": ""
+            },
+            {
+              "id": "j66Tw0T2vEM",
+              "name": ""
+            },
+            {
+              "id": "TtO4pOmPG2s",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "teJ972S0TMK",
+          "deName": "POC - MWLB - 1. Vaginal deliveries",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "MWLB - 1. Vaginal deliveries",
+          "categoryOptionComboCount": 2,
+          "categoryOptionCombos": [
+            {
+              "id": "Fv9UMajwork",
+              "name": ""
+            },
+            {
+              "id": "JahKuE3DXVz",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "L8dC1ZxCqkt",
+          "deName": "POC - MWLB - 2. Reason for planned cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "MWLB - 2. Reason for planned cesarean",
+          "categoryOptionComboCount": 6,
+          "categoryOptionCombos": [
+            {
+              "id": "gQshcTRaSd4",
+              "name": ""
+            },
+            {
+              "id": "h9Cqq99qW46",
+              "name": ""
+            },
+            {
+              "id": "WfYJN1JQiVG",
+              "name": ""
+            },
+            {
+              "id": "LV9gEjbalq7",
+              "name": ""
+            },
+            {
+              "id": "LDdj4hRrsXM",
+              "name": ""
+            },
+            {
+              "id": "qdIOjyS257k",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "MWoF3Rv4tJ7",
+          "deName": "POC - MWLB - 5. Number of infants requiring NICU admissions",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "MWLB - 5. Number of infants requiring NICU admissions",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "ZWzSFoybB5S",
+          "deName": "POC - MWLB - 4. post-partum hemorrhages",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "MWLB - 4. post-partum hemorrhages",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ownerType": "dataset",
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POC - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "dataElementCount": 17,
+      "defaultCategoryOptionComboCount": 1,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 17,
+          "categoryOptionComboCounts": [
+            1,
+            2,
+            12
+          ],
+          "example": {
+            "deId": "kh18gdWtwXT",
+            "deName": "POC - USLB - 5. Detected complications - Planned cesarean",
+            "parentLabel": "POC",
+            "subLabel": "USLB - 5. Detected complications - Planned cesarean"
+          }
+        }
+      ],
+      "items": [
+        {
+          "deId": "kh18gdWtwXT",
+          "deName": "POC - USLB - 5. Detected complications - Planned cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 5. Detected complications - Planned cesarean",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "nbFsoEW6DVs",
+          "deName": "POC - USLB - 2b. ii) Maternity ward referrals - hospital",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2b. ii) Maternity ward referrals - hospital",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "Wf6PYx6L8RX",
+          "deName": "POC - USLB - 3b. Other cesareans",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 3b. Other cesareans",
+          "categoryOptionComboCount": 2,
+          "categoryOptionCombos": [
+            {
+              "id": "WBxddYFs80K",
+              "name": ""
+            },
+            {
+              "id": "SPaliYy8IRn",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "kI4LTYZQWhc",
+          "deName": "POC - USLB - 5. Detected complications - Referral to specialist physician at clinic",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 5. Detected complications - Referral to specialist physician at clinic",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "noe76vlG8kd",
+          "deName": "POC - USLB - 5. Detected complications - Emergent cesarean",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 5. Detected complications - Emergent cesarean",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "hXRzid66BUw",
+          "deName": "POC - USLB - 5. Detected complications - Referral to hospital",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 5. Detected complications - Referral to hospital",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "OtspK3Hb14g",
+          "deName": "POC - USLB - 1. Total ultrasound scans",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 1. Total ultrasound scans",
+          "categoryOptionComboCount": 2,
+          "categoryOptionCombos": [
+            {
+              "id": "kyvWNhEHANJ",
+              "name": ""
+            },
+            {
+              "id": "C0iSAJSA3VG",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "mUHRP9lUz2u",
+          "deName": "POC - USLB - 2a. iii) Ultrasound referrals - additional imaging",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2a. iii) Ultrasound referrals - additional imaging",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "iUbiSmdmCgX",
+          "deName": "POC - USLB - 2a. ii) Ultrasound referrals - hospital",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2a. ii) Ultrasound referrals - hospital",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "PQ7eKB7mmyP",
+          "deName": "POC - USLB - 2b. i) Maternity ward referrals - specialist physician",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2b. i) Maternity ward referrals - specialist physician",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "ISQzc0fXLlQ",
+          "deName": "POC - USLB - 4a. Emergent cesareans (fetal distress)",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 4a. Emergent cesareans (fetal distress)",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "G8h6umGmXGL",
+          "deName": "POC - USLB - 2a. i) Ultrasound referrals - specialist physician",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2a. i) Ultrasound referrals - specialist physician",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "bw7Bywc9LFT",
+          "deName": "POC - USLB - 5. Detected complications - Referral for additional imaging",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 5. Detected complications - Referral for additional imaging",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "NmLvCcKZ1Wf",
+          "deName": "POC - USLB - 3. Cesareans due to an ultrasound finding",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 3. Cesareans due to an ultrasound finding",
+          "categoryOptionComboCount": 2,
+          "categoryOptionCombos": [
+            {
+              "id": "WBxddYFs80K",
+              "name": ""
+            },
+            {
+              "id": "SPaliYy8IRn",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "KVAHfYPLeLR",
+          "deName": "POC - USLB - 5. Detected complications - Other",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 5. Detected complications - Other",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "o5guhet8rw2",
+          "deName": "POC - USLB - 2b. iii) Maternity ward referrals - additional imaging",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2b. iii) Maternity ward referrals - additional imaging",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "AAEyjGeJDBp",
+          "deName": "POC - USLB - 2. Ultrasound referrals made due to an ultrasound scan finding",
+          "groupKey": "",
+          "parentLabel": "POC",
+          "subLabel": "USLB - 2. Ultrasound referrals made due to an ultrasound scan finding",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

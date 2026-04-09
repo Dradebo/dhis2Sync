@@ -1,0 +1,33 @@
+{
+  "event": "dCYkcTjeUsB",
+  "status": "ACTIVE",
+  "program": "fkKwvjpL9lL",
+  "programStage": "u8uTN2UL2cC",
+  "enrollment": "RLhaDWzFkrj",
+  "enrollmentStatus": "ACTIVE",
+  "orgUnit": "GZhFMFsLCxH",
+  "orgUnitName": "Bo Government Hospital",
+  "relationships": [],
+  "eventDate": "2026-03-17T00:00:00.000",
+  "dataValues": [],
+  "notes": [],
+  "followup": false,
+  "deleted": false,
+  "created": "2026-03-17T09:28:10.742",
+  "createdByUserInfo": {
+    "uid": "s46BZ8oU923",
+    "username": "sean.atibuni@gmail.com",
+    "firstName": "Sean",
+    "surname": "Atibuni"
+  },
+  "lastUpdated": "2026-03-17T09:28:10.742",
+  "lastUpdatedByUserInfo": {
+    "uid": "s46BZ8oU923",
+    "username": "sean.atibuni@gmail.com",
+    "firstName": "Sean",
+    "surname": "Atibuni"
+  },
+  "attributeOptionCombo": "HllvX50cXC0",
+  "attributeCategoryOptions": "xYerKDKCefk",
+  "href": "https://dev-dhis2.seedglobalhealth.org/api/events/dCYkcTjeUsB"
+}

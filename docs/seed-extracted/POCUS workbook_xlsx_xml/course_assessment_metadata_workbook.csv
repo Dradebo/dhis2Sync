@@ -1,0 +1,5 @@
+tool_scope,object_type,object_uid,object_name,status,action_needed,notes
+COURSE,program,vIlDkm2XZ47,POCUS - Course Assessment,active,monitor,Live course assessment program
+COURSE,programStage,IbTUtwOtAv9,POCUS - Course Assessment,active,monitor,Single stage with 12 question DEs
+COURSE,dataEntryForm,uqS5woWHHXe,POCUS - Form - POCUS - Course Assessment,active,benchmark,12 questions restored; horizontal 5-point radio UI added; hidden DHIS2 entry fields retained as backing store
+COURSE,optionSet,yIcOV7PwvMA,Course sentiment,active,monitor,Five-point sentiment scale rendered horizontally in custom form UI

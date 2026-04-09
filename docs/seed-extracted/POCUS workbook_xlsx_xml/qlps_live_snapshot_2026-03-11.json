@@ -1,0 +1,179 @@
+{
+  "program": {
+    "name": "POCUS - Qualitative Patient Survey",
+    "programType": "WITHOUT_REGISTRATION",
+    "id": "UbTzr1GOEvp",
+    "programStages": [
+      {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "rEEiNX9vsPu",
+        "programStageDataElements": [
+          {
+            "sortOrder": 1,
+            "compulsory": false,
+            "dataElement": {
+              "id": "SPPllZS2AqH",
+              "name": "POC - QLPS - 1. First Ultrasound?",
+              "formName": "Was today\u2019s ultrasound exam your first ultrasound of this current pregnancy? ",
+              "valueType": "TEXT",
+              "optionSet": {
+                "id": "hLwuMd4Nhzd",
+                "name": "Yes/No"
+              }
+            }
+          },
+          {
+            "sortOrder": 2,
+            "compulsory": false,
+            "dataElement": {
+              "id": "V3R4D4CeSgM",
+              "name": "POC - QLPS - 1. i) Scan comparison",
+              "formName": "Did you notice any differences between this ultrasound scan and the previous scan? ",
+              "valueType": "TEXT",
+              "optionSet": {
+                "id": "hLwuMd4Nhzd",
+                "name": "Yes/No"
+              }
+            }
+          },
+          {
+            "sortOrder": 3,
+            "compulsory": false,
+            "dataElement": {
+              "id": "wVrUTg4Xll9",
+              "name": "POC - QLPS - 1. i) a) Scan comparison",
+              "formName": "If yes, how did this ultrasound sound compare with your previous ultrasound scan?",
+              "valueType": "LONG_TEXT"
+            }
+          },
+          {
+            "sortOrder": 4,
+            "compulsory": false,
+            "dataElement": {
+              "id": "tpgWsxWsQ6l",
+              "name": "POC - QLPS - 1. i) b) Scan preference",
+              "formName": "Do you prefer one over the other?",
+              "valueType": "TEXT",
+              "optionSet": {
+                "id": "hLwuMd4Nhzd",
+                "name": "Yes/No"
+              }
+            }
+          },
+          {
+            "sortOrder": 5,
+            "compulsory": false,
+            "dataElement": {
+              "id": "ILOhYICcIBH",
+              "name": "POC - QLPS - 1. i) b) Scan preference narrative",
+              "formName": "If yes, why?",
+              "valueType": "LONG_TEXT"
+            }
+          },
+          {
+            "sortOrder": 6,
+            "compulsory": false,
+            "dataElement": {
+              "id": "uD1qEUDuxUJ",
+              "name": "POC - QLPS - 2. POCUS Experience",
+              "formName": "How did you feel when you were able to see your baby with the ultrasound?",
+              "valueType": "LONG_TEXT"
+            }
+          }
+        ],
+        "dataEntryForm": {
+          "id": "v2bOOZ2WfiL",
+          "name": "POCUS - Form - POCUS - Qualitative Patient Survey",
+          "lastUpdated": "2026-03-11T15:02:55.287"
+        }
+      }
+    ]
+  },
+  "indicator": {
+    "programIndicators": [
+      {
+        "id": "mX0fEMgsT7h",
+        "name": "POC - Qualitative Patient Survey - Response volume",
+        "aggregationType": "COUNT",
+        "analyticsType": "EVENT",
+        "expression": "V{event_count}"
+      }
+    ]
+  },
+  "benchmark": {
+    "hierarchy": {
+      "topLevelQuestions": 2,
+      "question1Children": [
+        "i)",
+        "a)",
+        "b)",
+        "If yes, why?"
+      ],
+      "flatNumberingRemoved": true
+    },
+    "inputTreatment": {
+      "tableLayout": "fixed",
+      "tableMinWidthPx": 0,
+      "questionColumnWidthPct": 42,
+      "responseColumnWidthPct": 58,
+      "horizontalScrollExpected": false,
+      "controlsUseFullCellWidth": true,
+      "entryFieldTagStored": "input",
+      "entryFieldCount": 6,
+      "questionFontWeight": 700,
+      "nestedPromptFontSizePx": 13,
+      "nestedPromptFontWeight": 600
+    }
+  },
+  "programRuleVariables": [
+    {
+      "id": "xWjBU4KMR4f",
+      "name": "PRV_QLPS_FIRST_ULTRASOUND",
+      "dataElementId": "SPPllZS2AqH",
+      "useCodeForOptionSet": true
+    },
+    {
+      "id": "vSOaCUeMbEt",
+      "name": "PRV_QLPS_SCAN_DIFFERENCE",
+      "dataElementId": "V3R4D4CeSgM",
+      "useCodeForOptionSet": true
+    },
+    {
+      "id": "HuLuGPaAuHc",
+      "name": "PRV_QLPS_SCAN_PREFERENCE",
+      "dataElementId": "tpgWsxWsQ6l",
+      "useCodeForOptionSet": true
+    }
+  ],
+  "programRules": [
+    {
+      "id": "rzj69I9tqJx",
+      "name": "QLPS hide previous-scan prompts when first ultrasound is yes or blank",
+      "condition": "!#{PRV_QLPS_FIRST_ULTRASOUND} || #{PRV_QLPS_FIRST_ULTRASOUND} == 'Yes'",
+      "hideFields": [
+        "V3R4D4CeSgM",
+        "wVrUTg4Xll9",
+        "tpgWsxWsQ6l",
+        "ILOhYICcIBH"
+      ]
+    },
+    {
+      "id": "qW3ROIwpTA8",
+      "name": "QLPS hide detailed comparison prompts when no differences selected or blank",
+      "condition": "!#{PRV_QLPS_SCAN_DIFFERENCE} || #{PRV_QLPS_SCAN_DIFFERENCE} == 'No'",
+      "hideFields": [
+        "wVrUTg4Xll9",
+        "tpgWsxWsQ6l",
+        "ILOhYICcIBH"
+      ]
+    },
+    {
+      "id": "IvpmtFynMC3",
+      "name": "QLPS hide preference narrative when preference is no or blank",
+      "condition": "!#{PRV_QLPS_SCAN_PREFERENCE} || #{PRV_QLPS_SCAN_PREFERENCE} == 'No'",
+      "hideFields": [
+        "ILOhYICcIBH"
+      ]
+    }
+  ]
+}

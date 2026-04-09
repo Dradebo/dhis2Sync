@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-03-13T21-04-25Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "mutation": "POCUS to POC live visible-prefix cleanup",
+  "protected_surfaces_touched": true,
+  "user_approval_obtained": true,
+  "backup_artifacts": [
+    "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_to_poc_live_backup_2026-03-13T20-52-30Z.json",
+    "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_to_poc_extra_viz_backup_2026-03-13T21-03-32Z.json"
+  ],
+  "apply_artifacts": [
+    "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_to_poc_live_finish_2026-03-13T21-02-40Z.json",
+    "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_to_poc_extra_viz_readback_2026-03-13T21-03-32Z.json"
+  ],
+  "notes": [
+    "Initial bulk pass succeeded for programs, datasets, dashboards, visualizations, eventCharts, and dataEntryForms.",
+    "ProgramStage full PUTs required explicit program references to avoid 409 conflicts.",
+    "A minimal metadata update on programStage ineqolLMBO2 temporarily wiped programStageDataElements and was immediately restored from the pre-change backup before continuing.",
+    "Verification confirms zero remaining live visible fields starting with POCUS across the targeted object types."
+  ],
+  "verification_summary": {
+    "programs": {
+      "count": 11,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "dataSets": {
+      "count": 21,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "dashboards": {
+      "count": 13,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "visualizations": {
+      "count": 49,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "eventCharts": {
+      "count": 31,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "dataEntryForms": {
+      "count": 11,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "programStages": {
+      "count": 23,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    },
+    "dataElements": {
+      "count": 803,
+      "remainingPrefixHits": [],
+      "remainingPrefixHitCount": 0
+    }
+  }
+}

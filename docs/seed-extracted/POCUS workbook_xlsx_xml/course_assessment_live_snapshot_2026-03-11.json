@@ -1,0 +1,50 @@
+{
+  "program": {
+    "id": "vIlDkm2XZ47",
+    "name": "POCUS - Course Assessment",
+    "stage": {
+      "id": "IbTUtwOtAv9",
+      "name": "POCUS - Course Assessment"
+    },
+    "dataEntryForm": {
+      "id": "uqS5woWHHXe",
+      "name": "POCUS - Form - POCUS - Course Assessment",
+      "lastUpdated": "2026-03-11T15:54:48.510"
+    }
+  },
+  "optionSet": {
+    "id": "yIcOV7PwvMA",
+    "name": "Course sentiment",
+    "options": [
+      {
+        "code": "1",
+        "name": "Strongly disagree"
+      },
+      {
+        "code": "2",
+        "name": "Disagree"
+      },
+      {
+        "code": "3",
+        "name": "Neutral"
+      },
+      {
+        "code": "4",
+        "name": "Agree"
+      },
+      {
+        "code": "5",
+        "name": "Strongly agree"
+      }
+    ]
+  },
+  "benchmark": {
+    "questionCount": 12,
+    "entryFieldBackingInputs": 12,
+    "radioChoiceCount": 60,
+    "layout": "single section with horizontal radio groups",
+    "savedValueSource": "hidden DHIS2 entryfield updated from radio selection",
+    "radioLabelFontSize": "13px",
+    "radioLabelAccessibilityTuning": true
+  }
+}

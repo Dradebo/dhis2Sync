@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-03-05T00:00:00Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "scope": "name starts with POCUS",
+  "scope_counts": {
+    "livePrograms": 7,
+    "docPrograms": 7,
+    "liveStages": 9,
+    "docStages": 9,
+    "liveDataElements": 185,
+    "docPseRows": 201
+  },
+  "gaps": {
+    "program": {
+      "missingInDocs": [],
+      "extraInDocs": [],
+      "prefixMismatch": []
+    },
+    "programStage": {
+      "missingInDocs": [],
+      "extraInDocs": [],
+      "countMismatchByProgram": [],
+      "programMismatch": [],
+      "deCountMismatchByStage": []
+    },
+    "dataElement": {
+      "total": 185,
+      "blankNameCount": 0,
+      "namePrefixMismatchCount": 0,
+      "namePrefixMismatchSamples": [],
+      "shortNameDuplicateCount": 0,
+      "shortNameDuplicateSamples": []
+    },
+    "optionSet": {
+      "totalOptionSets": 20,
+      "missingReferencedOptionSetIds": [],
+      "invalidOptionSetId": [],
+      "duplicateOptionCodeOrName": []
+    },
+    "stageDataElements": {
+      "blankCodeRows": 201,
+      "blankCodeRowsByStageTop10": [
+        {
+          "stageId": "tT75nSXNpoz",
+          "blankCodeCount": 52
+        },
+        {
+          "stageId": "u8uTN2UL2cC",
+          "blankCodeCount": 52
+        },
+        {
+          "stageId": "x1b6OtRwhHp",
+          "blankCodeCount": 44
+        },
+        {
+          "stageId": "ZqHWdbIE9f5",
+          "blankCodeCount": 13
+        },
+        {
+          "stageId": "IbTUtwOtAv9",
+          "blankCodeCount": 12
+        },
+        {
+          "stageId": "P6RW7ZCku9T",
+          "blankCodeCount": 10
+        },
+        {
+          "stageId": "PKSwRZ8G4B6",
+          "blankCodeCount": 10
+        },
+        {
+          "stageId": "rEEiNX9vsPu",
+          "blankCodeCount": 6
+        },
+        {
+          "stageId": "W59n2jjtC96",
+          "blankCodeCount": 2
+        }
+      ],
+      "notes": [
+        "ProgramStageDataElements.csv uses dataElement-code column for linking; many live DEs currently do not expose codes.",
+        "For deterministic imports, prefer dataElement UID column instead of code."
+      ]
+    }
+  },
+  "status": {
+    "blocker": {
+      "programMissing": false,
+      "stageMissing": false,
+      "deCountMismatch": false,
+      "missingOptionSetRefs": false
+    },
+    "warning": {
+      "namePrefixMismatch": false,
+      "blankPseCodes": true,
+      "shortNameDuplicates": false
+    }
+  }
+}

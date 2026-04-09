@@ -1,0 +1,48 @@
+[
+  {
+    "category": "stageDataElements",
+    "severity": "warning",
+    "message": "dataElement-code missing in docs rows",
+    "details": {
+      "blankRows": 201,
+      "top10": [
+        {
+          "stageId": "tT75nSXNpoz",
+          "blankCodeCount": 52
+        },
+        {
+          "stageId": "u8uTN2UL2cC",
+          "blankCodeCount": 52
+        },
+        {
+          "stageId": "x1b6OtRwhHp",
+          "blankCodeCount": 44
+        },
+        {
+          "stageId": "ZqHWdbIE9f5",
+          "blankCodeCount": 13
+        },
+        {
+          "stageId": "IbTUtwOtAv9",
+          "blankCodeCount": 12
+        },
+        {
+          "stageId": "P6RW7ZCku9T",
+          "blankCodeCount": 10
+        },
+        {
+          "stageId": "PKSwRZ8G4B6",
+          "blankCodeCount": 10
+        },
+        {
+          "stageId": "rEEiNX9vsPu",
+          "blankCodeCount": 6
+        },
+        {
+          "stageId": "W59n2jjtC96",
+          "blankCodeCount": 2
+        }
+      ]
+    }
+  }
+]

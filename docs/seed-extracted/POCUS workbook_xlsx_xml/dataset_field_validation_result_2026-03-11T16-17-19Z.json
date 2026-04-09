@@ -1,0 +1,26 @@
+{
+  "mwlbPut": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ObjectReport",
+      "uid": "imVxeoNYbsK",
+      "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+      "errorReports": []
+    }
+  },
+  "uslbPut": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ObjectReport",
+      "uid": "X8MJWt6fcjM",
+      "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+      "errorReports": []
+    }
+  },
+  "mwlbLastUpdated": "2026-03-11T16:17:37.025",
+  "uslbLastUpdated": "2026-03-11T16:17:37.718"
+}

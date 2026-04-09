@@ -1,0 +1,57 @@
+{
+  "program": {
+    "id": "qd0vN0vV8G1",
+    "name": "POCUS - Quantitative Midwife Survey"
+  },
+  "programStage": {
+    "id": "x1b6OtRwhHp",
+    "name": "POCUS - Quantitative Midwife Survey"
+  },
+  "dataEntryForm": {
+    "name": "POCUS - Form - POCUS - Quantitative Midwife Survey",
+    "lastUpdated": "2026-03-11T23:14:33.307",
+    "id": "iAx3uBlZHss"
+  },
+  "benchmark": {
+    "liveDataElementCount": 44,
+    "programRuleVariableCount": 1,
+    "programRuleCount": 1,
+    "programIndicatorCount": 4,
+    "usesCustomForm": true,
+    "explicitEntryFieldCount": 44,
+    "entryFieldTreatment": "explicit entryfield markup across all live questions"
+  },
+  "programIndicators": [
+    {
+      "name": "POC - Quantitative Midwife Survey - Current use never",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{x1b6OtRwhHp.UU1DatgAJTn} == 'POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_NEVER'",
+      "analyticsType": "EVENT",
+      "id": "LrQPtY0B1Kj"
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey - Overall opinion positive",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_MODERATELY_LIKE' || #{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_STRONGLY_LIKE'",
+      "analyticsType": "EVENT",
+      "id": "wwngnDidNU1"
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{x1b6OtRwhHp.rrssrDQ8KC0} == 'POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_VERY_LIKELY'",
+      "analyticsType": "EVENT",
+      "id": "vgEm9JDy1P5"
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey - Response volume",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "a8MC3iX2bH6"
+    }
+  ]
+}

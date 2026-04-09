@@ -48,7 +48,6 @@ func (s *Service) GetSummary(profileID string, types []MetadataType) (map[Metada
 	if err != nil {
 		return nil, fmt.Errorf("failed to create source client: %w", err)
 	}
-
 	destClient, err := s.getAPIClient(profile, "dest")
 	if err != nil {
 		return nil, fmt.Errorf("failed to create dest client: %w", err)
@@ -198,6 +197,89 @@ func (s *Service) BuildPayloadPreview(profileID string, types []MetadataType, ma
 
 	// Fetch required fields info
 	required := s.fetchRequiredFields(destClient, types)
+
+	return &PayloadPreviewResponse{
+		Payload:  payload,
+		Counts:   counts,
+		Required: required,
+	}, nil
+}
+
+// BuildDependencyPayloadPreview generates a metadata payload for a dataset or program and its dependencies.
+func (s *Service) BuildDependencyPayloadPreview(profileID string, dependencyType string, dependencyID string) (*PayloadPreviewResponse, error) {
+	profile, err := s.getProfile(profileID)
+	if err != nil {
+		return nil, fmt.Errorf("failed to get profile: %w", err)
+	}
+
+	if dependencyID == "" {
+		return nil, fmt.Errorf("missing dependency id")
+	}
+
+	key := ""
+	switch strings.ToLower(dependencyType) {
+	case "dataset":
+		key = "dataSets"
+	case "program":
+		key = "programs"
+	default:
+		return nil, fmt.Errorf("unsupported dependency type: %s", dependencyType)
+	}
+
+	sourceClient, err := s.getAPIClient(profile, "source")
+	if err != nil {
+		return nil, fmt.Errorf("failed to create source client: %w", err)
+	}
+
+	destClient, err := s.getAPIClient(profile, "dest")
+	if err != nil {
+		return nil, fmt.Errorf("failed to create dest client: %w", err)
+	}
+
+	params := map[string]string{
+		key: dependencyID,
+	}
+	resp, err := sourceClient.Get("/api/metadata", params)
+	if err != nil {
+		return nil, err
+	}
+	if !resp.IsSuccess() {
+		return nil, fmt.Errorf("metadata export failed: HTTP %d", resp.StatusCode())
+	}
+
+	var raw map[string]interface{}
+	if err := json.Unmarshal(resp.Body(), &raw); err != nil {
+		return nil, fmt.Errorf("failed to parse metadata export: %w", err)
+	}
+
+	payload := make(map[MetadataType][]map[string]interface{})
+	for key, value := range raw {
+		items, ok := value.([]interface{})
+		if !ok {
+			continue
+		}
+		typed := make([]map[string]interface{}, 0, len(items))
+		for _, item := range items {
+			if obj, ok := item.(map[string]interface{}); ok {
+				typed = append(typed, obj)
+			}
+		}
+		if len(typed) == 0 {
+			continue
+		}
+		mt := MetadataType(key)
+		if !isKnownMetadataType(mt) {
+			continue
+		}
+		payload[mt] = typed
+	}
+
+	counts := make(map[MetadataType]int)
+	for t, items := range payload {
+		counts[t] = len(items)
+	}
+
+	required := s.fetchRequiredFields(destClient, keysOfMetadataTypes(payload))
 
 	return &PayloadPreviewResponse{
 		Payload:  payload,
@@ -978,6 +1060,39 @@ func round(val float64, precision int) float64 {
 		multiplier *= 10
 	}
 	return float64(int(val*multiplier+0.5)) / multiplier
+}
+
+func isKnownMetadataType(t MetadataType) bool {
+	switch t {
+	case TypeOrganisationUnits,
+		TypeCategoryOptions,
+		TypeCategories,
+		TypeCategoryCombos,
+		TypeCategoryOptionCombos,
+		TypeOptionSets,
+		TypeOptions,
+		TypeDataElements,
+		TypeDataSets,
+		TypePrograms,
+		TypeProgramStages,
+		TypeProgramStageDataElements,
+		TypeProgramIndicators,
+		TypeProgramRules,
+		TypeProgramRuleActions,
+		TypeTrackedEntityTypes,
+		TypeTrackedEntityAttributes:
+		return true
+	default:
+		return false
+	}
+}
+
+func keysOfMetadataTypes(payload map[MetadataType][]map[string]interface{}) []MetadataType {
+	keys := make([]MetadataType, 0, len(payload))
+	for key := range payload {
+		keys = append(keys, key)
+	}
+	return keys
 }
 
 func min(a, b int) int {

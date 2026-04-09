@@ -1,0 +1,2226 @@
+{
+  "programs": [
+    {
+      "name": "POCUS - Course Assessment",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "vIlDkm2XZ47"
+    },
+    {
+      "name": "POCUS - Individual Patient Data Collection Form",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "sRT2req8SUi"
+    },
+    {
+      "name": "POCUS - Qualitative Midwife Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "ZAoGcrlSMJ8"
+    },
+    {
+      "name": "POCUS - Qualitative Patient Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "UbTzr1GOEvp"
+    },
+    {
+      "name": "POCUS - Quantitative Midwife Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "qd0vN0vV8G1"
+    },
+    {
+      "name": "POCUS - Quantitative Patient Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "fkKwvjpL9lL"
+    },
+    {
+      "name": "POCUS Trainee Progress Tracker",
+      "programType": "WITH_REGISTRATION",
+      "id": "l2ID8Y8XC3M"
+    }
+  ],
+  "programRules": [
+    {
+      "name": "IPDCF Hide cesarean reason when no prior cesarean",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for cesarean section",
+            "id": "EHw9d8qz6i6"
+          },
+          "id": "c9Dbv0McAu2"
+        }
+      ],
+      "condition": "#{PRV_IP_PREV_NEED_CS} != true",
+      "priority": 10,
+      "id": "cXsDXFQWmgf"
+    },
+    {
+      "name": "IPDCF Hide concern description when result not abnormal",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Concern described",
+            "id": "MR4xYjkNTkk"
+          },
+          "id": "c7Qsjlhxfep"
+        }
+      ],
+      "condition": "#{PRV_IP_US_RESULT_TOLD} != 'POCUS_ULTRASOUND_RESULTS__POCUS_ULTRASOUND_RESULTS_SOMETHING_WAS_ABNORMAL'",
+      "priority": 10,
+      "id": "cqOX5sls3zH"
+    },
+    {
+      "name": "IPDCF Hide other complication description when not selected",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Other complication description",
+            "id": "fU8i7fuTY3P"
+          },
+          "id": "cThJArmNGpd"
+        }
+      ],
+      "condition": "#{PRV_IP_PREV_OTHER_COMP} != true",
+      "priority": 10,
+      "id": "cn7RHuZeAmh"
+    },
+    {
+      "name": "IPDCF Hide previous pregnancy block when first pregnancy",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Other complication",
+            "id": "csB2iEj0LF5"
+          },
+          "id": "cWlyvp8S2FV"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Twins/multiple gestation",
+            "id": "cYsIlqPfwPb"
+          },
+          "id": "crHuAE6mRX6"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Ultrasounds per pregnancy (avg)",
+            "id": "DXZVtsim6k7"
+          },
+          "id": "cXstHa7M4VZ"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Times pregnant previously",
+            "id": "OVZ0x7XHGu0"
+          },
+          "id": "c8R5TodmjhE"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Preterm delivery",
+            "id": "a8CelKG5UyC"
+          },
+          "id": "cAdJ88v8OyC"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Other complication description",
+            "id": "fU8i7fuTY3P"
+          },
+          "id": "cuIAoPATIhd"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome don't know",
+            "id": "N8CAAoSGEfv"
+          },
+          "id": "cScst8Naqqj"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Labor complication",
+            "id": "AsW0C97dMhj"
+          },
+          "id": "cjtgf4p7jNo"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Placenta problems",
+            "id": "o5KAwVxjZKu"
+          },
+          "id": "c7L2WKiQelM"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Preterm deliveries",
+            "id": "bUMiYTxdXZl"
+          },
+          "id": "cUiM9mxX3f6"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Other",
+            "id": "F39LDdgu4Z9"
+          },
+          "id": "cMDeJIB0FeP"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Term deliveries",
+            "id": "D6miecvR9xd"
+          },
+          "id": "cV9iicJRQQR"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Had ultrasound in previous pregnancies",
+            "id": "Ex5shgqYTqj"
+          },
+          "id": "cdauQNXw2HV"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Cesarean sections",
+            "id": "Wto8bU992P4"
+          },
+          "id": "cz5JOdXetme"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: # pregnancies with ultrasound",
+            "id": "EtZxnzJFZd8"
+          },
+          "id": "cpnnixkAJ0n"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Breech delivery",
+            "id": "azfrN8VRjkz"
+          },
+          "id": "crHwevAUKAU"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Miscarriage or stillbirth",
+            "id": "CGe8XCgExu7"
+          },
+          "id": "c8fvH4C2Z8R"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Placental concern",
+            "id": "T3pCvu44RYm"
+          },
+          "id": "cnFc3i8UnGF"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for cesarean section",
+            "id": "EHw9d8qz6i6"
+          },
+          "id": "cup3oJR5ROB"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound - other description",
+            "id": "X2ANqaniodo"
+          },
+          "id": "cWqzOFAAAFo"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Dating",
+            "id": "OnoQsW50KqU"
+          },
+          "id": "cosfc7sP7a5"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Fetal concern",
+            "id": "wbSnK680AE5"
+          },
+          "id": "cenABigNcfB"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Don't know",
+            "id": "VozSus0Qmgt"
+          },
+          "id": "c1IN3ydrCM5"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Needed cesarean section",
+            "id": "sjZBgRAdx06"
+          },
+          "id": "cAUkT2nU1BI"
+        }
+      ],
+      "condition": "#{PRV_IP_FIRST_PREGNANCY} == true",
+      "priority": 10,
+      "id": "cD7qeIwkghQ"
+    },
+    {
+      "name": "IPDCF Hide prior ultrasound detail when no prior ultrasound",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Ultrasounds per pregnancy (avg)",
+            "id": "DXZVtsim6k7"
+          },
+          "id": "cwfuJNihbcS"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Dating",
+            "id": "OnoQsW50KqU"
+          },
+          "id": "cUsZWIsL2eb"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Labor complication",
+            "id": "AsW0C97dMhj"
+          },
+          "id": "cRFbE6EaoWi"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound - other description",
+            "id": "X2ANqaniodo"
+          },
+          "id": "ceTE8UBa0ii"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Don't know",
+            "id": "VozSus0Qmgt"
+          },
+          "id": "c6ldYFLzy3M"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Fetal concern",
+            "id": "wbSnK680AE5"
+          },
+          "id": "cvIhgtqkJ1G"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Placental concern",
+            "id": "T3pCvu44RYm"
+          },
+          "id": "cPZrZfwMeVG"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: # pregnancies with ultrasound",
+            "id": "EtZxnzJFZd8"
+          },
+          "id": "cymApIRkcbf"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Other",
+            "id": "F39LDdgu4Z9"
+          },
+          "id": "cPBurxlWHJe"
+        }
+      ],
+      "condition": "#{PRV_IP_HAD_PRIOR_ULTRASOUND} != 'POCUS_REFERRAL_STATUS__POCUS_REFERRAL_STATUS_YES'",
+      "priority": 10,
+      "id": "cxAih7eocgn"
+    },
+    {
+      "name": "IPDCF Hide referral details when not referred",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Referred from where",
+            "id": "uIMTxvPdj0W"
+          },
+          "id": "cT6wIPhsXQI"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Referral reason",
+            "id": "uU0Y5FwAi5u"
+          },
+          "id": "ceNAIiYMYpL"
+        }
+      ],
+      "condition": "#{PRV_IP_REF_FROM_FACILITY} != 'POCUS_REFERRAL_STATUS__POCUS_REFERRAL_STATUS_YES'",
+      "priority": 10,
+      "id": "cMX6HBrb3ha"
+    },
+    {
+      "name": "IPDCF Hide still worried when not worried about harm",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Still worried after scan",
+            "id": "a3z6SbidS0L"
+          },
+          "id": "cZD4HmiJgib"
+        }
+      ],
+      "condition": "#{PRV_IP_WORRIED_HARM} != true",
+      "priority": 10,
+      "id": "cGjGkTClIsZ"
+    },
+    {
+      "name": "IPDCF hide emergent cesarean indication when no previous emergent cesareans recorded",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 2f. ii) a) Cesarean deliveries - emergent - narrative",
+            "id": "ikeL7RSuIV3"
+          },
+          "id": "xwUvz5mNjYm"
+        }
+      ],
+      "condition": "!#{PRV_IPDCF_PREV_EMERGENT_CS} || #{PRV_IPDCF_PREV_EMERGENT_CS} == 0",
+      "priority": 10,
+      "id": "XP2esc0OSKL"
+    },
+    {
+      "name": "IPDCF hide planned cesarean indication when no previous planned cesareans recorded",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 2f. i) a) Cesarean deliveries - planned - narrative",
+            "id": "YFr8WuCBsB6"
+          },
+          "id": "v8rWJjY3LTc"
+        }
+      ],
+      "condition": "!#{PRV_IPDCF_PREV_PLANNED_CS} || #{PRV_IPDCF_PREV_PLANNED_CS} == 0",
+      "priority": 10,
+      "id": "eCuZKFFMFIU"
+    },
+    {
+      "name": "IPDCF hide previous cesarean detail when no previous cesareans recorded",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 2f. i) a) Cesarean deliveries - planned - narrative",
+            "id": "YFr8WuCBsB6"
+          },
+          "id": "H4xrC8UQcFm"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 2f. ii) a) Cesarean deliveries - emergent - narrative",
+            "id": "ikeL7RSuIV3"
+          },
+          "id": "WUE2eYrl4lC"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 2f. ii) Cesarean deliveries - emergent",
+            "id": "bRU1bVg4w3m"
+          },
+          "id": "DE0chCCT89r"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 2f. i) Cesarean deliveries - planned",
+            "id": "mRV4zDFtfBY"
+          },
+          "id": "Wv6C7QmFKwE"
+        }
+      ],
+      "condition": "!#{PRV_IPDCF_PREV_CS_TOTAL} || #{PRV_IPDCF_PREV_CS_TOTAL} == 0",
+      "priority": 10,
+      "id": "bTjhu8ejqMe"
+    },
+    {
+      "name": "IPDCF hide ultrasound follow-up when pregnancy-related ultrasound not received",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Multiple gestations - Scan location",
+            "id": "ZQGIgGjInHl"
+          },
+          "id": "iCkLeWa5kii"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Abnormal fetal heart rate - Scan location",
+            "id": "hSSHkD4IwBJ"
+          },
+          "id": "cx9bzAZPUCJ"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Low-lying placenta - Complication management",
+            "id": "P5Sk8gU2EQ2"
+          },
+          "id": "Dcs1qA3Cv7z"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Fetal malpresentation - Scan location",
+            "id": "UxKnKEaTE2G"
+          },
+          "id": "IxZndYe3pQv"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Placental previa - Scan location",
+            "id": "cxjKNvQ1hd9"
+          },
+          "id": "rxcLGoSsvSY"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Abnormal amniotic fluid volume - Complication management",
+            "id": "MPGxINKBc4t"
+          },
+          "id": "EOiybuLrAZp"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Fetal malpresentation - Complication management",
+            "id": "t2HGLwwv1t4"
+          },
+          "id": "PNMGaaCVJsc"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 9b. Gestational age of the first ultrasound",
+            "id": "ZJnwwVtlPCz"
+          },
+          "id": "qLbnv9qr4eX"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 9d.i) Complication result - emergent cesarean",
+            "id": "chQmdIdv8DD"
+          },
+          "id": "s3oXuDf5z6T"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 9a. Number of ultrasound scans",
+            "id": "qbduZoODxGZ"
+          },
+          "id": "NVSSrARpJpR"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Low-lying placenta - Scan location",
+            "id": "Py5iuZBDG1x"
+          },
+          "id": "eTq93Yhjf0f"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Complication management",
+            "id": "SRXG1bxZzsA"
+          },
+          "id": "zfDCTuCQmP9"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Abnormal amniotic fluid volume - Scan location",
+            "id": "YXO6rU5Pdal"
+          },
+          "id": "QtB5bPgujIL"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Multiple gestations - Complication management",
+            "id": "xNvPJ34bxB0"
+          },
+          "id": "oTB8RgsQfJQ"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Abnormal fetal heart rate - Complication management",
+            "id": "sAk1WaAYwJo"
+          },
+          "id": "OV0b3Jpqanx"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Placental previa - Complication management",
+            "id": "GthOFPrBAV0"
+          },
+          "id": "WnZ7jiopQmQ"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POCUS - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Scan location",
+            "id": "zHnSCNyjylc"
+          },
+          "id": "BUa6Ie9FcTo"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - IPDCF - 9d.ii) Complication result - planned cesarean",
+            "id": "y2ChfxvkPyS"
+          },
+          "id": "nXh9FEmxcEy"
+        }
+      ],
+      "condition": "!#{PRV_IPDCF_Q9_ULTRASOUND_RECEIVED} || #{PRV_IPDCF_Q9_ULTRASOUND_RECEIVED} == 'No'",
+      "priority": 1,
+      "id": "TIBJy0o3SxZ"
+    },
+    {
+      "name": "QLPS hide detailed comparison prompts when no differences selected or blank",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) b) Scan preference narrative",
+            "id": "ILOhYICcIBH"
+          },
+          "id": "HuUBrbfqxp3"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) b) Scan preference",
+            "id": "tpgWsxWsQ6l"
+          },
+          "id": "AhZsTm7HBHF"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) a) Scan comparison",
+            "id": "wVrUTg4Xll9"
+          },
+          "id": "hD4wNjYYMKf"
+        }
+      ],
+      "condition": "!#{PRV_QLPS_SCAN_DIFFERENCE} || #{PRV_QLPS_SCAN_DIFFERENCE} == 'No'",
+      "priority": 11,
+      "id": "qW3ROIwpTA8"
+    },
+    {
+      "name": "QLPS hide preference narrative when preference is no or blank",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) b) Scan preference narrative",
+            "id": "ILOhYICcIBH"
+          },
+          "id": "bgjySwSWEUX"
+        }
+      ],
+      "condition": "!#{PRV_QLPS_SCAN_PREFERENCE} || #{PRV_QLPS_SCAN_PREFERENCE} == 'No'",
+      "priority": 12,
+      "id": "IvpmtFynMC3"
+    },
+    {
+      "name": "QLPS hide previous-scan prompts when first ultrasound is yes or blank",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) a) Scan comparison",
+            "id": "wVrUTg4Xll9"
+          },
+          "id": "c7EyGSLOFYx"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) Scan comparison",
+            "id": "V3R4D4CeSgM"
+          },
+          "id": "RXJhhaQ6Maa"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) b) Scan preference narrative",
+            "id": "ILOhYICcIBH"
+          },
+          "id": "dY1HaXJKrxZ"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - QLPS - 1. i) b) Scan preference",
+            "id": "tpgWsxWsQ6l"
+          },
+          "id": "MkZmNdIlwiV"
+        }
+      ],
+      "condition": "!#{PRV_QLPS_FIRST_ULTRASOUND} || #{PRV_QLPS_FIRST_ULTRASOUND} == 'Yes'",
+      "priority": 10,
+      "id": "rzj69I9tqJx"
+    },
+    {
+      "name": "QMID Hide finding frequency and management impact when current use is never",
+      "program": {
+        "name": "POCUS - Quantitative Midwife Survey",
+        "id": "qd0vN0vV8G1"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Midwife: Finding frequency: Fetal distress",
+            "id": "NFUiqLRWAb9"
+          },
+          "id": "c7xFJQOScod"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Midwife: Finding frequency: Multiple gestation",
+            "id": "NbINrdTngQb"
+          },
+          "id": "cvpquKf31oD"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Midwife: Finding frequency: Other abnormalities",
+            "id": "KgiMpLuHV33"
+          },
+          "id": "c4mvaodCHZ3"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Midwife: Finding frequency: Malpresentation (breech or transverse lie)",
+            "id": "uWLxmB8x8ls"
+          },
+          "id": "cYF7UFlZJOG"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Midwife: Finding frequency: Low-lying placenta or previa",
+            "id": "nP2YW5lt6je"
+          },
+          "id": "cJ0bcWk6Ej2"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Midwife: POCUS changed management frequency",
+            "id": "SlfoyUw1AKK"
+          },
+          "id": "cfF0Mqr6aQN"
+        }
+      ],
+      "condition": "#{PRV_QM_CURRENT_USE_FREQUENCY} == 'POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_NEVER'",
+      "priority": 10,
+      "id": "cbe3PBzR4M3"
+    },
+    {
+      "name": "QPAT Hide cesarean reason when no prior cesarean",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for cesarean section",
+            "id": "EHw9d8qz6i6"
+          },
+          "id": "cj38J27IPln"
+        }
+      ],
+      "condition": "#{PRV_QP_PREV_NEED_CS} != true",
+      "priority": 10,
+      "id": "cjfsosVzpbs"
+    },
+    {
+      "name": "QPAT Hide concern description when result not abnormal",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Concern described",
+            "id": "MR4xYjkNTkk"
+          },
+          "id": "cadRJ66B8po"
+        }
+      ],
+      "condition": "#{PRV_QP_US_RESULT_TOLD} != 'POCUS_ULTRASOUND_RESULTS__POCUS_ULTRASOUND_RESULTS_SOMETHING_WAS_ABNORMAL'",
+      "priority": 10,
+      "id": "cmivzHRZ7b9"
+    },
+    {
+      "name": "QPAT Hide other complication description when not selected",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Other complication description",
+            "id": "fU8i7fuTY3P"
+          },
+          "id": "cpg1z7vBnhy"
+        }
+      ],
+      "condition": "#{PRV_QP_PREV_OTHER_COMP} != true",
+      "priority": 10,
+      "id": "cG9dxMgWwb6"
+    },
+    {
+      "name": "QPAT Hide previous pregnancy block when first pregnancy",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Preterm delivery",
+            "id": "a8CelKG5UyC"
+          },
+          "id": "cNy1BQ26zt1"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound - other description",
+            "id": "X2ANqaniodo"
+          },
+          "id": "cBwvECKIAcD"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Needed cesarean section",
+            "id": "sjZBgRAdx06"
+          },
+          "id": "c6E6omzIFld"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Preterm deliveries",
+            "id": "bUMiYTxdXZl"
+          },
+          "id": "cAOCUvV0qp0"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Other complication",
+            "id": "csB2iEj0LF5"
+          },
+          "id": "cyWSxhn1g7w"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: # pregnancies with ultrasound",
+            "id": "EtZxnzJFZd8"
+          },
+          "id": "cPKItTfo6IS"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Don't know",
+            "id": "VozSus0Qmgt"
+          },
+          "id": "csK4NmHyMdN"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Other complication description",
+            "id": "fU8i7fuTY3P"
+          },
+          "id": "chAhQ4Q49oH"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Other",
+            "id": "F39LDdgu4Z9"
+          },
+          "id": "cY9bqFIuiRS"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Ultrasounds per pregnancy (avg)",
+            "id": "DXZVtsim6k7"
+          },
+          "id": "c1IHPEuENyE"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Labor complication",
+            "id": "AsW0C97dMhj"
+          },
+          "id": "cwmnGLCvMrr"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Dating",
+            "id": "OnoQsW50KqU"
+          },
+          "id": "ckXZyOWJ3Cs"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Fetal concern",
+            "id": "wbSnK680AE5"
+          },
+          "id": "cTKtc8q9nO1"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Placental concern",
+            "id": "T3pCvu44RYm"
+          },
+          "id": "cz3CrgANCLw"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Twins/multiple gestation",
+            "id": "cYsIlqPfwPb"
+          },
+          "id": "cOkXcyYj2Ak"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Miscarriage or stillbirth",
+            "id": "CGe8XCgExu7"
+          },
+          "id": "c7gwQ8x03pD"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Times pregnant previously",
+            "id": "OVZ0x7XHGu0"
+          },
+          "id": "ckO9tD5C3fu"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for cesarean section",
+            "id": "EHw9d8qz6i6"
+          },
+          "id": "cVT5UcgsBEN"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome don't know",
+            "id": "N8CAAoSGEfv"
+          },
+          "id": "caPrmZnTrQ0"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Placenta problems",
+            "id": "o5KAwVxjZKu"
+          },
+          "id": "ca8OdODSo6U"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Previous condition: Breech delivery",
+            "id": "azfrN8VRjkz"
+          },
+          "id": "c2SEFyiKle2"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Cesarean sections",
+            "id": "Wto8bU992P4"
+          },
+          "id": "cGk0TM20W7b"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Outcome count: Term deliveries",
+            "id": "D6miecvR9xd"
+          },
+          "id": "c5swmE8Fztp"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Had ultrasound in previous pregnancies",
+            "id": "Ex5shgqYTqj"
+          },
+          "id": "cI6hq9McUvC"
+        }
+      ],
+      "condition": "#{PRV_QP_FIRST_PREGNANCY} == true",
+      "priority": 10,
+      "id": "cZJ0fcoBeko"
+    },
+    {
+      "name": "QPAT Hide prior ultrasound detail when no prior ultrasound",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound - other description",
+            "id": "X2ANqaniodo"
+          },
+          "id": "cuxMpqIDZA9"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Ultrasounds per pregnancy (avg)",
+            "id": "DXZVtsim6k7"
+          },
+          "id": "cBPLteUZq6t"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Fetal concern",
+            "id": "wbSnK680AE5"
+          },
+          "id": "c4kquadNAD9"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Other",
+            "id": "F39LDdgu4Z9"
+          },
+          "id": "c7owtuthcQ9"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Dating",
+            "id": "OnoQsW50KqU"
+          },
+          "id": "cluc5itPIFY"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Placental concern",
+            "id": "T3pCvu44RYm"
+          },
+          "id": "c6qoxnCJRkb"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Labor complication",
+            "id": "AsW0C97dMhj"
+          },
+          "id": "cNGEOcS0IsV"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Reason for prior ultrasound: Don't know",
+            "id": "VozSus0Qmgt"
+          },
+          "id": "cfKXPFAIgbn"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: # pregnancies with ultrasound",
+            "id": "EtZxnzJFZd8"
+          },
+          "id": "cEQXYFw0JBR"
+        }
+      ],
+      "condition": "#{PRV_QP_HAD_PRIOR_ULTRASOUND} != 'POCUS_REFERRAL_STATUS__POCUS_REFERRAL_STATUS_YES'",
+      "priority": 10,
+      "id": "cAT0qwfaobV"
+    },
+    {
+      "name": "QPAT Hide referral details when not referred",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Referral reason",
+            "id": "uU0Y5FwAi5u"
+          },
+          "id": "cSA0HDyGQIR"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Referred from where",
+            "id": "uIMTxvPdj0W"
+          },
+          "id": "cqZPaJ4VHfi"
+        }
+      ],
+      "condition": "#{PRV_QP_REF_FROM_FACILITY} != 'POCUS_REFERRAL_STATUS__POCUS_REFERRAL_STATUS_YES'",
+      "priority": 10,
+      "id": "cDLJaQvCBzy"
+    },
+    {
+      "name": "QPAT Hide still worried when not worried about harm",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Patient: Still worried after scan",
+            "id": "a3z6SbidS0L"
+          },
+          "id": "cVshjhVEA9G"
+        }
+      ],
+      "condition": "#{PRV_QP_WORRIED_HARM} != true",
+      "priority": 10,
+      "id": "coY7k3463fR"
+    },
+    {
+      "name": "Tracker Test Hide post-test block when pre-test selected",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+            "id": "ypYu1g25aZF"
+          },
+          "id": "foWeA25oKEH"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?",
+            "id": "CBOEKMU0KvX"
+          },
+          "id": "mBIKy3OYjKu"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q8. What structure is visible in blue and red in the image below?",
+            "id": "kVsC2ou7Ujg"
+          },
+          "id": "kY3gTHcY0zY"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q7. What best describes fetal presentation?",
+            "id": "wOdsKuJXsSd"
+          },
+          "id": "ni1sephemKC"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+            "id": "vDdzgEPBzt0"
+          },
+          "id": "bEzjeokZY0j"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+            "id": "kQpda0s7ZBW"
+          },
+          "id": "KB2xjvxSxSa"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+            "id": "CK0EHBbMaX1"
+          },
+          "id": "KOv7MWyzEZ7"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+            "id": "UgVFVyDJcKk"
+          },
+          "id": "rmPpZ2sLyme"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+            "id": "GnsHwu4wnXq"
+          },
+          "id": "HUIkZK8nLlj"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Post-test Q9. What best describes fetal lie?",
+            "id": "gcAwhuAbYqa"
+          },
+          "id": "ZfkE8K2dbjF"
+        }
+      ],
+      "condition": "#{PRV_TEST_TYPE} == 'Pre-test'",
+      "priority": 10,
+      "id": "Hu5VSbIY6lH"
+    },
+    {
+      "name": "Tracker Test Hide pre-test block when post test selected",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "programRuleActions": [
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q7. What best describes fetal presentation?",
+            "id": "GcxBUorY0ju"
+          },
+          "id": "SjpMaUANSuN"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Question 10",
+            "id": "Ga2AQNKz3Wy"
+          },
+          "id": "QD15SdZTjoM"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+            "id": "QmNzObupIn1"
+          },
+          "id": "RDLniiyTGfz"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+            "id": "G203pdKy1Hq"
+          },
+          "id": "lnyJfVYUsJw"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q9. What best describes fetal lie?",
+            "id": "yTVOlcI4j7J"
+          },
+          "id": "OdOAqawSQwH"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q8. What structure is visible in blue and red in the image below?",
+            "id": "dUt8rh8V7YP"
+          },
+          "id": "D5Hotb1BKPa"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+            "id": "AHuMaKKhez8"
+          },
+          "id": "vVcK1IIQoJ2"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+            "id": "uqKtqWs55rj"
+          },
+          "id": "wGaSDHRlO8A"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+            "id": "gXm3hAhJuL1"
+          },
+          "id": "MtV2IQOsqOm"
+        },
+        {
+          "programRuleActionType": "HIDEFIELD",
+          "dataElement": {
+            "name": "POC - Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+            "id": "Yu8CodahFMn"
+          },
+          "id": "dmHCIb02SqU"
+        }
+      ],
+      "condition": "#{PRV_TEST_TYPE} == 'Post test'",
+      "priority": 10,
+      "id": "VJTpOxCx83a"
+    }
+  ],
+  "programRuleVariables": [
+    {
+      "name": "PRV_IPDCF_PREV_CS_TOTAL",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - IPDCF - 2f. Cesarean deliveries",
+        "id": "yQhkPguZUHa"
+      },
+      "useCodeForOptionSet": false,
+      "id": "s6tyvWdFdSW",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    },
+    {
+      "name": "PRV_IPDCF_PREV_EMERGENT_CS",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - IPDCF - 2f. ii) Cesarean deliveries - emergent",
+        "id": "bRU1bVg4w3m"
+      },
+      "useCodeForOptionSet": false,
+      "id": "y0pVdQ4Cp0M",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    },
+    {
+      "name": "PRV_IPDCF_PREV_PLANNED_CS",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - IPDCF - 2f. i) Cesarean deliveries - planned",
+        "id": "mRV4zDFtfBY"
+      },
+      "useCodeForOptionSet": false,
+      "id": "jmpKIP953MT",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    },
+    {
+      "name": "PRV_IPDCF_Q9_ULTRASOUND_RECEIVED",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - IPDCF - 9. Pregnancy-related ultrasound received",
+        "id": "N1S9F9bfIST"
+      },
+      "useCodeForOptionSet": true,
+      "programStage": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "tT75nSXNpoz"
+      },
+      "id": "aIUqP2DRdds",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM_STAGE"
+    },
+    {
+      "name": "PRV_IP_FIRST_PREGNANCY",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: First pregnancy",
+        "id": "vS19AKfhbNI"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cHHzZYNkVk2",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_HAD_PRIOR_ULTRASOUND",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Had ultrasound in previous pregnancies",
+        "id": "Ex5shgqYTqj"
+      },
+      "useCodeForOptionSet": true,
+      "id": "c5tCU32hmu6",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_PREV_NEED_CS",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Previous condition: Needed cesarean section",
+        "id": "sjZBgRAdx06"
+      },
+      "useCodeForOptionSet": false,
+      "id": "czBmRKtV3dQ",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_PREV_OTHER_COMP",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Previous condition: Other complication",
+        "id": "csB2iEj0LF5"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cqunETmOgOj",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_REF_FROM_FACILITY",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Referred from another facility",
+        "id": "wQVGeYMLlDq"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cbwJy7kZhVd",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_US_RESULT_TOLD",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Ultrasound results told",
+        "id": "waV4vVj6IIg"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cfEk7ScdKZY",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_WORRIED_HARM",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Worried scan may harm baby",
+        "id": "JO0zC81s1is"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cM89PiJLOsD",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QLPS_FIRST_ULTRASOUND",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "dataElement": {
+        "name": "POC - QLPS - 1. First Ultrasound?",
+        "id": "SPPllZS2AqH"
+      },
+      "useCodeForOptionSet": true,
+      "id": "xWjBU4KMR4f",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    },
+    {
+      "name": "PRV_QLPS_SCAN_DIFFERENCE",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "dataElement": {
+        "name": "POC - QLPS - 1. i) Scan comparison",
+        "id": "V3R4D4CeSgM"
+      },
+      "useCodeForOptionSet": true,
+      "id": "vSOaCUeMbEt",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    },
+    {
+      "name": "PRV_QLPS_SCAN_PREFERENCE",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "dataElement": {
+        "name": "POC - QLPS - 1. i) b) Scan preference",
+        "id": "tpgWsxWsQ6l"
+      },
+      "useCodeForOptionSet": true,
+      "id": "HuLuGPaAuHc",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    },
+    {
+      "name": "PRV_QM_CURRENT_USE_FREQUENCY",
+      "program": {
+        "name": "POCUS - Quantitative Midwife Survey",
+        "id": "qd0vN0vV8G1"
+      },
+      "dataElement": {
+        "name": "POC - Midwife: Current POCUS use frequency",
+        "id": "UU1DatgAJTn"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cKgUNGqA7Nr",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_FIRST_PREGNANCY",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: First pregnancy",
+        "id": "vS19AKfhbNI"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cDq1Nvyne7Y",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_HAD_PRIOR_ULTRASOUND",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Had ultrasound in previous pregnancies",
+        "id": "Ex5shgqYTqj"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cDTR2Jc5Jzl",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_PREV_NEED_CS",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Previous condition: Needed cesarean section",
+        "id": "sjZBgRAdx06"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cLcW74EsW1p",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_PREV_OTHER_COMP",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Previous condition: Other complication",
+        "id": "csB2iEj0LF5"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cBxNgedT73K",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_REF_FROM_FACILITY",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Referred from another facility",
+        "id": "wQVGeYMLlDq"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cE5eTjTfNbQ",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_US_RESULT_TOLD",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Ultrasound results told",
+        "id": "waV4vVj6IIg"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cANoBxcmcpx",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_WORRIED_HARM",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "dataElement": {
+        "name": "POC - Patient: Worried scan may harm baby",
+        "id": "JO0zC81s1is"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cplHgo42D6L",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_TEST_TYPE",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "dataElement": {
+        "name": "POC - Test - Is this the pre-test or post test?",
+        "id": "EdIWABOG6de"
+      },
+      "useCodeForOptionSet": true,
+      "id": "bCRb5KR5ZSs",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    }
+  ],
+  "programIndicators": [
+    {
+      "code": "POC_PI_COURSE_MEAN_SCORE",
+      "name": "POC - Course Assessment - Mean score",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS - Course Assessment",
+        "id": "vIlDkm2XZ47"
+      },
+      "expression": "(#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/12",
+      "analyticsType": "EVENT",
+      "id": "Y9XTPb8pKkB"
+    },
+    {
+      "code": "POC_PI_COURSE_MEAN_SCORE_PERCENT",
+      "name": "POC - Course Assessment - Mean score percentage",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS - Course Assessment",
+        "id": "vIlDkm2XZ47"
+      },
+      "expression": "((#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/60)*100",
+      "analyticsType": "EVENT",
+      "id": "dfR1GNRUG9p"
+    },
+    {
+      "code": "POC_PI_COURSE_RESPONSE_VOLUME",
+      "name": "POC - Course Assessment - Response volume",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Course Assessment",
+        "id": "vIlDkm2XZ47"
+      },
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "rN6doLGgFRR"
+    },
+    {
+      "name": "POC - IPDCF - Emergent cesarean deliveries among reviewed records",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{tT75nSXNpoz.LmPhd0drmHt} == true",
+      "analyticsType": "EVENT",
+      "id": "ZLtQr6b4anV"
+    },
+    {
+      "name": "POC - IPDCF - Mean prenatal visits",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "#{tT75nSXNpoz.XcisSPcGyIw}",
+      "analyticsType": "EVENT",
+      "id": "ZmW3f6SGCHD"
+    },
+    {
+      "name": "POC - IPDCF - Mean previous cesareans",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "#{tT75nSXNpoz.yQhkPguZUHa}",
+      "analyticsType": "EVENT",
+      "id": "qcdwtUfzDDW"
+    },
+    {
+      "name": "POC - IPDCF - Mean previous pregnancies",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "#{tT75nSXNpoz.rFM7wki3kU9}",
+      "analyticsType": "EVENT",
+      "id": "Ru3K1c0pj8J"
+    },
+    {
+      "code": "POC_PI_IPDCF_MEAN_SCANS",
+      "name": "POC - IPDCF - Mean scans per reviewed record",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "#{tT75nSXNpoz.qbduZoODxGZ}",
+      "analyticsType": "EVENT",
+      "id": "e0O2uoNxSUt"
+    },
+    {
+      "name": "POC - IPDCF - Planned cesarean deliveries among reviewed records",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{tT75nSXNpoz.NCShMZGHwdH} == true",
+      "analyticsType": "EVENT",
+      "id": "AoWAitAsA2F"
+    },
+    {
+      "name": "POC - IPDCF - Records with gestational diabetes in most recent pregnancy",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{tT75nSXNpoz.rROr1Y9FMBj} == true",
+      "analyticsType": "EVENT",
+      "id": "onYCCUJGqZk"
+    },
+    {
+      "name": "POC - IPDCF - Records with placenta previa in most recent pregnancy",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{tT75nSXNpoz.sLbVyZKEkTZ} == true",
+      "analyticsType": "EVENT",
+      "id": "RZUNH5eoh5J"
+    },
+    {
+      "name": "POC - IPDCF - Records with pregnancy-related ultrasound received",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "filter": "d2:hasValue(#{tT75nSXNpoz.N1S9F9bfIST}) && #{tT75nSXNpoz.N1S9F9bfIST} == 'Yes'",
+      "analyticsType": "EVENT",
+      "id": "EpTfHeelQ29"
+    },
+    {
+      "code": "POC_PI_IPDCF_RECORDS_WITH_US",
+      "name": "POC - IPDCF - Records with ultrasound use",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "filter": "d2:hasValue(#{tT75nSXNpoz.qbduZoODxGZ}) && #{tT75nSXNpoz.qbduZoODxGZ} > 0",
+      "analyticsType": "EVENT",
+      "id": "v40WzxId3Qy"
+    },
+    {
+      "code": "POC_PI_IPDCF_REVIEWED_RECORDS",
+      "name": "POC - IPDCF - Reviewed records",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Individual Patient Data Collection Form",
+        "id": "sRT2req8SUi"
+      },
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "wjdV3oZS5Nn"
+    },
+    {
+      "code": "POC_PI_QLM_RESPONSE_VOLUME",
+      "name": "POC - Qualitative Midwife Survey - Response volume",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Qualitative Midwife Survey",
+        "id": "ZAoGcrlSMJ8"
+      },
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "fqbrJtHku63"
+    },
+    {
+      "code": "POC_PI_QLP_RESPONSE_VOLUME",
+      "name": "POC - Qualitative Patient Survey - Response volume",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Qualitative Patient Survey",
+        "id": "UbTzr1GOEvp"
+      },
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "mX0fEMgsT7h"
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey - Current use never",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Midwife Survey",
+        "id": "qd0vN0vV8G1"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{x1b6OtRwhHp.UU1DatgAJTn} == 'POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_NEVER'",
+      "analyticsType": "EVENT",
+      "id": "LrQPtY0B1Kj"
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey - Overall opinion positive",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Midwife Survey",
+        "id": "qd0vN0vV8G1"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_MODERATELY_LIKE' || #{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_STRONGLY_LIKE'",
+      "analyticsType": "EVENT",
+      "id": "wwngnDidNU1"
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Midwife Survey",
+        "id": "qd0vN0vV8G1"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{x1b6OtRwhHp.rrssrDQ8KC0} == 'POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_VERY_LIKELY'",
+      "analyticsType": "EVENT",
+      "id": "vgEm9JDy1P5"
+    },
+    {
+      "code": "POC_PI_QMW_RESPONSE_VOLUME",
+      "name": "POC - Quantitative Midwife Survey - Response volume",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Midwife Survey",
+        "id": "qd0vN0vV8G1"
+      },
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "a8MC3iX2bH6"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Procedure explained before scan",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.YnPKamSG9S5} == true",
+      "analyticsType": "EVENT",
+      "id": "Mwk6i2crYuG"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Recommend ultrasound likely",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_SOMEWHAT_LIKELY' || #{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_EXTREMELY_LIKELY'",
+      "analyticsType": "EVENT",
+      "id": "I9RPKiZhBoC"
+    },
+    {
+      "code": "POC_PI_QPT_RESPONSE_VOLUME",
+      "name": "POC - Quantitative Patient Survey - Response volume",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "L1xpAEZOQx5"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Very satisfied with care today",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.Cfi212r3T10} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+      "analyticsType": "EVENT",
+      "id": "BA88rU1NTKb"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Very satisfied with ultrasound today",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.tsXQVzWJvig} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+      "analyticsType": "EVENT",
+      "id": "ZT9jFYvpPJR"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Would return for future ultrasound",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS - Quantitative Patient Survey",
+        "id": "fkKwvjpL9lL"
+      },
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.Vjinc9cECxr} == true",
+      "analyticsType": "EVENT",
+      "id": "GldLJ1mrzHg"
+    },
+    {
+      "code": "POC_PI_TRACKER_OSCE_COUNT",
+      "name": "POC - Tracker - OSCE evaluation count",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "expression": "V{event_count}",
+      "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+      "analyticsType": "EVENT",
+      "id": "MvqD37wwf64"
+    },
+    {
+      "code": "POC_PI_TRACKER_OSCE_MEAN_SCORE",
+      "name": "POC - Tracker - OSCE mean score",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "expression": "(#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/13",
+      "analyticsType": "EVENT",
+      "id": "hzjIJjzih0w"
+    },
+    {
+      "code": "POC_PI_TRACKER_OSCE_SCORE_PERCENT",
+      "name": "POC - Tracker - OSCE score percentage",
+      "aggregationType": "AVERAGE",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "expression": "((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/26)*100",
+      "analyticsType": "EVENT",
+      "id": "vMPEk6zlD1Z"
+    },
+    {
+      "code": "POC_PI_TRACKER_POSTTEST_COUNT",
+      "name": "POC - Tracker - Post-test submissions",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "expression": "V{event_count}",
+      "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+      "analyticsType": "EVENT",
+      "id": "eFaQSjgPAqG"
+    },
+    {
+      "code": "POC_PI_TRACKER_PRETEST_COUNT",
+      "name": "POC - Tracker - Pre-test submissions",
+      "aggregationType": "COUNT",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "expression": "V{event_count}",
+      "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+      "analyticsType": "EVENT",
+      "id": "RylWgYo6hMd"
+    }
+  ],
+  "indicators": [
+    {
+      "code": "POC_MWLB_PRETERM_VAGINAL_SHARE",
+      "name": "POC - MWLB - Preterm vaginal share",
+      "numerator": "#{AMlXMmAfnW7}",
+      "denominator": "#{teJ972S0TMK}",
+      "id": "qKNCDBCXvzy"
+    },
+    {
+      "code": "POC_USLB_ADDITIONAL_IMAGING_REFERRAL_SHARE",
+      "name": "POC - USLB - Additional imaging referral share",
+      "numerator": "#{mUHRP9lUz2u}",
+      "denominator": "#{AAEyjGeJDBp}",
+      "id": "fH9w1bBIHNI"
+    },
+    {
+      "code": "POC_USLB_COMPLICATION_EMERGENT_CS_RATE",
+      "name": "POC - USLB - Detected complications leading to emergent cesarean rate",
+      "numerator": "#{noe76vlG8kd}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "Uqj4PA2zbXn"
+    },
+    {
+      "code": "POC_USLB_COMPLICATION_PLANNED_CS_RATE",
+      "name": "POC - USLB - Detected complications leading to planned cesarean rate",
+      "numerator": "#{kh18gdWtwXT}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "sZ9XMDiHO21"
+    },
+    {
+      "code": "POC_USLB_COMPLICATION_OTHER_RATE",
+      "name": "POC - USLB - Detected complications other rate",
+      "numerator": "#{KVAHfYPLeLR}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "oF6m0SNP6G5"
+    },
+    {
+      "code": "POC_USLB_COMPLICATION_ADDITIONAL_IMAGING_RATE",
+      "name": "POC - USLB - Detected complications requiring additional imaging rate",
+      "numerator": "#{bw7Bywc9LFT}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "xk3NgTAtHzu"
+    },
+    {
+      "code": "POC_USLB_COMPLICATION_HOSPITAL_REFERRAL_RATE",
+      "name": "POC - USLB - Detected complications requiring hospital referral rate",
+      "numerator": "#{hXRzid66BUw}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "yaOKo2G81pp"
+    },
+    {
+      "code": "POC_USLB_COMPLICATION_SPECIALIST_REFERRAL_RATE",
+      "name": "POC - USLB - Detected complications requiring specialist referral rate",
+      "numerator": "#{kI4LTYZQWhc}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "rkE6F1PKL6K"
+    },
+    {
+      "code": "POC_USLB_EMERGENT_CS_RATE",
+      "name": "POC - USLB - Emergent cesarean rate per scan",
+      "numerator": "#{BVvXkuqTi1q}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "DcO3RLKsqqd"
+    },
+    {
+      "code": "POC_USLB_FETAL_DISTRESS_EMERGENT_CS_SHARE",
+      "name": "POC - USLB - Fetal distress share among emergent cesareans",
+      "numerator": "#{ISQzc0fXLlQ}",
+      "denominator": "#{BVvXkuqTi1q}",
+      "id": "BmrkgIDBId2"
+    },
+    {
+      "code": "POC_USLB_HOSPITAL_REFERRAL_SHARE",
+      "name": "POC - USLB - Hospital referral share",
+      "numerator": "#{iUbiSmdmCgX}",
+      "denominator": "#{AAEyjGeJDBp}",
+      "id": "UuYbbtdv5ps"
+    },
+    {
+      "code": "POC_USLB_PLANNED_CS_RATE",
+      "name": "POC - USLB - Planned cesarean rate per scan",
+      "numerator": "#{KgIqvvzBYoc}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "YtVcK2k2q7L"
+    },
+    {
+      "code": "POC_USLB_REFERRAL_RATE",
+      "name": "POC - USLB - Referral rate",
+      "numerator": "#{AAEyjGeJDBp}",
+      "denominator": "#{OtspK3Hb14g}",
+      "id": "jO1WvmlJxxB"
+    },
+    {
+      "code": "POC_USLB_SPECIALIST_REFERRAL_SHARE",
+      "name": "POC - USLB - Specialist referral share",
+      "numerator": "#{G8h6umGmXGL}",
+      "denominator": "#{AAEyjGeJDBp}",
+      "id": "KaXk9DPApZK"
+    },
+    {
+      "name": "Pr_228 Percent of patients who needed an ultrasound during rounds that received it at the bedside with POC",
+      "numerator": "#{PpIDauMRg4j}",
+      "denominator": "#{RQZqDimfsRl}",
+      "id": "spXdNlPsgyY"
+    }
+  ]
+}

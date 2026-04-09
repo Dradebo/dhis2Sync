@@ -1,0 +1,57 @@
+Seed Global Health
+Obstetric Point-of-Care Ultrasound for Sierra Leone:
+Course Post-test
+Directions: For each question, circle the letter corresponding to the best answer. Just do your best! Performance on this does not influence your participation in the course in any way.
+You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?
+Anechoic
+Hyperechoic
+Heterogeneous
+Isoechoic
+Reverberation
+Your 20-year-old patient presents to you at 37 weeks’ gestational age because she is not feeling her baby move anymore.  You perform a physical exam and do an ultrasound, and you assess fetal heart rate (see image below).  What best describes the baby’s fetal heart rate?
+Fetal Bradycardia
+Fetal Tachycardia
+Normal Fetal Heart Rate
+A 23 year old G2P1 at 32 weeks’ gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis and see the following image.  What letter in the image below is suggestive of placenta previa?
+A
+B
+C
+E
+A 30 year old G3P1 at 35 weeks’ gestation by last menstrual period is being evaluated for the first time by you.  You perform the first ultrasound of her pregnancy.  You decide to do an overview exam and see the following:
+This finding highlighted in yellow suggests which of the following?
+Singleton Pregnancy
+Membrane suggesting more than 1 fetal sac
+Oligohydramnios
+Polyhydramnios
+True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.
+True
+False
+Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?
+Oligohydramnios
+Polyhydramnios
+Placenta Previa
+Low Lying Placenta
+Breech Presentation
+What best describes fetal presentation?
+The axis the fetal spine relative to the maternal spine
+The axis the fetal spine relative to the maternal pelvis
+The part of the fetus that is overlying the pelvis
+The part of the fetus that is overlying the maternal umbilicus
+What is structure is visible in blue and red in the image below?
+Umbilical Cord
+Fetal Heart
+Placenta
+Cervix
+Fetal Head
+What best describes fetal lie?
+The axis of the fetus relative to the maternal spine
+The axis of the fetus relative to the maternal pelvis
+The part of the fetus that is overlying the maternal pelvis
+The axis of the fetus relative to the umbilical cord
+What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?
+2 Dimensional (2D) Mode
+Brightness (B) Mode
+Color Doppler Mode
+Power Doppler Mode
+Motion (M) Mode
+</w:r><w:r><w:rPr><w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi" w:eastAsiaTheme="minorHAnsi" w:cstheme="minorBidi" /><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr><w:t xml:space="preserve">

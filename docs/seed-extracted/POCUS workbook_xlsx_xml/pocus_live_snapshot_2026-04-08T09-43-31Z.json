@@ -1,0 +1,2391 @@
+{
+  "timestampUtc": "2026-04-08T09-43-31Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "dashboards": [
+    {
+      "name": "POC - Clinical Record Review",
+      "created": "2026-03-13T11:58:52.576",
+      "lastUpdated": "2026-03-13T20:56:40.358",
+      "id": "MCP8MJatI63",
+      "dashboardItems": [
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Reviewed records",
+            "id": "bbY7VBiLLRq"
+          },
+          "type": "EVENT_CHART",
+          "id": "Fc6md1kzyw2"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Records with ultrasound use",
+            "id": "Q7nmC92etPl"
+          },
+          "type": "EVENT_CHART",
+          "id": "ARKcZjzZIob"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Mean scans per reviewed record",
+            "id": "Uky1ecXXnnu"
+          },
+          "type": "EVENT_CHART",
+          "id": "ee30NrNsU09"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Mean prenatal visits",
+            "id": "vWjMWyRTGCE"
+          },
+          "type": "EVENT_CHART",
+          "id": "jCNGxzANzV7"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Mean previous pregnancies",
+            "id": "svzHaOWaDgJ"
+          },
+          "type": "EVENT_CHART",
+          "id": "axsGQ7ocNVg"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Mean previous cesareans",
+            "id": "X7CiySxmWDs"
+          },
+          "type": "EVENT_CHART",
+          "id": "m5wCUzfvqPp"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Records with pregnancy-related ultrasound received",
+            "id": "hpsB80ReOUc"
+          },
+          "type": "EVENT_CHART",
+          "id": "szIkJykwj8F"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Gestational diabetes in most recent pregnancy",
+            "id": "v8fAvayOnnJ"
+          },
+          "type": "EVENT_CHART",
+          "id": "xmLVQBYrA1u"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Placenta previa in most recent pregnancy",
+            "id": "r6PUQX5KY7J"
+          },
+          "type": "EVENT_CHART",
+          "id": "wHeXaw1riRl"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Planned cesarean deliveries",
+            "id": "B3UTXv9Vk5a"
+          },
+          "type": "EVENT_CHART",
+          "id": "WEnuXPE3t9o"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Clinical Record Review - Emergent cesarean deliveries",
+            "id": "YQ9AY2FDH53"
+          },
+          "type": "EVENT_CHART",
+          "id": "hETOIIycRPw"
+        }
+      ]
+    },
+    {
+      "name": "POC - Facility Logbook Review",
+      "created": "2026-03-13T11:58:52.577",
+      "lastUpdated": "2026-03-18T10:42:46.058",
+      "id": "TIJGEbPoYbU",
+      "dashboardItems": [
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Referral rate",
+            "id": "JAsQs67qlL3"
+          },
+          "type": "VISUALIZATION",
+          "id": "x4mugyWRx6p"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Hospital referral share",
+            "id": "grbcHxEkEC7"
+          },
+          "type": "VISUALIZATION",
+          "id": "mztKKXp6Cqw"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Specialist referral share",
+            "id": "QLrfgQXHY2R"
+          },
+          "type": "VISUALIZATION",
+          "id": "HvJhhb7OwW7"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Additional imaging referral share",
+            "id": "J3cGsaIFcKh"
+          },
+          "type": "VISUALIZATION",
+          "id": "Wf1v7vz7pgp"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Planned cesarean rate per scan",
+            "id": "ipmMIYqOaC0"
+          },
+          "type": "VISUALIZATION",
+          "id": "hhzwDbIfSXo"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Emergent cesarean rate per scan",
+            "id": "xOD1cgLb4jD"
+          },
+          "type": "VISUALIZATION",
+          "id": "Mm8jvdHuewP"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Fetal distress share among emergent cesareans",
+            "id": "FhV7awOg1bg"
+          },
+          "type": "VISUALIZATION",
+          "id": "cdijFmjk2Ss"
+        },
+        {
+          "visualization": {
+            "name": "POC - Facility Logbook Review - Preterm vaginal share",
+            "id": "WFbUgB57yLp"
+          },
+          "type": "VISUALIZATION",
+          "id": "ZeAV87y1xEx"
+        }
+      ]
+    },
+    {
+      "name": "POC - Survey Findings",
+      "created": "2026-03-13T11:58:52.576",
+      "lastUpdated": "2026-03-13T20:56:42.539",
+      "id": "B7a29UfG5Ae",
+      "dashboardItems": [
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Patient response volume",
+            "id": "UPODVgPJCSz"
+          },
+          "type": "EVENT_CHART",
+          "id": "Eg6BBvu7LL3"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Procedure explained before scan",
+            "id": "vbnVQeio1Zz"
+          },
+          "type": "EVENT_CHART",
+          "id": "iyIcNqf3Dqd"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Very satisfied with ultrasound today",
+            "id": "MWS6pPjPZer"
+          },
+          "type": "EVENT_CHART",
+          "id": "hCeTeS4dr0I"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Very satisfied with care today",
+            "id": "ynqlN8aS2Ja"
+          },
+          "type": "EVENT_CHART",
+          "id": "xDZQ9UuEJb1"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Would return for future ultrasound",
+            "id": "EBbtER9we1h"
+          },
+          "type": "EVENT_CHART",
+          "id": "DOrahvtWeQ3"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Recommend ultrasound likely",
+            "id": "aWqfmZvwING"
+          },
+          "type": "EVENT_CHART",
+          "id": "oVbDWJPn7qA"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Midwife response volume",
+            "id": "YxYXyDPSWOw"
+          },
+          "type": "EVENT_CHART",
+          "id": "q99HjARGrJ7"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Current use never",
+            "id": "iUcbAzBPHeB"
+          },
+          "type": "EVENT_CHART",
+          "id": "vMT7tdnCCDJ"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Overall opinion positive",
+            "id": "aqrJOhCUFrU"
+          },
+          "type": "EVENT_CHART",
+          "id": "iOJ4EB9ssLE"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Survey Findings - Recommend POC very likely",
+            "id": "Re8yXWY5Pku"
+          },
+          "type": "EVENT_CHART",
+          "id": "C90bq9rlrIU"
+        }
+      ]
+    },
+    {
+      "name": "POC - Training Outcomes",
+      "created": "2026-03-13T11:58:52.573",
+      "lastUpdated": "2026-03-13T20:56:43.606",
+      "id": "ilVLcjxaQ2R",
+      "dashboardItems": [
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - Pre-test submissions",
+            "id": "a7nkaO97lZw"
+          },
+          "type": "EVENT_CHART",
+          "id": "yeX5vZgyrwV"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - Pre-test mean score",
+            "id": "wnka8otes5t"
+          },
+          "type": "EVENT_CHART",
+          "id": "wvPOhuYNSDE"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - Pre-test score percentage",
+            "id": "VV94uzChIDS"
+          },
+          "type": "EVENT_CHART",
+          "id": "hCK4M3wfIKx"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - Post-test submissions",
+            "id": "QfMRRDrTkpe"
+          },
+          "type": "EVENT_CHART",
+          "id": "jxi8FDD2Fws"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - Post-test mean score",
+            "id": "dbOvXRAwD0v"
+          },
+          "type": "EVENT_CHART",
+          "id": "n1H5aii5QWU"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - Post-test score percentage",
+            "id": "yU64NmT8xMl"
+          },
+          "type": "EVENT_CHART",
+          "id": "pQWNQghHtf7"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - OSCE evaluation count",
+            "id": "uVir0JLa3uo"
+          },
+          "type": "EVENT_CHART",
+          "id": "lBVp86OW6Jk"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - OSCE mean score",
+            "id": "lsbvqZ6E9IT"
+          },
+          "type": "EVENT_CHART",
+          "id": "cV9ZwOkMLZ9"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - OSCE score percentage",
+            "id": "SQZJjfeCKir"
+          },
+          "type": "EVENT_CHART",
+          "id": "RUMvrdfvbb1"
+        },
+        {
+          "eventChart": {
+            "name": "POC - Training Outcomes - OSCE pass rate",
+            "id": "ig1hjoBKvMo"
+          },
+          "type": "EVENT_CHART",
+          "id": "TJOk0dCU2kz"
+        },
+        {
+          "visualization": {
+            "name": "POC - Training Outcomes - Mean score improvement",
+            "id": "OK7Oc8zflvl"
+          },
+          "type": "VISUALIZATION",
+          "id": "bTNKcg0WCkw"
+        },
+        {
+          "visualization": {
+            "name": "POC - Training Outcomes - Trainees with score improvement",
+            "id": "tRU1stBoC77"
+          },
+          "type": "VISUALIZATION",
+          "id": "LAe1MJyIv2r"
+        }
+      ]
+    },
+    {
+      "name": "POCUS",
+      "created": "2026-03-23T11:44:51.345",
+      "lastUpdated": "2026-03-26T06:37:08.097",
+      "id": "jqZ13Fv1avf",
+      "dashboardItems": [
+        {
+          "visualization": {
+            "name": "POCUS - Logbook completion",
+            "id": "giHkG60qUBh"
+          },
+          "type": "VISUALIZATION",
+          "id": "uorvBVtIc07"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Average Post-test score",
+            "id": "eyX3MAvcHJX"
+          },
+          "type": "VISUALIZATION",
+          "id": "Mwg2lShlK9d"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Average Pre-test score",
+            "id": "TTVi9EBxjYr"
+          },
+          "type": "VISUALIZATION",
+          "id": "gnqbpK4XxDn"
+        },
+        {
+          "type": "TEXT",
+          "id": "PzWGNRP1uS2"
+        },
+        {
+          "type": "TEXT",
+          "id": "fofN72r4RpZ"
+        },
+        {
+          "visualization": {
+            "name": "POC Change in knowledge assessment score from pretest to post test",
+            "id": "oUHkxg9jvBI"
+          },
+          "type": "VISUALIZATION",
+          "id": "X7bPoIW41mA"
+        },
+        {
+          "visualization": {
+            "name": "Participants enrolled for POCUS",
+            "id": "ZoqY8Wq3frL"
+          },
+          "type": "VISUALIZATION",
+          "id": "QwKGMqqxSjc"
+        },
+        {
+          "visualization": {
+            "name": "Participants successfully completed Phase 1 of POCUS training",
+            "id": "hpasciTlovg"
+          },
+          "type": "VISUALIZATION",
+          "id": "dqxCSN3uthQ"
+        },
+        {
+          "visualization": {
+            "name": "Participants successfully completed Phase 2 of POCUS training",
+            "id": "VCc0GTdxUJ8"
+          },
+          "type": "VISUALIZATION",
+          "id": "FE6fhJ0Vdk5"
+        },
+        {
+          "visualization": {
+            "name": "Participants successfully completed Phase 3 of POCUS training",
+            "id": "byuZYdZ9ECg"
+          },
+          "type": "VISUALIZATION",
+          "id": "uVYp0YT8ZMO"
+        },
+        {
+          "visualization": {
+            "name": "Post 5-day course OSCE score POCUS",
+            "id": "CKZf8j3V5Ed"
+          },
+          "type": "VISUALIZATION",
+          "id": "MGSbUI7X1fs"
+        },
+        {
+          "type": "EVENT_VISUALIZATION",
+          "id": "hvCVHunBTsP"
+        },
+        {
+          "type": "TEXT",
+          "id": "EiVJWURMbnh"
+        },
+        {
+          "visualization": {
+            "name": "POC Total scans performed during study period",
+            "id": "kd8XvPoTykx"
+          },
+          "type": "VISUALIZATION",
+          "id": "HhYx08ibhV8"
+        },
+        {
+          "visualization": {
+            "name": "POC Complications detected",
+            "id": "cYwpb5uf8b8"
+          },
+          "type": "VISUALIZATION",
+          "id": "iVkHNLn7mNH"
+        },
+        {
+          "visualization": {
+            "name": "POCUS Number of Post-partum hemorrhage cases",
+            "id": "fnXJzPsAu1C"
+          },
+          "type": "VISUALIZATION",
+          "id": "H5LGusn4tkk"
+        },
+        {
+          "visualization": {
+            "name": "POCUS Number of infants requiring NICU admission",
+            "id": "K4mcSvxm2P7"
+          },
+          "type": "VISUALIZATION",
+          "id": "F5tAZiTikG5"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Percentage of Planned cesareans resulting from an ultrasound finding",
+            "id": "uMZlzIJyBGm"
+          },
+          "type": "VISUALIZATION",
+          "id": "xKAT0UcGk0I"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Percentage of emergent cesareans resulting from an ultrasound finding",
+            "id": "WMMmGP83cWO"
+          },
+          "type": "VISUALIZATION",
+          "id": "XQkRhCKTqJO"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Planned cesereans",
+            "id": "j9ijbtOdxOq"
+          },
+          "type": "VISUALIZATION",
+          "id": "QV136U6YCxW"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Emergent cesareans",
+            "id": "buEKk6rdWsJ"
+          },
+          "type": "VISUALIZATION",
+          "id": "cu4nbCybKYn"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Infants requiring NICU admissions",
+            "id": "DtQU9IcPL5d"
+          },
+          "type": "VISUALIZATION",
+          "id": "loDUv284dm9"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Postpartum hemmorhage cases",
+            "id": "MowNiRUMlXc"
+          },
+          "type": "VISUALIZATION",
+          "id": "z1MtxNwTDCe"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Total Vaginal Deliveries",
+            "id": "X2wZXVEm76O"
+          },
+          "type": "VISUALIZATION",
+          "id": "qfxms8jRiN4"
+        },
+        {
+          "visualization": {
+            "name": "POCUS - Percentage of vaginal deliveries which are preterm",
+            "id": "OVR0qC8TJQ7"
+          },
+          "type": "VISUALIZATION",
+          "id": "xDhQY1JL0De"
+        }
+      ]
+    }
+  ],
+  "dashboardSummary": {
+    "count": 5,
+    "empty": [],
+    "byDashboard": [
+      {
+        "id": "MCP8MJatI63",
+        "name": "POC - Clinical Record Review",
+        "counts": {
+          "total": 11,
+          "EVENT_CHART": 11
+        },
+        "lastUpdated": "2026-03-13T20:56:40.358"
+      },
+      {
+        "id": "TIJGEbPoYbU",
+        "name": "POC - Facility Logbook Review",
+        "counts": {
+          "total": 8,
+          "VISUALIZATION": 8
+        },
+        "lastUpdated": "2026-03-18T10:42:46.058"
+      },
+      {
+        "id": "B7a29UfG5Ae",
+        "name": "POC - Survey Findings",
+        "counts": {
+          "total": 10,
+          "EVENT_CHART": 10
+        },
+        "lastUpdated": "2026-03-13T20:56:42.539"
+      },
+      {
+        "id": "ilVLcjxaQ2R",
+        "name": "POC - Training Outcomes",
+        "counts": {
+          "total": 12,
+          "EVENT_CHART": 10,
+          "VISUALIZATION": 2
+        },
+        "lastUpdated": "2026-03-13T20:56:43.606"
+      },
+      {
+        "id": "jqZ13Fv1avf",
+        "name": "POCUS",
+        "counts": {
+          "total": 25,
+          "VISUALIZATION": 21,
+          "TEXT": 3,
+          "EVENT_VISUALIZATION": 1
+        },
+        "lastUpdated": "2026-03-26T06:37:08.097"
+      }
+    ]
+  },
+  "dashboardItemDefs": {},
+  "indicators": {
+    "classic": [
+      {
+        "name": "POC - MWLB - 2 Total emergent cesereans",
+        "lastUpdated": "2026-03-23T09:34:10.841",
+        "shortName": "Total emergent cesereans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{Qt1gQGIBwdZ}",
+        "denominator": "1",
+        "id": "zrbeovLOcIp"
+      },
+      {
+        "name": "POC - MWLB - 2 Total planned cesereans",
+        "lastUpdated": "2026-03-23T09:33:34.244",
+        "shortName": "Total planned cesereans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{L8dC1ZxCqkt}",
+        "denominator": "1",
+        "id": "eVUXYhMaizx"
+      },
+      {
+        "name": "POC - MWLB - Preterm vaginal share",
+        "lastUpdated": "2026-03-11T13:47:39.539",
+        "shortName": "POC preterm vaginal share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{AMlXMmAfnW7}",
+        "denominator": "#{teJ972S0TMK}",
+        "id": "qKNCDBCXvzy"
+      },
+      {
+        "name": "POC - MWLB Number of emergent c-sections at facility",
+        "lastUpdated": "2026-03-24T12:28:10.708",
+        "shortName": "Number of emergent c-sections at facility",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{Qt1gQGIBwdZ}",
+        "denominator": "1",
+        "id": "vF9YCUBQFPz"
+      },
+      {
+        "name": "POC - MWLB Number of infants requiring NICU admission",
+        "lastUpdated": "2026-03-24T12:50:44.683",
+        "shortName": "Number of infants requiring NICU admission",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{MWoF3Rv4tJ7}",
+        "denominator": "1",
+        "id": "KhJsQ3jOooX"
+      },
+      {
+        "name": "POC - MWLB Number of planned c-sections at facility",
+        "lastUpdated": "2026-03-24T12:27:24.520",
+        "shortName": "Number of planned c-sections at facility",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{L8dC1ZxCqkt}",
+        "denominator": "1",
+        "id": "H7NISWx0tod"
+      },
+      {
+        "name": "POC - MWLB Number of post-partum hemorrhage cases",
+        "lastUpdated": "2026-03-24T12:49:49.341",
+        "shortName": "Number of post-partum hemorrhage cases",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{ZWzSFoybB5S}",
+        "denominator": "1",
+        "id": "z927TslYlbM"
+      },
+      {
+        "name": "POC - MWLB Percentage of vaginal deliveries which are preterm",
+        "lastUpdated": "2026-03-25T07:07:28.865",
+        "shortName": "Percentage of vaginal deliveries which are preterm",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{teJ972S0TMK.JahKuE3DXVz}",
+        "denominator": "#{teJ972S0TMK}",
+        "id": "AR0FynRhpt4"
+      },
+      {
+        "name": "POC - MWLB Total C-sections",
+        "lastUpdated": "2026-03-24T12:29:07.222",
+        "shortName": "Total C-sections ",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{L8dC1ZxCqkt} + #{Qt1gQGIBwdZ}",
+        "denominator": "1",
+        "id": "LKyS0m3CRYU"
+      },
+      {
+        "name": "POC - MWLB Total Vaginal deliveries",
+        "lastUpdated": "2026-03-25T07:06:34.916",
+        "shortName": "Total Vaginal deliveries",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{teJ972S0TMK}",
+        "denominator": "1",
+        "id": "RyBqnZzDvDJ"
+      },
+      {
+        "name": "POC - USLB - Additional imaging referral share",
+        "lastUpdated": "2026-03-11T13:47:34.203",
+        "shortName": "POC US imaging referral share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{mUHRP9lUz2u}",
+        "denominator": "#{AAEyjGeJDBp}",
+        "id": "fH9w1bBIHNI"
+      },
+      {
+        "name": "POC - USLB - Detected complications leading to emergent cesarean rate",
+        "lastUpdated": "2026-03-11T13:47:38.484",
+        "shortName": "POC US comp emerg CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{noe76vlG8kd}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "Uqj4PA2zbXn"
+      },
+      {
+        "name": "POC - USLB - Detected complications leading to planned cesarean rate",
+        "lastUpdated": "2026-03-11T13:47:37.947",
+        "shortName": "POC US comp planned CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{kh18gdWtwXT}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "sZ9XMDiHO21"
+      },
+      {
+        "name": "POC - USLB - Detected complications other rate",
+        "lastUpdated": "2026-03-11T13:47:39.012",
+        "shortName": "POC US comp other / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{KVAHfYPLeLR}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "oF6m0SNP6G5"
+      },
+      {
+        "name": "POC - USLB - Detected complications requiring additional imaging rate",
+        "lastUpdated": "2026-03-11T13:47:37.423",
+        "shortName": "POC US comp imaging / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{bw7Bywc9LFT}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "xk3NgTAtHzu"
+      },
+      {
+        "name": "POC - USLB - Detected complications requiring hospital referral rate",
+        "lastUpdated": "2026-03-11T13:47:36.365",
+        "shortName": "POC US comp hosp ref / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{hXRzid66BUw}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "yaOKo2G81pp"
+      },
+      {
+        "name": "POC - USLB - Detected complications requiring specialist referral rate",
+        "lastUpdated": "2026-03-11T13:47:36.897",
+        "shortName": "POC US comp spec ref / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{kI4LTYZQWhc}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "rkE6F1PKL6K"
+      },
+      {
+        "name": "POC - USLB - Emergent cesarean rate per scan",
+        "lastUpdated": "2026-03-11T13:47:35.305",
+        "shortName": "POC US emergent CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{BVvXkuqTi1q}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "DcO3RLKsqqd"
+      },
+      {
+        "name": "POC - USLB - Fetal distress share among emergent cesareans",
+        "lastUpdated": "2026-03-11T13:47:35.835",
+        "shortName": "POC fetal distress / emerg CS",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{ISQzc0fXLlQ}",
+        "denominator": "#{BVvXkuqTi1q}",
+        "id": "BmrkgIDBId2"
+      },
+      {
+        "name": "POC - USLB - Hospital referral share",
+        "lastUpdated": "2026-03-11T13:47:33.131",
+        "shortName": "POC US hosp referral share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{iUbiSmdmCgX}",
+        "denominator": "#{AAEyjGeJDBp}",
+        "id": "UuYbbtdv5ps"
+      },
+      {
+        "name": "POC - USLB - Planned cesarean rate per scan",
+        "lastUpdated": "2026-03-11T13:47:34.731",
+        "shortName": "POC US planned CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{KgIqvvzBYoc}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "YtVcK2k2q7L"
+      },
+      {
+        "name": "POC - USLB - Referral rate",
+        "lastUpdated": "2026-03-11T13:47:32.605",
+        "shortName": "POC US referrals / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{AAEyjGeJDBp}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "jO1WvmlJxxB"
+      },
+      {
+        "name": "POC - USLB - Specialist referral share",
+        "lastUpdated": "2026-03-11T13:47:33.665",
+        "shortName": "POC US specialist share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{G8h6umGmXGL}",
+        "denominator": "#{AAEyjGeJDBp}",
+        "id": "KaXk9DPApZK"
+      },
+      {
+        "name": "POCUS - Emergent Cesareans that resulted from an ultrasound finding",
+        "lastUpdated": "2026-03-25T06:46:18.244",
+        "shortName": "Emergent Cesareans that resulted from ultrasound",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{NmLvCcKZ1Wf.WBxddYFs80K}",
+        "denominator": "1",
+        "id": "IQGPy1H8fz5"
+      },
+      {
+        "name": "POCUS - Percentage of emergent cesareans resulting from an ultrasound finding",
+        "lastUpdated": "2026-03-25T06:50:18.748",
+        "shortName": "% emergent cesareans resulting from an ultrasound",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{NmLvCcKZ1Wf.WBxddYFs80K}",
+        "denominator": "#{Qt1gQGIBwdZ}",
+        "id": "rYPoMMrakZK"
+      },
+      {
+        "name": "POCUS - Percentage of planned cesareans resulting from an ultrasound finding",
+        "lastUpdated": "2026-03-25T06:49:13.405",
+        "shortName": "% planned cesareans resulting from an ultrasound",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{NmLvCcKZ1Wf.SPaliYy8IRn}",
+        "denominator": "#{L8dC1ZxCqkt}",
+        "id": "kw8GmRYULe8"
+      },
+      {
+        "name": "POCUS - Planned Cesarians that resulted from ultrasound finding",
+        "lastUpdated": "2026-03-25T06:45:20.102",
+        "shortName": "Planned Cesarians that resulted from ultrasound",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{NmLvCcKZ1Wf.SPaliYy8IRn}",
+        "denominator": "1",
+        "id": "CzwR2tCtzqr"
+      },
+      {
+        "name": "Pr_228 Percent of patients who needed an ultrasound during rounds that received it at the bedside with POC",
+        "lastUpdated": "2026-03-11T13:42:19.980",
+        "shortName": "% Needed ultrasounds done with POC",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{PpIDauMRg4j}",
+        "denominator": "#{RQZqDimfsRl}",
+        "id": "spXdNlPsgyY"
+      }
+    ],
+    "program": [
+      {
+        "name": "POC - Course Assessment - Mean score",
+        "lastUpdated": "2026-03-11T13:53:12.339",
+        "shortName": "POC course mean score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Course Assessment",
+          "id": "vIlDkm2XZ47"
+        },
+        "expression": "(#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/12",
+        "analyticsType": "EVENT",
+        "id": "Y9XTPb8pKkB"
+      },
+      {
+        "name": "POC - Course Assessment - Mean score percentage",
+        "lastUpdated": "2026-03-11T13:53:12.877",
+        "shortName": "POC course score %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Course Assessment",
+          "id": "vIlDkm2XZ47"
+        },
+        "expression": "((#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/60)*100",
+        "analyticsType": "EVENT",
+        "id": "dfR1GNRUG9p"
+      },
+      {
+        "name": "POC - Course Assessment - Response volume",
+        "lastUpdated": "2026-03-11T13:53:11.789",
+        "shortName": "POC course responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Course Assessment",
+          "id": "vIlDkm2XZ47"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "rN6doLGgFRR"
+      },
+      {
+        "name": "POC - IPDCF - Emergent cesarean deliveries among reviewed records",
+        "lastUpdated": "2026-03-11T22:33:19.511",
+        "shortName": "IPDCF emergent c-section count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.LmPhd0drmHt} == true",
+        "analyticsType": "EVENT",
+        "id": "ZLtQr6b4anV"
+      },
+      {
+        "name": "POC - IPDCF - Mean prenatal visits",
+        "lastUpdated": "2026-03-11T22:33:15.746",
+        "shortName": "IPDCF mean prenatal visits",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.XcisSPcGyIw}",
+        "analyticsType": "EVENT",
+        "id": "ZmW3f6SGCHD"
+      },
+      {
+        "name": "POC - IPDCF - Mean previous cesareans",
+        "lastUpdated": "2026-03-11T22:33:16.847",
+        "shortName": "IPDCF mean previous cesareans",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.yQhkPguZUHa}",
+        "analyticsType": "EVENT",
+        "id": "qcdwtUfzDDW"
+      },
+      {
+        "name": "POC - IPDCF - Mean previous pregnancies",
+        "lastUpdated": "2026-03-11T22:33:16.319",
+        "shortName": "IPDCF mean previous pregnancies",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.rFM7wki3kU9}",
+        "analyticsType": "EVENT",
+        "id": "Ru3K1c0pj8J"
+      },
+      {
+        "name": "POC - IPDCF - Mean scans per reviewed record",
+        "lastUpdated": "2026-03-11T13:53:16.639",
+        "shortName": "POC IPDCF mean scans",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.qbduZoODxGZ}",
+        "analyticsType": "EVENT",
+        "id": "e0O2uoNxSUt"
+      },
+      {
+        "name": "POC - IPDCF - Planned cesarean deliveries among reviewed records",
+        "lastUpdated": "2026-03-11T22:33:18.977",
+        "shortName": "IPDCF planned c-section count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.NCShMZGHwdH} == true",
+        "analyticsType": "EVENT",
+        "id": "AoWAitAsA2F"
+      },
+      {
+        "name": "POC - IPDCF - Records with gestational diabetes in most recent pregnancy",
+        "lastUpdated": "2026-03-11T22:33:17.912",
+        "shortName": "IPDCF gest diabetes count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.rROr1Y9FMBj} == true",
+        "analyticsType": "EVENT",
+        "id": "onYCCUJGqZk"
+      },
+      {
+        "name": "POC - IPDCF - Records with placenta previa in most recent pregnancy",
+        "lastUpdated": "2026-03-11T22:33:18.445",
+        "shortName": "IPDCF placenta previa count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.sLbVyZKEkTZ} == true",
+        "analyticsType": "EVENT",
+        "id": "RZUNH5eoh5J"
+      },
+      {
+        "name": "POC - IPDCF - Records with pregnancy-related ultrasound received",
+        "lastUpdated": "2026-03-11T22:33:17.382",
+        "shortName": "IPDCF ultrasound yes count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{tT75nSXNpoz.N1S9F9bfIST}) && #{tT75nSXNpoz.N1S9F9bfIST} == 'Yes'",
+        "analyticsType": "EVENT",
+        "id": "EpTfHeelQ29"
+      },
+      {
+        "name": "POC - IPDCF - Records with ultrasound use",
+        "lastUpdated": "2026-03-11T13:53:17.179",
+        "shortName": "POC IPDCF records with US",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{tT75nSXNpoz.qbduZoODxGZ}) && #{tT75nSXNpoz.qbduZoODxGZ} > 0",
+        "analyticsType": "EVENT",
+        "id": "v40WzxId3Qy"
+      },
+      {
+        "name": "POC - IPDCF - Reviewed records",
+        "lastUpdated": "2026-03-11T13:53:16.107",
+        "shortName": "POC IPDCF records",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "wjdV3oZS5Nn"
+      },
+      {
+        "name": "POC - Qualitative Midwife Survey - Response volume",
+        "lastUpdated": "2026-03-11T13:53:17.715",
+        "shortName": "POC QL midwife responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Qualitative Midwife Survey",
+          "id": "ZAoGcrlSMJ8"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "fqbrJtHku63"
+      },
+      {
+        "name": "POC - Qualitative Patient Survey - Response volume",
+        "lastUpdated": "2026-03-11T13:53:18.247",
+        "shortName": "POC QL patient responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Qualitative Patient Survey",
+          "id": "UbTzr1GOEvp"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "mX0fEMgsT7h"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Current use never",
+        "lastUpdated": "2026-03-11T22:39:01.547",
+        "shortName": "QM use never",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.UU1DatgAJTn} == 'POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_NEVER'",
+        "analyticsType": "EVENT",
+        "id": "LrQPtY0B1Kj"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Overall opinion positive",
+        "lastUpdated": "2026-03-11T22:39:02.635",
+        "shortName": "QM opinion positive",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_MODERATELY_LIKE' || #{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_STRONGLY_LIKE'",
+        "analyticsType": "EVENT",
+        "id": "wwngnDidNU1"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Recommend POC very likely",
+        "lastUpdated": "2026-03-13T21:08:51.333",
+        "shortName": "QM recommend very likely",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.rrssrDQ8KC0} == 'POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_VERY_LIKELY'",
+        "analyticsType": "EVENT",
+        "id": "vgEm9JDy1P5"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Response volume",
+        "lastUpdated": "2026-03-11T13:53:18.781",
+        "shortName": "POC QT midwife responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "a8MC3iX2bH6"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Procedure explained before scan",
+        "lastUpdated": "2026-03-11T22:39:05.331",
+        "shortName": "QP procedure explained",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.YnPKamSG9S5} == true",
+        "analyticsType": "EVENT",
+        "id": "Mwk6i2crYuG"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Recommend ultrasound likely",
+        "lastUpdated": "2026-03-11T22:39:04.789",
+        "shortName": "QP recommend likely",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_SOMEWHAT_LIKELY' || #{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_EXTREMELY_LIKELY'",
+        "analyticsType": "EVENT",
+        "id": "I9RPKiZhBoC"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Response volume",
+        "lastUpdated": "2026-03-11T13:53:19.324",
+        "shortName": "POC QT patient responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "L1xpAEZOQx5"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Very satisfied with care today",
+        "lastUpdated": "2026-03-11T22:39:03.709",
+        "shortName": "QP very satisfied care",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.Cfi212r3T10} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+        "analyticsType": "EVENT",
+        "id": "BA88rU1NTKb"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Very satisfied with ultrasound today",
+        "lastUpdated": "2026-03-11T22:39:03.168",
+        "shortName": "QP very satisfied scan",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.tsXQVzWJvig} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+        "analyticsType": "EVENT",
+        "id": "ZT9jFYvpPJR"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Would return for future ultrasound",
+        "lastUpdated": "2026-03-11T22:39:04.249",
+        "shortName": "QP would return",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.Vjinc9cECxr} == true",
+        "analyticsType": "EVENT",
+        "id": "GldLJ1mrzHg"
+      },
+      {
+        "name": "POC - Tracker - Mean score improvement",
+        "lastUpdated": "2026-03-13T12:41:06.298",
+        "shortName": "POC Trk mean improve",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "A{igcOAbsY6fU}",
+        "filter": "d2:hasValue(A{igcOAbsY6fU})",
+        "analyticsType": "ENROLLMENT",
+        "id": "crSVZpdh1RL"
+      },
+      {
+        "name": "POC - Tracker - OSCE evaluation count",
+        "lastUpdated": "2026-03-13T08:50:56.321",
+        "shortName": "POC OSCE count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "MvqD37wwf64"
+      },
+      {
+        "name": "POC - Tracker - OSCE mean score",
+        "lastUpdated": "2026-03-13T08:50:56.322",
+        "shortName": "POC OSCE mean score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "(#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/13",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "hzjIJjzih0w"
+      },
+      {
+        "name": "POC - Tracker - OSCE pass rate",
+        "lastUpdated": "2026-03-13T08:50:56.322",
+        "shortName": "POC OSCE pass %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "if((((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss}))/26)*100 >= 70,100,0)",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "qxinQdimDYM"
+      },
+      {
+        "name": "POC - Tracker - OSCE score percentage",
+        "lastUpdated": "2026-03-13T08:50:56.323",
+        "shortName": "POC OSCE score %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/26)*100",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "vMPEk6zlD1Z"
+      },
+      {
+        "name": "POC - Tracker - Post-test submissions",
+        "lastUpdated": "2026-03-13T08:50:56.324",
+        "shortName": "POC post-test submissions",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "eFaQSjgPAqG"
+      },
+      {
+        "name": "POC - Tracker - Pre-test submissions",
+        "lastUpdated": "2026-03-13T08:50:56.324",
+        "shortName": "POC pre-test submissions",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "RylWgYo6hMd"
+      },
+      {
+        "name": "POC - Tracker - Trainees with score improvement",
+        "lastUpdated": "2026-03-13T12:41:06.298",
+        "shortName": "POC Trk improved share",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "if(A{igcOAbsY6fU} > 0,100,0)",
+        "filter": "d2:hasValue(A{igcOAbsY6fU})",
+        "analyticsType": "ENROLLMENT",
+        "id": "qxluYp4cZ7Z"
+      },
+      {
+        "name": "POC - Tracker Average Post test score",
+        "lastUpdated": "2026-03-25T06:35:31.564",
+        "shortName": "Average Post test score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "#{rO64pTrwWox.aPvOM61qCA0}",
+        "analyticsType": "EVENT",
+        "id": "NRcv7oZQOnj"
+      },
+      {
+        "name": "POC - Tracker Average Pre-test score",
+        "lastUpdated": "2026-03-25T06:35:23.590",
+        "shortName": "Average Pre-test score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "#{PKSwRZ8G4B6.S3Fcdu9leS1}",
+        "analyticsType": "EVENT",
+        "id": "eBGta2aTbp2"
+      },
+      {
+        "name": "POC - Tracker Change in knowledge assessment score from pre-test to post-test",
+        "lastUpdated": "2026-03-25T06:36:14.122",
+        "shortName": "Change in knowledge assessment score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "#{rO64pTrwWox.MthLfvvNGLd}",
+        "analyticsType": "EVENT",
+        "id": "j2QT8c9yLGm"
+      },
+      {
+        "name": "POC - Tracker Logbook completion",
+        "lastUpdated": "2026-03-25T06:38:55.705",
+        "shortName": "Logbook completion",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{enrollment_count}",
+        "filter": "#{yaJ1Uy75WJH.Oxz8HCRSMMo} == 1",
+        "analyticsType": "EVENT",
+        "id": "bzvDjzwUDxq"
+      },
+      {
+        "name": "POC - Tracker Number of participants enrolled",
+        "lastUpdated": "2026-03-25T06:36:07.679",
+        "shortName": "Number of participants enrolled",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(A{lPKcZiximBy})",
+        "analyticsType": "ENROLLMENT",
+        "id": "i7odjBn96KW"
+      },
+      {
+        "name": "POC - Tracker Number of participants successfully completing phase 1 of the training",
+        "lastUpdated": "2026-03-25T06:36:01.326",
+        "shortName": "Participants successfully completing phase 1",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(#{yaJ1Uy75WJH.jHI8bOYEMWi})",
+        "analyticsType": "ENROLLMENT",
+        "id": "aNE1kWnSbZN"
+      },
+      {
+        "name": "POC - Tracker Number of participants successfully completing phase 2 of the training",
+        "lastUpdated": "2026-03-25T06:35:54.202",
+        "shortName": "Participants successfully completing phase 2",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(#{yaJ1Uy75WJH.Oxz8HCRSMMo})",
+        "analyticsType": "ENROLLMENT",
+        "id": "FTT7DG4mgZH"
+      },
+      {
+        "name": "POC - Tracker Number of participants successfully completing phase 3 of the training",
+        "lastUpdated": "2026-03-25T06:35:46.893",
+        "shortName": "Participants successfully completing phase 3",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(#{yaJ1Uy75WJH.g7D4XmjdyNF})",
+        "analyticsType": "ENROLLMENT",
+        "id": "FHwYpsbjJ2M"
+      },
+      {
+        "name": "POC - Tracker Post 5-day course OSCE score; raw percentage",
+        "lastUpdated": "2026-03-25T06:35:39.297",
+        "shortName": "Post 5-day course OSCE score; raw percentage",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "#{ZqHWdbIE9f5.HmwnGtTXDjr}",
+        "analyticsType": "ENROLLMENT",
+        "id": "IKLsnJs1eoq"
+      },
+      {
+        "name": "POC - USLB Number of 1st trimester dating scans resulting in date discrepancy / change of dating",
+        "lastUpdated": "2026-03-24T12:23:22.904",
+        "shortName": "1st trimester scans resulting in date discrepancy",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC- UltraSound logbook",
+          "id": "Ks8KD6s1E2M"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{VnJpYVszysY.slQUNUCM3XF} == 1",
+        "analyticsType": "EVENT",
+        "id": "TGZaKcKgBUA"
+      },
+      {
+        "name": "POC - USLB Number of abnormal fetal heart rates detected",
+        "lastUpdated": "2026-03-24T12:24:08.849",
+        "shortName": "Number of abnormal fetal heart rates detected",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC- UltraSound logbook",
+          "id": "Ks8KD6s1E2M"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{VnJpYVszysY.JguMnNFruQq} == 1",
+        "analyticsType": "EVENT",
+        "id": "gPiXRYeALYq"
+      },
+      {
+        "name": "POC - USLB Number of malpresentations detected (antepartum or intrapartum)",
+        "lastUpdated": "2026-03-24T12:17:41.530",
+        "shortName": "Number of Malpresentations detected",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC- UltraSound logbook",
+          "id": "Ks8KD6s1E2M"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{VnJpYVszysY.ydb1KFtvSoR} == 1",
+        "analyticsType": "EVENT",
+        "id": "WyMbocVr1hG"
+      },
+      {
+        "name": "POC - USLB Number of multiple gestations detected",
+        "lastUpdated": "2026-03-24T12:20:29.673",
+        "shortName": "Number of multiple gestations detected",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC- UltraSound logbook",
+          "id": "Ks8KD6s1E2M"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{VnJpYVszysY.MA3bYzRV5mg} == 1",
+        "analyticsType": "EVENT",
+        "id": "zTqTwxRBkUu"
+      },
+      {
+        "name": "POC - USLB Number of previas / low-lying placentas detected",
+        "lastUpdated": "2026-03-24T12:19:16.809",
+        "shortName": "Number of previas / low-lying placentas detected",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC- UltraSound logbook",
+          "id": "Ks8KD6s1E2M"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{VnJpYVszysY.JTXkFUKkNPL} == 1",
+        "analyticsType": "EVENT",
+        "id": "t6uP8DIYnmH"
+      },
+      {
+        "name": "POC - USLB Total Scans performed during study period",
+        "lastUpdated": "2026-03-24T12:17:50.981",
+        "shortName": "Total Scans performed during study period",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC- UltraSound logbook",
+          "id": "Ks8KD6s1E2M"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "yAfFGcQca9p"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "name": "POC - Course Assessment",
+      "lastUpdated": "2026-03-26T06:40:38.821",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "vIlDkm2XZ47",
+      "programStages": [
+        {
+          "name": "POC - Course Assessment",
+          "lastUpdated": "2026-03-26T06:40:38.830",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Course Assessment",
+            "lastUpdated": "2026-03-26T10:28:07.330",
+            "id": "uqS5woWHHXe"
+          },
+          "id": "IbTUtwOtAv9",
+          "repeatable": false,
+          "programStageSections": []
+        }
+      ]
+    },
+    {
+      "name": "POC - Individual Patient Data Collection Form",
+      "lastUpdated": "2026-03-26T06:40:58.113",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "sRT2req8SUi",
+      "programStages": [
+        {
+          "name": "POC - Individual Patient Data Collection Form",
+          "lastUpdated": "2026-03-26T06:40:58.120",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Individual Patient Data Collection Form",
+            "lastUpdated": "2026-03-26T10:28:07.330",
+            "id": "i0YZ6nO0lVd"
+          },
+          "id": "tT75nSXNpoz",
+          "repeatable": false,
+          "programStageSections": []
+        }
+      ]
+    },
+    {
+      "name": "POC - Qualitative Midwife Survey",
+      "lastUpdated": "2026-03-26T06:41:15.798",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "ZAoGcrlSMJ8",
+      "programStages": [
+        {
+          "name": "POC - Qualitative Midwife Survey",
+          "lastUpdated": "2026-03-26T06:41:15.808",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Qualitative Midwife Survey",
+            "lastUpdated": "2026-03-24T13:13:31.788",
+            "id": "uRIxNh34kd5"
+          },
+          "id": "W59n2jjtC96",
+          "repeatable": false,
+          "programStageSections": []
+        }
+      ]
+    },
+    {
+      "name": "POC - Qualitative Patient Survey",
+      "lastUpdated": "2026-03-26T06:41:35.734",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "UbTzr1GOEvp",
+      "programStages": [
+        {
+          "name": "POC - Qualitative Patient Survey",
+          "lastUpdated": "2026-03-26T06:41:35.745",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Qualitative Patient Survey",
+            "lastUpdated": "2026-03-24T13:13:31.788",
+            "id": "v2bOOZ2WfiL"
+          },
+          "id": "rEEiNX9vsPu",
+          "repeatable": false,
+          "programStageSections": []
+        }
+      ]
+    },
+    {
+      "name": "POC - Quantitative Midwife Survey",
+      "lastUpdated": "2026-03-26T06:42:04.473",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "qd0vN0vV8G1",
+      "programStages": [
+        {
+          "name": "POC - Quantitative Midwife Survey",
+          "lastUpdated": "2026-03-26T06:42:04.479",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Quantitative Midwife Survey",
+            "lastUpdated": "2026-03-26T10:28:07.330",
+            "id": "iAx3uBlZHss"
+          },
+          "id": "x1b6OtRwhHp",
+          "repeatable": false,
+          "programStageSections": []
+        }
+      ]
+    },
+    {
+      "name": "POC - Quantitative Patient Survey",
+      "lastUpdated": "2026-03-26T06:42:22.369",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "fkKwvjpL9lL",
+      "programStages": [
+        {
+          "name": "POC - Quantitative Patient Survey",
+          "lastUpdated": "2026-03-26T06:42:22.376",
+          "dataEntryForm": {
+            "name": "POC - Form - POC - Quantitative Patient Survey",
+            "lastUpdated": "2026-03-26T10:28:07.330",
+            "id": "SqSumwABrtB"
+          },
+          "id": "u8uTN2UL2cC",
+          "repeatable": false,
+          "programStageSections": []
+        }
+      ]
+    },
+    {
+      "name": "POC Trainee Progress Tracker",
+      "lastUpdated": "2026-03-26T06:42:44.104",
+      "programType": "WITH_REGISTRATION",
+      "id": "l2ID8Y8XC3M",
+      "programStages": [
+        {
+          "name": "Post Test",
+          "lastUpdated": "2026-03-24T09:58:23.565",
+          "id": "rO64pTrwWox",
+          "repeatable": true,
+          "programStageSections": [
+            {
+              "name": "Post Test",
+              "sortOrder": 0,
+              "id": "xzMZi47Gxoj"
+            }
+          ]
+        },
+        {
+          "name": "Course progress",
+          "lastUpdated": "2026-03-24T09:58:23.566",
+          "id": "yaJ1Uy75WJH",
+          "repeatable": true,
+          "programStageSections": []
+        },
+        {
+          "name": "Pre-Test",
+          "lastUpdated": "2026-03-24T09:58:23.566",
+          "id": "PKSwRZ8G4B6",
+          "repeatable": true,
+          "programStageSections": [
+            {
+              "name": "Pre-Test",
+              "sortOrder": 0,
+              "id": "Fx1sNinzyDR"
+            }
+          ]
+        },
+        {
+          "name": "OSCE Evaluation",
+          "lastUpdated": "2026-03-24T09:58:23.567",
+          "id": "ZqHWdbIE9f5",
+          "repeatable": false,
+          "programStageSections": [
+            {
+              "name": "Image Optimization",
+              "sortOrder": 0,
+              "id": "cfxH8mrh2r3"
+            },
+            {
+              "name": "Overview Scan / Fetal Number",
+              "sortOrder": 1,
+              "id": "diBh7nhdP6F"
+            },
+            {
+              "name": "Fetal Presentation",
+              "sortOrder": 2,
+              "id": "UzFxZjrQhpG"
+            },
+            {
+              "name": "Fetal Heart Rate",
+              "sortOrder": 3,
+              "id": "OAabqThffHH"
+            },
+            {
+              "name": "Placental Location",
+              "sortOrder": 4,
+              "id": "vsaUElZQPAe"
+            },
+            {
+              "name": "Amniotic Fluid Assessment using SDP Method",
+              "sortOrder": 5,
+              "id": "Eol4PRVCUSX"
+            },
+            {
+              "name": "Scores",
+              "sortOrder": 6,
+              "id": "NfsQeBO1IgI"
+            },
+            {
+              "name": "Final comments",
+              "sortOrder": 7,
+              "id": "LQLDRELOYCB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "POC- UltraSound logbook",
+      "lastUpdated": "2026-03-26T06:42:59.302",
+      "programType": "WITHOUT_REGISTRATION",
+      "id": "Ks8KD6s1E2M",
+      "programStages": [
+        {
+          "name": "POC- UltraSound logbook",
+          "lastUpdated": "2026-03-26T06:42:59.309",
+          "id": "VnJpYVszysY",
+          "repeatable": false,
+          "programStageSections": [
+            {
+              "name": "Patient Demographics",
+              "sortOrder": 0,
+              "id": "F2LoSOj23Ca"
+            },
+            {
+              "name": "Scanner Details",
+              "sortOrder": 1,
+              "id": "upjSMYiTX9Q"
+            },
+            {
+              "name": "Pregnancy details",
+              "sortOrder": 2,
+              "id": "ceD6N0lLHai"
+            },
+            {
+              "name": "Scan Details",
+              "sortOrder": 3,
+              "id": "ULRtSttlHyL"
+            },
+            {
+              "name": "Complications Found on Ultrasound",
+              "sortOrder": 4,
+              "id": "kWExh62CeTI"
+            },
+            {
+              "name": "Management of complications identified",
+              "sortOrder": 5,
+              "id": "imaB1uiHAoB"
+            },
+            {
+              "name": "Other information",
+              "sortOrder": 6,
+              "id": "qg74gbdMeJC"
+            },
+            {
+              "name": "Comments",
+              "sortOrder": 7,
+              "id": "OcXwIk2VyEH"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSets": [
+    {
+      "name": "POC - Maternity Ward Logbook",
+      "lastUpdated": "2026-03-26T06:43:26.088",
+      "dataSetElements": [
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 1. Vaginal deliveries",
+            "shortName": "POC - MWLB - 1. Vaginal deliveries",
+            "formName": "How many vaginal deliveries were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "teJ972S0TMK"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 2. Number of planned cesarean by reason",
+            "shortName": "POC - MWLB - 2. Planned cesarean by reason",
+            "formName": "How many planned cesareans were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "L8dC1ZxCqkt"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 4. post-partum hemorrhages",
+            "shortName": "POC - MWLB - 4. post-partum hemorrhages",
+            "formName": "How many post-partum hemorrhages (≥500mL) occurred? ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "ZWzSFoybB5S"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 5. Number of infants requiring NICU admissions",
+            "shortName": "Number of infants requiring NICU admissions",
+            "formName": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)? ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "MWoF3Rv4tJ7"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 3. Reason for emergent cesarean",
+            "shortName": "POC - MWLB - 3. Reason for emergent cesarean",
+            "formName": "How many emergent cesareans were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "Qt1gQGIBwdZ"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "name": "Vaginal Deliveries",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 1. Vaginal deliveries",
+              "shortName": "POC - MWLB - 1. Vaginal deliveries",
+              "formName": "How many vaginal deliveries were performed?",
+              "valueType": "INTEGER",
+              "id": "teJ972S0TMK"
+            }
+          ],
+          "sortOrder": 1,
+          "id": "jsDVTbKb6nc"
+        },
+        {
+          "name": "Planned Ceseareans",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 2. Number of planned cesarean by reason",
+              "shortName": "POC - MWLB - 2. Planned cesarean by reason",
+              "formName": "How many planned cesareans were performed?",
+              "valueType": "INTEGER",
+              "id": "L8dC1ZxCqkt"
+            }
+          ],
+          "sortOrder": 2,
+          "id": "XmtPdMOBEGN"
+        },
+        {
+          "name": "Emergent Cesereans",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 3. Reason for emergent cesarean",
+              "shortName": "POC - MWLB - 3. Reason for emergent cesarean",
+              "formName": "How many emergent cesareans were performed?",
+              "valueType": "INTEGER",
+              "id": "Qt1gQGIBwdZ"
+            }
+          ],
+          "sortOrder": 3,
+          "id": "l2KOajAYXYo"
+        },
+        {
+          "name": "Post partum hemorrhages",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 4. post-partum hemorrhages",
+              "shortName": "POC - MWLB - 4. post-partum hemorrhages",
+              "formName": "How many post-partum hemorrhages (≥500mL) occurred? ",
+              "valueType": "INTEGER",
+              "id": "ZWzSFoybB5S"
+            }
+          ],
+          "sortOrder": 4,
+          "id": "LdOQWvGkCMD"
+        },
+        {
+          "name": "NICU admissions",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 5. Number of infants requiring NICU admissions",
+              "shortName": "Number of infants requiring NICU admissions",
+              "formName": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)? ",
+              "valueType": "INTEGER",
+              "id": "MWoF3Rv4tJ7"
+            }
+          ],
+          "sortOrder": 5,
+          "id": "mRAsneE7NWR"
+        }
+      ],
+      "dataEntryForm": {
+        "name": "POC - Form - POC - Maternity Ward Logbook",
+        "lastUpdated": "2026-03-24T14:43:47.705",
+        "id": "imVxeoNYbsK"
+      },
+      "id": "cvbuXhPaoXv"
+    },
+    {
+      "name": "POC - Ultrasound Logbook",
+      "lastUpdated": "2026-03-26T06:43:43.153",
+      "dataSetElements": [
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2b. i) Maternity ward referrals - specialist physician",
+            "shortName": "MW referrals - specialist physician",
+            "formName": "How many referrals were to a specialist physician at his/her clinic? (Maternity ward)",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "PQ7eKB7mmyP"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 3b. Other cesareans",
+            "shortName": "Other cesareans",
+            "formName": "How many other cesareans were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER_ZERO_OR_POSITIVE",
+            "id": "Wf6PYx6L8RX"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 4a. Emergent cesareans (fetal distress)",
+            "shortName": "POC-USLB-4a. Emergent cesareans (fetal distress)",
+            "formName": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "ISQzc0fXLlQ"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Other",
+            "shortName": "Detected complications - Other",
+            "formName": "Other",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "KVAHfYPLeLR"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Referral for additional imaging",
+            "shortName": "Detected complications - additional imaging",
+            "formName": "Referral for additional imaging ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "bw7Bywc9LFT"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 3. Cesareans due to an ultrasound finding",
+            "shortName": "Cesareans due to an ultrasound finding",
+            "formName": "How many cesareans were performed due to an ultrasound scan finding?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER_ZERO_OR_POSITIVE",
+            "id": "NmLvCcKZ1Wf"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2b. ii) Maternity ward referrals - hospital",
+            "shortName": "MW referrals - hospital",
+            "formName": "How many referrals were made to the hospital? (Maternity ward)",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "nbFsoEW6DVs"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Referral to specialist physician at clinic",
+            "shortName": "Detected complications - specialist physician",
+            "formName": "Referral to specialist physician at clinic ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "kI4LTYZQWhc"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2. Ultrasound referrals made due to an ultrasound scan finding",
+            "shortName": "Ultrasound referrals due to ultrasound finding",
+            "formName": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "AAEyjGeJDBp"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Emergent cesarean",
+            "shortName": "Detected complications - Emergent cesarean",
+            "formName": "Emergent cesarean ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "noe76vlG8kd"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 1. Total ultrasound scans",
+            "shortName": "POC - USLB - 1. Total ultrasound scans",
+            "formName": "How many total ultrasound scans were performed over the entire period?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "OtspK3Hb14g"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2a. i) Ultrasound referrals - specialist physician",
+            "shortName": "Ultrasound referrals - specialist physician",
+            "formName": "How many referrals were to a specialist physician at his/her clinic?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "G8h6umGmXGL"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2b. iii) Maternity ward referrals - additional imaging",
+            "shortName": "MW referrals - additional imaging",
+            "formName": "How many referrals were made for the patient to receive additional imaging? (Maternity ward)",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "o5guhet8rw2"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2a. iii) Ultrasound referrals - additional imaging",
+            "shortName": "Ultrasound referrals - additional imaging",
+            "formName": "How many referrals were made for the patient to receive additional imaging?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "mUHRP9lUz2u"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2a. ii) Ultrasound referrals - hospital",
+            "shortName": "Ultrasound referrals - hospital",
+            "formName": "How many referrals were made to the hospital?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "iUbiSmdmCgX"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Planned cesarean",
+            "shortName": "Detected complications - Planned cesarean",
+            "formName": "Planned cesarean ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "kh18gdWtwXT"
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Referral to hospital",
+            "shortName": "Detected complications - Referral to hospital",
+            "formName": "Referral to hospital  ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "hXRzid66BUw"
+          }
+        }
+      ],
+      "sections": [
+        {
+          "name": "Ultrasound scans performed",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 1. Total ultrasound scans",
+              "shortName": "POC - USLB - 1. Total ultrasound scans",
+              "formName": "How many total ultrasound scans were performed over the entire period?",
+              "valueType": "INTEGER",
+              "id": "OtspK3Hb14g"
+            },
+            {
+              "name": "POC - USLB - 2. Ultrasound referrals made due to an ultrasound scan finding",
+              "shortName": "Ultrasound referrals due to ultrasound finding",
+              "formName": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?",
+              "valueType": "INTEGER",
+              "id": "AAEyjGeJDBp"
+            }
+          ],
+          "sortOrder": 1,
+          "id": "aUSdELv001A"
+        },
+        {
+          "name": "Ultrasound referrals and subsequent actions",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 2a. i) Ultrasound referrals - specialist physician",
+              "shortName": "Ultrasound referrals - specialist physician",
+              "formName": "How many referrals were to a specialist physician at his/her clinic?",
+              "valueType": "INTEGER",
+              "id": "G8h6umGmXGL"
+            },
+            {
+              "name": "POC - USLB - 2a. ii) Ultrasound referrals - hospital",
+              "shortName": "Ultrasound referrals - hospital",
+              "formName": "How many referrals were made to the hospital?",
+              "valueType": "INTEGER",
+              "id": "iUbiSmdmCgX"
+            },
+            {
+              "name": "POC - USLB - 2a. iii) Ultrasound referrals - additional imaging",
+              "shortName": "Ultrasound referrals - additional imaging",
+              "formName": "How many referrals were made for the patient to receive additional imaging?",
+              "valueType": "INTEGER",
+              "id": "mUHRP9lUz2u"
+            },
+            {
+              "name": "POC - USLB - 2b. i) Maternity ward referrals - specialist physician",
+              "shortName": "MW referrals - specialist physician",
+              "formName": "How many referrals were to a specialist physician at his/her clinic? (Maternity ward)",
+              "valueType": "INTEGER",
+              "id": "PQ7eKB7mmyP"
+            },
+            {
+              "name": "POC - USLB - 2b. ii) Maternity ward referrals - hospital",
+              "shortName": "MW referrals - hospital",
+              "formName": "How many referrals were made to the hospital? (Maternity ward)",
+              "valueType": "INTEGER",
+              "id": "nbFsoEW6DVs"
+            },
+            {
+              "name": "POC - USLB - 2b. iii) Maternity ward referrals - additional imaging",
+              "shortName": "MW referrals - additional imaging",
+              "formName": "How many referrals were made for the patient to receive additional imaging? (Maternity ward)",
+              "valueType": "INTEGER",
+              "id": "o5guhet8rw2"
+            }
+          ],
+          "sortOrder": 2,
+          "id": "DeZ7CbMsugU"
+        },
+        {
+          "name": "Cesareans due to an ultrasound finding",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 3. Cesareans due to an ultrasound finding",
+              "shortName": "Cesareans due to an ultrasound finding",
+              "formName": "How many cesareans were performed due to an ultrasound scan finding?",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "id": "NmLvCcKZ1Wf"
+            },
+            {
+              "name": "POC - USLB - 3b. Other cesareans",
+              "shortName": "Other cesareans",
+              "formName": "How many other cesareans were performed?",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "id": "Wf6PYx6L8RX"
+            },
+            {
+              "name": "POC - USLB - 4a. Emergent cesareans (fetal distress)",
+              "shortName": "POC-USLB-4a. Emergent cesareans (fetal distress)",
+              "formName": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?",
+              "valueType": "INTEGER",
+              "id": "ISQzc0fXLlQ"
+            }
+          ],
+          "sortOrder": 3,
+          "id": "fpBfoBGTsob"
+        },
+        {
+          "name": "Complications detected and actions taken",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 5. Detected complications - Referral to specialist physician at clinic",
+              "shortName": "Detected complications - specialist physician",
+              "formName": "Referral to specialist physician at clinic ",
+              "valueType": "INTEGER",
+              "id": "kI4LTYZQWhc"
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Referral to hospital",
+              "shortName": "Detected complications - Referral to hospital",
+              "formName": "Referral to hospital  ",
+              "valueType": "INTEGER",
+              "id": "hXRzid66BUw"
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Referral for additional imaging",
+              "shortName": "Detected complications - additional imaging",
+              "formName": "Referral for additional imaging ",
+              "valueType": "INTEGER",
+              "id": "bw7Bywc9LFT"
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Planned cesarean",
+              "shortName": "Detected complications - Planned cesarean",
+              "formName": "Planned cesarean ",
+              "valueType": "INTEGER",
+              "id": "kh18gdWtwXT"
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Emergent cesarean",
+              "shortName": "Detected complications - Emergent cesarean",
+              "formName": "Emergent cesarean ",
+              "valueType": "INTEGER",
+              "id": "noe76vlG8kd"
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Other",
+              "shortName": "Detected complications - Other",
+              "formName": "Other",
+              "valueType": "INTEGER",
+              "id": "KVAHfYPLeLR"
+            }
+          ],
+          "sortOrder": 4,
+          "id": "xSgvbv0QgRl"
+        }
+      ],
+      "dataEntryForm": {
+        "name": "POC - Form - POC - Ultrasound Logbook",
+        "lastUpdated": "2026-03-24T14:43:47.705",
+        "id": "X8MJWt6fcjM"
+      },
+      "id": "kiRLtIkWxiT"
+    }
+  ],
+  "dataEntryForms": {}
+}

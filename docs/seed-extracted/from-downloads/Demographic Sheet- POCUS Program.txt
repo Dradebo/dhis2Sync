@@ -1,0 +1,25 @@
+Name: _______________________________________________________________________
+Age: __________
+Gender: (please circle)     Male   /  Female
+Professional Degree(s)
+Issuing Institution
+<w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="249B8DB7" w14:textId="77777777" /></w:tc></w:tr><w:tr w:rsidR="00936923" w:rsidTr="00936923" w14:paraId="6BC75C9F" w14:textId="77777777"><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="3648D8CA" w14:textId="77777777" /></w:tc><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="23B181A5" w14:textId="77777777" /></w:tc></w:tr><w:tr w:rsidR="00936923" w:rsidTr="00936923" w14:paraId="1ED948D6" w14:textId="77777777"><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="5A393D1E" w14:textId="77777777" /></w:tc><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="60EA7D64" w14:textId="77777777" /></w:tc></w:tr><w:tr w:rsidR="00936923" w:rsidTr="00936923" w14:paraId="67AA7998" w14:textId="77777777"><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="10CBF59D" w14:textId="77777777" /></w:tc><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="7B9A4087" w14:textId="77777777" /></w:tc></w:tr><w:tr w:rsidR="00936923" w:rsidTr="00936923" w14:paraId="3B6F6143" w14:textId="77777777"><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="1207B47B" w14:textId="77777777" /></w:tc><w:tc><w:tcPr><w:tcW w:w="4675" w:type="dxa" /></w:tcPr><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="4CA39A9D" w14:textId="77777777" /></w:tc></w:tr></w:tbl><w:p w:rsidR="00936923" w:rsidRDefault="00936923" w14:paraId="1EB7EA0A" w14:textId="77777777" /><w:p w:rsidR="00E67FDA" w:rsidRDefault="00E67FDA" w14:paraId="551A3792" w14:textId="4632187F"><w:r w:rsidRPr="00936923"><w:rPr><w:b /><w:bCs /></w:rPr><w:t>Current position/role: ________________________________________________________
+Current Institution you are working at: _________________________________________
+Is your current institution: (please circle)     Public   /   Private
+Is your current institution: (please circle)
+Regional Referral Hospital  /  District Hospital  /  Community Health Center  /   Clinic
+Years of experience as a licensed nurse or midwife:  ___________________________
+Have you had any previous education/experience in ultrasound?(please circle)   Yes  /  No
+If yes, please list and  mark type of education/experience:
+Ultrasound
+Education / Experience
+Type of ultrasound education/education
+<w:tcPr><w:tcW w:w="1035" w:type="dxa" /><w:tcMar /><w:vAlign w:val="center" /></w:tcPr><w:p w:rsidRPr="008C7249" w:rsidR="00E817CD" w:rsidP="008C7249" w:rsidRDefault="00E817CD" w14:paraId="0A724B25" w14:textId="6823C3FB"><w:pPr><w:jc w:val="center" /><w:rPr><w:b /><w:bCs /></w:rPr></w:pPr><w:r w:rsidRPr="008C7249"><w:rPr><w:b /><w:bCs /></w:rPr><w:t>CPD
+Certificate program
+Short course
+(1-3 months)
+Other
+Can we follow-up with you after the end of this program: (please circle)          Yes  /  No
+If yes, can you please provide:
+WhatsApp #: __________________________________________________________
+Email: ________________________________________________________________

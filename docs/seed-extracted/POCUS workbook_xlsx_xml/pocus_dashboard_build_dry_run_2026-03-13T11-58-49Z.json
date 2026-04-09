@@ -1,0 +1,54 @@
+{
+  "status": 200,
+  "report": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 43,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 43
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.eventchart.EventChart",
+          "stats": {
+            "created": 31,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 31
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.dashboard.Dashboard",
+          "stats": {
+            "created": 4,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 4
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.visualization.Visualization",
+          "stats": {
+            "created": 8,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 8
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  }
+}

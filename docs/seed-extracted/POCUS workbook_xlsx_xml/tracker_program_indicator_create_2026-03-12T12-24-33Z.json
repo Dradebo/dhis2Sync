@@ -1,0 +1,55 @@
+{
+  "backup": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_programIndicators_backup_pre_create_2026-03-12T12-24-28Z.json",
+  "plan": [
+    {
+      "action": "created",
+      "code": "POC_PI_TRACKER_PRETEST_MEAN_SCORE",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "XsoTnbV7ZkL",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "code": "POC_PI_TRACKER_PRETEST_SCORE_PERCENT",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "EzVaz4JrMTd",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "code": "POC_PI_TRACKER_POSTTEST_MEAN_SCORE",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "w7E0US5SSBM",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "code": "POC_PI_TRACKER_POSTTEST_SCORE_PERCENT",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "Faepk24k5oz",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "code": "POC_PI_TRACKER_OSCE_PASS_RATE",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "qxinQdimDYM",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    }
+  ]
+}

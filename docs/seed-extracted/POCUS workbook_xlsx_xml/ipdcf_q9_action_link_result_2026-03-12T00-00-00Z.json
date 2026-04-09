@@ -1,0 +1,56 @@
+{
+  "createOrUpdate": {
+    "ok": true,
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 18,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 18
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.programrule.ProgramRuleAction",
+            "stats": {
+              "created": 0,
+              "updated": 18,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 18
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "link": {
+    "ok": false,
+    "status": 409,
+    "body": {
+      "httpStatus": "Conflict",
+      "httpStatusCode": 409,
+      "status": "WARNING",
+      "message": "One or more errors occurred, please see full details in import report.",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "ERROR"
+      }
+    }
+  },
+  "ruleEffectiveState": {
+    "ruleId": "TIBJy0o3SxZ",
+    "ruleName": "IPDCF hide ultrasound follow-up when pregnancy-related ultrasound not received",
+    "actionCountVerified": 18,
+    "linkStepRequired": false,
+    "note": "ProgramRuleActions are attached through their programRule reference on this instance; explicit rule-link update was rejected without full rule payload but was not needed."
+  }
+}

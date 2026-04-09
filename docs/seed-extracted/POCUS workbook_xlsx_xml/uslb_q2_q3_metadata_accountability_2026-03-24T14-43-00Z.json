@@ -1,0 +1,78 @@
+{
+  "timestampUtc": "2026-03-24T14-43-00Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "backupArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/uslb_q2_q3_metadata_backup_2026-03-24T14-43-00Z.json",
+  "newDataElementIds": [
+    "PQ7eKB7mmyP",
+    "nbFsoEW6DVs",
+    "o5guhet8rw2",
+    "Wf6PYx6L8RX"
+  ],
+  "legacyDataElementIds": [
+    "WzBKqxvdDQi",
+    "KgIqvvzBYoc",
+    "BVvXkuqTi1q",
+    "ANraaoVe9a8",
+    "TLfXeTSoJD2"
+  ],
+  "dryRun": {
+    "http": 200,
+    "payload": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 1,
+          "updated": 14,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 15
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataelement.DataElement",
+            "stats": {
+              "created": 1,
+              "updated": 9,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 10
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 1,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 1
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataset.Section",
+            "stats": {
+              "created": 0,
+              "updated": 4,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 4
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 0,
+    "payload": {
+      "status": "skipped"
+    }
+  }
+}

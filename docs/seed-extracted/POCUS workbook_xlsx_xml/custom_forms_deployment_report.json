@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-03-05T16:29:00.112871Z",
+    "import_http_code": 200,
+    "import_status": "OK",
+    "import_stats": {
+      "created": 10,
+      "updated": 10,
+      "deleted": 0,
+      "ignored": 0,
+      "total": 20
+    },
+    "forms_prepared": 10,
+    "program_stage_forms": 8,
+    "dataset_forms": 2
+  },
+  "detail": [
+    {
+      "type": "programStage",
+      "id": "IbTUtwOtAv9",
+      "name": "POCUS - Course Assessment",
+      "formId": "uqS5woWHHXe",
+      "sections": 1,
+      "questions": 12,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "tT75nSXNpoz",
+      "name": "POCUS - Individual Patient Data Collection Form",
+      "status": "skipped_no_des"
+    },
+    {
+      "type": "programStage",
+      "id": "W59n2jjtC96",
+      "name": "POCUS - Qualitative Midwife Survey",
+      "formId": "uRIxNh34kd5",
+      "sections": 1,
+      "questions": 2,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "rEEiNX9vsPu",
+      "name": "POCUS - Qualitative Patient Survey",
+      "formId": "v2bOOZ2WfiL",
+      "sections": 2,
+      "questions": 6,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "x1b6OtRwhHp",
+      "name": "POCUS - Quantitative Midwife Survey",
+      "formId": "iAx3uBlZHss",
+      "sections": 6,
+      "questions": 44,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "u8uTN2UL2cC",
+      "name": "POCUS - Quantitative Patient Survey",
+      "formId": "SqSumwABrtB",
+      "sections": 5,
+      "questions": 52,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "P6RW7ZCku9T",
+      "name": "Post-test",
+      "formId": "VzJcI1oTn2W",
+      "sections": 1,
+      "questions": 10,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "PKSwRZ8G4B6",
+      "name": "Pretest",
+      "formId": "FzoZ9yWlDNk",
+      "sections": 1,
+      "questions": 10,
+      "status": "prepared"
+    },
+    {
+      "type": "programStage",
+      "id": "ZqHWdbIE9f5",
+      "name": "OSCE Evaluation",
+      "formId": "yQkP5ABjk4U",
+      "sections": 4,
+      "questions": 13,
+      "status": "prepared"
+    },
+    {
+      "type": "dataSet",
+      "id": "cvbuXhPaoXv",
+      "name": "POCUS - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "sections": 1,
+      "questions": 6,
+      "status": "prepared"
+    },
+    {
+      "type": "dataSet",
+      "id": "kiRLtIkWxiT",
+      "name": "POCUS - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "sections": 1,
+      "questions": 14,
+      "status": "prepared"
+    }
+  ],
+  "import_response": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 10,
+        "updated": 10,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 20
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 10,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 10
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.program.ProgramStage",
+          "stats": {
+            "created": 0,
+            "updated": 8,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 8
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.dataset.DataSet",
+          "stats": {
+            "created": 0,
+            "updated": 2,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 2
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1599 @@
+{
+  "generatedAt": "2026-03-23T14:06:06.954203+00:00",
+  "sourceOfTruth": "live instance",
+  "liveInventory": {
+    "programs": [
+      {
+        "id": "vIlDkm2XZ47",
+        "name": "POC - Course Assessment",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "IbTUtwOtAv9",
+            "name": "POC - Course Assessment",
+            "dataElementCount": 12
+          }
+        ]
+      },
+      {
+        "id": "sRT2req8SUi",
+        "name": "POC - Individual Patient Data Collection Form",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "tT75nSXNpoz",
+            "name": "POC - Individual Patient Data Collection Form",
+            "dataElementCount": 64
+          }
+        ]
+      },
+      {
+        "id": "ZAoGcrlSMJ8",
+        "name": "POC - Qualitative Midwife Survey",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "W59n2jjtC96",
+            "name": "POC - Qualitative Midwife Survey",
+            "dataElementCount": 2
+          }
+        ]
+      },
+      {
+        "id": "UbTzr1GOEvp",
+        "name": "POC - Qualitative Patient Survey",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "rEEiNX9vsPu",
+            "name": "POC - Qualitative Patient Survey",
+            "dataElementCount": 6
+          }
+        ]
+      },
+      {
+        "id": "qd0vN0vV8G1",
+        "name": "POC - Quantitative Midwife Survey",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "ineqolLMBO2",
+            "name": "POC - Quantitative Midwife Survey",
+            "dataElementCount": 44
+          },
+          {
+            "id": "x1b6OtRwhHp",
+            "name": "POC - Quantitative Midwife Survey",
+            "dataElementCount": 44
+          }
+        ]
+      },
+      {
+        "id": "fkKwvjpL9lL",
+        "name": "POC - Quantitative Patient Survey",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "u8uTN2UL2cC",
+            "name": "POC - Quantitative Patient Survey",
+            "dataElementCount": 52
+          },
+          {
+            "id": "HN7mWOm3liV",
+            "name": "POC - Quantitative Patient Survey",
+            "dataElementCount": 52
+          }
+        ]
+      },
+      {
+        "id": "l2ID8Y8XC3M",
+        "name": "POC Trainee Progress Tracker",
+        "programType": "WITH_REGISTRATION",
+        "stages": [
+          {
+            "id": "yaJ1Uy75WJH",
+            "name": "Course progress",
+            "dataElementCount": 4
+          },
+          {
+            "id": "PKSwRZ8G4B6",
+            "name": "POC - Test",
+            "dataElementCount": 23
+          },
+          {
+            "id": "ZqHWdbIE9f5",
+            "name": "POC - OSCE Evaluation",
+            "dataElementCount": 23
+          }
+        ]
+      },
+      {
+        "id": "Ks8KD6s1E2M",
+        "name": "POC- UltraSound logbook",
+        "programType": "WITHOUT_REGISTRATION",
+        "stages": [
+          {
+            "id": "VnJpYVszysY",
+            "name": "POC- UltraSound logbook",
+            "dataElementCount": 26
+          }
+        ]
+      }
+    ],
+    "dataSets": [
+      {
+        "id": "cvbuXhPaoXv",
+        "name": "POC - Maternity Ward Logbook",
+        "dataElementCount": 5,
+        "sectionCount": 5
+      },
+      {
+        "id": "kiRLtIkWxiT",
+        "name": "POC - Ultrasound Logbook",
+        "dataElementCount": 13,
+        "sectionCount": 4
+      }
+    ],
+    "indicators": [
+      {
+        "name": "POC - MWLB - 2 Total emergent cesereans",
+        "shortName": "Total emergent cesereans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{Qt1gQGIBwdZ}",
+        "denominator": "1",
+        "id": "zrbeovLOcIp"
+      },
+      {
+        "name": "POC - MWLB - 2 Total planned cesereans",
+        "shortName": "Total planned cesereans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Number",
+          "id": "LQ5DdP2Tmjc"
+        },
+        "numerator": "#{L8dC1ZxCqkt}",
+        "denominator": "1",
+        "id": "eVUXYhMaizx"
+      },
+      {
+        "name": "POC - MWLB - Preterm vaginal share",
+        "shortName": "POC preterm vaginal share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{AMlXMmAfnW7}",
+        "denominator": "#{teJ972S0TMK}",
+        "id": "qKNCDBCXvzy"
+      },
+      {
+        "name": "POC - USLB - Additional imaging referral share",
+        "shortName": "POC US imaging referral share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{mUHRP9lUz2u}",
+        "denominator": "#{AAEyjGeJDBp}",
+        "id": "fH9w1bBIHNI"
+      },
+      {
+        "name": "POC - USLB - Detected complications leading to emergent cesarean rate",
+        "shortName": "POC US comp emerg CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{noe76vlG8kd}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "Uqj4PA2zbXn"
+      },
+      {
+        "name": "POC - USLB - Detected complications leading to planned cesarean rate",
+        "shortName": "POC US comp planned CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{kh18gdWtwXT}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "sZ9XMDiHO21"
+      },
+      {
+        "name": "POC - USLB - Detected complications other rate",
+        "shortName": "POC US comp other / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{KVAHfYPLeLR}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "oF6m0SNP6G5"
+      },
+      {
+        "name": "POC - USLB - Detected complications requiring additional imaging rate",
+        "shortName": "POC US comp imaging / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{bw7Bywc9LFT}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "xk3NgTAtHzu"
+      },
+      {
+        "name": "POC - USLB - Detected complications requiring hospital referral rate",
+        "shortName": "POC US comp hosp ref / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{hXRzid66BUw}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "yaOKo2G81pp"
+      },
+      {
+        "name": "POC - USLB - Detected complications requiring specialist referral rate",
+        "shortName": "POC US comp spec ref / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{kI4LTYZQWhc}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "rkE6F1PKL6K"
+      },
+      {
+        "name": "POC - USLB - Emergent cesarean rate per scan",
+        "shortName": "POC US emergent CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{BVvXkuqTi1q}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "DcO3RLKsqqd"
+      },
+      {
+        "name": "POC - USLB - Fetal distress share among emergent cesareans",
+        "shortName": "POC fetal distress / emerg CS",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{ISQzc0fXLlQ}",
+        "denominator": "#{BVvXkuqTi1q}",
+        "id": "BmrkgIDBId2"
+      },
+      {
+        "name": "POC - USLB - Hospital referral share",
+        "shortName": "POC US hosp referral share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{iUbiSmdmCgX}",
+        "denominator": "#{AAEyjGeJDBp}",
+        "id": "UuYbbtdv5ps"
+      },
+      {
+        "name": "POC - USLB - Planned cesarean rate per scan",
+        "shortName": "POC US planned CS / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{KgIqvvzBYoc}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "YtVcK2k2q7L"
+      },
+      {
+        "name": "POC - USLB - Referral rate",
+        "shortName": "POC US referrals / scans",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{AAEyjGeJDBp}",
+        "denominator": "#{OtspK3Hb14g}",
+        "id": "jO1WvmlJxxB"
+      },
+      {
+        "name": "POC - USLB - Specialist referral share",
+        "shortName": "POC US specialist share",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{G8h6umGmXGL}",
+        "denominator": "#{AAEyjGeJDBp}",
+        "id": "KaXk9DPApZK"
+      },
+      {
+        "name": "Pr_228 Percent of patients who needed an ultrasound during rounds that received it at the bedside with POC",
+        "shortName": "% Needed ultrasounds done with POC",
+        "annualized": false,
+        "indicatorType": {
+          "name": "Percentage",
+          "id": "Qaanoac1X6x"
+        },
+        "numerator": "#{PpIDauMRg4j}",
+        "denominator": "#{RQZqDimfsRl}",
+        "id": "spXdNlPsgyY"
+      }
+    ],
+    "programIndicators": [
+      {
+        "name": "POC - Change in knowledge assessment score from pre-test to post-test",
+        "shortName": "Change in knowledge assessment score",
+        "aggregationType": "SUM",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "((#{PKSwRZ8G4B6.aPvOM61qCA0} - #{PKSwRZ8G4B6.S3Fcdu9leS1})/#{PKSwRZ8G4B6.S3Fcdu9leS1})",
+        "analyticsType": "EVENT",
+        "id": "j2QT8c9yLGm"
+      },
+      {
+        "name": "POC - Course Assessment - Mean score",
+        "shortName": "POC course mean score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Course Assessment",
+          "id": "vIlDkm2XZ47"
+        },
+        "expression": "(#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/12",
+        "analyticsType": "EVENT",
+        "id": "Y9XTPb8pKkB"
+      },
+      {
+        "name": "POC - Course Assessment - Mean score percentage",
+        "shortName": "POC course score %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Course Assessment",
+          "id": "vIlDkm2XZ47"
+        },
+        "expression": "((#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/60)*100",
+        "analyticsType": "EVENT",
+        "id": "dfR1GNRUG9p"
+      },
+      {
+        "name": "POC - Course Assessment - Response volume",
+        "shortName": "POC course responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Course Assessment",
+          "id": "vIlDkm2XZ47"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "rN6doLGgFRR"
+      },
+      {
+        "name": "POC - IPDCF - Emergent cesarean deliveries among reviewed records",
+        "shortName": "IPDCF emergent c-section count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.LmPhd0drmHt} == true",
+        "analyticsType": "EVENT",
+        "id": "ZLtQr6b4anV"
+      },
+      {
+        "name": "POC - IPDCF - Mean prenatal visits",
+        "shortName": "IPDCF mean prenatal visits",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.XcisSPcGyIw}",
+        "analyticsType": "EVENT",
+        "id": "ZmW3f6SGCHD"
+      },
+      {
+        "name": "POC - IPDCF - Mean previous cesareans",
+        "shortName": "IPDCF mean previous cesareans",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.yQhkPguZUHa}",
+        "analyticsType": "EVENT",
+        "id": "qcdwtUfzDDW"
+      },
+      {
+        "name": "POC - IPDCF - Mean previous pregnancies",
+        "shortName": "IPDCF mean previous pregnancies",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.rFM7wki3kU9}",
+        "analyticsType": "EVENT",
+        "id": "Ru3K1c0pj8J"
+      },
+      {
+        "name": "POC - IPDCF - Mean scans per reviewed record",
+        "shortName": "POC IPDCF mean scans",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "#{tT75nSXNpoz.qbduZoODxGZ}",
+        "analyticsType": "EVENT",
+        "id": "e0O2uoNxSUt"
+      },
+      {
+        "name": "POC - IPDCF - Planned cesarean deliveries among reviewed records",
+        "shortName": "IPDCF planned c-section count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.NCShMZGHwdH} == true",
+        "analyticsType": "EVENT",
+        "id": "AoWAitAsA2F"
+      },
+      {
+        "name": "POC - IPDCF - Records with gestational diabetes in most recent pregnancy",
+        "shortName": "IPDCF gest diabetes count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.rROr1Y9FMBj} == true",
+        "analyticsType": "EVENT",
+        "id": "onYCCUJGqZk"
+      },
+      {
+        "name": "POC - IPDCF - Records with placenta previa in most recent pregnancy",
+        "shortName": "IPDCF placenta previa count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{tT75nSXNpoz.sLbVyZKEkTZ} == true",
+        "analyticsType": "EVENT",
+        "id": "RZUNH5eoh5J"
+      },
+      {
+        "name": "POC - IPDCF - Records with pregnancy-related ultrasound received",
+        "shortName": "IPDCF ultrasound yes count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{tT75nSXNpoz.N1S9F9bfIST}) && #{tT75nSXNpoz.N1S9F9bfIST} == 'Yes'",
+        "analyticsType": "EVENT",
+        "id": "EpTfHeelQ29"
+      },
+      {
+        "name": "POC - IPDCF - Records with ultrasound use",
+        "shortName": "POC IPDCF records with US",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{tT75nSXNpoz.qbduZoODxGZ}) && #{tT75nSXNpoz.qbduZoODxGZ} > 0",
+        "analyticsType": "EVENT",
+        "id": "v40WzxId3Qy"
+      },
+      {
+        "name": "POC - IPDCF - Reviewed records",
+        "shortName": "POC IPDCF records",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Individual Patient Data Collection Form",
+          "id": "sRT2req8SUi"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "wjdV3oZS5Nn"
+      },
+      {
+        "name": "POC - Number of participants enrolled",
+        "shortName": "Number of participants enrolled",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(A{lPKcZiximBy})",
+        "analyticsType": "ENROLLMENT",
+        "id": "i7odjBn96KW"
+      },
+      {
+        "name": "POC - Number of participants successfully completing phase 1 of the training",
+        "shortName": "Participants successfully completing phase 1",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(#{yaJ1Uy75WJH.jHI8bOYEMWi})",
+        "analyticsType": "ENROLLMENT",
+        "id": "aNE1kWnSbZN"
+      },
+      {
+        "name": "POC - Number of participants successfully completing phase 2 of the training",
+        "shortName": "Participants successfully completing phase 2",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(#{yaJ1Uy75WJH.Oxz8HCRSMMo})",
+        "analyticsType": "ENROLLMENT",
+        "id": "FTT7DG4mgZH"
+      },
+      {
+        "name": "POC - Number of participants successfully completing phase 3 of the training",
+        "shortName": "Participants successfully completing phase 3",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{tei_count}",
+        "filter": "d2:hasValue(#{yaJ1Uy75WJH.g7D4XmjdyNF})",
+        "analyticsType": "ENROLLMENT",
+        "id": "FHwYpsbjJ2M"
+      },
+      {
+        "name": "POC - Post 5-day course OSCE score; raw percentage",
+        "shortName": "Post 5-day course OSCE score; raw percentage",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "#{ZqHWdbIE9f5.HmwnGtTXDjr}",
+        "analyticsType": "ENROLLMENT",
+        "id": "IKLsnJs1eoq"
+      },
+      {
+        "name": "POC - Qualitative Midwife Survey - Response volume",
+        "shortName": "POC QL midwife responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Qualitative Midwife Survey",
+          "id": "ZAoGcrlSMJ8"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "fqbrJtHku63"
+      },
+      {
+        "name": "POC - Qualitative Patient Survey - Response volume",
+        "shortName": "POC QL patient responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Qualitative Patient Survey",
+          "id": "UbTzr1GOEvp"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "mX0fEMgsT7h"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Current use never",
+        "shortName": "QM use never",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.UU1DatgAJTn} == 'POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_NEVER'",
+        "analyticsType": "EVENT",
+        "id": "LrQPtY0B1Kj"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Overall opinion positive",
+        "shortName": "QM opinion positive",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_MODERATELY_LIKE' || #{x1b6OtRwhHp.Ryi8GxT6GOP} == 'POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_STRONGLY_LIKE'",
+        "analyticsType": "EVENT",
+        "id": "wwngnDidNU1"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Recommend POC very likely",
+        "shortName": "QM recommend very likely",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.rrssrDQ8KC0} == 'POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_VERY_LIKELY'",
+        "analyticsType": "EVENT",
+        "id": "vgEm9JDy1P5"
+      },
+      {
+        "name": "POC - Quantitative Midwife Survey - Response volume",
+        "shortName": "POC QT midwife responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Midwife Survey",
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "a8MC3iX2bH6"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Procedure explained before scan",
+        "shortName": "QP procedure explained",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.YnPKamSG9S5} == true",
+        "analyticsType": "EVENT",
+        "id": "Mwk6i2crYuG"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Recommend ultrasound likely",
+        "shortName": "QP recommend likely",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_SOMEWHAT_LIKELY' || #{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_EXTREMELY_LIKELY'",
+        "analyticsType": "EVENT",
+        "id": "I9RPKiZhBoC"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Response volume",
+        "shortName": "POC QT patient responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "L1xpAEZOQx5"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Very satisfied with care today",
+        "shortName": "QP very satisfied care",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.Cfi212r3T10} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+        "analyticsType": "EVENT",
+        "id": "BA88rU1NTKb"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Very satisfied with ultrasound today",
+        "shortName": "QP very satisfied scan",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.tsXQVzWJvig} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+        "analyticsType": "EVENT",
+        "id": "ZT9jFYvpPJR"
+      },
+      {
+        "name": "POC - Quantitative Patient Survey - Would return for future ultrasound",
+        "shortName": "QP would return",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC - Quantitative Patient Survey",
+          "id": "fkKwvjpL9lL"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{u8uTN2UL2cC.Vjinc9cECxr} == true",
+        "analyticsType": "EVENT",
+        "id": "GldLJ1mrzHg"
+      },
+      {
+        "name": "POC - Tracker - Mean score improvement",
+        "shortName": "POC Trk mean improve",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "A{igcOAbsY6fU}",
+        "filter": "d2:hasValue(A{igcOAbsY6fU})",
+        "analyticsType": "ENROLLMENT",
+        "id": "crSVZpdh1RL"
+      },
+      {
+        "name": "POC - Tracker - OSCE evaluation count",
+        "shortName": "POC OSCE count",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "analyticsType": "EVENT",
+        "id": "MvqD37wwf64"
+      },
+      {
+        "name": "POC - Tracker - OSCE mean score",
+        "shortName": "POC OSCE mean score",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "(#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/13",
+        "analyticsType": "EVENT",
+        "id": "hzjIJjzih0w"
+      },
+      {
+        "name": "POC - Tracker - OSCE pass rate",
+        "shortName": "POC OSCE pass %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "if((((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss}))/26)*100 >= 70,100,0)",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "analyticsType": "EVENT",
+        "id": "qxinQdimDYM"
+      },
+      {
+        "name": "POC - Tracker - OSCE score percentage",
+        "shortName": "POC OSCE score %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/26)*100",
+        "analyticsType": "EVENT",
+        "id": "vMPEk6zlD1Z"
+      },
+      {
+        "name": "POC - Tracker - Post-test mean score",
+        "shortName": "POC post-test mean",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "(if(#{PKSwRZ8G4B6.UgVFVyDJcKk} == '1',1,0) + if(#{PKSwRZ8G4B6.vDdzgEPBzt0} == '1',1,0) + if(#{PKSwRZ8G4B6.kQpda0s7ZBW} == '3',1,0) + if(#{PKSwRZ8G4B6.GnsHwu4wnXq} == '2',1,0) + if(#{PKSwRZ8G4B6.ypYu1g25aZF} == '2',1,0) + if(#{PKSwRZ8G4B6.CK0EHBbMaX1} == '1',1,0) + if(#{PKSwRZ8G4B6.wOdsKuJXsSd} == '3',1,0) + if(#{PKSwRZ8G4B6.kVsC2ou7Ujg} == '1',1,0) + if(#{PKSwRZ8G4B6.gcAwhuAbYqa} == '1',1,0) + if(#{PKSwRZ8G4B6.CBOEKMU0KvX} == '5',1,0))",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "analyticsType": "EVENT",
+        "id": "w7E0US5SSBM"
+      },
+      {
+        "name": "POC - Tracker - Post-test score percentage",
+        "shortName": "POC post-test %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "((if(#{PKSwRZ8G4B6.UgVFVyDJcKk} == '1',1,0) + if(#{PKSwRZ8G4B6.vDdzgEPBzt0} == '1',1,0) + if(#{PKSwRZ8G4B6.kQpda0s7ZBW} == '3',1,0) + if(#{PKSwRZ8G4B6.GnsHwu4wnXq} == '2',1,0) + if(#{PKSwRZ8G4B6.ypYu1g25aZF} == '2',1,0) + if(#{PKSwRZ8G4B6.CK0EHBbMaX1} == '1',1,0) + if(#{PKSwRZ8G4B6.wOdsKuJXsSd} == '3',1,0) + if(#{PKSwRZ8G4B6.kVsC2ou7Ujg} == '1',1,0) + if(#{PKSwRZ8G4B6.gcAwhuAbYqa} == '1',1,0) + if(#{PKSwRZ8G4B6.CBOEKMU0KvX} == '5',1,0))/10)*100",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "analyticsType": "EVENT",
+        "id": "Faepk24k5oz"
+      },
+      {
+        "name": "POC - Tracker - Post-test submissions",
+        "shortName": "POC post-test submissions",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "analyticsType": "EVENT",
+        "id": "eFaQSjgPAqG"
+      },
+      {
+        "name": "POC - Tracker - Pre-test mean score",
+        "shortName": "POC pre-test mean",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "(if(#{PKSwRZ8G4B6.AHuMaKKhez8} == '1',1,0) + if(#{PKSwRZ8G4B6.QmNzObupIn1} == '1',1,0) + if(#{PKSwRZ8G4B6.uqKtqWs55rj} == '3',1,0) + if(#{PKSwRZ8G4B6.Yu8CodahFMn} == '2',1,0) + if(#{PKSwRZ8G4B6.gXm3hAhJuL1} == '2',1,0) + if(#{PKSwRZ8G4B6.G203pdKy1Hq} == '1',1,0) + if(#{PKSwRZ8G4B6.GcxBUorY0ju} == '3',1,0) + if(#{PKSwRZ8G4B6.dUt8rh8V7YP} == '1',1,0) + if(#{PKSwRZ8G4B6.yTVOlcI4j7J} == '1',1,0) + if(#{PKSwRZ8G4B6.Ga2AQNKz3Wy} == '5',1,0))",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "analyticsType": "EVENT",
+        "id": "XsoTnbV7ZkL"
+      },
+      {
+        "name": "POC - Tracker - Pre-test score percentage",
+        "shortName": "POC pre-test %",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "((if(#{PKSwRZ8G4B6.AHuMaKKhez8} == '1',1,0) + if(#{PKSwRZ8G4B6.QmNzObupIn1} == '1',1,0) + if(#{PKSwRZ8G4B6.uqKtqWs55rj} == '3',1,0) + if(#{PKSwRZ8G4B6.Yu8CodahFMn} == '2',1,0) + if(#{PKSwRZ8G4B6.gXm3hAhJuL1} == '2',1,0) + if(#{PKSwRZ8G4B6.G203pdKy1Hq} == '1',1,0) + if(#{PKSwRZ8G4B6.GcxBUorY0ju} == '3',1,0) + if(#{PKSwRZ8G4B6.dUt8rh8V7YP} == '1',1,0) + if(#{PKSwRZ8G4B6.yTVOlcI4j7J} == '1',1,0) + if(#{PKSwRZ8G4B6.Ga2AQNKz3Wy} == '5',1,0))/10)*100",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "analyticsType": "EVENT",
+        "id": "EzVaz4JrMTd"
+      },
+      {
+        "name": "POC - Tracker - Pre-test submissions",
+        "shortName": "POC pre-test submissions",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "analyticsType": "EVENT",
+        "id": "RylWgYo6hMd"
+      },
+      {
+        "name": "POC - Tracker - Trainees with score improvement",
+        "shortName": "POC Trk improved share",
+        "aggregationType": "AVERAGE",
+        "program": {
+          "name": "POC Trainee Progress Tracker",
+          "id": "l2ID8Y8XC3M"
+        },
+        "expression": "if(A{igcOAbsY6fU} > 0,100,0)",
+        "filter": "d2:hasValue(A{igcOAbsY6fU})",
+        "analyticsType": "ENROLLMENT",
+        "id": "qxluYp4cZ7Z"
+      }
+    ]
+  },
+  "readyCandidates": [
+    {
+      "kind": "programIndicator",
+      "scope": "Course assessment",
+      "name": "POC - Course Assessment - Response volume",
+      "purpose": "Count submitted course assessment events.",
+      "dependsOn": [],
+      "logic": "Event count."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Course assessment",
+      "name": "POC - Course Assessment - Mean score by question",
+      "purpose": "Average each 1-5 Likert question because values are stored as integers.",
+      "dependsOn": [
+        "kRroHkwRffs",
+        "Nmo0PLbBXhl",
+        "n2M6fZwbTRW",
+        "PH6ADpcukNw",
+        "h76RXkPwezP",
+        "YPdgusvbDuF",
+        "F8Bq0Oq2Oc1",
+        "JjQUjA2e3lB",
+        "DqKjZpcHX8z",
+        "VUCeNwCVNvT",
+        "d1o8Qkv0m8B",
+        "dpa3ZbBK9Ke"
+      ],
+      "logic": "Average each question field separately; roll up by cohort/facility/period."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Course assessment",
+      "name": "POC - Course Assessment - Favorable response rate",
+      "purpose": "Share of responses that are Agree/Strongly agree on each question.",
+      "dependsOn": [
+        "kRroHkwRffs",
+        "Nmo0PLbBXhl",
+        "n2M6fZwbTRW",
+        "PH6ADpcukNw",
+        "h76RXkPwezP",
+        "YPdgusvbDuF",
+        "F8Bq0Oq2Oc1",
+        "JjQUjA2e3lB",
+        "DqKjZpcHX8z",
+        "VUCeNwCVNvT",
+        "d1o8Qkv0m8B",
+        "dpa3ZbBK9Ke"
+      ],
+      "logic": "For each question, numerator is values 4 or 5; denominator is non-null responses."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Tracker",
+      "name": "POC - Tracker - Pre-test submissions",
+      "purpose": "Count tracker test events marked as pre-test.",
+      "dependsOn": [
+        "EdIWABOG6de"
+      ],
+      "logic": "Count events where EdIWABOG6de == 'Pre-test'"
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Tracker",
+      "name": "POC - Tracker - Post-test submissions",
+      "purpose": "Count tracker test events marked as post test.",
+      "dependsOn": [
+        "EdIWABOG6de"
+      ],
+      "logic": "Count events where EdIWABOG6de == 'Post test'"
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Tracker OSCE",
+      "name": "POC - Tracker - OSCE mean criterion score",
+      "purpose": "Average proficiency score across OSCE rubric items.",
+      "dependsOn": [
+        "HI6eScfUW4E",
+        "NN145Rb0kk6",
+        "WuIorkr3xtI",
+        "NzLOtXN4CEu",
+        "S4nOKkPO3gt",
+        "nGK1h39c5pF",
+        "tQOIrxA8nzY",
+        "KHzGaRgmgMf",
+        "jBKNlDjFR5z",
+        "drAouJzreGf",
+        "D1I6ylyJ7fm",
+        "viVxP3PCaa1",
+        "vF7knzHkPkU",
+        "F7P1A9dIC93",
+        "uR121g9mbss",
+        "XaP4A2UDbUy",
+        "G3URMq2VXBC",
+        "v3aDWtmOelT",
+        "XQCBLscgLzj",
+        "hpQc8tCsx6Z",
+        "HmwnGtTXDjr",
+        "st3j67nPXwS",
+        "VPnH4R53hGM"
+      ],
+      "logic": "Per-event mean of the 13 OSCE integer fields coded 0/1/2, then average across events."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Tracker OSCE",
+      "name": "POC - Tracker - OSCE mastery rate by criterion",
+      "purpose": "Share of OSCE assessments scored at code 2 for each rubric item.",
+      "dependsOn": [
+        "HI6eScfUW4E",
+        "NN145Rb0kk6",
+        "WuIorkr3xtI",
+        "NzLOtXN4CEu",
+        "S4nOKkPO3gt",
+        "nGK1h39c5pF",
+        "tQOIrxA8nzY",
+        "KHzGaRgmgMf",
+        "jBKNlDjFR5z",
+        "drAouJzreGf",
+        "D1I6ylyJ7fm",
+        "viVxP3PCaa1",
+        "vF7knzHkPkU",
+        "F7P1A9dIC93",
+        "uR121g9mbss",
+        "XaP4A2UDbUy",
+        "G3URMq2VXBC",
+        "v3aDWtmOelT",
+        "XQCBLscgLzj",
+        "hpQc8tCsx6Z",
+        "HmwnGtTXDjr",
+        "st3j67nPXwS",
+        "VPnH4R53hGM"
+      ],
+      "logic": "For each criterion, count events where value == '2' divided by all completed OSCE events."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "IPDCF",
+      "name": "POC - IPDCF - Records with ultrasound use",
+      "purpose": "Share of reviewed records with at least one ultrasound scan captured.",
+      "dependsOn": [
+        "qbduZoODxGZ"
+      ],
+      "logic": "Count events where qbduZoODxGZ > 0 divided by all events."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "IPDCF",
+      "name": "POC - IPDCF - Mean ultrasound scans per reviewed record",
+      "purpose": "Average number of scans in reviewed patient records.",
+      "dependsOn": [
+        "qbduZoODxGZ"
+      ],
+      "logic": "Average value of qbduZoODxGZ."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "IPDCF",
+      "name": "POC - IPDCF - Delivery mode distribution",
+      "purpose": "Distribution of spontaneous vaginal, induced vaginal, planned cesarean, emergent cesarean.",
+      "dependsOn": [
+        "U3sQtkriN9m",
+        "WEVaSX4NCgn",
+        "NCShMZGHwdH",
+        "LmPhd0drmHt"
+      ],
+      "logic": "One indicator per flag: count true values divided by all reviewed records."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "IPDCF",
+      "name": "POC - IPDCF - Delivery complication rate",
+      "purpose": "Share of reviewed records with PPH, emergent cesarean need, or NICU transfer.",
+      "dependsOn": [
+        "TVZjKFfvYeP",
+        "UmV4wxeowN1",
+        "ALX9YJi8Bmt"
+      ],
+      "logic": "One indicator per complication flag; optionally a composite any-complication indicator."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "IPDCF",
+      "name": "POC - IPDCF - Pregnancy condition prevalence",
+      "purpose": "Share of reviewed records with specific index-pregnancy conditions.",
+      "dependsOn": [
+        "rROr1Y9FMBj",
+        "zbQdVH7ehpG",
+        "teUog6D2sLF",
+        "vRLML4tslWe",
+        "sLbVyZKEkTZ",
+        "DxwV3pPbawu"
+      ],
+      "logic": "One indicator per condition flag; denominator is all reviewed records."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Qualitative surveys",
+      "name": "POC - Qualitative survey - Response volume",
+      "purpose": "Event count for qualitative midwife and patient surveys.",
+      "dependsOn": [],
+      "logic": "Count events by program and period."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative midwife",
+      "name": "POC - Midwife - Response volume",
+      "purpose": "Count completed midwife quantitative surveys.",
+      "dependsOn": [],
+      "logic": "Event count."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative midwife",
+      "name": "POC - Midwife - High confidence share by skill",
+      "purpose": "Share of respondents selecting somewhat/extremely confident for each confidence item.",
+      "dependsOn": [
+        "zhZf33s7iB3",
+        "qnWBp9vhvjG",
+        "NbmthocPqcf",
+        "kmsWd0N7MZM",
+        "JxtRC0JusvT",
+        "IX85xb9uCX6",
+        "OkC3I332Thz",
+        "ZVoxsEIBeYL",
+        "E3gmC12zk8D",
+        "q3IjyS8dlla",
+        "zM8QXfiJtMt",
+        "Ol4jdFC7HaY",
+        "lUsnyJGT4nm",
+        "lUsnyJGT4nm",
+        "JxtRC0JusvT",
+        "NbmthocPqcf",
+        "zM8QXfiJtMt",
+        "zhZf33s7iB3",
+        "ZVoxsEIBeYL",
+        "kmsWd0N7MZM",
+        "E3gmC12zk8D",
+        "Ol4jdFC7HaY",
+        "OkC3I332Thz",
+        "IX85xb9uCX6",
+        "q3IjyS8dlla",
+        "qnWBp9vhvjG"
+      ],
+      "logic": "For each item, count confidence option codes mapped to the top two response levels."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative midwife",
+      "name": "POC - Midwife - Recommend POCUS strongly",
+      "purpose": "Share of respondents selecting the strongest recommendation option.",
+      "dependsOn": [
+        "rrssrDQ8KC0"
+      ],
+      "logic": "Count events where recommend option == Very likely divided by all responses."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative midwife",
+      "name": "POC - Midwife - Equipment barrier prevalence",
+      "purpose": "Share of respondents reporting each operational barrier.",
+      "dependsOn": [
+        "IWbcqYHc2ag",
+        "bIUoBTssbYq",
+        "Rey3kWSNHbt",
+        "UacQQLk1nEM",
+        "IOyz6YqEaBy",
+        "UDvtWagO3Rf",
+        "EQoQcZzS7A5",
+        "INOBiwOCsNi",
+        "RLsMTjUyvSl",
+        "rzZFjTRZLuV",
+        "apn4AU0UOls",
+        "BDfYdJCiQxi",
+        "grrO7grEuON",
+        "qM4RB87conb",
+        "D2IXq0SLZxK",
+        "QkEuVH11Dgb",
+        "grrO7grEuON",
+        "IWbcqYHc2ag",
+        "BDfYdJCiQxi",
+        "apn4AU0UOls",
+        "Rey3kWSNHbt",
+        "D2IXq0SLZxK",
+        "rzZFjTRZLuV",
+        "QkEuVH11Dgb",
+        "UDvtWagO3Rf",
+        "UacQQLk1nEM",
+        "IOyz6YqEaBy",
+        "RLsMTjUyvSl",
+        "bIUoBTssbYq",
+        "INOBiwOCsNi",
+        "EQoQcZzS7A5",
+        "qM4RB87conb"
+      ],
+      "logic": "One indicator per true-only barrier flag; denominator is all survey events."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative patient",
+      "name": "POC - Patient - Consent completion rate",
+      "purpose": "Share of survey records with consent marked true.",
+      "dependsOn": [
+        "kjsOvqITJ5e"
+      ],
+      "logic": "Count true values divided by all events."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative patient",
+      "name": "POC - Patient - Scan explained rate",
+      "purpose": "Share of patients who had the procedure explained and screen explained.",
+      "dependsOn": [
+        "YnPKamSG9S5",
+        "lqgNATTnvTI"
+      ],
+      "logic": "One indicator per boolean field; denominator is all patient survey events."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative patient",
+      "name": "POC - Patient - Return and recommendation intent",
+      "purpose": "Share willing to return for future ultrasound and likely to recommend.",
+      "dependsOn": [
+        "Vjinc9cECxr",
+        "Mo2jOTUSJjc"
+      ],
+      "logic": "Count true return intent and top-box recommendation responses."
+    },
+    {
+      "kind": "programIndicator",
+      "scope": "Quantitative patient",
+      "name": "POC - Patient - Ultrasound results communicated",
+      "purpose": "Distribution of normal / abnormal / do not know communication results.",
+      "dependsOn": [
+        "waV4vVj6IIg"
+      ],
+      "logic": "Three count/share indicators by coded result option."
+    }
+  ],
+  "blockedCandidates": [
+    {
+      "scope": "Tracker test scores",
+      "blocker": "The merged test stage stores question responses only. There is no answer-key DE, score DE, or derived total score DE live.",
+      "blockedIndicators": [
+        "Pre-test mean score",
+        "Post-test mean score",
+        "Mean score improvement",
+        "Share of trainees with score improvement above threshold"
+      ],
+      "dependsOn": [
+        "EdIWABOG6de",
+        "AHuMaKKhez8",
+        "QmNzObupIn1",
+        "uqKtqWs55rj",
+        "Yu8CodahFMn",
+        "gXm3hAhJuL1",
+        "G203pdKy1Hq",
+        "GcxBUorY0ju",
+        "dUt8rh8V7YP",
+        "yTVOlcI4j7J",
+        "Ga2AQNKz3Wy",
+        "S3Fcdu9leS1",
+        "UgVFVyDJcKk",
+        "vDdzgEPBzt0",
+        "kQpda0s7ZBW",
+        "GnsHwu4wnXq",
+        "ypYu1g25aZF",
+        "CK0EHBbMaX1",
+        "wOdsKuJXsSd",
+        "kVsC2ou7Ujg",
+        "gcAwhuAbYqa",
+        "CBOEKMU0KvX",
+        "aPvOM61qCA0"
+      ],
+      "recommendedFix": "Add stored total score DEs for pre-test and post-test, or add a scoring service/program rule workflow outside the form UI."
+    },
+    {
+      "scope": "Qualitative surveys",
+      "blocker": "The live qualitative tools contain long-text narrative fields only. There is no coded sentiment or theme field live.",
+      "blockedIndicators": [
+        "Sentiment distribution",
+        "Theme frequency",
+        "Negative sentiment rate"
+      ],
+      "recommendedFix": "Add coded sentiment/theme DEs or classify text externally and write results back to DHIS2."
+    },
+    {
+      "scope": "Quantitative midwife",
+      "blocker": "Most Likert-style responses are stored as text codes, not numeric values. Straight averages need explicit ordinal mapping, not raw aggregation.",
+      "blockedIndicators": [
+        "Mean confidence score across all items",
+        "Mean management-change frequency",
+        "Mean current-use frequency",
+        "Mean overall opinion score"
+      ],
+      "recommendedFix": "Either convert option codes to numeric ordinals in stored values, or create indicator-specific code-group proportions instead of means."
+    },
+    {
+      "scope": "Quantitative patient",
+      "blocker": "Satisfaction, anxiety, confidence, and recommendation dimensions use text-coded option sets rather than numeric storage.",
+      "blockedIndicators": [
+        "Mean satisfaction with ultrasound today",
+        "Mean satisfaction with care today",
+        "Mean anxiety before scan",
+        "Mean anxiety during scan",
+        "Mean confidence pregnancy healthy"
+      ],
+      "recommendedFix": "Use top-box / low-box shares now, or migrate ordinal option codes to numeric values for mean-score analytics."
+    },
+    {
+      "scope": "Aggregate data sets",
+      "blocker": "Candidate generation failed: KeyError: 'POC - USLB - 2a. i) Ultrasound referrals - specialist physician'",
+      "blockedIndicators": [],
+      "recommendedFix": "Re-run with updated DE label mappings or inspect the live program stage DE names."
+    }
+  ],
+  "referenceOptionSets": {
+    "trackerTestSelector": [
+      {
+        "name": "Pre-test",
+        "code": "Pre-test",
+        "sortOrder": 0
+      },
+      {
+        "name": "Post test",
+        "code": "Post test",
+        "sortOrder": 1
+      }
+    ],
+    "quantMidwife": {
+      "POCUS - Midwife confidence 5-point": [
+        {
+          "name": "Extremely poorly confident",
+          "code": "POCUS_MIDWIFE_CONFIDENCE_5_POINT__POCUS_MIDWIFE_CONFIDENCE_5_POINT_EXTREMELY_POORLY_CONFIDENT",
+          "sortOrder": 0
+        },
+        {
+          "name": "Somewhat poorly confident",
+          "code": "POCUS_MIDWIFE_CONFIDENCE_5_POINT__POCUS_MIDWIFE_CONFIDENCE_5_POINT_SOMEWHAT_POORLY_CONFIDENT",
+          "sortOrder": 1
+        },
+        {
+          "name": "Neither confident nor poorly confident",
+          "code": "POCUS_MIDWIFE_CONFIDENCE_5_POINT__POCUS_MIDWIFE_CONFIDENCE_5_POINT_NEITHER_CONFIDENT_NOR_POORLY_CONFIDENT",
+          "sortOrder": 2
+        },
+        {
+          "name": "Somewhat confident",
+          "code": "POCUS_MIDWIFE_CONFIDENCE_5_POINT__POCUS_MIDWIFE_CONFIDENCE_5_POINT_SOMEWHAT_CONFIDENT",
+          "sortOrder": 3
+        },
+        {
+          "name": "Extremely confident",
+          "code": "POCUS_MIDWIFE_CONFIDENCE_5_POINT__POCUS_MIDWIFE_CONFIDENCE_5_POINT_EXTREMELY_CONFIDENT",
+          "sortOrder": 4
+        }
+      ],
+      "POCUS - Management change frequency": [
+        {
+          "name": "Never",
+          "code": "POCUS_MANAGEMENT_CHANGE_FREQUENCY__POCUS_MANAGEMENT_CHANGE_FREQUENCY_NEVER",
+          "sortOrder": 0
+        },
+        {
+          "name": "A couple of times per month, but not every week",
+          "code": "POCUS_MANAGEMENT_CHANGE_FREQUENCY__POCUS_MANAGEMENT_CHANGE_FREQUENCY_A_COUPLE_OF_TIMES_PER_MONTH_BUT_NOT_EVERY_WEEK",
+          "sortOrder": 1
+        },
+        {
+          "name": "At least weekly, but not everyday",
+          "code": "POCUS_MANAGEMENT_CHANGE_FREQUENCY__POCUS_MANAGEMENT_CHANGE_FREQUENCY_AT_LEAST_WEEKLY_BUT_NOT_EVERYDAY",
+          "sortOrder": 2
+        },
+        {
+          "name": "Daily",
+          "code": "POCUS_MANAGEMENT_CHANGE_FREQUENCY__POCUS_MANAGEMENT_CHANGE_FREQUENCY_DAILY",
+          "sortOrder": 3
+        },
+        {
+          "name": "More than once time per day",
+          "code": "POCUS_MANAGEMENT_CHANGE_FREQUENCY__POCUS_MANAGEMENT_CHANGE_FREQUENCY_MORE_THAN_ONCE_TIME_PER_DAY",
+          "sortOrder": 4
+        }
+      ],
+      "POCUS - Current use frequency": [
+        {
+          "name": "Never",
+          "code": "POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_NEVER",
+          "sortOrder": 0
+        },
+        {
+          "name": "A couple of times per month, but not every week",
+          "code": "POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_A_COUPLE_OF_TIMES_PER_MONTH_BUT_NOT_EVERY_WEEK",
+          "sortOrder": 1
+        },
+        {
+          "name": "At least weekly, but not everyday",
+          "code": "POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_AT_LEAST_WEEKLY_BUT_NOT_EVERYDAY",
+          "sortOrder": 2
+        },
+        {
+          "name": "Daily",
+          "code": "POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_DAILY",
+          "sortOrder": 3
+        },
+        {
+          "name": "More than one time per day",
+          "code": "POCUS_CURRENT_USE_FREQUENCY__POCUS_CURRENT_USE_FREQUENCY_MORE_THAN_ONE_TIME_PER_DAY",
+          "sortOrder": 4
+        }
+      ],
+      "POCUS - Recommend POCUS (3-point)": [
+        {
+          "name": "Not at all likely",
+          "code": "POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_NOT_AT_ALL_LIKELY",
+          "sortOrder": 0
+        },
+        {
+          "name": "Somewhat likely",
+          "code": "POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_SOMEWHAT_LIKELY",
+          "sortOrder": 1
+        },
+        {
+          "name": "Very likely",
+          "code": "POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_VERY_LIKELY",
+          "sortOrder": 2
+        }
+      ],
+      "POCUS - Overall opinion (5-point)": [
+        {
+          "name": "Strongly dislike",
+          "code": "POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_STRONGLY_DISLIKE",
+          "sortOrder": 0
+        },
+        {
+          "name": "Moderately dislike",
+          "code": "POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_MODERATELY_DISLIKE",
+          "sortOrder": 1
+        },
+        {
+          "name": "Neutral",
+          "code": "POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_NEUTRAL",
+          "sortOrder": 2
+        },
+        {
+          "name": "Moderately like",
+          "code": "POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_MODERATELY_LIKE",
+          "sortOrder": 3
+        },
+        {
+          "name": "Strongly like",
+          "code": "POCUS_OVERALL_OPINION_5_POINT__POCUS_OVERALL_OPINION_5_POINT_STRONGLY_LIKE",
+          "sortOrder": 4
+        }
+      ]
+    },
+    "quantPatient": {
+      "POCUS - Satisfaction 5-point": [
+        {
+          "name": "Very unsatisfied",
+          "code": "POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_UNSATISFIED",
+          "sortOrder": 0
+        },
+        {
+          "name": "Somewhat unsatisfied",
+          "code": "POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_SOMEWHAT_UNSATISFIED",
+          "sortOrder": 1
+        },
+        {
+          "name": "Neither satisfied nor unsatisfied",
+          "code": "POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_NEITHER_SATISFIED_NOR_UNSATISFIED",
+          "sortOrder": 2
+        },
+        {
+          "name": "Somewhat satisfied",
+          "code": "POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_SOMEWHAT_SATISFIED",
+          "sortOrder": 3
+        },
+        {
+          "name": "Very satisfied",
+          "code": "POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED",
+          "sortOrder": 4
+        }
+      ],
+      "POCUS - Anxiety scale": [
+        {
+          "name": "No",
+          "code": "POCUS_ANXIETY_SCALE__POCUS_ANXIETY_SCALE_NO",
+          "sortOrder": 0
+        },
+        {
+          "name": "A little bit",
+          "code": "POCUS_ANXIETY_SCALE__POCUS_ANXIETY_SCALE_A_LITTLE_BIT",
+          "sortOrder": 1
+        },
+        {
+          "name": "Some",
+          "code": "POCUS_ANXIETY_SCALE__POCUS_ANXIETY_SCALE_SOME",
+          "sortOrder": 2
+        },
+        {
+          "name": "A lot",
+          "code": "POCUS_ANXIETY_SCALE__POCUS_ANXIETY_SCALE_A_LOT",
+          "sortOrder": 3
+        }
+      ],
+      "POCUS - Ultrasound results": [
+        {
+          "name": "Everything was normal",
+          "code": "POCUS_ULTRASOUND_RESULTS__POCUS_ULTRASOUND_RESULTS_EVERYTHING_WAS_NORMAL",
+          "sortOrder": 0
+        },
+        {
+          "name": "Something was abnormal",
+          "code": "POCUS_ULTRASOUND_RESULTS__POCUS_ULTRASOUND_RESULTS_SOMETHING_WAS_ABNORMAL",
+          "sortOrder": 1
+        },
+        {
+          "name": "I don't know",
+          "code": "POCUS_ULTRASOUND_RESULTS__POCUS_ULTRASOUND_RESULTS_I_DON_T_KNOW",
+          "sortOrder": 2
+        }
+      ],
+      "POCUS - Confidence pregnancy healthy": [
+        {
+          "name": "Not at all confident",
+          "code": "POCUS_CONFIDENCE_PREGNANCY_HEALTHY__POCUS_CONFIDENCE_PREGNANCY_HEALTHY_NOT_AT_ALL_CONFIDENT",
+          "sortOrder": 0
+        },
+        {
+          "name": "A little bit confident",
+          "code": "POCUS_CONFIDENCE_PREGNANCY_HEALTHY__POCUS_CONFIDENCE_PREGNANCY_HEALTHY_A_LITTLE_BIT_CONFIDENT",
+          "sortOrder": 1
+        },
+        {
+          "name": "Moderately confident",
+          "code": "POCUS_CONFIDENCE_PREGNANCY_HEALTHY__POCUS_CONFIDENCE_PREGNANCY_HEALTHY_MODERATELY_CONFIDENT",
+          "sortOrder": 2
+        },
+        {
+          "name": "Extremely confident",
+          "code": "POCUS_CONFIDENCE_PREGNANCY_HEALTHY__POCUS_CONFIDENCE_PREGNANCY_HEALTHY_EXTREMELY_CONFIDENT",
+          "sortOrder": 3
+        }
+      ],
+      "POCUS - Confidence 4-point": [
+        {
+          "name": "Not at all",
+          "code": "POCUS_CONFIDENCE_4_POINT__POCUS_CONFIDENCE_4_POINT_NOT_AT_ALL",
+          "sortOrder": 0
+        },
+        {
+          "name": "A little bit",
+          "code": "POCUS_CONFIDENCE_4_POINT__POCUS_CONFIDENCE_4_POINT_A_LITTLE_BIT",
+          "sortOrder": 1
+        },
+        {
+          "name": "Somewhat",
+          "code": "POCUS_CONFIDENCE_4_POINT__POCUS_CONFIDENCE_4_POINT_SOMEWHAT",
+          "sortOrder": 2
+        },
+        {
+          "name": "A lot",
+          "code": "POCUS_CONFIDENCE_4_POINT__POCUS_CONFIDENCE_4_POINT_A_LOT",
+          "sortOrder": 3
+        }
+      ],
+      "POCUS - Recommend likelihood 5-point": [
+        {
+          "name": "Extremely unlikely",
+          "code": "POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_EXTREMELY_UNLIKELY",
+          "sortOrder": 0
+        },
+        {
+          "name": "Somewhat unlikely",
+          "code": "POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_SOMEWHAT_UNLIKELY",
+          "sortOrder": 1
+        },
+        {
+          "name": "I don't feel strongly either way",
+          "code": "POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_I_DON_T_FEEL_STRONGLY_EITHER_WAY",
+          "sortOrder": 2
+        },
+        {
+          "name": "Somewhat likely",
+          "code": "POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_SOMEWHAT_LIKELY",
+          "sortOrder": 3
+        },
+        {
+          "name": "Extremely likely",
+          "code": "POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_EXTREMELY_LIKELY",
+          "sortOrder": 4
+        }
+      ]
+    }
+  }
+}

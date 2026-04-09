@@ -1,0 +1,71 @@
+Basic Obstetric Ultrasound for Midwives: Chart Abstraction Tool for
+Individual Patient Records
+Complete a separate form for each patient record reviewed.
+Date: ___________</w:r><w:r w:rsidRPr="32FEF8FB" w:rsidR="55FDE4C1"><w:rPr><w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:eastAsia="Aptos" w:cs="Aptos" /><w:b w:val="0" /><w:bCs w:val="0" /><w:i w:val="0" /><w:iCs w:val="0" /><w:caps w:val="0" /><w:smallCaps w:val="0" /><w:strike w:val="0" /><w:dstrike w:val="0" /><w:noProof w:val="0" /><w:color w:val="000000" w:themeColor="text1" w:themeTint="FF" w:themeShade="FF" /><w:sz w:val="24" /><w:szCs w:val="24" /><w:u w:val="none" /><w:lang w:val="en-US" /></w:rPr><w:t xml:space="preserve">Reviewer Name:_______________________________ Patient study number: _________
+Answer the following questions based on the patient’s history of all pregnancies:
+Patient age:  ________ years
+Pregnancy history:
+Number of times pregnant before most recent pregnancy: ________
+Number of living children (not counting newborn from recent pregnancy): __________
+Number of miscarriages/pregnancy losses: __________
+Number of preterm deliveries (<37 weeks gestational age): __________
+Number of previous vaginal deliveries? __________
+Number of previous cesarean deliveries? __________
+Number of previous planned cesareans? __________
+For what indication(s)? ______________________________________________________________________________________________________________________________________________
+Number of previous emergent cesareans? __________
+For what indication(s)? ______________________________________________________________________________________________________________________________________________
+In any previous pregnancy, has the patient had any of the following conditions
+(check all that apply and fill in number of times):____Gestational diabetes (how many times? _________)
+____Gestational hypertension (how many times? _________)
+____Preeclampsia (or eclampsia) (how many times? _________)
+____Blood clot (leg or lung) (how many times? _________)
+____Placenta previa (how many times? _________)
+____Placental abruption (how many times? _________)
+____Post-partum hemorrhage (how many times? _________)
+____Newborn baby required transfer to neonatal intensive care unit (NICU) (how many times? _________)
+____Other complications of past pregnancy: ________________________________________________________________________________________________________________________________________________________________________
+Other medical history:
+Does the patient have any of the following chronic (not pregnancy-related) conditions? (check all that apply)
+____ Chronic hypertension (not pregnancy-associated)
+____Diabetes (not pregnancy-associated)
+____Tobacco use
+____Alcohol use
+____Other recreational drug use
+____Other chronic medical condition: ______________________________________
+Answer the following question based on review of the patient’s most recent pregnancy only.
+Regarding the patient’s most recent pregnancy:
+How many prenatal visits did the patient complete prior to her delivery?  (all clinic visits where pregnancy was addressed, but do not include her admission for delivery): ____________ visits
+Did the patient have any of the following conditions during this pregnancy? (check all that apply):
+____Gestational diabetes
+____Gestational hypertension
+____Preeclampsia (or eclampsia)
+____Blood clot (leg or lung)
+____Placenta previa
+____Placental abruption
+____Other: _________________________________________________________________________
+At what gestational age did the patient deliver? _______weeks ________days
+Mode of delivery (circle one):
+spontaneous vaginal          induced vaginal       planned cesarean     emergent cesarean
+Did any of the following complications occur at the time of delivery? (check all that apply):
+_____post-partum hemorrhage
+_____need for emergent cesarean (for any reason)
+_____need for baby to be transferred to neonatal intensive care unit (NICU)
+Did the patient receive a pregnancy-related ultrasound at any time during this pregnancy? (check one):      _____yes     ______no
+If “yes”:  how many ultrasounds did the patient obtain during this pregnancy? _________
+If “yes”: what was the gestational age of the first ultrasound during this pregnancy? _______weeks ________days
+If “yes”:  Were any of the following complications found on the ultrasound(s)?
+If there was a complication, please complete the row that corresponds to the patient’s complication in the table below, as well as item “d” at the bottom. If not, leave the table and item “d” blank:
+Complication found on ultrasound
+Was this scan performed before labor in antenatal clinic (ANC) or during labor on maternity ward (MW)?          (Write “ANC” or “MW”)
+How was the condition managed once found?             (May write: “referred to hospital” or “emergent cesarean” or “repeat scan”, for example)
+Fetal malpresentation
+Placental previa
+Low-lying placenta
+Multiple gestations
+Abnormal amniotic fluid volume
+Abnormal fetal heart rate
+Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates
+For any of the above complications found on ultrasound, did this ultrasound finding: (check all that apply)
+_____result in an emergent cesarean?
+_____result in a planned cesarean?

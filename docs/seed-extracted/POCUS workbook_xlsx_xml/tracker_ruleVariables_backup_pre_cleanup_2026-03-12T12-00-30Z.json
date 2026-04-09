@@ -1,0 +1,18 @@
+{
+  "programRuleVariables": [
+    {
+      "name": "PRV_TEST_TYPE",
+      "program": {
+        "name": "POCUS Trainee Progress Tracker",
+        "id": "l2ID8Y8XC3M"
+      },
+      "dataElement": {
+        "name": "POC - Test - Is this the pre-test or post test?",
+        "id": "EdIWABOG6de"
+      },
+      "useCodeForOptionSet": true,
+      "id": "bCRb5KR5ZSs",
+      "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT"
+    }
+  ]
+}

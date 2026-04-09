@@ -66,7 +66,7 @@ export const TOOLTIP_CONTENT = {
     // ========================================
     // TRANSFER TAB - Tracker Subtab
     // ========================================
-    tracker_program: 'Event-only programs are recommended. Tracker programs (with enrollment) may have limitations',
+    tracker_program: 'Choose a program that matches the selected program type (event-only or tracker)',
     tracker_stage: 'Optionally filter to a specific program stage. Leave as "Any stage" to include all events',
     tracker_ou_picker: 'Select organization units to query. All descendant org units will be included automatically',
     tracker_start_date: 'Start date for event query. Events with event date on or after this date will be included',

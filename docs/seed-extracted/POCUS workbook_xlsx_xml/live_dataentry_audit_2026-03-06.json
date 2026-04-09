@@ -1,0 +1,176 @@
+{
+  "generatedAtUTC": "2026-03-05T23:11:50.815787+00:00",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "dataEntryApp": {
+    "workingUrl": "https://dev-dhis2.seedglobalhealth.org/dhis-web-dataentry/index.action",
+    "note": "Use index.action for legacy Data Entry routing in this instance."
+  },
+  "user": {
+    "id": "s46BZ8oU923",
+    "name": "Sean Atibuni",
+    "primaryOrgUnitId": "Nbzx7uDOc65"
+  },
+  "datasets": [
+    {
+      "id": "cvbuXhPaoXv",
+      "name": "POCUS - Maternity Ward Logbook",
+      "periodType": "Monthly",
+      "orgUnitCount": 47,
+      "hasPrimaryUserOu": true,
+      "hasDataEntryForm": false
+    },
+    {
+      "id": "kiRLtIkWxiT",
+      "name": "POCUS - Ultrasound Logbook",
+      "periodType": "Monthly",
+      "orgUnitCount": 47,
+      "hasPrimaryUserOu": true,
+      "hasDataEntryForm": false
+    }
+  ],
+  "remainingGapSummary": {
+    "programs": 7,
+    "programStages": 9,
+    "dataSets": 2,
+    "optionSets": 22,
+    "blockers": 16,
+    "warnings": 3
+  },
+  "remainingBlockers": [
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "lPKcZiximBy",
+      "name": "Participant ID",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "RfWNHJjZirX",
+      "name": "Name",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "ulCIV0LTRgR",
+      "name": "Age",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "eS3lAQH2gGQ",
+      "name": "Gender",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "dmGp3K7MD1l",
+      "name": "Professional Degree",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "auEv6OgAOec",
+      "name": "Issuing Institution",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "uT8NPU2WQ6C",
+      "name": "Current position/role",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "iJIEIv9bEnp",
+      "name": "Current institution you are working at",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "BHIv2OosGMx",
+      "name": "Ownership of the current institution",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "HDywvtEb376",
+      "name": "Type of current institution",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "VdgsBC07PEo",
+      "name": "Years of experience as a licensed nurse or midwife",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "HxJhqVht6xv",
+      "name": "Previous education/experience in ultrasound?",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "ASfkcl1rpXv",
+      "name": "Ultrasound education/experience",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "cJiFHaG12lm",
+      "name": "Follow up consent",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "nlffeF61vPa",
+      "name": "Whatsapp number",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "trackedEntityAttribute",
+      "id": "qRCIakYoB4F",
+      "name": "Email",
+      "details": "Referenced by program l2ID8Y8XC3M"
+    }
+  ],
+  "remainingWarnings": [
+    {
+      "kind": "name_prefix",
+      "where": "programStage",
+      "id": "P6RW7ZCku9T",
+      "name": "Post-test",
+      "details": "Stage name missing POCUS prefix"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "programStage",
+      "id": "PKSwRZ8G4B6",
+      "name": "Pretest",
+      "details": "Stage name missing POCUS prefix"
+    },
+    {
+      "kind": "name_prefix",
+      "where": "programStage",
+      "id": "ZqHWdbIE9f5",
+      "name": "OSCE Evaluation",
+      "details": "Stage name missing POCUS prefix"
+    }
+  ]
+}

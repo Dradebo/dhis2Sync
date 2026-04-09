@@ -1,0 +1,249 @@
+{
+  "apply": false,
+  "plan": [
+    {
+      "action": "create",
+      "name": "POC - Course Assessment - Response volume",
+      "payload": {
+        "name": "POC - Course Assessment - Response volume",
+        "shortName": "POC course responses",
+        "code": "POC_PI_COURSE_RESPONSE_VOLUME",
+        "description": "Count of submitted course assessment events.",
+        "program": {
+          "id": "vIlDkm2XZ47"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Course Assessment - Mean score",
+      "payload": {
+        "name": "POC - Course Assessment - Mean score",
+        "shortName": "POC course mean score",
+        "code": "POC_PI_COURSE_MEAN_SCORE",
+        "description": "Average course assessment score across the 12 integer questions.",
+        "program": {
+          "id": "vIlDkm2XZ47"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "AVERAGE",
+        "expression": "(#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/12"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Course Assessment - Mean score percentage",
+      "payload": {
+        "name": "POC - Course Assessment - Mean score percentage",
+        "shortName": "POC course score %",
+        "code": "POC_PI_COURSE_MEAN_SCORE_PERCENT",
+        "description": "Average course assessment score expressed as a percentage of the maximum possible score.",
+        "program": {
+          "id": "vIlDkm2XZ47"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "AVERAGE",
+        "expression": "((#{IbTUtwOtAv9.kRroHkwRffs} + #{IbTUtwOtAv9.Nmo0PLbBXhl} + #{IbTUtwOtAv9.n2M6fZwbTRW} + #{IbTUtwOtAv9.PH6ADpcukNw} + #{IbTUtwOtAv9.h76RXkPwezP} + #{IbTUtwOtAv9.YPdgusvbDuF} + #{IbTUtwOtAv9.F8Bq0Oq2Oc1} + #{IbTUtwOtAv9.JjQUjA2e3lB} + #{IbTUtwOtAv9.DqKjZpcHX8z} + #{IbTUtwOtAv9.VUCeNwCVNvT} + #{IbTUtwOtAv9.d1o8Qkv0m8B} + #{IbTUtwOtAv9.dpa3ZbBK9Ke})/60)*100"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Tracker - Pre-test submissions",
+      "payload": {
+        "name": "POC - Tracker - Pre-test submissions",
+        "shortName": "POC pre-test submissions",
+        "code": "POC_PI_TRACKER_PRETEST_COUNT",
+        "description": "Count of tracker test events marked as pre-test.",
+        "program": {
+          "id": "l2ID8Y8XC3M"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Tracker - Post-test submissions",
+      "payload": {
+        "name": "POC - Tracker - Post-test submissions",
+        "shortName": "POC post-test submissions",
+        "code": "POC_PI_TRACKER_POSTTEST_COUNT",
+        "description": "Count of tracker test events marked as post test.",
+        "program": {
+          "id": "l2ID8Y8XC3M"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Tracker - OSCE evaluation count",
+      "payload": {
+        "name": "POC - Tracker - OSCE evaluation count",
+        "shortName": "POC OSCE count",
+        "code": "POC_PI_TRACKER_OSCE_COUNT",
+        "description": "Count of completed OSCE evaluation events.",
+        "program": {
+          "id": "l2ID8Y8XC3M"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Tracker - OSCE mean score",
+      "payload": {
+        "name": "POC - Tracker - OSCE mean score",
+        "shortName": "POC OSCE mean score",
+        "code": "POC_PI_TRACKER_OSCE_MEAN_SCORE",
+        "description": "Average OSCE score across the 13 rubric criteria coded 0, 1, or 2.",
+        "program": {
+          "id": "l2ID8Y8XC3M"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "AVERAGE",
+        "expression": "(#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/13"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Tracker - OSCE score percentage",
+      "payload": {
+        "name": "POC - Tracker - OSCE score percentage",
+        "shortName": "POC OSCE score %",
+        "code": "POC_PI_TRACKER_OSCE_SCORE_PERCENT",
+        "description": "Average OSCE score as a percentage of the maximum possible score.",
+        "program": {
+          "id": "l2ID8Y8XC3M"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "AVERAGE",
+        "expression": "((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/26)*100"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - IPDCF - Reviewed records",
+      "payload": {
+        "name": "POC - IPDCF - Reviewed records",
+        "shortName": "POC IPDCF records",
+        "code": "POC_PI_IPDCF_REVIEWED_RECORDS",
+        "description": "Count of individual patient record review events.",
+        "program": {
+          "id": "sRT2req8SUi"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - IPDCF - Mean scans per reviewed record",
+      "payload": {
+        "name": "POC - IPDCF - Mean scans per reviewed record",
+        "shortName": "POC IPDCF mean scans",
+        "code": "POC_PI_IPDCF_MEAN_SCANS",
+        "description": "Average number of ultrasound scans captured per reviewed record.",
+        "program": {
+          "id": "sRT2req8SUi"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "AVERAGE",
+        "expression": "#{tT75nSXNpoz.qbduZoODxGZ}"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - IPDCF - Records with ultrasound use",
+      "payload": {
+        "name": "POC - IPDCF - Records with ultrasound use",
+        "shortName": "POC IPDCF records with US",
+        "code": "POC_PI_IPDCF_RECORDS_WITH_US",
+        "description": "Count of reviewed records with at least one ultrasound scan captured.",
+        "program": {
+          "id": "sRT2req8SUi"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{tT75nSXNpoz.qbduZoODxGZ}) && #{tT75nSXNpoz.qbduZoODxGZ} > 0"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Qualitative Midwife Survey - Response volume",
+      "payload": {
+        "name": "POC - Qualitative Midwife Survey - Response volume",
+        "shortName": "POC QL midwife responses",
+        "code": "POC_PI_QLM_RESPONSE_VOLUME",
+        "description": "Count of qualitative midwife survey responses.",
+        "program": {
+          "id": "ZAoGcrlSMJ8"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Qualitative Patient Survey - Response volume",
+      "payload": {
+        "name": "POC - Qualitative Patient Survey - Response volume",
+        "shortName": "POC QL patient responses",
+        "code": "POC_PI_QLP_RESPONSE_VOLUME",
+        "description": "Count of qualitative patient survey responses.",
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Quantitative Midwife Survey - Response volume",
+      "payload": {
+        "name": "POC - Quantitative Midwife Survey - Response volume",
+        "shortName": "POC QT midwife responses",
+        "code": "POC_PI_QMW_RESPONSE_VOLUME",
+        "description": "Count of quantitative midwife survey responses.",
+        "program": {
+          "id": "qd0vN0vV8G1"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}"
+      }
+    },
+    {
+      "action": "create",
+      "name": "POC - Quantitative Patient Survey - Response volume",
+      "payload": {
+        "name": "POC - Quantitative Patient Survey - Response volume",
+        "shortName": "POC QT patient responses",
+        "code": "POC_PI_QPT_RESPONSE_VOLUME",
+        "description": "Count of quantitative patient survey responses.",
+        "program": {
+          "id": "fkKwvjpL9lL"
+        },
+        "analyticsType": "EVENT",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}"
+      }
+    }
+  ]
+}

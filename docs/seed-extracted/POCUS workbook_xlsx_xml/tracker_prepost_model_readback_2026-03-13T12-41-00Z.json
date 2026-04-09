@@ -1,0 +1,338 @@
+{
+  "trackedEntityAttributes": {
+    "trackedEntityAttributes": [
+      {
+        "name": "POC - Tracker - Latest post-test total score",
+        "shortName": "POC Trk post score",
+        "aggregationType": "AVERAGE",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "id": "EiJnfy2MVgm"
+      },
+      {
+        "name": "POC - Tracker - Latest pre-test total score",
+        "shortName": "POC Trk pre score",
+        "aggregationType": "AVERAGE",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "id": "XJ7RuUs91Yv"
+      },
+      {
+        "name": "POC - Tracker - Score improvement",
+        "shortName": "POC Trk improve",
+        "aggregationType": "AVERAGE",
+        "valueType": "INTEGER",
+        "id": "igcOAbsY6fU"
+      }
+    ]
+  },
+  "programIndicators": {
+    "programIndicators": [
+      {
+        "code": "POC_TRACKER_MEAN_SCORE_IMPROVEMENT",
+        "name": "POC - Tracker - Mean score improvement",
+        "aggregationType": "AVERAGE",
+        "expression": "A{igcOAbsY6fU}",
+        "filter": "d2:hasValue(A{igcOAbsY6fU})",
+        "analyticsType": "ENROLLMENT",
+        "id": "crSVZpdh1RL"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_COUNT",
+        "name": "POC - Tracker - OSCE evaluation count",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "analyticsType": "EVENT",
+        "id": "MvqD37wwf64"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_MEAN_SCORE",
+        "name": "POC - Tracker - OSCE mean score",
+        "aggregationType": "AVERAGE",
+        "expression": "(#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/13",
+        "analyticsType": "EVENT",
+        "id": "hzjIJjzih0w"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_PASS_RATE",
+        "name": "POC - Tracker - OSCE pass rate",
+        "aggregationType": "AVERAGE",
+        "expression": "if((((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss}))/26)*100 >= 70,100,0)",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "analyticsType": "EVENT",
+        "id": "qxinQdimDYM"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_SCORE_PERCENT",
+        "name": "POC - Tracker - OSCE score percentage",
+        "aggregationType": "AVERAGE",
+        "expression": "((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/26)*100",
+        "analyticsType": "EVENT",
+        "id": "vMPEk6zlD1Z"
+      },
+      {
+        "code": "POC_PI_TRACKER_POSTTEST_MEAN_SCORE",
+        "name": "POC - Tracker - Post-test mean score",
+        "aggregationType": "AVERAGE",
+        "expression": "(if(#{PKSwRZ8G4B6.UgVFVyDJcKk} == '1',1,0) + if(#{PKSwRZ8G4B6.vDdzgEPBzt0} == '1',1,0) + if(#{PKSwRZ8G4B6.kQpda0s7ZBW} == '3',1,0) + if(#{PKSwRZ8G4B6.GnsHwu4wnXq} == '2',1,0) + if(#{PKSwRZ8G4B6.ypYu1g25aZF} == '2',1,0) + if(#{PKSwRZ8G4B6.CK0EHBbMaX1} == '1',1,0) + if(#{PKSwRZ8G4B6.wOdsKuJXsSd} == '3',1,0) + if(#{PKSwRZ8G4B6.kVsC2ou7Ujg} == '1',1,0) + if(#{PKSwRZ8G4B6.gcAwhuAbYqa} == '1',1,0) + if(#{PKSwRZ8G4B6.CBOEKMU0KvX} == '5',1,0))",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "analyticsType": "EVENT",
+        "id": "w7E0US5SSBM"
+      },
+      {
+        "code": "POC_PI_TRACKER_POSTTEST_SCORE_PERCENT",
+        "name": "POC - Tracker - Post-test score percentage",
+        "aggregationType": "AVERAGE",
+        "expression": "((if(#{PKSwRZ8G4B6.UgVFVyDJcKk} == '1',1,0) + if(#{PKSwRZ8G4B6.vDdzgEPBzt0} == '1',1,0) + if(#{PKSwRZ8G4B6.kQpda0s7ZBW} == '3',1,0) + if(#{PKSwRZ8G4B6.GnsHwu4wnXq} == '2',1,0) + if(#{PKSwRZ8G4B6.ypYu1g25aZF} == '2',1,0) + if(#{PKSwRZ8G4B6.CK0EHBbMaX1} == '1',1,0) + if(#{PKSwRZ8G4B6.wOdsKuJXsSd} == '3',1,0) + if(#{PKSwRZ8G4B6.kVsC2ou7Ujg} == '1',1,0) + if(#{PKSwRZ8G4B6.gcAwhuAbYqa} == '1',1,0) + if(#{PKSwRZ8G4B6.CBOEKMU0KvX} == '5',1,0))/10)*100",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "analyticsType": "EVENT",
+        "id": "Faepk24k5oz"
+      },
+      {
+        "code": "POC_PI_TRACKER_POSTTEST_COUNT",
+        "name": "POC - Tracker - Post-test submissions",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "analyticsType": "EVENT",
+        "id": "eFaQSjgPAqG"
+      },
+      {
+        "code": "POC_PI_TRACKER_PRETEST_MEAN_SCORE",
+        "name": "POC - Tracker - Pre-test mean score",
+        "aggregationType": "AVERAGE",
+        "expression": "(if(#{PKSwRZ8G4B6.AHuMaKKhez8} == '1',1,0) + if(#{PKSwRZ8G4B6.QmNzObupIn1} == '1',1,0) + if(#{PKSwRZ8G4B6.uqKtqWs55rj} == '3',1,0) + if(#{PKSwRZ8G4B6.Yu8CodahFMn} == '2',1,0) + if(#{PKSwRZ8G4B6.gXm3hAhJuL1} == '2',1,0) + if(#{PKSwRZ8G4B6.G203pdKy1Hq} == '1',1,0) + if(#{PKSwRZ8G4B6.GcxBUorY0ju} == '3',1,0) + if(#{PKSwRZ8G4B6.dUt8rh8V7YP} == '1',1,0) + if(#{PKSwRZ8G4B6.yTVOlcI4j7J} == '1',1,0) + if(#{PKSwRZ8G4B6.Ga2AQNKz3Wy} == '5',1,0))",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "analyticsType": "EVENT",
+        "id": "XsoTnbV7ZkL"
+      },
+      {
+        "code": "POC_PI_TRACKER_PRETEST_SCORE_PERCENT",
+        "name": "POC - Tracker - Pre-test score percentage",
+        "aggregationType": "AVERAGE",
+        "expression": "((if(#{PKSwRZ8G4B6.AHuMaKKhez8} == '1',1,0) + if(#{PKSwRZ8G4B6.QmNzObupIn1} == '1',1,0) + if(#{PKSwRZ8G4B6.uqKtqWs55rj} == '3',1,0) + if(#{PKSwRZ8G4B6.Yu8CodahFMn} == '2',1,0) + if(#{PKSwRZ8G4B6.gXm3hAhJuL1} == '2',1,0) + if(#{PKSwRZ8G4B6.G203pdKy1Hq} == '1',1,0) + if(#{PKSwRZ8G4B6.GcxBUorY0ju} == '3',1,0) + if(#{PKSwRZ8G4B6.dUt8rh8V7YP} == '1',1,0) + if(#{PKSwRZ8G4B6.yTVOlcI4j7J} == '1',1,0) + if(#{PKSwRZ8G4B6.Ga2AQNKz3Wy} == '5',1,0))/10)*100",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "analyticsType": "EVENT",
+        "id": "EzVaz4JrMTd"
+      },
+      {
+        "code": "POC_PI_TRACKER_PRETEST_COUNT",
+        "name": "POC - Tracker - Pre-test submissions",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "analyticsType": "EVENT",
+        "id": "RylWgYo6hMd"
+      },
+      {
+        "code": "POC_TRACKER_SCORE_IMPROVEMENT_SHARE",
+        "name": "POC - Tracker - Trainees with score improvement",
+        "aggregationType": "AVERAGE",
+        "expression": "if(A{igcOAbsY6fU} > 0,100,0)",
+        "filter": "d2:hasValue(A{igcOAbsY6fU})",
+        "analyticsType": "ENROLLMENT",
+        "id": "qxluYp4cZ7Z"
+      }
+    ]
+  },
+  "visualizations": {
+    "visualizations": [
+      {
+        "name": "POCUS - Training Outcomes - Mean score improvement",
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "--------"
+        },
+        "dataDimensionItems": [
+          {
+            "programIndicator": {
+              "id": "crSVZpdh1RL"
+            },
+            "dataDimensionItemType": "PROGRAM_INDICATOR"
+          }
+        ],
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "id": "OK7Oc8zflvl"
+      },
+      {
+        "name": "POCUS - Training Outcomes - Trainees with score improvement",
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "--------"
+        },
+        "dataDimensionItems": [
+          {
+            "programIndicator": {
+              "id": "qxluYp4cZ7Z"
+            },
+            "dataDimensionItemType": "PROGRAM_INDICATOR"
+          }
+        ],
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "id": "tRU1stBoC77"
+      }
+    ]
+  },
+  "dashboard": {
+    "name": "POCUS - Training Outcomes",
+    "sharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "--------"
+    },
+    "id": "ilVLcjxaQ2R",
+    "dashboardItems": [
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Pre-test submissions",
+          "id": "a7nkaO97lZw"
+        },
+        "x": 0,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "yeX5vZgyrwV"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Pre-test mean score",
+          "id": "wnka8otes5t"
+        },
+        "x": 12,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "wvPOhuYNSDE"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Pre-test score percentage",
+          "id": "VV94uzChIDS"
+        },
+        "x": 24,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "hCK4M3wfIKx"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Post-test submissions",
+          "id": "QfMRRDrTkpe"
+        },
+        "x": 36,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "jxi8FDD2Fws"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Post-test mean score",
+          "id": "dbOvXRAwD0v"
+        },
+        "x": 0,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "n1H5aii5QWU"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Post-test score percentage",
+          "id": "yU64NmT8xMl"
+        },
+        "x": 12,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "pQWNQghHtf7"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE evaluation count",
+          "id": "uVir0JLa3uo"
+        },
+        "x": 24,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "lBVp86OW6Jk"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE mean score",
+          "id": "lsbvqZ6E9IT"
+        },
+        "x": 36,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "cV9ZwOkMLZ9"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE score percentage",
+          "id": "SQZJjfeCKir"
+        },
+        "x": 0,
+        "y": 16,
+        "height": 8,
+        "width": 12,
+        "id": "RUMvrdfvbb1"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE pass rate",
+          "id": "ig1hjoBKvMo"
+        },
+        "x": 12,
+        "y": 16,
+        "height": 8,
+        "width": 12,
+        "id": "TJOk0dCU2kz"
+      },
+      {
+        "visualization": {
+          "name": "POCUS - Training Outcomes - Mean score improvement",
+          "id": "OK7Oc8zflvl"
+        },
+        "x": 24,
+        "y": 16,
+        "height": 8,
+        "width": 12,
+        "id": "bTNKcg0WCkw"
+      },
+      {
+        "visualization": {
+          "name": "POCUS - Training Outcomes - Trainees with score improvement",
+          "id": "tRU1stBoC77"
+        },
+        "x": 36,
+        "y": 16,
+        "height": 8,
+        "width": 12,
+        "id": "LAe1MJyIv2r"
+      }
+    ]
+  }
+}

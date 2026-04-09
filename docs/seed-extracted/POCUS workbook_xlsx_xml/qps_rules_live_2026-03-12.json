@@ -1,0 +1,76 @@
+{
+  "name": "POCUS - Quantitative Patient Survey",
+  "programRuleVariables": [
+    {
+      "name": "PRV_QP_PREV_NEED_CS",
+      "dataElement": {
+        "name": "POC - Patient: Previous condition: Needed cesarean section",
+        "id": "sjZBgRAdx06"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cLcW74EsW1p",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_PREV_OTHER_COMP",
+      "dataElement": {
+        "name": "POC - Patient: Previous condition: Other complication",
+        "id": "csB2iEj0LF5"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cBxNgedT73K",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_REF_FROM_FACILITY",
+      "dataElement": {
+        "name": "POC - Patient: Referred from another facility",
+        "id": "wQVGeYMLlDq"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cE5eTjTfNbQ",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_US_RESULT_TOLD",
+      "dataElement": {
+        "name": "POC - Patient: Ultrasound results told",
+        "id": "waV4vVj6IIg"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cANoBxcmcpx",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_WORRIED_HARM",
+      "dataElement": {
+        "name": "POC - Patient: Worried scan may harm baby",
+        "id": "JO0zC81s1is"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cplHgo42D6L",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_HAD_PRIOR_ULTRASOUND",
+      "dataElement": {
+        "name": "POC - Patient: Had ultrasound in previous pregnancies",
+        "id": "Ex5shgqYTqj"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cDTR2Jc5Jzl",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_QP_FIRST_PREGNANCY",
+      "dataElement": {
+        "name": "POC - Patient: First pregnancy",
+        "id": "vS19AKfhbNI"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cDq1Nvyne7Y",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    }
+  ],
+  "id": "fkKwvjpL9lL"
+}

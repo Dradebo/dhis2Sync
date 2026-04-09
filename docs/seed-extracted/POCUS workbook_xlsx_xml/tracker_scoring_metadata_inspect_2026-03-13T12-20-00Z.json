@@ -1,0 +1,1001 @@
+{
+  "program": {
+    "name": "POCUS Trainee Progress Tracker",
+    "programType": "WITH_REGISTRATION",
+    "id": "l2ID8Y8XC3M",
+    "programStages": [
+      {
+        "name": "POCUS - OSCE Evaluation",
+        "programStageDataElements": [
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Chooses correct preset",
+              "shortName": "Chooses correct preset",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "HI6eScfUW4E"
+            },
+            "sortOrder": 1
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Optimizes image depth",
+              "shortName": "Optimizes image depth",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "NN145Rb0kk6"
+            },
+            "sortOrder": 2
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Optimizes image gain",
+              "shortName": "Optimizes image gain",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "WuIorkr3xtI"
+            },
+            "sortOrder": 3
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Image optimization comments",
+              "shortName": "OSCE image comments",
+              "valueType": "LONG_TEXT",
+              "id": "NzLOtXN4CEu"
+            },
+            "sortOrder": 4
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Correctly performs Overview scan",
+              "shortName": "Correctly performs Overview scan",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "S4nOKkPO3gt"
+            },
+            "sortOrder": 5
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Accurately determines correct fetal number",
+              "shortName": "Accurately determines correct fetal number",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "nGK1h39c5pF"
+            },
+            "sortOrder": 6
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Overview scan/fetal number comments",
+              "shortName": "OSCE overview comments",
+              "valueType": "LONG_TEXT",
+              "id": "tQOIrxA8nzY"
+            },
+            "sortOrder": 7
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Obtains and identifies fetal head correctly",
+              "shortName": "Obtains and identifies fetal head correctly",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "KHzGaRgmgMf"
+            },
+            "sortOrder": 8
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Accurately interprets fetal presentation",
+              "shortName": "Accurately interprets fetal presentation",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "jBKNlDjFR5z"
+            },
+            "sortOrder": 9
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Fetal presentation comments",
+              "shortName": "OSCE presentation comments",
+              "valueType": "LONG_TEXT",
+              "id": "drAouJzreGf"
+            },
+            "sortOrder": 10
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Obtains image of fetal heart (centered on screen, zoomed in)",
+              "shortName": "Obtains image of fetal heart (centered on screen,",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "D1I6ylyJ7fm"
+            },
+            "sortOrder": 11
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Accurately measures FHR using M-mode",
+              "shortName": "Accurately measures FHR using M-mode",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "viVxP3PCaa1"
+            },
+            "sortOrder": 12
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Fetal heart rate comments",
+              "shortName": "OSCE FHR comments",
+              "valueType": "LONG_TEXT",
+              "id": "vF7knzHkPkU"
+            },
+            "sortOrder": 13
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Correctly locates and identifies placenta",
+              "shortName": "Correctly locates and identifies placenta",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "F7P1A9dIC93"
+            },
+            "sortOrder": 14
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Accurately determines presence/absence of placenta previa/low-lying placenta",
+              "shortName": "Accurately determines presence/absence of placenta",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "uR121g9mbss"
+            },
+            "sortOrder": 15
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Placental location comments",
+              "shortName": "OSCE placenta comments",
+              "valueType": "LONG_TEXT",
+              "id": "XaP4A2UDbUy"
+            },
+            "sortOrder": 16
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Correctly locates single deepest pocket with probe held vertically",
+              "shortName": "Correctly locates single deepest pocket with probe",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "G3URMq2VXBC"
+            },
+            "sortOrder": 17
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Accurately measures SDP without any obstructing structures",
+              "shortName": "Accurately measures SDP without any obstructing st",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "optionSet": {
+                "name": "Profeciency",
+                "options": [
+                  {
+                    "code": "2",
+                    "name": "Mastered",
+                    "id": "zC2oHNidiSa"
+                  },
+                  {
+                    "code": "1",
+                    "name": "Profecient",
+                    "id": "qfui97weTo8"
+                  },
+                  {
+                    "code": "0",
+                    "name": "Unsatisfactory",
+                    "id": "bzF1SJXkDH0"
+                  }
+                ],
+                "id": "A11QQzSN9MT"
+              },
+              "id": "v3aDWtmOelT"
+            },
+            "sortOrder": 18
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Amniotic fluid assessment comments",
+              "shortName": "OSCE fluid comments",
+              "valueType": "LONG_TEXT",
+              "id": "XQCBLscgLzj"
+            },
+            "sortOrder": 19
+          },
+          {
+            "dataElement": {
+              "name": "POC - OSCE - Final comments",
+              "shortName": "OSCE final comments",
+              "valueType": "LONG_TEXT",
+              "id": "hpQc8tCsx6Z"
+            },
+            "sortOrder": 20
+          }
+        ],
+        "id": "ZqHWdbIE9f5"
+      },
+      {
+        "name": "POCUS - Test",
+        "programStageDataElements": [
+          {
+            "dataElement": {
+              "name": "POC - Test - Is this the pre-test or post test?",
+              "shortName": "POC - Test - Is this the pre-test or post test?",
+              "formName": "Is this the pre-test or post test?",
+              "valueType": "TEXT",
+              "optionSet": {
+                "name": "POCUS - Pre/Post Test",
+                "options": [
+                  {
+                    "code": "Pre-test",
+                    "name": "Pre-test",
+                    "id": "DRIbCUqCHiY"
+                  },
+                  {
+                    "code": "Post test",
+                    "name": "Post test",
+                    "id": "M8CEjYSERQ6"
+                  }
+                ],
+                "id": "qTPidZzy8kz"
+              },
+              "id": "EdIWABOG6de"
+            },
+            "sortOrder": 1
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+              "shortName": "Pre-test Question 1",
+              "formName": "You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid? ",
+              "valueType": "TEXT",
+              "id": "AHuMaKKhez8"
+            },
+            "sortOrder": 2
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+              "shortName": "Pre-test Question 2",
+              "formName": "Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate? ",
+              "valueType": "TEXT",
+              "id": "QmNzObupIn1"
+            },
+            "sortOrder": 3
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+              "shortName": "Pre-test Question 3",
+              "formName": "A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa? ",
+              "valueType": "TEXT",
+              "id": "uqKtqWs55rj"
+            },
+            "sortOrder": 4
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+              "shortName": "Pre-test Question 4",
+              "formName": "A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+              "valueType": "TEXT",
+              "id": "Yu8CodahFMn"
+            },
+            "sortOrder": 5
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+              "shortName": "Pre-test Question 5",
+              "formName": "True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+              "valueType": "TEXT",
+              "id": "gXm3hAhJuL1"
+            },
+            "sortOrder": 6
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+              "shortName": "Pre-test Question 6",
+              "formName": "Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+              "valueType": "TEXT",
+              "id": "G203pdKy1Hq"
+            },
+            "sortOrder": 7
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q7. What best describes fetal presentation?",
+              "shortName": "Pre-test Question 7",
+              "formName": "What best describes fetal presentation? ",
+              "valueType": "TEXT",
+              "id": "GcxBUorY0ju"
+            },
+            "sortOrder": 8
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q8. What structure is visible in blue and red in the image below?",
+              "shortName": "Pre-test Question 8",
+              "formName": "What structure is visible in blue and red in the image below? ",
+              "valueType": "TEXT",
+              "id": "dUt8rh8V7YP"
+            },
+            "sortOrder": 9
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Q9. What best describes fetal lie?",
+              "shortName": "Pre-test Question 9",
+              "formName": "What best describes fetal lie?",
+              "valueType": "TEXT",
+              "id": "yTVOlcI4j7J"
+            },
+            "sortOrder": 10
+          },
+          {
+            "dataElement": {
+              "name": "POC - Pre-test Question 10",
+              "shortName": "Pre-test Question 10",
+              "valueType": "TEXT",
+              "id": "Ga2AQNKz3Wy"
+            },
+            "sortOrder": 11
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+              "shortName": "Post-test Question 1",
+              "formName": "You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid? ",
+              "valueType": "TEXT",
+              "id": "UgVFVyDJcKk"
+            },
+            "sortOrder": 12
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+              "shortName": "Post-test Question 2",
+              "formName": "Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate? ",
+              "valueType": "TEXT",
+              "id": "vDdzgEPBzt0"
+            },
+            "sortOrder": 13
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+              "shortName": "Post-test Question 3",
+              "formName": "A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa? ",
+              "valueType": "TEXT",
+              "id": "kQpda0s7ZBW"
+            },
+            "sortOrder": 14
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+              "shortName": "Post-test Question 4",
+              "formName": "A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+              "valueType": "TEXT",
+              "id": "GnsHwu4wnXq"
+            },
+            "sortOrder": 15
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+              "shortName": "Post-test Question 5",
+              "formName": "True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+              "valueType": "TEXT",
+              "id": "ypYu1g25aZF"
+            },
+            "sortOrder": 16
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+              "shortName": "Post-test Question 6",
+              "formName": "Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+              "valueType": "TEXT",
+              "id": "CK0EHBbMaX1"
+            },
+            "sortOrder": 17
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q7. What best describes fetal presentation?",
+              "shortName": "Post-test Question 7",
+              "formName": "What best describes fetal presentation? ",
+              "valueType": "TEXT",
+              "id": "wOdsKuJXsSd"
+            },
+            "sortOrder": 18
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q8. What structure is visible in blue and red in the image below?",
+              "shortName": "Post-test Question 8",
+              "formName": "What structure is visible in blue and red in the image below? ",
+              "valueType": "TEXT",
+              "id": "kVsC2ou7Ujg"
+            },
+            "sortOrder": 19
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q9. What best describes fetal lie?",
+              "shortName": "Post-test Question 9",
+              "formName": "What best describes fetal lie?",
+              "valueType": "TEXT",
+              "id": "gcAwhuAbYqa"
+            },
+            "sortOrder": 20
+          },
+          {
+            "dataElement": {
+              "name": "POC - Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?",
+              "shortName": "Post-test Question 10",
+              "formName": "What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)? ",
+              "valueType": "TEXT",
+              "id": "CBOEKMU0KvX"
+            },
+            "sortOrder": 21
+          }
+        ],
+        "id": "PKSwRZ8G4B6"
+      }
+    ]
+  },
+  "programIndicators": {
+    "programIndicators": [
+      {
+        "code": "POC_PI_TRACKER_OSCE_COUNT",
+        "name": "POC - Tracker - OSCE evaluation count",
+        "shortName": "POC OSCE count",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "MvqD37wwf64"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_MEAN_SCORE",
+        "name": "POC - Tracker - OSCE mean score",
+        "shortName": "POC OSCE mean score",
+        "aggregationType": "AVERAGE",
+        "expression": "(#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/13",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "hzjIJjzih0w"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_PASS_RATE",
+        "name": "POC - Tracker - OSCE pass rate",
+        "shortName": "POC OSCE pass %",
+        "aggregationType": "AVERAGE",
+        "expression": "if((((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss}))/26)*100 >= 70,100,0)",
+        "filter": "d2:hasValue(#{ZqHWdbIE9f5.HI6eScfUW4E})",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "qxinQdimDYM"
+      },
+      {
+        "code": "POC_PI_TRACKER_OSCE_SCORE_PERCENT",
+        "name": "POC - Tracker - OSCE score percentage",
+        "shortName": "POC OSCE score %",
+        "aggregationType": "AVERAGE",
+        "expression": "((#{ZqHWdbIE9f5.HI6eScfUW4E} + #{ZqHWdbIE9f5.NN145Rb0kk6} + #{ZqHWdbIE9f5.WuIorkr3xtI} + #{ZqHWdbIE9f5.KHzGaRgmgMf} + #{ZqHWdbIE9f5.nGK1h39c5pF} + #{ZqHWdbIE9f5.S4nOKkPO3gt} + #{ZqHWdbIE9f5.jBKNlDjFR5z} + #{ZqHWdbIE9f5.D1I6ylyJ7fm} + #{ZqHWdbIE9f5.viVxP3PCaa1} + #{ZqHWdbIE9f5.v3aDWtmOelT} + #{ZqHWdbIE9f5.G3URMq2VXBC} + #{ZqHWdbIE9f5.F7P1A9dIC93} + #{ZqHWdbIE9f5.uR121g9mbss})/26)*100",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "vMPEk6zlD1Z"
+      },
+      {
+        "code": "POC_PI_TRACKER_POSTTEST_MEAN_SCORE",
+        "name": "POC - Tracker - Post-test mean score",
+        "shortName": "POC post-test mean",
+        "aggregationType": "AVERAGE",
+        "expression": "(if(#{PKSwRZ8G4B6.UgVFVyDJcKk} == '1',1,0) + if(#{PKSwRZ8G4B6.vDdzgEPBzt0} == '1',1,0) + if(#{PKSwRZ8G4B6.kQpda0s7ZBW} == '3',1,0) + if(#{PKSwRZ8G4B6.GnsHwu4wnXq} == '2',1,0) + if(#{PKSwRZ8G4B6.ypYu1g25aZF} == '2',1,0) + if(#{PKSwRZ8G4B6.CK0EHBbMaX1} == '1',1,0) + if(#{PKSwRZ8G4B6.wOdsKuJXsSd} == '3',1,0) + if(#{PKSwRZ8G4B6.kVsC2ou7Ujg} == '1',1,0) + if(#{PKSwRZ8G4B6.gcAwhuAbYqa} == '1',1,0) + if(#{PKSwRZ8G4B6.CBOEKMU0KvX} == '5',1,0))",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "w7E0US5SSBM"
+      },
+      {
+        "code": "POC_PI_TRACKER_POSTTEST_SCORE_PERCENT",
+        "name": "POC - Tracker - Post-test score percentage",
+        "shortName": "POC post-test %",
+        "aggregationType": "AVERAGE",
+        "expression": "((if(#{PKSwRZ8G4B6.UgVFVyDJcKk} == '1',1,0) + if(#{PKSwRZ8G4B6.vDdzgEPBzt0} == '1',1,0) + if(#{PKSwRZ8G4B6.kQpda0s7ZBW} == '3',1,0) + if(#{PKSwRZ8G4B6.GnsHwu4wnXq} == '2',1,0) + if(#{PKSwRZ8G4B6.ypYu1g25aZF} == '2',1,0) + if(#{PKSwRZ8G4B6.CK0EHBbMaX1} == '1',1,0) + if(#{PKSwRZ8G4B6.wOdsKuJXsSd} == '3',1,0) + if(#{PKSwRZ8G4B6.kVsC2ou7Ujg} == '1',1,0) + if(#{PKSwRZ8G4B6.gcAwhuAbYqa} == '1',1,0) + if(#{PKSwRZ8G4B6.CBOEKMU0KvX} == '5',1,0))/10)*100",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "Faepk24k5oz"
+      },
+      {
+        "code": "POC_PI_TRACKER_POSTTEST_COUNT",
+        "name": "POC - Tracker - Post-test submissions",
+        "shortName": "POC post-test submissions",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Post test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "eFaQSjgPAqG"
+      },
+      {
+        "code": "POC_PI_TRACKER_PRETEST_MEAN_SCORE",
+        "name": "POC - Tracker - Pre-test mean score",
+        "shortName": "POC pre-test mean",
+        "aggregationType": "AVERAGE",
+        "expression": "(if(#{PKSwRZ8G4B6.AHuMaKKhez8} == '1',1,0) + if(#{PKSwRZ8G4B6.QmNzObupIn1} == '1',1,0) + if(#{PKSwRZ8G4B6.uqKtqWs55rj} == '3',1,0) + if(#{PKSwRZ8G4B6.Yu8CodahFMn} == '2',1,0) + if(#{PKSwRZ8G4B6.gXm3hAhJuL1} == '2',1,0) + if(#{PKSwRZ8G4B6.G203pdKy1Hq} == '1',1,0) + if(#{PKSwRZ8G4B6.GcxBUorY0ju} == '3',1,0) + if(#{PKSwRZ8G4B6.dUt8rh8V7YP} == '1',1,0) + if(#{PKSwRZ8G4B6.yTVOlcI4j7J} == '1',1,0) + if(#{PKSwRZ8G4B6.Ga2AQNKz3Wy} == '5',1,0))",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "XsoTnbV7ZkL"
+      },
+      {
+        "code": "POC_PI_TRACKER_PRETEST_SCORE_PERCENT",
+        "name": "POC - Tracker - Pre-test score percentage",
+        "shortName": "POC pre-test %",
+        "aggregationType": "AVERAGE",
+        "expression": "((if(#{PKSwRZ8G4B6.AHuMaKKhez8} == '1',1,0) + if(#{PKSwRZ8G4B6.QmNzObupIn1} == '1',1,0) + if(#{PKSwRZ8G4B6.uqKtqWs55rj} == '3',1,0) + if(#{PKSwRZ8G4B6.Yu8CodahFMn} == '2',1,0) + if(#{PKSwRZ8G4B6.gXm3hAhJuL1} == '2',1,0) + if(#{PKSwRZ8G4B6.G203pdKy1Hq} == '1',1,0) + if(#{PKSwRZ8G4B6.GcxBUorY0ju} == '3',1,0) + if(#{PKSwRZ8G4B6.dUt8rh8V7YP} == '1',1,0) + if(#{PKSwRZ8G4B6.yTVOlcI4j7J} == '1',1,0) + if(#{PKSwRZ8G4B6.Ga2AQNKz3Wy} == '5',1,0))/10)*100",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "EzVaz4JrMTd"
+      },
+      {
+        "code": "POC_PI_TRACKER_PRETEST_COUNT",
+        "name": "POC - Tracker - Pre-test submissions",
+        "shortName": "POC pre-test submissions",
+        "aggregationType": "COUNT",
+        "expression": "V{event_count}",
+        "filter": "d2:hasValue(#{PKSwRZ8G4B6.EdIWABOG6de}) && #{PKSwRZ8G4B6.EdIWABOG6de} == 'Pre-test'",
+        "displayInForm": true,
+        "analyticsType": "EVENT",
+        "id": "RylWgYo6hMd"
+      }
+    ]
+  },
+  "programRules": {
+    "programRules": [
+      {
+        "name": "Tracker Test Hide post-test block when pre-test selected",
+        "programRuleActions": [
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+              "id": "CK0EHBbMaX1"
+            },
+            "id": "KOv7MWyzEZ7"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+              "id": "GnsHwu4wnXq"
+            },
+            "id": "HUIkZK8nLlj"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q9. What best describes fetal lie?",
+              "id": "gcAwhuAbYqa"
+            },
+            "id": "ZfkE8K2dbjF"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+              "id": "ypYu1g25aZF"
+            },
+            "id": "foWeA25oKEH"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?",
+              "id": "CBOEKMU0KvX"
+            },
+            "id": "mBIKy3OYjKu"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q8. What structure is visible in blue and red in the image below?",
+              "id": "kVsC2ou7Ujg"
+            },
+            "id": "kY3gTHcY0zY"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q7. What best describes fetal presentation?",
+              "id": "wOdsKuJXsSd"
+            },
+            "id": "ni1sephemKC"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+              "id": "vDdzgEPBzt0"
+            },
+            "id": "bEzjeokZY0j"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+              "id": "kQpda0s7ZBW"
+            },
+            "id": "KB2xjvxSxSa"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+              "id": "UgVFVyDJcKk"
+            },
+            "id": "rmPpZ2sLyme"
+          }
+        ],
+        "condition": "#{PRV_TEST_TYPE} == 'Pre-test'",
+        "id": "Hu5VSbIY6lH"
+      },
+      {
+        "name": "Tracker Test Hide pre-test block when post test selected",
+        "programRuleActions": [
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q7. What best describes fetal presentation?",
+              "id": "GcxBUorY0ju"
+            },
+            "id": "SjpMaUANSuN"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+              "id": "QmNzObupIn1"
+            },
+            "id": "RDLniiyTGfz"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+              "id": "G203pdKy1Hq"
+            },
+            "id": "lnyJfVYUsJw"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q9. What best describes fetal lie?",
+              "id": "yTVOlcI4j7J"
+            },
+            "id": "OdOAqawSQwH"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q8. What structure is visible in blue and red in the image below?",
+              "id": "dUt8rh8V7YP"
+            },
+            "id": "D5Hotb1BKPa"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+              "id": "Yu8CodahFMn"
+            },
+            "id": "dmHCIb02SqU"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Question 10",
+              "id": "Ga2AQNKz3Wy"
+            },
+            "id": "QD15SdZTjoM"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+              "id": "AHuMaKKhez8"
+            },
+            "id": "vVcK1IIQoJ2"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+              "id": "uqKtqWs55rj"
+            },
+            "id": "wGaSDHRlO8A"
+          },
+          {
+            "programRuleActionType": "HIDEFIELD",
+            "dataElement": {
+              "name": "POC - Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+              "id": "gXm3hAhJuL1"
+            },
+            "id": "MtV2IQOsqOm"
+          }
+        ],
+        "condition": "#{PRV_TEST_TYPE} == 'Post test'",
+        "id": "VJTpOxCx83a"
+      }
+    ]
+  },
+  "programRuleVariables": {
+    "programRuleVariables": [
+      {
+        "name": "PRV_TEST_TYPE",
+        "dataElement": {
+          "name": "POC - Test - Is this the pre-test or post test?",
+          "id": "EdIWABOG6de"
+        },
+        "id": "bCRb5KR5ZSs"
+      }
+    ]
+  }
+}

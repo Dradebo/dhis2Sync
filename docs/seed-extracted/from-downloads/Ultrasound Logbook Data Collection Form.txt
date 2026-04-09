@@ -1,0 +1,154 @@
+Basic Obstetric Ultrasound for Midwives: Chart Abstraction Tool for
+Ultrasound Logbook
+Complete one form for the post-intervention period only.
+Date: ___________ Reviewer Name:_______________________________
+Review period (circle one):    pre-intervention        post-intervention
+Review period dates (day/month/year):   from ___________________ to ___________________
+Regarding the review period:
+How many total ultrasound scans were performed over the entire period? _______ scans
+How many of these were performed in antenatal clinic?  _______ scans
+How many of these were performed on the maternity ward? _______ scans
+For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding? ______referrals
+Of those referrals:
+How many referrals were to a specialist physician at his/her clinic? _____ referrals
+How many referrals were made to the hospital?  _____ referrals
+How many referrals were made for the patient to receive additional imaging?
+_____ referrals
+How many planned (scheduled) cesareans were performed due to an ultrasound scan finding?   ___________ cesareans
+How many emergent cesareans were performed due to an ultrasound scan finding?       ___________ cesareans
+How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?  ___________ cesareans
+How many total complications were detected with ultrasound over this time period? (complete table below):
+Complication found on ultrasound
+Total (#) all sites
+Management (write numbers beside each)
+Fetal mal-presentation
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+<w:tcPr><w:tcW w:w="840" w:type="dxa" /><w:vMerge /><w:tcMar><w:left w:w="105" w:type="dxa" /><w:right w:w="105" w:type="dxa" /></w:tcMar><w:vAlign w:val="top" /></w:tcPr><w:p w14:paraId="6BE0E087" /></w:tc><w:tc><w:tcPr><w:tcW w:w="1275" w:type="dxa" /><w:tcMar><w:left w:w="105" w:type="dxa" /><w:right w:w="105" w:type="dxa" /></w:tcMar><w:vAlign w:val="top" /></w:tcPr><w:p w:rsidR="1A290F49" w:rsidP="0774BEC2" w:rsidRDefault="1A290F49" w14:paraId="474D14DB" w14:textId="5E480F4E"><w:pPr><w:pStyle w:val="Normal" /><w:bidi w:val="0" /><w:rPr><w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:eastAsia="Aptos" w:cs="Aptos" /><w:b w:val="0" /><w:bCs w:val="0" /><w:i w:val="0" /><w:iCs w:val="0" /><w:caps w:val="0" /><w:smallCaps w:val="0" /><w:color w:val="000000" w:themeColor="text1" w:themeTint="FF" w:themeShade="FF" /><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr></w:pPr><w:r w:rsidRPr="0774BEC2" w:rsidR="1A290F49"><w:rPr><w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:eastAsia="Aptos" w:cs="Aptos" /><w:b w:val="0" /><w:bCs w:val="0" /><w:i w:val="0" /><w:iCs w:val="0" /><w:caps w:val="0" /><w:smallCaps w:val="0" /><w:color w:val="000000" w:themeColor="text1" w:themeTint="FF" w:themeShade="FF" /><w:sz w:val="24" /><w:szCs w:val="24" /></w:rPr><w:t>Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+Placental previa
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+Low-lying placenta
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+Multiple gestations
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+Abnormal amniotic fluid volume
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+Abnormal fetal heart rate
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates
+Location: ANC
+Total (#): _____
+____referral to specialist physician at clinic
+____referral to hospital
+____referral for additional imaging
+____planned cesarean
+____other
+Location:
+MW
+Total (#):
+_____
+____referral to specialist physician at clinic            ____referral for additional imaging
+____planned cesarean
+____emergent cesarean
+____other
+ANC
+MW
+Fetal Mal presentation
+Placental previa
+Low-lying placenta
+Multiple gestations
+Abnormal amniotic fluid volume
+Abnormal fetal heart rate
+Fetal Mal presentation
+Placental previa
+Low-lying placenta
+Multiple gestations
+Abnormal amniotic fluid volume
+Abnormal fetal heart rate
+Referral to specialist physician at clinic
+Referral for additional imaging
+Planned cesarean
+Emergent cesarean
+Other

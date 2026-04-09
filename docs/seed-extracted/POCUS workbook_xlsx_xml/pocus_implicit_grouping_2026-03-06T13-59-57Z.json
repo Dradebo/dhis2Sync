@@ -1,0 +1,2936 @@
+{
+  "timestamp_utc": "2026-03-06T13-59-57Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "prefix": "POCUS",
+  "stages": [
+    {
+      "ownerType": "stage",
+      "programId": "vIlDkm2XZ47",
+      "programName": "POCUS - Course Assessment",
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POCUS - Course Assessment",
+      "formId": "uqS5woWHHXe",
+      "dataElementCount": 12,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 12,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "kRroHkwRffs",
+            "deName": "POCUS - Course Assessment Question 1",
+            "parentLabel": "se Assessment Question 1",
+            "subLabel": "C o u r"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "kRroHkwRffs",
+          "deName": "POCUS - Course Assessment Question 1",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 1",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "Nmo0PLbBXhl",
+          "deName": "POCUS - Course Assessment Question 2",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 2",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "n2M6fZwbTRW",
+          "deName": "POCUS - Course Assessment Question 3",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 3",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "PH6ADpcukNw",
+          "deName": "POCUS - Course Assessment Question 4",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 4",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "h76RXkPwezP",
+          "deName": "POCUS - Course Assessment Question 5",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 5",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "YPdgusvbDuF",
+          "deName": "POCUS - Course Assessment Question 6",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 6",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "F8Bq0Oq2Oc1",
+          "deName": "POCUS - Course Assessment Question 7",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 7",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "JjQUjA2e3lB",
+          "deName": "POCUS - Course Assessment Question 8",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 8",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "DqKjZpcHX8z",
+          "deName": "POCUS - Course Assessment Question 9",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 9",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "VUCeNwCVNvT",
+          "deName": "POCUS - Course Assessment Question 10",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 10",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "d1o8Qkv0m8B",
+          "deName": "POCUS - Course Assessment Question 11",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 11",
+          "subLabel": "C o u r"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "dpa3ZbBK9Ke",
+          "deName": "POCUS - Course Assessment Question 12",
+          "groupKey": "",
+          "parentLabel": "se Assessment Question 12",
+          "subLabel": "C o u r"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "sRT2req8SUi",
+      "programName": "POCUS - Individual Patient Data Collection Form",
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POCUS - Individual Patient Data Collection Form",
+      "formId": "i0YZ6nO0lVd",
+      "dataElementCount": 48,
+      "groupSummary": [
+        {
+          "groupKey": "1",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "HwHsXzALoY2",
+            "deName": "POCUS - IPDCF - 1. Patient age",
+            "parentLabel": "ent age",
+            "subLabel": "P a t i"
+          }
+        },
+        {
+          "groupKey": "2a",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "rFM7wki3kU9",
+            "deName": "POCUS - IPDCF - 2a. Previous pregnancies",
+            "parentLabel": "ous pregnancies",
+            "subLabel": "P r e vi"
+          }
+        },
+        {
+          "groupKey": "2b",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "boEOdK3qNCp",
+            "deName": "POCUS - IPDCF - 2b. Living children",
+            "parentLabel": "children",
+            "subLabel": "L ivi n g"
+          }
+        },
+        {
+          "groupKey": "2c",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "YbQFwMNP4t5",
+            "deName": "POCUS - IPDCF - 2c. Miscarriages",
+            "parentLabel": "arriages",
+            "subLabel": "M i s c"
+          }
+        },
+        {
+          "groupKey": "2d",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "lUjMglhUbUo",
+            "deName": "POCUS - IPDCF - 2d. Preterm deliveries",
+            "parentLabel": "erm deliveries",
+            "subLabel": "P r e t"
+          }
+        },
+        {
+          "groupKey": "2e",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "PM4wENr5Y0B",
+            "deName": "POCUS - IPDCF - 2e. Vaginal deliveries",
+            "parentLabel": "nal deliveries",
+            "subLabel": "V a g i"
+          }
+        },
+        {
+          "groupKey": "2f",
+          "count": 5,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "yQhkPguZUHa",
+            "deName": "POCUS - IPDCF - 2f. Cesarean deliveries",
+            "parentLabel": "rean deliveries",
+            "subLabel": "C e s a"
+          }
+        },
+        {
+          "groupKey": "2g",
+          "count": 9,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "oGdGYjTKhcm",
+            "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Gestational diabetes",
+            "parentLabel": "itions during pregnancy",
+            "subLabel": "C o n d Gestational diabetes"
+          }
+        },
+        {
+          "groupKey": "3",
+          "count": 6,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "RqrsstrADH8",
+            "deName": "POCUS - IPDCF - 3. Other medical history - Chronic hypertension (not pregnancy-associated)",
+            "parentLabel": "r medical history",
+            "subLabel": "O t h e Chronic hypertension (not pregnancy-associated)"
+          }
+        },
+        {
+          "groupKey": "4",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "XcisSPcGyIw",
+            "deName": "POCUS - IPDCF - 4. Prenatal visits",
+            "parentLabel": "atal visits",
+            "subLabel": "P r e n"
+          }
+        },
+        {
+          "groupKey": "5a",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "rROr1Y9FMBj",
+            "deName": "POCUS - IPDCF - 5a. Gestational diabetes",
+            "parentLabel": "ational diabetes",
+            "subLabel": "G e s t"
+          }
+        },
+        {
+          "groupKey": "5b",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "zbQdVH7ehpG",
+            "deName": "POCUS - IPDCF - 5b. Gestational hypertension",
+            "parentLabel": "ational hypertension",
+            "subLabel": "G e s t"
+          }
+        },
+        {
+          "groupKey": "5c",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "teUog6D2sLF",
+            "deName": "POCUS - IPDCF - 5c. Preeclampsia (or eclampsia)",
+            "parentLabel": "clampsia (or eclampsia)",
+            "subLabel": "P r e e"
+          }
+        },
+        {
+          "groupKey": "5d",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "vRLML4tslWe",
+            "deName": "POCUS - IPDCF - 5d. Blood clot (leg or lung)",
+            "parentLabel": "d clot (leg or lung)",
+            "subLabel": "B l o o"
+          }
+        },
+        {
+          "groupKey": "5e",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "sLbVyZKEkTZ",
+            "deName": "POCUS - IPDCF - 5e. Placenta previa",
+            "parentLabel": "enta previa",
+            "subLabel": "P l a c"
+          }
+        },
+        {
+          "groupKey": "5f",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "DxwV3pPbawu",
+            "deName": "POCUS - IPDCF - 5f. Placental abruption",
+            "parentLabel": "ental abruption",
+            "subLabel": "P l a c"
+          }
+        },
+        {
+          "groupKey": "5g",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "WszJZLXrSXj",
+            "deName": "POCUS - IPDCF - 5g. Other",
+            "parentLabel": "r",
+            "subLabel": "O t h e"
+          }
+        },
+        {
+          "groupKey": "6",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "FW2tez1sZIT",
+            "deName": "POCUS - IPDCF - 6. Delivery gestational age",
+            "parentLabel": "ery gestational age",
+            "subLabel": "D e l iv"
+          }
+        },
+        {
+          "groupKey": "7",
+          "count": 4,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "U3sQtkriN9m",
+            "deName": "POCUS - IPDCF - 7. Mode of delivery - spontaneous vaginal",
+            "parentLabel": "of delivery",
+            "subLabel": "M o d e spontaneous vaginal"
+          }
+        },
+        {
+          "groupKey": "8a",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "TVZjKFfvYeP",
+            "deName": "POCUS - IPDCF - 8a. Delivery complications - post-partum hemorrhage",
+            "parentLabel": "ery complications",
+            "subLabel": "D e l iv post-partum hemorrhage"
+          }
+        },
+        {
+          "groupKey": "8b",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "UmV4wxeowN1",
+            "deName": "POCUS - IPDCF - 8b. Delivery complications - need for emergent cesarean (for any reason)",
+            "parentLabel": "ery complications",
+            "subLabel": "D e l iv need for emergent cesarean (for any reason)"
+          }
+        },
+        {
+          "groupKey": "8c",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "ALX9YJi8Bmt",
+            "deName": "POCUS - IPDCF - 8c. Delivery complications - need for baby to be transferred to neonatal intensive care unit (NICU)",
+            "parentLabel": "ery complications",
+            "subLabel": "D e l iv need for baby to be transferred to neonatal intensive care unit (NICU)"
+          }
+        },
+        {
+          "groupKey": "9a",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "qbduZoODxGZ",
+            "deName": "POCUS - IPDCF - 9a. Number of ultrasound scans",
+            "parentLabel": "er of ultrasound scans",
+            "subLabel": "N u m b"
+          }
+        },
+        {
+          "groupKey": "9b",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "ZJnwwVtlPCz",
+            "deName": "POCUS - IPDCF - 9b. Gestational age of the first ultrasound",
+            "parentLabel": "ational age of the first ultrasound",
+            "subLabel": "G e s t"
+          }
+        },
+        {
+          "groupKey": "9d",
+          "count": 2,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "chQmdIdv8DD",
+            "deName": "POCUS - IPDCF - 9d.i) Complication result - emergent cesarean",
+            "parentLabel": "plication result",
+            "subLabel": "i C o m emergent cesarean"
+          }
+        },
+        {
+          "groupKey": "ungrouped",
+          "count": 2,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "ba7lCMCocNt",
+            "deName": "POCUS - IPDCF - Patient study number",
+            "parentLabel": "ent study number",
+            "subLabel": "P a t i"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "ba7lCMCocNt",
+          "deName": "POCUS - IPDCF - Patient study number",
+          "groupKey": "",
+          "parentLabel": "ent study number",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "HwHsXzALoY2",
+          "deName": "POCUS - IPDCF - 1. Patient age",
+          "groupKey": "1",
+          "parentLabel": "ent age",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "bkmyj9gBH7v",
+          "deName": "POCUS - IPDCF - Reviewer name",
+          "groupKey": "",
+          "parentLabel": "wer name",
+          "subLabel": "R e vi e"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "rFM7wki3kU9",
+          "deName": "POCUS - IPDCF - 2a. Previous pregnancies",
+          "groupKey": "2a",
+          "parentLabel": "ous pregnancies",
+          "subLabel": "P r e vi"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "boEOdK3qNCp",
+          "deName": "POCUS - IPDCF - 2b. Living children",
+          "groupKey": "2b",
+          "parentLabel": "children",
+          "subLabel": "L ivi n g"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "YbQFwMNP4t5",
+          "deName": "POCUS - IPDCF - 2c. Miscarriages",
+          "groupKey": "2c",
+          "parentLabel": "arriages",
+          "subLabel": "M i s c"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "lUjMglhUbUo",
+          "deName": "POCUS - IPDCF - 2d. Preterm deliveries",
+          "groupKey": "2d",
+          "parentLabel": "erm deliveries",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "PM4wENr5Y0B",
+          "deName": "POCUS - IPDCF - 2e. Vaginal deliveries",
+          "groupKey": "2e",
+          "parentLabel": "nal deliveries",
+          "subLabel": "V a g i"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "yQhkPguZUHa",
+          "deName": "POCUS - IPDCF - 2f. Cesarean deliveries",
+          "groupKey": "2f",
+          "parentLabel": "rean deliveries",
+          "subLabel": "C e s a"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "mRV4zDFtfBY",
+          "deName": "POCUS - IPDCF - 2f. i) Cesarean deliveries - planned",
+          "groupKey": "2f",
+          "parentLabel": "arean deliveries",
+          "subLabel": "i C e s planned"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "YFr8WuCBsB6",
+          "deName": "POCUS - IPDCF - 2f. i) a) Cesarean deliveries - planned - narrative",
+          "groupKey": "2f",
+          "parentLabel": "sarean deliveries",
+          "subLabel": "i a C e planned - narrative"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "bRU1bVg4w3m",
+          "deName": "POCUS - IPDCF - 2f. ii) Cesarean deliveries - emergent",
+          "groupKey": "2f",
+          "parentLabel": "arean deliveries",
+          "subLabel": "ii C e s emergent"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "ikeL7RSuIV3",
+          "deName": "POCUS - IPDCF - 2f. ii) a) Cesarean deliveries - emergent - narrative",
+          "groupKey": "2f",
+          "parentLabel": "sarean deliveries",
+          "subLabel": "ii a C e emergent - narrative"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "oGdGYjTKhcm",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Gestational diabetes",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Gestational diabetes"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "XuV7SYXKOyx",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Gestational hypertension",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Gestational hypertension"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "SHxIwQM5eap",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Preeclampsia (or eclampsia)",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Preeclampsia (or eclampsia)"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "kbE2VJDkBXI",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Blood clot (leg or lung)",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Blood clot (leg or lung)"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "zvnVT4YUDNT",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Placenta previa",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Placenta previa"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "n3auIolZ4JU",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Placental abruption",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Placental abruption"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "BdcJbbRPbVH",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Post-partum hemorrhage",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Post-partum hemorrhage"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "c6wP3d5MkKe",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Newborn baby required transfer to neonatal intensive care unit (NICU)",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Newborn baby required transfer to neonatal intensive care unit (NICU)"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "yjQ2ogIyitx",
+          "deName": "POCUS - IPDCF - 2g. Conditions during pregnancy - Other complications of past pregnancy",
+          "groupKey": "2g",
+          "parentLabel": "itions during pregnancy",
+          "subLabel": "C o n d Other complications of past pregnancy"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "RqrsstrADH8",
+          "deName": "POCUS - IPDCF - 3. Other medical history - Chronic hypertension (not pregnancy-associated)",
+          "groupKey": "3",
+          "parentLabel": "r medical history",
+          "subLabel": "O t h e Chronic hypertension (not pregnancy-associated)"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "qmQ5s3rTka3",
+          "deName": "POCUS - IPDCF - 3. Other medical history - Diabetes (not pregnancy-associated)",
+          "groupKey": "3",
+          "parentLabel": "r medical history",
+          "subLabel": "O t h e Diabetes (not pregnancy-associated)"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "zbccKoIO2YO",
+          "deName": "POCUS - IPDCF - 3. Other medical history - Tobacco use",
+          "groupKey": "3",
+          "parentLabel": "r medical history",
+          "subLabel": "O t h e Tobacco use"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "b2ZTz4fNDb7",
+          "deName": "POCUS - IPDCF - 3. Other medical history - Alcohol use",
+          "groupKey": "3",
+          "parentLabel": "r medical history",
+          "subLabel": "O t h e Alcohol use"
+        },
+        {
+          "sortOrder": 27,
+          "deId": "XpQc4gy8JgO",
+          "deName": "POCUS - IPDCF - 3. Other medical history - Other recreational drug use",
+          "groupKey": "3",
+          "parentLabel": "r medical history",
+          "subLabel": "O t h e Other recreational drug use"
+        },
+        {
+          "sortOrder": 28,
+          "deId": "JYOQAyCuOAV",
+          "deName": "POCUS - IPDCF - 3. Other medical history - Other chronic medical condition",
+          "groupKey": "3",
+          "parentLabel": "r medical history",
+          "subLabel": "O t h e Other chronic medical condition"
+        },
+        {
+          "sortOrder": 29,
+          "deId": "XcisSPcGyIw",
+          "deName": "POCUS - IPDCF - 4. Prenatal visits",
+          "groupKey": "4",
+          "parentLabel": "atal visits",
+          "subLabel": "P r e n"
+        },
+        {
+          "sortOrder": 30,
+          "deId": "rROr1Y9FMBj",
+          "deName": "POCUS - IPDCF - 5a. Gestational diabetes",
+          "groupKey": "5a",
+          "parentLabel": "ational diabetes",
+          "subLabel": "G e s t"
+        },
+        {
+          "sortOrder": 31,
+          "deId": "zbQdVH7ehpG",
+          "deName": "POCUS - IPDCF - 5b. Gestational hypertension",
+          "groupKey": "5b",
+          "parentLabel": "ational hypertension",
+          "subLabel": "G e s t"
+        },
+        {
+          "sortOrder": 32,
+          "deId": "teUog6D2sLF",
+          "deName": "POCUS - IPDCF - 5c. Preeclampsia (or eclampsia)",
+          "groupKey": "5c",
+          "parentLabel": "clampsia (or eclampsia)",
+          "subLabel": "P r e e"
+        },
+        {
+          "sortOrder": 33,
+          "deId": "vRLML4tslWe",
+          "deName": "POCUS - IPDCF - 5d. Blood clot (leg or lung)",
+          "groupKey": "5d",
+          "parentLabel": "d clot (leg or lung)",
+          "subLabel": "B l o o"
+        },
+        {
+          "sortOrder": 34,
+          "deId": "sLbVyZKEkTZ",
+          "deName": "POCUS - IPDCF - 5e. Placenta previa",
+          "groupKey": "5e",
+          "parentLabel": "enta previa",
+          "subLabel": "P l a c"
+        },
+        {
+          "sortOrder": 35,
+          "deId": "DxwV3pPbawu",
+          "deName": "POCUS - IPDCF - 5f. Placental abruption",
+          "groupKey": "5f",
+          "parentLabel": "ental abruption",
+          "subLabel": "P l a c"
+        },
+        {
+          "sortOrder": 36,
+          "deId": "WszJZLXrSXj",
+          "deName": "POCUS - IPDCF - 5g. Other",
+          "groupKey": "5g",
+          "parentLabel": "r",
+          "subLabel": "O t h e"
+        },
+        {
+          "sortOrder": 37,
+          "deId": "FW2tez1sZIT",
+          "deName": "POCUS - IPDCF - 6. Delivery gestational age",
+          "groupKey": "6",
+          "parentLabel": "ery gestational age",
+          "subLabel": "D e l iv"
+        },
+        {
+          "sortOrder": 38,
+          "deId": "U3sQtkriN9m",
+          "deName": "POCUS - IPDCF - 7. Mode of delivery - spontaneous vaginal",
+          "groupKey": "7",
+          "parentLabel": "of delivery",
+          "subLabel": "M o d e spontaneous vaginal"
+        },
+        {
+          "sortOrder": 39,
+          "deId": "WEVaSX4NCgn",
+          "deName": "POCUS - IPDCF - 7. Mode of delivery - induced vaginal",
+          "groupKey": "7",
+          "parentLabel": "of delivery",
+          "subLabel": "M o d e induced vaginal"
+        },
+        {
+          "sortOrder": 40,
+          "deId": "NCShMZGHwdH",
+          "deName": "POCUS - IPDCF - 7. Mode of delivery - planned cesarean",
+          "groupKey": "7",
+          "parentLabel": "of delivery",
+          "subLabel": "M o d e planned cesarean"
+        },
+        {
+          "sortOrder": 41,
+          "deId": "LmPhd0drmHt",
+          "deName": "POCUS - IPDCF - 7. Mode of delivery - emergent cesarean",
+          "groupKey": "7",
+          "parentLabel": "of delivery",
+          "subLabel": "M o d e emergent cesarean"
+        },
+        {
+          "sortOrder": 42,
+          "deId": "TVZjKFfvYeP",
+          "deName": "POCUS - IPDCF - 8a. Delivery complications - post-partum hemorrhage",
+          "groupKey": "8a",
+          "parentLabel": "ery complications",
+          "subLabel": "D e l iv post-partum hemorrhage"
+        },
+        {
+          "sortOrder": 43,
+          "deId": "UmV4wxeowN1",
+          "deName": "POCUS - IPDCF - 8b. Delivery complications - need for emergent cesarean (for any reason)",
+          "groupKey": "8b",
+          "parentLabel": "ery complications",
+          "subLabel": "D e l iv need for emergent cesarean (for any reason)"
+        },
+        {
+          "sortOrder": 44,
+          "deId": "ALX9YJi8Bmt",
+          "deName": "POCUS - IPDCF - 8c. Delivery complications - need for baby to be transferred to neonatal intensive care unit (NICU)",
+          "groupKey": "8c",
+          "parentLabel": "ery complications",
+          "subLabel": "D e l iv need for baby to be transferred to neonatal intensive care unit (NICU)"
+        },
+        {
+          "sortOrder": 45,
+          "deId": "qbduZoODxGZ",
+          "deName": "POCUS - IPDCF - 9a. Number of ultrasound scans",
+          "groupKey": "9a",
+          "parentLabel": "er of ultrasound scans",
+          "subLabel": "N u m b"
+        },
+        {
+          "sortOrder": 46,
+          "deId": "ZJnwwVtlPCz",
+          "deName": "POCUS - IPDCF - 9b. Gestational age of the first ultrasound",
+          "groupKey": "9b",
+          "parentLabel": "ational age of the first ultrasound",
+          "subLabel": "G e s t"
+        },
+        {
+          "sortOrder": 47,
+          "deId": "chQmdIdv8DD",
+          "deName": "POCUS - IPDCF - 9d.i) Complication result - emergent cesarean",
+          "groupKey": "9d",
+          "parentLabel": "plication result",
+          "subLabel": "i C o m emergent cesarean"
+        },
+        {
+          "sortOrder": 48,
+          "deId": "y2ChfxvkPyS",
+          "deName": "POCUS - IPDCF - 9d.ii) Complication result - planned cesarean",
+          "groupKey": "9d",
+          "parentLabel": "plication result",
+          "subLabel": "ii C o m planned cesarean"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "ZAoGcrlSMJ8",
+      "programName": "POCUS - Qualitative Midwife Survey",
+      "stageId": "W59n2jjtC96",
+      "stageName": "POCUS - Qualitative Midwife Survey",
+      "formId": "uRIxNh34kd5",
+      "dataElementCount": 2,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 2,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "lIeqGN7ecnU",
+            "deName": "POCUS - QLMS - 1. Outcome Story",
+            "parentLabel": "1. Outcome Story",
+            "subLabel": "Q L M S"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "lIeqGN7ecnU",
+          "deName": "POCUS - QLMS - 1. Outcome Story",
+          "groupKey": "",
+          "parentLabel": "1. Outcome Story",
+          "subLabel": "Q L M S"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "p0A0SFcicat",
+          "deName": "POCUS - QLMS - 2. POCUS Experience",
+          "groupKey": "",
+          "parentLabel": "2. POCUS Experience",
+          "subLabel": "Q L M S"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "UbTzr1GOEvp",
+      "programName": "POCUS - Qualitative Patient Survey",
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POCUS - Qualitative Patient Survey",
+      "formId": "v2bOOZ2WfiL",
+      "dataElementCount": 6,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 6,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "SPPllZS2AqH",
+            "deName": "POCUS - QLPS - 1. First Ultrasound?",
+            "parentLabel": "1. First Ultrasound?",
+            "subLabel": "Q L P S"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "SPPllZS2AqH",
+          "deName": "POCUS - QLPS - 1. First Ultrasound?",
+          "groupKey": "",
+          "parentLabel": "1. First Ultrasound?",
+          "subLabel": "Q L P S"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "V3R4D4CeSgM",
+          "deName": "POCUS - QLPS - 1. i) Scan comparison",
+          "groupKey": "",
+          "parentLabel": "1. i) Scan comparison",
+          "subLabel": "Q L P S"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "wVrUTg4Xll9",
+          "deName": "POCUS - QLPS - 1. i) a) Scan comparison",
+          "groupKey": "",
+          "parentLabel": "1. i) a) Scan comparison",
+          "subLabel": "Q L P S"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "tpgWsxWsQ6l",
+          "deName": "POCUS - QLPS - 1. i) b) Scan preference",
+          "groupKey": "",
+          "parentLabel": "1. i) b) Scan preference",
+          "subLabel": "Q L P S"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "ILOhYICcIBH",
+          "deName": "POCUS - QLPS - 1. i) b) Scan preference narrative",
+          "groupKey": "",
+          "parentLabel": "1. i) b) Scan preference narrative",
+          "subLabel": "Q L P S"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "uD1qEUDuxUJ",
+          "deName": "POCUS - QLPS - 2. POCUS Experience",
+          "groupKey": "",
+          "parentLabel": "2. POCUS Experience",
+          "subLabel": "Q L P S"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "qd0vN0vV8G1",
+      "programName": "POCUS - Quantitative Midwife Survey",
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POCUS - Quantitative Midwife Survey",
+      "formId": "iAx3uBlZHss",
+      "dataElementCount": 44,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 44,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "j1YyeFRToD3",
+            "deName": "POCUS - Midwife: Years worked since graduating",
+            "parentLabel": "ife: Years worked since graduating",
+            "subLabel": "M i d w"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "j1YyeFRToD3",
+          "deName": "POCUS - Midwife: Years worked since graduating",
+          "groupKey": "",
+          "parentLabel": "ife: Years worked since graduating",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "S00wH4v9CVu",
+          "deName": "POCUS - Midwife: Years served as preceptor",
+          "groupKey": "",
+          "parentLabel": "ife: Years served as preceptor",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "z8quhHnVlH5",
+          "deName": "POCUS - Midwife: Ultrasound scans performed prior to training",
+          "groupKey": "",
+          "parentLabel": "ife: Ultrasound scans performed prior to training",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "jKxQpw5Cj7t",
+          "deName": "POCUS - Midwife: Time using POCUS (weeks)",
+          "groupKey": "",
+          "parentLabel": "ife: Time using POCUS (weeks)",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "ykMSX6R2akz",
+          "deName": "POCUS - Midwife: POCUS scans since initial training",
+          "groupKey": "",
+          "parentLabel": "ife: POCUS scans since initial training",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "lUsnyJGT4nm",
+          "deName": "POCUS - Midwife: Confidence: Turning device on/off",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Turning device on/off",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "JxtRC0JusvT",
+          "deName": "POCUS - Midwife: Confidence: Adjusting gain and depth",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Adjusting gain and depth",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "NbmthocPqcf",
+          "deName": "POCUS - Midwife: Confidence: Performing overview scan",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Performing overview scan",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "zM8QXfiJtMt",
+          "deName": "POCUS - Midwife: Confidence: Assessing fetal number",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Assessing fetal number",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "zhZf33s7iB3",
+          "deName": "POCUS - Midwife: Confidence: Assessing fetal position (cephalic, breech)",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Assessing fetal position (cephalic, breech)",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "ZVoxsEIBeYL",
+          "deName": "POCUS - Midwife: Confidence: Locating the placenta",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Locating the placenta",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "kmsWd0N7MZM",
+          "deName": "POCUS - Midwife: Confidence: Identifying a placenta that is at risk for being low-lying or previa",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Identifying a placenta that is at risk for being low-lying or previa",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "E3gmC12zk8D",
+          "deName": "POCUS - Midwife: Confidence: Assessing amniotic fluid volume using single deepest pocket method",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Assessing amniotic fluid volume using single deepest pocket method",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "Ol4jdFC7HaY",
+          "deName": "POCUS - Midwife: Confidence: Assessing fetal heart rate using M-mode",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Assessing fetal heart rate using M-mode",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "OkC3I332Thz",
+          "deName": "POCUS - Midwife: Confidence: Estimating 1st trimester gestational age using crown-rump length",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Estimating 1st trimester gestational age using crown-rump length",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "IX85xb9uCX6",
+          "deName": "POCUS - Midwife: Confidence: Sharing images with other providers",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Sharing images with other providers",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "q3IjyS8dlla",
+          "deName": "POCUS - Midwife: Confidence: Cleaning the probe after use",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Cleaning the probe after use",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "qnWBp9vhvjG",
+          "deName": "POCUS - Midwife: Confidence: Charging the probe after use",
+          "groupKey": "",
+          "parentLabel": "ife: Confidence: Charging the probe after use",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "BVvqcw1caJl",
+          "deName": "POCUS - Midwife: Time using POCUS (months)",
+          "groupKey": "",
+          "parentLabel": "ife: Time using POCUS (months)",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "SlfoyUw1AKK",
+          "deName": "POCUS - Midwife: POCUS changed management frequency",
+          "groupKey": "",
+          "parentLabel": "ife: POCUS changed management frequency",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "UU1DatgAJTn",
+          "deName": "POCUS - Midwife: Current POCUS use frequency",
+          "groupKey": "",
+          "parentLabel": "ife: Current POCUS use frequency",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "NFUiqLRWAb9",
+          "deName": "POCUS - Midwife: Finding frequency: Fetal distress",
+          "groupKey": "",
+          "parentLabel": "ife: Finding frequency: Fetal distress",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "uWLxmB8x8ls",
+          "deName": "POCUS - Midwife: Finding frequency: Malpresentation (breech or transverse lie)",
+          "groupKey": "",
+          "parentLabel": "ife: Finding frequency: Malpresentation (breech or transverse lie)",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "nP2YW5lt6je",
+          "deName": "POCUS - Midwife: Finding frequency: Low-lying placenta or previa",
+          "groupKey": "",
+          "parentLabel": "ife: Finding frequency: Low-lying placenta or previa",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "NbINrdTngQb",
+          "deName": "POCUS - Midwife: Finding frequency: Multiple gestation",
+          "groupKey": "",
+          "parentLabel": "ife: Finding frequency: Multiple gestation",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "KgiMpLuHV33",
+          "deName": "POCUS - Midwife: Finding frequency: Other abnormalities",
+          "groupKey": "",
+          "parentLabel": "ife: Finding frequency: Other abnormalities",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 27,
+          "deId": "grrO7grEuON",
+          "deName": "POCUS - Midwife: Barrier: Probe malfunction",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Probe malfunction",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 28,
+          "deId": "IWbcqYHc2ag",
+          "deName": "POCUS - Midwife: Barrier: Probe not charged",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Probe not charged",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 29,
+          "deId": "BDfYdJCiQxi",
+          "deName": "POCUS - Midwife: Barrier: Tablet malfunction",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Tablet malfunction",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 30,
+          "deId": "apn4AU0UOls",
+          "deName": "POCUS - Midwife: Barrier: Tablet not charged",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Tablet not charged",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 31,
+          "deId": "Rey3kWSNHbt",
+          "deName": "POCUS - Midwife: Barrier: Probe won\u2019t connect to tablet",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Probe won\u2019t connect to tablet",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 32,
+          "deId": "D2IXq0SLZxK",
+          "deName": "POCUS - Midwife: Barrier: Probe overheating",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Probe overheating",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 33,
+          "deId": "rzZFjTRZLuV",
+          "deName": "POCUS - Midwife: Barrier: Lack of internet to connect to Butterfly cloud",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Lack of internet to connect to Butterfly cloud",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 34,
+          "deId": "QkEuVH11Dgb",
+          "deName": "POCUS - Midwife: Barrier: Lack of electricity to charge probe or tablet",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Lack of electricity to charge probe or tablet",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 35,
+          "deId": "UDvtWagO3Rf",
+          "deName": "POCUS - Midwife: Barrier: Lack of gel",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Lack of gel",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 36,
+          "deId": "UacQQLk1nEM",
+          "deName": "POCUS - Midwife: Barrier: Probe missing",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Probe missing",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 37,
+          "deId": "IOyz6YqEaBy",
+          "deName": "POCUS - Midwife: Barrier: Tablet missing",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Tablet missing",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 38,
+          "deId": "RLsMTjUyvSl",
+          "deName": "POCUS - Midwife: Barrier: Charger missing",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Charger missing",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 39,
+          "deId": "bIUoBTssbYq",
+          "deName": "POCUS - Midwife: Barrier: Troubles with the Butterfly app:  won\u2019t open, can\u2019t login, no longer on tablet",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Troubles with the Butterfly app:  won\u2019t open, can\u2019t login, no longer on tablet",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 40,
+          "deId": "INOBiwOCsNi",
+          "deName": "POCUS - Midwife: Barrier: Don\u2019t know how to perform needed scan",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Don\u2019t know how to perform needed scan",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 41,
+          "deId": "EQoQcZzS7A5",
+          "deName": "POCUS - Midwife: Barrier: Don\u2019t know how to interpret images",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Don\u2019t know how to interpret images",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 42,
+          "deId": "rrssrDQ8KC0",
+          "deName": "POCUS - Midwife: Recommend POCUS to colleague",
+          "groupKey": "",
+          "parentLabel": "ife: Recommend POCUS to colleague",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 43,
+          "deId": "Ryi8GxT6GOP",
+          "deName": "POCUS - Midwife: Overall opinion of POCUS in practice",
+          "groupKey": "",
+          "parentLabel": "ife: Overall opinion of POCUS in practice",
+          "subLabel": "M i d w"
+        },
+        {
+          "sortOrder": 44,
+          "deId": "qM4RB87conb",
+          "deName": "POCUS - Midwife: Barrier: Other (description)",
+          "groupKey": "",
+          "parentLabel": "ife: Barrier: Other (description)",
+          "subLabel": "M i d w"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "fkKwvjpL9lL",
+      "programName": "POCUS - Quantitative Patient Survey",
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POCUS - Quantitative Patient Survey",
+      "formId": "SqSumwABrtB",
+      "dataElementCount": 52,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 52,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "mGahk4g2iHc",
+            "deName": "POCUS - Patient: Town or village",
+            "parentLabel": "ent: Town or village",
+            "subLabel": "P a t i"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "mGahk4g2iHc",
+          "deName": "POCUS - Patient: Town or village",
+          "groupKey": "",
+          "parentLabel": "ent: Town or village",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "uN9lssdFEMK",
+          "deName": "POCUS - Patient: Age (years)",
+          "groupKey": "",
+          "parentLabel": "ent: Age (years)",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "QH6s7aODUXU",
+          "deName": "POCUS - Patient: Education level",
+          "groupKey": "",
+          "parentLabel": "ent: Education level",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "wQVGeYMLlDq",
+          "deName": "POCUS - Patient: Referred from another facility",
+          "groupKey": "",
+          "parentLabel": "ent: Referred from another facility",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "uIMTxvPdj0W",
+          "deName": "POCUS - Patient: Referred from where",
+          "groupKey": "",
+          "parentLabel": "ent: Referred from where",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "N8CAAoSGEfv",
+          "deName": "POCUS - Patient: Outcome don't know",
+          "groupKey": "",
+          "parentLabel": "ent: Outcome don't know",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "QVtTnBXGi2i",
+          "deName": "POCUS - Patient: ANC visits this pregnancy",
+          "groupKey": "",
+          "parentLabel": "ent: ANC visits this pregnancy",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "VozSus0Qmgt",
+          "deName": "POCUS - Patient: Reason for prior ultrasound: Don't know",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound: Don't know",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "vS19AKfhbNI",
+          "deName": "POCUS - Patient: First pregnancy",
+          "groupKey": "",
+          "parentLabel": "ent: First pregnancy",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "OVZ0x7XHGu0",
+          "deName": "POCUS - Patient: Times pregnant previously",
+          "groupKey": "",
+          "parentLabel": "ent: Times pregnant previously",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "cYsIlqPfwPb",
+          "deName": "POCUS - Patient: Previous condition: Twins/multiple gestation",
+          "groupKey": "",
+          "parentLabel": "ent: Previous condition: Twins/multiple gestation",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "azfrN8VRjkz",
+          "deName": "POCUS - Patient: Previous condition: Breech delivery",
+          "groupKey": "",
+          "parentLabel": "ent: Previous condition: Breech delivery",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "a8CelKG5UyC",
+          "deName": "POCUS - Patient: Previous condition: Preterm delivery",
+          "groupKey": "",
+          "parentLabel": "ent: Previous condition: Preterm delivery",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 14,
+          "deId": "o5KAwVxjZKu",
+          "deName": "POCUS - Patient: Previous condition: Placenta problems",
+          "groupKey": "",
+          "parentLabel": "ent: Previous condition: Placenta problems",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 15,
+          "deId": "sjZBgRAdx06",
+          "deName": "POCUS - Patient: Previous condition: Needed cesarean section",
+          "groupKey": "",
+          "parentLabel": "ent: Previous condition: Needed cesarean section",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 16,
+          "deId": "EHw9d8qz6i6",
+          "deName": "POCUS - Patient: Reason for cesarean section",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for cesarean section",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 17,
+          "deId": "Wto8bU992P4",
+          "deName": "POCUS - Patient: Outcome count: Cesarean sections",
+          "groupKey": "",
+          "parentLabel": "ent: Outcome count: Cesarean sections",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 18,
+          "deId": "CGe8XCgExu7",
+          "deName": "POCUS - Patient: Outcome count: Miscarriage or stillbirth",
+          "groupKey": "",
+          "parentLabel": "ent: Outcome count: Miscarriage or stillbirth",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 19,
+          "deId": "bUMiYTxdXZl",
+          "deName": "POCUS - Patient: Outcome count: Preterm deliveries",
+          "groupKey": "",
+          "parentLabel": "ent: Outcome count: Preterm deliveries",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 20,
+          "deId": "D6miecvR9xd",
+          "deName": "POCUS - Patient: Outcome count: Term deliveries",
+          "groupKey": "",
+          "parentLabel": "ent: Outcome count: Term deliveries",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 21,
+          "deId": "Ex5shgqYTqj",
+          "deName": "POCUS - Patient: Had ultrasound in previous pregnancies",
+          "groupKey": "",
+          "parentLabel": "ent: Had ultrasound in previous pregnancies",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 22,
+          "deId": "EtZxnzJFZd8",
+          "deName": "POCUS - Patient: # pregnancies with ultrasound",
+          "groupKey": "",
+          "parentLabel": "ent: # pregnancies with ultrasound",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 23,
+          "deId": "DXZVtsim6k7",
+          "deName": "POCUS - Patient: Ultrasounds per pregnancy (avg)",
+          "groupKey": "",
+          "parentLabel": "ent: Ultrasounds per pregnancy (avg)",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 24,
+          "deId": "OnoQsW50KqU",
+          "deName": "POCUS - Patient: Reason for prior ultrasound: Dating",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound: Dating",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 25,
+          "deId": "wbSnK680AE5",
+          "deName": "POCUS - Patient: Reason for prior ultrasound: Fetal concern",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound: Fetal concern",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 26,
+          "deId": "T3pCvu44RYm",
+          "deName": "POCUS - Patient: Reason for prior ultrasound: Placental concern",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound: Placental concern",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 27,
+          "deId": "AsW0C97dMhj",
+          "deName": "POCUS - Patient: Reason for prior ultrasound: Labor complication",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound: Labor complication",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 28,
+          "deId": "F39LDdgu4Z9",
+          "deName": "POCUS - Patient: Reason for prior ultrasound: Other",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound: Other",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 29,
+          "deId": "fU8i7fuTY3P",
+          "deName": "POCUS - Patient: Other complication description",
+          "groupKey": "",
+          "parentLabel": "ent: Other complication description",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 30,
+          "deId": "tsXQVzWJvig",
+          "deName": "POCUS - Patient: Satisfaction with ultrasound today",
+          "groupKey": "",
+          "parentLabel": "ent: Satisfaction with ultrasound today",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 31,
+          "deId": "TkNnAJOLgUV",
+          "deName": "POCUS - Patient: Anxiety before scan",
+          "groupKey": "",
+          "parentLabel": "ent: Anxiety before scan",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 32,
+          "deId": "o0UXITZ8Wpd",
+          "deName": "POCUS - Patient: Anxiety during scan",
+          "groupKey": "",
+          "parentLabel": "ent: Anxiety during scan",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 33,
+          "deId": "sFLYNiY2RjF",
+          "deName": "POCUS - Patient: Scan made patient uncomfortable",
+          "groupKey": "",
+          "parentLabel": "ent: Scan made patient uncomfortable",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 34,
+          "deId": "JO0zC81s1is",
+          "deName": "POCUS - Patient: Worried scan may harm baby",
+          "groupKey": "",
+          "parentLabel": "ent: Worried scan may harm baby",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 35,
+          "deId": "a3z6SbidS0L",
+          "deName": "POCUS - Patient: Still worried after scan",
+          "groupKey": "",
+          "parentLabel": "ent: Still worried after scan",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 36,
+          "deId": "YDU9IGSw45c",
+          "deName": "POCUS - Patient: Able to see ultrasound screen",
+          "groupKey": "",
+          "parentLabel": "ent: Able to see ultrasound screen",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 37,
+          "deId": "lqgNATTnvTI",
+          "deName": "POCUS - Patient: Screen explained by midwife",
+          "groupKey": "",
+          "parentLabel": "ent: Screen explained by midwife",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 38,
+          "deId": "waV4vVj6IIg",
+          "deName": "POCUS - Patient: Ultrasound results told",
+          "groupKey": "",
+          "parentLabel": "ent: Ultrasound results told",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 39,
+          "deId": "MR4xYjkNTkk",
+          "deName": "POCUS - Patient: Concern described",
+          "groupKey": "",
+          "parentLabel": "ent: Concern described",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 40,
+          "deId": "pzZEOWfnjeN",
+          "deName": "POCUS - Patient: Confidence pregnancy healthy",
+          "groupKey": "",
+          "parentLabel": "ent: Confidence pregnancy healthy",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 41,
+          "deId": "TO3zUxztktZ",
+          "deName": "POCUS - Patient: Belief: improves safe delivery",
+          "groupKey": "",
+          "parentLabel": "ent: Belief: improves safe delivery",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 42,
+          "deId": "cfdJCKRNwYH",
+          "deName": "POCUS - Patient: Belief: improves healthy baby",
+          "groupKey": "",
+          "parentLabel": "ent: Belief: improves healthy baby",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 43,
+          "deId": "axQdnB0Tej1",
+          "deName": "POCUS - Patient: Care improved by today's scan",
+          "groupKey": "",
+          "parentLabel": "ent: Care improved by today's scan",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 44,
+          "deId": "Vjinc9cECxr",
+          "deName": "POCUS - Patient: Would return for future ultrasound",
+          "groupKey": "",
+          "parentLabel": "ent: Would return for future ultrasound",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 45,
+          "deId": "Mo2jOTUSJjc",
+          "deName": "POCUS - Patient: Recommend ultrasound to family/friends",
+          "groupKey": "",
+          "parentLabel": "ent: Recommend ultrasound to family/friends",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 46,
+          "deId": "Cfi212r3T10",
+          "deName": "POCUS - Patient: Satisfaction with care today",
+          "groupKey": "",
+          "parentLabel": "ent: Satisfaction with care today",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 47,
+          "deId": "uU0Y5FwAi5u",
+          "deName": "POCUS - Patient: Referral reason",
+          "groupKey": "",
+          "parentLabel": "ent: Referral reason",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 48,
+          "deId": "kjsOvqITJ5e",
+          "deName": "POCUS - Patient: Consent given",
+          "groupKey": "",
+          "parentLabel": "ent: Consent given",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 49,
+          "deId": "csB2iEj0LF5",
+          "deName": "POCUS - Patient: Previous condition: Other complication",
+          "groupKey": "",
+          "parentLabel": "ent: Previous condition: Other complication",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 50,
+          "deId": "X2ANqaniodo",
+          "deName": "POCUS - Patient: Reason for prior ultrasound - other description",
+          "groupKey": "",
+          "parentLabel": "ent: Reason for prior ultrasound",
+          "subLabel": "P a t i other description"
+        },
+        {
+          "sortOrder": 51,
+          "deId": "mtJ570YqKqH",
+          "deName": "POCUS - Patient: Gestation category",
+          "groupKey": "",
+          "parentLabel": "ent: Gestation category",
+          "subLabel": "P a t i"
+        },
+        {
+          "sortOrder": 52,
+          "deId": "YnPKamSG9S5",
+          "deName": "POCUS - Patient: Procedure explained before scan",
+          "groupKey": "",
+          "parentLabel": "ent: Procedure explained before scan",
+          "subLabel": "P a t i"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "POCUS - Pretest",
+      "formId": "FzoZ9yWlDNk",
+      "dataElementCount": 10,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 10,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "QmNzObupIn1",
+            "deName": "POCUS - Pre-test Question 2",
+            "parentLabel": "est Question 2",
+            "subLabel": "P r e t"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "QmNzObupIn1",
+          "deName": "POCUS - Pre-test Question 2",
+          "groupKey": "",
+          "parentLabel": "est Question 2",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "dUt8rh8V7YP",
+          "deName": "POCUS - Pre-test Question 8",
+          "groupKey": "",
+          "parentLabel": "est Question 8",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "AHuMaKKhez8",
+          "deName": "POCUS - Pre-test Question 1",
+          "groupKey": "",
+          "parentLabel": "est Question 1",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "Ga2AQNKz3Wy",
+          "deName": "POCUS - Pre-test Question 10",
+          "groupKey": "",
+          "parentLabel": "est Question 10",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "gXm3hAhJuL1",
+          "deName": "POCUS - Pre-test Question 5",
+          "groupKey": "",
+          "parentLabel": "est Question 5",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "GcxBUorY0ju",
+          "deName": "POCUS - Pre-test Question 7",
+          "groupKey": "",
+          "parentLabel": "est Question 7",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "Yu8CodahFMn",
+          "deName": "POCUS - Pre-test Question 4",
+          "groupKey": "",
+          "parentLabel": "est Question 4",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "G203pdKy1Hq",
+          "deName": "POCUS - Pre-test Question 6",
+          "groupKey": "",
+          "parentLabel": "est Question 6",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "uqKtqWs55rj",
+          "deName": "POCUS - Pre-test Question 3",
+          "groupKey": "",
+          "parentLabel": "est Question 3",
+          "subLabel": "P r e t"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "yTVOlcI4j7J",
+          "deName": "POCUS - Pre-test Question 9",
+          "groupKey": "",
+          "parentLabel": "est Question 9",
+          "subLabel": "P r e t"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "POCUS - OSCE Evaluation",
+      "formId": "yQkP5ABjk4U",
+      "dataElementCount": 13,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 13,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "HI6eScfUW4E",
+            "deName": "Chooses correct preset",
+            "parentLabel": "ses correct preset",
+            "subLabel": "C h o o"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "HI6eScfUW4E",
+          "deName": "Chooses correct preset",
+          "groupKey": "",
+          "parentLabel": "ses correct preset",
+          "subLabel": "C h o o"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "NN145Rb0kk6",
+          "deName": "Optimizes image depth",
+          "groupKey": "",
+          "parentLabel": "mizes image depth",
+          "subLabel": "O p t i"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "WuIorkr3xtI",
+          "deName": "Optimizes image gain",
+          "groupKey": "",
+          "parentLabel": "mizes image gain",
+          "subLabel": "O p t i"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "KHzGaRgmgMf",
+          "deName": "Obtains and identifies fetal head correctly",
+          "groupKey": "",
+          "parentLabel": "ins and identifies fetal head correctly",
+          "subLabel": "O b t a"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "nGK1h39c5pF",
+          "deName": "Accurately determines correct fetal number",
+          "groupKey": "",
+          "parentLabel": "rately determines correct fetal number",
+          "subLabel": "A c c u"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "S4nOKkPO3gt",
+          "deName": "Correctly performs Overview scan",
+          "groupKey": "",
+          "parentLabel": "ectly performs Overview scan",
+          "subLabel": "C o r r"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "jBKNlDjFR5z",
+          "deName": "Accurately interprets fetal presentation",
+          "groupKey": "",
+          "parentLabel": "rately interprets fetal presentation",
+          "subLabel": "A c c u"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "D1I6ylyJ7fm",
+          "deName": "Obtains image of fetal heart (centered on screen, zoomed in)",
+          "groupKey": "",
+          "parentLabel": "ins image of fetal heart (centered on screen, zoomed in)",
+          "subLabel": "O b t a"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "viVxP3PCaa1",
+          "deName": "Accurately measures FHR using M-mode",
+          "groupKey": "",
+          "parentLabel": "rately measures FHR using M-mode",
+          "subLabel": "A c c u"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "v3aDWtmOelT",
+          "deName": "Accurately measures SDP without any obstructing structures",
+          "groupKey": "",
+          "parentLabel": "rately measures SDP without any obstructing structures",
+          "subLabel": "A c c u"
+        },
+        {
+          "sortOrder": 11,
+          "deId": "G3URMq2VXBC",
+          "deName": "Correctly locates single deepest pocket with probe held vertically",
+          "groupKey": "",
+          "parentLabel": "ectly locates single deepest pocket with probe held vertically",
+          "subLabel": "C o r r"
+        },
+        {
+          "sortOrder": 12,
+          "deId": "F7P1A9dIC93",
+          "deName": "Correctly locates and identifies placenta",
+          "groupKey": "",
+          "parentLabel": "ectly locates and identifies placenta",
+          "subLabel": "C o r r"
+        },
+        {
+          "sortOrder": 13,
+          "deId": "uR121g9mbss",
+          "deName": "Accurately determines presence/absence of placenta previa/low-lying placenta",
+          "groupKey": "",
+          "parentLabel": "rately determines presence/absence of placenta previa/low-lying placenta",
+          "subLabel": "A c c u"
+        }
+      ]
+    },
+    {
+      "ownerType": "stage",
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "P6RW7ZCku9T",
+      "stageName": "POCUS - Post-test",
+      "formId": "VzJcI1oTn2W",
+      "dataElementCount": 10,
+      "groupSummary": [
+        {
+          "groupKey": "ungrouped",
+          "count": 10,
+          "categoryOptionComboCounts": [
+            0
+          ],
+          "example": {
+            "deId": "UgVFVyDJcKk",
+            "deName": "POCUS - Post-test Question 1",
+            "parentLabel": "test Question 1",
+            "subLabel": "P o s t"
+          }
+        }
+      ],
+      "items": [
+        {
+          "sortOrder": 1,
+          "deId": "UgVFVyDJcKk",
+          "deName": "POCUS - Post-test Question 1",
+          "groupKey": "",
+          "parentLabel": "test Question 1",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 2,
+          "deId": "GnsHwu4wnXq",
+          "deName": "POCUS - Post-test Question 4",
+          "groupKey": "",
+          "parentLabel": "test Question 4",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 3,
+          "deId": "ypYu1g25aZF",
+          "deName": "POCUS - Post-test Question 5",
+          "groupKey": "",
+          "parentLabel": "test Question 5",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 4,
+          "deId": "vDdzgEPBzt0",
+          "deName": "POCUS - Post-test Question 2",
+          "groupKey": "",
+          "parentLabel": "test Question 2",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 5,
+          "deId": "kQpda0s7ZBW",
+          "deName": "POCUS - Post-test Question 3",
+          "groupKey": "",
+          "parentLabel": "test Question 3",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 6,
+          "deId": "CK0EHBbMaX1",
+          "deName": "POCUS - Post-test Question 6",
+          "groupKey": "",
+          "parentLabel": "test Question 6",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 7,
+          "deId": "CBOEKMU0KvX",
+          "deName": "POCUS - Post-test Question 10",
+          "groupKey": "",
+          "parentLabel": "test Question 10",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 8,
+          "deId": "kVsC2ou7Ujg",
+          "deName": "POCUS - Post-test Question 8",
+          "groupKey": "",
+          "parentLabel": "test Question 8",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 9,
+          "deId": "gcAwhuAbYqa",
+          "deName": "POCUS - Post-test Question 9",
+          "groupKey": "",
+          "parentLabel": "test Question 9",
+          "subLabel": "P o s t"
+        },
+        {
+          "sortOrder": 10,
+          "deId": "wOdsKuJXsSd",
+          "deName": "POCUS - Post-test Question 7",
+          "groupKey": "",
+          "parentLabel": "test Question 7",
+          "subLabel": "P o s t"
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "ownerType": "dataset",
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POCUS - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "dataElementCount": 6,
+      "defaultCategoryOptionComboCount": 1,
+      "groupSummary": [
+        {
+          "groupKey": "1",
+          "count": 2,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "AMlXMmAfnW7",
+            "deName": "POCUS - MWLB - 1. Vaginal deliveries - preterm",
+            "parentLabel": "nal deliveries",
+            "subLabel": "V a g i preterm"
+          }
+        },
+        {
+          "groupKey": "2",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            6
+          ],
+          "example": {
+            "deId": "L8dC1ZxCqkt",
+            "deName": "POCUS - MWLB - 2. Reason for planned cesarean",
+            "parentLabel": "on for planned cesarean",
+            "subLabel": "R e a s"
+          }
+        },
+        {
+          "groupKey": "3",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            12
+          ],
+          "example": {
+            "deId": "Qt1gQGIBwdZ",
+            "deName": "POCUS - MWLB - 3. Reason for emergent cesarean",
+            "parentLabel": "on for emergent cesarean",
+            "subLabel": "R e a s"
+          }
+        },
+        {
+          "groupKey": "4",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "ZWzSFoybB5S",
+            "deName": "POCUS - MWLB - 4. post-partum hemorrhages",
+            "parentLabel": "partum hemorrhages",
+            "subLabel": "p o s t"
+          }
+        },
+        {
+          "groupKey": "5",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "MWoF3Rv4tJ7",
+            "deName": "POCUS - MWLB - 5. NICU admissions",
+            "parentLabel": "admissions",
+            "subLabel": "N I C U"
+          }
+        }
+      ],
+      "items": [
+        {
+          "deId": "AMlXMmAfnW7",
+          "deName": "POCUS - MWLB - 1. Vaginal deliveries - preterm",
+          "groupKey": "1",
+          "parentLabel": "nal deliveries",
+          "subLabel": "V a g i preterm",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "MWoF3Rv4tJ7",
+          "deName": "POCUS - MWLB - 5. NICU admissions",
+          "groupKey": "5",
+          "parentLabel": "admissions",
+          "subLabel": "N I C U",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "teJ972S0TMK",
+          "deName": "POCUS - MWLB - 1. Vaginal deliveries",
+          "groupKey": "1",
+          "parentLabel": "nal deliveries",
+          "subLabel": "V a g i",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "ZWzSFoybB5S",
+          "deName": "POCUS - MWLB - 4. post-partum hemorrhages",
+          "groupKey": "4",
+          "parentLabel": "partum hemorrhages",
+          "subLabel": "p o s t",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "Qt1gQGIBwdZ",
+          "deName": "POCUS - MWLB - 3. Reason for emergent cesarean",
+          "groupKey": "3",
+          "parentLabel": "on for emergent cesarean",
+          "subLabel": "R e a s",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "xHwqzby5aqn",
+              "name": ""
+            },
+            {
+              "id": "YRO20vnpAoy",
+              "name": ""
+            },
+            {
+              "id": "AtxUwayveg8",
+              "name": ""
+            },
+            {
+              "id": "ypzZEi8g6Nt",
+              "name": ""
+            },
+            {
+              "id": "ocPxYBF2qKC",
+              "name": ""
+            },
+            {
+              "id": "t0CYRpiifWZ",
+              "name": ""
+            },
+            {
+              "id": "UbPkQZ0IKsf",
+              "name": ""
+            },
+            {
+              "id": "qiGZ3eTvYTT",
+              "name": ""
+            },
+            {
+              "id": "PChCAxdDVYL",
+              "name": ""
+            },
+            {
+              "id": "FjG0ceMrEfy",
+              "name": ""
+            },
+            {
+              "id": "j66Tw0T2vEM",
+              "name": ""
+            },
+            {
+              "id": "TtO4pOmPG2s",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "L8dC1ZxCqkt",
+          "deName": "POCUS - MWLB - 2. Reason for planned cesarean",
+          "groupKey": "2",
+          "parentLabel": "on for planned cesarean",
+          "subLabel": "R e a s",
+          "categoryOptionComboCount": 6,
+          "categoryOptionCombos": [
+            {
+              "id": "gQshcTRaSd4",
+              "name": ""
+            },
+            {
+              "id": "h9Cqq99qW46",
+              "name": ""
+            },
+            {
+              "id": "WfYJN1JQiVG",
+              "name": ""
+            },
+            {
+              "id": "LV9gEjbalq7",
+              "name": ""
+            },
+            {
+              "id": "LDdj4hRrsXM",
+              "name": ""
+            },
+            {
+              "id": "qdIOjyS257k",
+              "name": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ownerType": "dataset",
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POCUS - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "dataElementCount": 14,
+      "defaultCategoryOptionComboCount": 1,
+      "groupSummary": [
+        {
+          "groupKey": "1",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            2
+          ],
+          "example": {
+            "deId": "OtspK3Hb14g",
+            "deName": "POCUS - USLB - 1. Total ultrasound scans",
+            "parentLabel": "l ultrasound scans",
+            "subLabel": "T o t a"
+          }
+        },
+        {
+          "groupKey": "2",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "AAEyjGeJDBp",
+            "deName": "POCUS - USLB - 2. Ultrasound referrals",
+            "parentLabel": "asound referrals",
+            "subLabel": "U l t r"
+          }
+        },
+        {
+          "groupKey": "2a",
+          "count": 3,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "mUHRP9lUz2u",
+            "deName": "POCUS - USLB - 2a. iii) Ultrasound referrals - additional imaging",
+            "parentLabel": "iii) Ultrasound referrals",
+            "subLabel": "additional imaging"
+          }
+        },
+        {
+          "groupKey": "3",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "KgIqvvzBYoc",
+            "deName": "POCUS - USLB - 3. Planned cesareans",
+            "parentLabel": "ned cesareans",
+            "subLabel": "P l a n"
+          }
+        },
+        {
+          "groupKey": "4",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "BVvXkuqTi1q",
+            "deName": "POCUS - USLB - 4. Emergent cesareans",
+            "parentLabel": "gent cesareans",
+            "subLabel": "E m e r"
+          }
+        },
+        {
+          "groupKey": "4a",
+          "count": 1,
+          "categoryOptionComboCounts": [
+            1
+          ],
+          "example": {
+            "deId": "ISQzc0fXLlQ",
+            "deName": "POCUS - USLB - 4a. Emergent cesareans (fetal distress)",
+            "parentLabel": "gent cesareans (fetal distress)",
+            "subLabel": "E m e r"
+          }
+        },
+        {
+          "groupKey": "5",
+          "count": 6,
+          "categoryOptionComboCounts": [
+            12
+          ],
+          "example": {
+            "deId": "kh18gdWtwXT",
+            "deName": "POCUS - USLB - 5. Detected complications - Planned cesarean",
+            "parentLabel": "cted complications",
+            "subLabel": "D e t e Planned cesarean"
+          }
+        }
+      ],
+      "items": [
+        {
+          "deId": "mUHRP9lUz2u",
+          "deName": "POCUS - USLB - 2a. iii) Ultrasound referrals - additional imaging",
+          "groupKey": "2a",
+          "parentLabel": "iii) Ultrasound referrals",
+          "subLabel": "additional imaging",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "AAEyjGeJDBp",
+          "deName": "POCUS - USLB - 2. Ultrasound referrals",
+          "groupKey": "2",
+          "parentLabel": "asound referrals",
+          "subLabel": "U l t r",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "G8h6umGmXGL",
+          "deName": "POCUS - USLB - 2a. i) Ultrasound referrals - specialist physician",
+          "groupKey": "2a",
+          "parentLabel": "rasound referrals",
+          "subLabel": "i U l t specialist physician",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "kh18gdWtwXT",
+          "deName": "POCUS - USLB - 5. Detected complications - Planned cesarean",
+          "groupKey": "5",
+          "parentLabel": "cted complications",
+          "subLabel": "D e t e Planned cesarean",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "BVvXkuqTi1q",
+          "deName": "POCUS - USLB - 4. Emergent cesareans",
+          "groupKey": "4",
+          "parentLabel": "gent cesareans",
+          "subLabel": "E m e r",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "ISQzc0fXLlQ",
+          "deName": "POCUS - USLB - 4a. Emergent cesareans (fetal distress)",
+          "groupKey": "4a",
+          "parentLabel": "gent cesareans (fetal distress)",
+          "subLabel": "E m e r",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "OtspK3Hb14g",
+          "deName": "POCUS - USLB - 1. Total ultrasound scans",
+          "groupKey": "1",
+          "parentLabel": "l ultrasound scans",
+          "subLabel": "T o t a",
+          "categoryOptionComboCount": 2,
+          "categoryOptionCombos": [
+            {
+              "id": "kyvWNhEHANJ",
+              "name": ""
+            },
+            {
+              "id": "C0iSAJSA3VG",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "KgIqvvzBYoc",
+          "deName": "POCUS - USLB - 3. Planned cesareans",
+          "groupKey": "3",
+          "parentLabel": "ned cesareans",
+          "subLabel": "P l a n",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "iUbiSmdmCgX",
+          "deName": "POCUS - USLB - 2a. ii) Ultrasound referrals - hospital",
+          "groupKey": "2a",
+          "parentLabel": "rasound referrals",
+          "subLabel": "ii U l t hospital",
+          "categoryOptionComboCount": 1,
+          "categoryOptionCombos": [
+            {
+              "id": "HllvX50cXC0",
+              "name": "default"
+            }
+          ]
+        },
+        {
+          "deId": "bw7Bywc9LFT",
+          "deName": "POCUS - USLB - 5. Detected complications - Referral for additional imaging",
+          "groupKey": "5",
+          "parentLabel": "cted complications",
+          "subLabel": "D e t e Referral for additional imaging",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "KVAHfYPLeLR",
+          "deName": "POCUS - USLB - 5. Detected complications - Other",
+          "groupKey": "5",
+          "parentLabel": "cted complications",
+          "subLabel": "D e t e Other",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "hXRzid66BUw",
+          "deName": "POCUS - USLB - 5. Detected complications - Referral to hospital",
+          "groupKey": "5",
+          "parentLabel": "cted complications",
+          "subLabel": "D e t e Referral to hospital",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "kI4LTYZQWhc",
+          "deName": "POCUS - USLB - 5. Detected complications - Referral to specialist physician at clinic",
+          "groupKey": "5",
+          "parentLabel": "cted complications",
+          "subLabel": "D e t e Referral to specialist physician at clinic",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "deId": "noe76vlG8kd",
+          "deName": "POCUS - USLB - 5. Detected complications - Emergent cesarean",
+          "groupKey": "5",
+          "parentLabel": "cted complications",
+          "subLabel": "D e t e Emergent cesarean",
+          "categoryOptionComboCount": 12,
+          "categoryOptionCombos": [
+            {
+              "id": "Rm63c5dkbwP",
+              "name": ""
+            },
+            {
+              "id": "aKVRsoN9sgy",
+              "name": ""
+            },
+            {
+              "id": "gmM594JH6OP",
+              "name": ""
+            },
+            {
+              "id": "h1DWzdUGUF3",
+              "name": ""
+            },
+            {
+              "id": "eN5eOIqArzf",
+              "name": ""
+            },
+            {
+              "id": "uf67GPnlUF4",
+              "name": ""
+            },
+            {
+              "id": "VKdYSszg8On",
+              "name": ""
+            },
+            {
+              "id": "L16U3vySBd4",
+              "name": ""
+            },
+            {
+              "id": "zf4at3YvZBm",
+              "name": ""
+            },
+            {
+              "id": "aa75VDYkUu3",
+              "name": ""
+            },
+            {
+              "id": "LJ16D9mvQkd",
+              "name": ""
+            },
+            {
+              "id": "o28MeI9Xfs2",
+              "name": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

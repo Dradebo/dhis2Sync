@@ -1,0 +1,1790 @@
+{
+  "eventCharts": [
+    {
+      "id": "a7nkaO97lZw",
+      "name": "POCUS - Training Outcomes - Pre-test submissions",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "PKSwRZ8G4B6"
+      },
+      "value": {
+        "id": "RylWgYo6hMd"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "wnka8otes5t",
+      "name": "POCUS - Training Outcomes - Pre-test mean score",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "PKSwRZ8G4B6"
+      },
+      "value": {
+        "id": "XsoTnbV7ZkL"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "VV94uzChIDS",
+      "name": "POCUS - Training Outcomes - Pre-test score percentage",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "PKSwRZ8G4B6"
+      },
+      "value": {
+        "id": "EzVaz4JrMTd"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "QfMRRDrTkpe",
+      "name": "POCUS - Training Outcomes - Post-test submissions",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "PKSwRZ8G4B6"
+      },
+      "value": {
+        "id": "eFaQSjgPAqG"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "dbOvXRAwD0v",
+      "name": "POCUS - Training Outcomes - Post-test mean score",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "PKSwRZ8G4B6"
+      },
+      "value": {
+        "id": "w7E0US5SSBM"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "yU64NmT8xMl",
+      "name": "POCUS - Training Outcomes - Post-test score percentage",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "PKSwRZ8G4B6"
+      },
+      "value": {
+        "id": "Faepk24k5oz"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "uVir0JLa3uo",
+      "name": "POCUS - Training Outcomes - OSCE evaluation count",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "ZqHWdbIE9f5"
+      },
+      "value": {
+        "id": "MvqD37wwf64"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "lsbvqZ6E9IT",
+      "name": "POCUS - Training Outcomes - OSCE mean score",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "ZqHWdbIE9f5"
+      },
+      "value": {
+        "id": "hzjIJjzih0w"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "SQZJjfeCKir",
+      "name": "POCUS - Training Outcomes - OSCE score percentage",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "ZqHWdbIE9f5"
+      },
+      "value": {
+        "id": "vMPEk6zlD1Z"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "ig1hjoBKvMo",
+      "name": "POCUS - Training Outcomes - OSCE pass rate",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "programStage": {
+        "id": "ZqHWdbIE9f5"
+      },
+      "value": {
+        "id": "qxinQdimDYM"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "bbY7VBiLLRq",
+      "name": "POCUS - Clinical Record Review - Reviewed records",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "wjdV3oZS5Nn"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "Q7nmC92etPl",
+      "name": "POCUS - Clinical Record Review - Records with ultrasound use",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "v40WzxId3Qy"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "Uky1ecXXnnu",
+      "name": "POCUS - Clinical Record Review - Mean scans per reviewed record",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "e0O2uoNxSUt"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "vWjMWyRTGCE",
+      "name": "POCUS - Clinical Record Review - Mean prenatal visits",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "ZmW3f6SGCHD"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "svzHaOWaDgJ",
+      "name": "POCUS - Clinical Record Review - Mean previous pregnancies",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "Ru3K1c0pj8J"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "X7CiySxmWDs",
+      "name": "POCUS - Clinical Record Review - Mean previous cesareans",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "qcdwtUfzDDW"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "hpsB80ReOUc",
+      "name": "POCUS - Clinical Record Review - Records with pregnancy-related ultrasound received",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "EpTfHeelQ29"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "v8fAvayOnnJ",
+      "name": "POCUS - Clinical Record Review - Gestational diabetes in most recent pregnancy",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "onYCCUJGqZk"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "r6PUQX5KY7J",
+      "name": "POCUS - Clinical Record Review - Placenta previa in most recent pregnancy",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "RZUNH5eoh5J"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "B3UTXv9Vk5a",
+      "name": "POCUS - Clinical Record Review - Planned cesarean deliveries",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "AoWAitAsA2F"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "YQ9AY2FDH53",
+      "name": "POCUS - Clinical Record Review - Emergent cesarean deliveries",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "sRT2req8SUi"
+      },
+      "programStage": {
+        "id": "tT75nSXNpoz"
+      },
+      "value": {
+        "id": "ZLtQr6b4anV"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "UPODVgPJCSz",
+      "name": "POCUS - Survey Findings - Patient response volume",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "fkKwvjpL9lL"
+      },
+      "programStage": {
+        "id": "u8uTN2UL2cC"
+      },
+      "value": {
+        "id": "L1xpAEZOQx5"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "vbnVQeio1Zz",
+      "name": "POCUS - Survey Findings - Procedure explained before scan",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "fkKwvjpL9lL"
+      },
+      "programStage": {
+        "id": "u8uTN2UL2cC"
+      },
+      "value": {
+        "id": "Mwk6i2crYuG"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "MWS6pPjPZer",
+      "name": "POCUS - Survey Findings - Very satisfied with ultrasound today",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "fkKwvjpL9lL"
+      },
+      "programStage": {
+        "id": "u8uTN2UL2cC"
+      },
+      "value": {
+        "id": "ZT9jFYvpPJR"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "ynqlN8aS2Ja",
+      "name": "POCUS - Survey Findings - Very satisfied with care today",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "fkKwvjpL9lL"
+      },
+      "programStage": {
+        "id": "u8uTN2UL2cC"
+      },
+      "value": {
+        "id": "BA88rU1NTKb"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "EBbtER9we1h",
+      "name": "POCUS - Survey Findings - Would return for future ultrasound",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "fkKwvjpL9lL"
+      },
+      "programStage": {
+        "id": "u8uTN2UL2cC"
+      },
+      "value": {
+        "id": "GldLJ1mrzHg"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "aWqfmZvwING",
+      "name": "POCUS - Survey Findings - Recommend ultrasound likely",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "fkKwvjpL9lL"
+      },
+      "programStage": {
+        "id": "u8uTN2UL2cC"
+      },
+      "value": {
+        "id": "I9RPKiZhBoC"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "YxYXyDPSWOw",
+      "name": "POCUS - Survey Findings - Midwife response volume",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "qd0vN0vV8G1"
+      },
+      "programStage": {
+        "id": "x1b6OtRwhHp"
+      },
+      "value": {
+        "id": "a8MC3iX2bH6"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "iUcbAzBPHeB",
+      "name": "POCUS - Survey Findings - Current use never",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "qd0vN0vV8G1"
+      },
+      "programStage": {
+        "id": "x1b6OtRwhHp"
+      },
+      "value": {
+        "id": "LrQPtY0B1Kj"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "aqrJOhCUFrU",
+      "name": "POCUS - Survey Findings - Overall opinion positive",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "qd0vN0vV8G1"
+      },
+      "programStage": {
+        "id": "x1b6OtRwhHp"
+      },
+      "value": {
+        "id": "wwngnDidNU1"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "Re8yXWY5Pku",
+      "name": "POCUS - Survey Findings - Recommend POCUS very likely",
+      "type": "SINGLE_VALUE",
+      "program": {
+        "id": "qd0vN0vV8G1"
+      },
+      "programStage": {
+        "id": "x1b6OtRwhHp"
+      },
+      "value": {
+        "id": "vgEm9JDy1P5"
+      },
+      "eventStatus": "COMPLETED",
+      "completedOnly": false,
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "noSpaceBetweenColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ],
+  "visualizations": [
+    {
+      "id": "JAsQs67qlL3",
+      "name": "POCUS - Facility Logbook Review - Referral rate",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "jO1WvmlJxxB"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "grbcHxEkEC7",
+      "name": "POCUS - Facility Logbook Review - Hospital referral share",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "UuYbbtdv5ps"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "QLrfgQXHY2R",
+      "name": "POCUS - Facility Logbook Review - Specialist referral share",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "KaXk9DPApZK"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "J3cGsaIFcKh",
+      "name": "POCUS - Facility Logbook Review - Additional imaging referral share",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "fH9w1bBIHNI"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "ipmMIYqOaC0",
+      "name": "POCUS - Facility Logbook Review - Planned cesarean rate per scan",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "YtVcK2k2q7L"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "xOD1cgLb4jD",
+      "name": "POCUS - Facility Logbook Review - Emergent cesarean rate per scan",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "DcO3RLKsqqd"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "FhV7awOg1bg",
+      "name": "POCUS - Facility Logbook Review - Fetal distress share among emergent cesareans",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "BmrkgIDBId2"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "WFbUgB57yLp",
+      "name": "POCUS - Facility Logbook Review - Preterm vaginal share",
+      "type": "SINGLE_VALUE",
+      "aggregationType": "DEFAULT",
+      "dataDimensionItems": [
+        {
+          "indicator": {
+            "id": "qKNCDBCXvzy"
+          },
+          "dataDimensionItemType": "INDICATOR"
+        }
+      ],
+      "relativePeriods": {
+        "last12Months": true
+      },
+      "userOrganisationUnit": true,
+      "userOrganisationUnitChildren": false,
+      "userOrganisationUnitGrandChildren": false,
+      "completedOnly": false,
+      "hideTitle": true,
+      "showData": true,
+      "showDimensionLabels": false,
+      "hideLegend": false,
+      "hideEmptyRows": false,
+      "hideEmptyColumns": false,
+      "digitGroupSeparator": "SPACE",
+      "filters": [
+        {
+          "id": "ou"
+        },
+        {
+          "id": "pe"
+        }
+      ],
+      "columns": [
+        {
+          "id": "dx"
+        }
+      ],
+      "rows": [],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ],
+  "dashboards": [
+    {
+      "id": "ilVLcjxaQ2R",
+      "name": "POCUS - Training Outcomes",
+      "dashboardItems": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "a7nkaO97lZw"
+          }
+        },
+        {
+          "x": 12,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "wnka8otes5t"
+          }
+        },
+        {
+          "x": 24,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "VV94uzChIDS"
+          }
+        },
+        {
+          "x": 36,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "QfMRRDrTkpe"
+          }
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "dbOvXRAwD0v"
+          }
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "yU64NmT8xMl"
+          }
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "uVir0JLa3uo"
+          }
+        },
+        {
+          "x": 36,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "lsbvqZ6E9IT"
+          }
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "SQZJjfeCKir"
+          }
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "ig1hjoBKvMo"
+          }
+        }
+      ],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "MCP8MJatI63",
+      "name": "POCUS - Clinical Record Review",
+      "dashboardItems": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "bbY7VBiLLRq"
+          }
+        },
+        {
+          "x": 12,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "Q7nmC92etPl"
+          }
+        },
+        {
+          "x": 24,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "Uky1ecXXnnu"
+          }
+        },
+        {
+          "x": 36,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "vWjMWyRTGCE"
+          }
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "svzHaOWaDgJ"
+          }
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "X7CiySxmWDs"
+          }
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "hpsB80ReOUc"
+          }
+        },
+        {
+          "x": 36,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "v8fAvayOnnJ"
+          }
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "r6PUQX5KY7J"
+          }
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "B3UTXv9Vk5a"
+          }
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "YQ9AY2FDH53"
+          }
+        }
+      ],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "B7a29UfG5Ae",
+      "name": "POCUS - Survey Findings",
+      "dashboardItems": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "UPODVgPJCSz"
+          }
+        },
+        {
+          "x": 12,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "vbnVQeio1Zz"
+          }
+        },
+        {
+          "x": 24,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "MWS6pPjPZer"
+          }
+        },
+        {
+          "x": 36,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "ynqlN8aS2Ja"
+          }
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "EBbtER9we1h"
+          }
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "aWqfmZvwING"
+          }
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "YxYXyDPSWOw"
+          }
+        },
+        {
+          "x": 36,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "iUcbAzBPHeB"
+          }
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "aqrJOhCUFrU"
+          }
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "width": 12,
+          "height": 8,
+          "eventChart": {
+            "id": "Re8yXWY5Pku"
+          }
+        }
+      ],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "TIJGEbPoYbU",
+      "name": "POCUS - Facility Logbook Review",
+      "dashboardItems": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "JAsQs67qlL3"
+          }
+        },
+        {
+          "x": 12,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "grbcHxEkEC7"
+          }
+        },
+        {
+          "x": 24,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "QLrfgQXHY2R"
+          }
+        },
+        {
+          "x": 36,
+          "y": 0,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "J3cGsaIFcKh"
+          }
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "ipmMIYqOaC0"
+          }
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "xOD1cgLb4jD"
+          }
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "FhV7awOg1bg"
+          }
+        },
+        {
+          "x": 36,
+          "y": 8,
+          "width": 12,
+          "height": 8,
+          "visualization": {
+            "id": "WFbUgB57yLp"
+          }
+        }
+      ],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ]
+}

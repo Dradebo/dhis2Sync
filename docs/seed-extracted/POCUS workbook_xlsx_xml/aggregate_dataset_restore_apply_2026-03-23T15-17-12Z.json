@@ -1,0 +1,359 @@
+{
+  "generatedAtUtc": "2026-03-23T15-17-12Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "backupPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_dataset_backup_2026-03-23T14-50-08Z.json",
+  "datasetIds": [
+    "cvbuXhPaoXv",
+    "kiRLtIkWxiT"
+  ],
+  "restorePayload": {
+    "dataSets": [
+      {
+        "id": "cvbuXhPaoXv",
+        "name": "POC - Maternity Ward Logbook",
+        "shortName": "POC - Maternity Ward Logbook",
+        "periodType": "Monthly",
+        "dataEntryForm": {
+          "id": "imVxeoNYbsK"
+        },
+        "publicAccess": null,
+        "externalAccess": null,
+        "userGroupAccesses": [],
+        "userAccesses": [],
+        "dataSetElements": [
+          {
+            "dataElement": {
+              "id": "ZWzSFoybB5S"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "L8dC1ZxCqkt"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "Qt1gQGIBwdZ"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "teJ972S0TMK"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "MWoF3Rv4tJ7"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kiRLtIkWxiT",
+        "name": "POC - Ultrasound Logbook",
+        "shortName": "POC - Ultrasound Logbook",
+        "periodType": "Monthly",
+        "dataEntryForm": {
+          "id": "X8MJWt6fcjM"
+        },
+        "publicAccess": null,
+        "externalAccess": null,
+        "userGroupAccesses": [],
+        "userAccesses": [],
+        "dataSetElements": [
+          {
+            "dataElement": {
+              "id": "AAEyjGeJDBp"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "NmLvCcKZ1Wf"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "kh18gdWtwXT"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "KVAHfYPLeLR"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "WzBKqxvdDQi"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "OtspK3Hb14g"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "hXRzid66BUw"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "BVvXkuqTi1q"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "kI4LTYZQWhc"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "bw7Bywc9LFT"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "KgIqvvzBYoc"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "ISQzc0fXLlQ"
+            }
+          },
+          {
+            "dataElement": {
+              "id": "noe76vlG8kd"
+            }
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "jsDVTbKb6nc",
+        "name": "Vaginal Deliveries",
+        "sortOrder": 1,
+        "dataSet": {
+          "id": "cvbuXhPaoXv"
+        },
+        "dataElements": [
+          {
+            "id": "teJ972S0TMK"
+          }
+        ]
+      },
+      {
+        "id": "XmtPdMOBEGN",
+        "name": "Planned Ceseareans",
+        "sortOrder": 2,
+        "dataSet": {
+          "id": "cvbuXhPaoXv"
+        },
+        "dataElements": [
+          {
+            "id": "L8dC1ZxCqkt"
+          }
+        ]
+      },
+      {
+        "id": "l2KOajAYXYo",
+        "name": "Emergent Cesereans",
+        "sortOrder": 3,
+        "dataSet": {
+          "id": "cvbuXhPaoXv"
+        },
+        "dataElements": [
+          {
+            "id": "Qt1gQGIBwdZ"
+          }
+        ]
+      },
+      {
+        "id": "LdOQWvGkCMD",
+        "name": "Post partum hemorrhages",
+        "sortOrder": 4,
+        "dataSet": {
+          "id": "cvbuXhPaoXv"
+        },
+        "dataElements": [
+          {
+            "id": "ZWzSFoybB5S"
+          }
+        ]
+      },
+      {
+        "id": "mRAsneE7NWR",
+        "name": "NICU admissions",
+        "sortOrder": 5,
+        "dataSet": {
+          "id": "cvbuXhPaoXv"
+        },
+        "dataElements": [
+          {
+            "id": "MWoF3Rv4tJ7"
+          }
+        ]
+      },
+      {
+        "id": "aUSdELv001A",
+        "name": "Ultrasound scans performed",
+        "sortOrder": 1,
+        "dataSet": {
+          "id": "kiRLtIkWxiT"
+        },
+        "dataElements": [
+          {
+            "id": "OtspK3Hb14g"
+          },
+          {
+            "id": "AAEyjGeJDBp"
+          }
+        ]
+      },
+      {
+        "id": "DeZ7CbMsugU",
+        "name": "Ultrasound referrals and subsequent actions",
+        "sortOrder": 2,
+        "dataSet": {
+          "id": "kiRLtIkWxiT"
+        },
+        "dataElements": [
+          {
+            "id": "WzBKqxvdDQi"
+          }
+        ]
+      },
+      {
+        "id": "fpBfoBGTsob",
+        "name": "Cesareans due to an ultrasound finding",
+        "sortOrder": 3,
+        "dataSet": {
+          "id": "kiRLtIkWxiT"
+        },
+        "dataElements": [
+          {
+            "id": "NmLvCcKZ1Wf"
+          },
+          {
+            "id": "ISQzc0fXLlQ"
+          }
+        ]
+      },
+      {
+        "id": "xSgvbv0QgRl",
+        "name": "Complications detected and actions taken",
+        "sortOrder": 4,
+        "dataSet": {
+          "id": "kiRLtIkWxiT"
+        },
+        "dataElements": [
+          {
+            "id": "kI4LTYZQWhc"
+          },
+          {
+            "id": "hXRzid66BUw"
+          },
+          {
+            "id": "bw7Bywc9LFT"
+          },
+          {
+            "id": "kh18gdWtwXT"
+          },
+          {
+            "id": "noe76vlG8kd"
+          },
+          {
+            "id": "KVAHfYPLeLR"
+          }
+        ]
+      }
+    ]
+  },
+  "dryRun": {
+    "httpStatus": 200,
+    "payload": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 11,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 11
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataset.Section",
+            "stats": {
+              "created": 0,
+              "updated": 9,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 9
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "httpStatus": 200,
+    "payload": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 11,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 11
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataset.Section",
+            "stats": {
+              "created": 0,
+              "updated": 9,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 9
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1267 @@
+{
+  "dataElements": [
+    {
+      "id": "UU1DatgAJTn",
+      "object": {
+        "name": "POC - Midwife: Current POCUS use frequency",
+        "created": "2026-03-05T08:30:42.351",
+        "lastUpdated": "2026-03-11T13:31:53.131",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw Use",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSet": {
+          "id": "zVXW2lKPqaj"
+        },
+        "optionSetValue": true,
+        "dimensionItem": "UU1DatgAJTn",
+        "displayShortName": "POC Mw Use",
+        "displayName": "POC - Midwife: Current POCUS use frequency",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/UU1DatgAJTn",
+        "displayFormName": "POC - Midwife: Current POCUS use frequency",
+        "id": "UU1DatgAJTn",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "UU1DatgAJTn",
+          "name": "POC - Midwife: Current POCUS use frequency",
+          "displayName": "POC - Midwife: Current POCUS use frequency",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: Current POCUS use frequency",
+          "to": "POC - Midwife: Current POC use frequency"
+        }
+      }
+    },
+    {
+      "id": "Ryi8GxT6GOP",
+      "object": {
+        "name": "POC - Midwife: Overall opinion of POCUS in practice",
+        "created": "2026-03-05T08:30:42.351",
+        "lastUpdated": "2026-03-11T13:31:59.635",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw Opinion",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSet": {
+          "id": "LZctrZwgErf"
+        },
+        "optionSetValue": true,
+        "dimensionItem": "Ryi8GxT6GOP",
+        "displayShortName": "POC Mw Opinion",
+        "displayName": "POC - Midwife: Overall opinion of POCUS in practice",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/Ryi8GxT6GOP",
+        "displayFormName": "POC - Midwife: Overall opinion of POCUS in practice",
+        "id": "Ryi8GxT6GOP",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "Ryi8GxT6GOP",
+          "name": "POC - Midwife: Overall opinion of POCUS in practice",
+          "displayName": "POC - Midwife: Overall opinion of POCUS in practice",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: Overall opinion of POCUS in practice",
+          "to": "POC - Midwife: Overall opinion of POC in practice"
+        }
+      }
+    },
+    {
+      "id": "SlfoyUw1AKK",
+      "object": {
+        "name": "POC - Midwife: POCUS changed management frequency",
+        "created": "2026-03-05T08:30:42.351",
+        "lastUpdated": "2026-03-11T13:32:00.740",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw Mgmt",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSet": {
+          "id": "sopHrDOkicy"
+        },
+        "optionSetValue": true,
+        "dimensionItem": "SlfoyUw1AKK",
+        "displayShortName": "POC Mw Mgmt",
+        "displayName": "POC - Midwife: POCUS changed management frequency",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/SlfoyUw1AKK",
+        "displayFormName": "POC - Midwife: POCUS changed management frequency",
+        "id": "SlfoyUw1AKK",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "SlfoyUw1AKK",
+          "name": "POC - Midwife: POCUS changed management frequency",
+          "displayName": "POC - Midwife: POCUS changed management frequency",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: POCUS changed management frequency",
+          "to": "POC - Midwife: POC changed management frequency"
+        }
+      }
+    },
+    {
+      "id": "ykMSX6R2akz",
+      "object": {
+        "name": "POC - Midwife: POCUS scans since initial training",
+        "created": "2026-03-05T08:30:42.350",
+        "lastUpdated": "2026-03-11T13:32:01.838",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw SinceTr",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSet": {
+          "id": "qXLhH5jyTSw"
+        },
+        "optionSetValue": true,
+        "dimensionItem": "ykMSX6R2akz",
+        "displayShortName": "POC Mw SinceTr",
+        "displayName": "POC - Midwife: POCUS scans since initial training",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/ykMSX6R2akz",
+        "displayFormName": "POC - Midwife: POCUS scans since initial training",
+        "id": "ykMSX6R2akz",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "ykMSX6R2akz",
+          "name": "POC - Midwife: POCUS scans since initial training",
+          "displayName": "POC - Midwife: POCUS scans since initial training",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: POCUS scans since initial training",
+          "to": "POC - Midwife: POC scans since initial training"
+        }
+      }
+    },
+    {
+      "id": "rrssrDQ8KC0",
+      "object": {
+        "name": "POC - Midwife: Recommend POCUS to colleague",
+        "created": "2026-03-05T08:30:42.351",
+        "lastUpdated": "2026-03-11T13:32:02.938",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw Reco",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSet": {
+          "id": "ys0gXXbc9e6"
+        },
+        "optionSetValue": true,
+        "dimensionItem": "rrssrDQ8KC0",
+        "displayShortName": "POC Mw Reco",
+        "displayName": "POC - Midwife: Recommend POCUS to colleague",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/rrssrDQ8KC0",
+        "displayFormName": "POC - Midwife: Recommend POCUS to colleague",
+        "id": "rrssrDQ8KC0",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "rrssrDQ8KC0",
+          "name": "POC - Midwife: Recommend POCUS to colleague",
+          "displayName": "POC - Midwife: Recommend POCUS to colleague",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: Recommend POCUS to colleague",
+          "to": "POC - Midwife: Recommend POC to colleague"
+        }
+      }
+    },
+    {
+      "id": "BVvqcw1caJl",
+      "object": {
+        "name": "POC - Midwife: Time using POCUS (months)",
+        "created": "2026-03-05T08:30:42.350",
+        "lastUpdated": "2026-03-11T13:32:04.025",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw Months",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "INTEGER_POSITIVE",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSetValue": false,
+        "dimensionItem": "BVvqcw1caJl",
+        "displayShortName": "POC Mw Months",
+        "displayName": "POC - Midwife: Time using POCUS (months)",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/BVvqcw1caJl",
+        "displayFormName": "POC - Midwife: Time using POCUS (months)",
+        "id": "BVvqcw1caJl",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "BVvqcw1caJl",
+          "name": "POC - Midwife: Time using POCUS (months)",
+          "displayName": "POC - Midwife: Time using POCUS (months)",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: Time using POCUS (months)",
+          "to": "POC - Midwife: Time using POC (months)"
+        }
+      }
+    },
+    {
+      "id": "jKxQpw5Cj7t",
+      "object": {
+        "name": "POC - Midwife: Time using POCUS (weeks)",
+        "created": "2026-03-05T08:30:42.350",
+        "lastUpdated": "2026-03-11T13:32:05.096",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC Mw Weeks",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "INTEGER_POSITIVE",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSetValue": false,
+        "dimensionItem": "jKxQpw5Cj7t",
+        "displayShortName": "POC Mw Weeks",
+        "displayName": "POC - Midwife: Time using POCUS (weeks)",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/jKxQpw5Cj7t",
+        "displayFormName": "POC - Midwife: Time using POCUS (weeks)",
+        "id": "jKxQpw5Cj7t",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "jKxQpw5Cj7t",
+          "name": "POC - Midwife: Time using POCUS (weeks)",
+          "displayName": "POC - Midwife: Time using POCUS (weeks)",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Midwife: Time using POCUS (weeks)",
+          "to": "POC - Midwife: Time using POC (weeks)"
+        }
+      }
+    },
+    {
+      "id": "PpIDauMRg4j",
+      "object": {
+        "name": "POC - Pr_228 Patients recieving only POCUS (228N)",
+        "created": "2025-04-14T12:22:22.198",
+        "lastUpdated": "2026-03-13T21:02:30.041",
+        "translations": [],
+        "createdBy": {
+          "id": "Yic1ZxK7Tiy",
+          "code": null,
+          "name": "bao-admin bao-admin",
+          "displayName": "bao-admin bao-admin",
+          "username": "bao-admin"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "Yic1ZxK7Tiy",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "Patients recieving only POCUS (228N)",
+        "formName": "Patients recieving only POCUS (228N)",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "SUM",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "domainType": "AGGREGATE",
+        "dataSetElements": [
+          {
+            "dataSet": {
+              "id": "JPCpOwHDiUj"
+            },
+            "dataElement": {
+              "id": "PpIDauMRg4j"
+            }
+          }
+        ],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSetValue": false,
+        "dimensionItem": "PpIDauMRg4j",
+        "displayShortName": "Patients recieving only POCUS (228N)",
+        "displayName": "POC - Pr_228 Patients recieving only POCUS (228N)",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "Yic1ZxK7Tiy",
+          "code": null,
+          "name": "bao-admin bao-admin",
+          "displayName": "bao-admin bao-admin",
+          "username": "bao-admin"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/PpIDauMRg4j",
+        "displayFormName": "Patients recieving only POCUS (228N)",
+        "id": "PpIDauMRg4j",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": [
+          {
+            "id": "rp85sFuCavz"
+          }
+        ]
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "PpIDauMRg4j",
+          "name": "POC - Pr_228 Patients recieving only POCUS (228N)",
+          "displayName": "POC - Pr_228 Patients recieving only POCUS (228N)",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "Yic1ZxK7Tiy",
+            "name": "bao-admin bao-admin"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Pr_228 Patients recieving only POCUS (228N)",
+          "to": "POC - Pr_228 Patients recieving only POC (228N)"
+        },
+        "shortName": {
+          "from": "Patients recieving only POCUS (228N)",
+          "to": "Patients recieving only POC (228N)"
+        },
+        "formName": {
+          "from": "Patients recieving only POCUS (228N)",
+          "to": "Patients recieving only POC (228N)"
+        }
+      }
+    },
+    {
+      "id": "p0A0SFcicat",
+      "object": {
+        "name": "POC - QLMS - 2. POCUS Experience",
+        "created": "2026-03-02T05:26:48.977",
+        "lastUpdated": "2026-03-11T13:33:29.375",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC - QLMS - 2. POCUS Experience",
+        "formName": "In your own words, what has your experience with POCUS been like so far? ",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "LONG_TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSetValue": false,
+        "dimensionItem": "p0A0SFcicat",
+        "displayShortName": "POC - QLMS - 2. POCUS Experience",
+        "displayName": "POC - QLMS - 2. POCUS Experience",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/p0A0SFcicat",
+        "displayFormName": "In your own words, what has your experience with POCUS been like so far? ",
+        "id": "p0A0SFcicat",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "p0A0SFcicat",
+          "name": "POC - QLMS - 2. POCUS Experience",
+          "displayName": "POC - QLMS - 2. POCUS Experience",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - QLMS - 2. POCUS Experience",
+          "to": "POC - QLMS - 2. POC Experience"
+        },
+        "shortName": {
+          "from": "POC - QLMS - 2. POCUS Experience",
+          "to": "POC - QLMS - 2. POC Experience"
+        },
+        "formName": {
+          "from": "In your own words, what has your experience with POCUS been like so far? ",
+          "to": "In your own words, what has your experience with POC been like so far? "
+        }
+      }
+    },
+    {
+      "id": "uD1qEUDuxUJ",
+      "object": {
+        "name": "POC - QLPS - 2. POCUS Experience",
+        "created": "2026-03-02T05:34:59.638",
+        "lastUpdated": "2026-03-11T13:33:35.893",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "POC - QLPS - 2. POCUS Experience",
+        "formName": "How did you feel when you were able to see your baby with the ultrasound?",
+        "dimensionItemType": "DATA_ELEMENT",
+        "legendSets": [],
+        "aggregationType": "NONE",
+        "valueType": "LONG_TEXT",
+        "domainType": "TRACKER",
+        "dataSetElements": [],
+        "aggregationLevels": [],
+        "zeroIsSignificant": false,
+        "optionSetValue": false,
+        "dimensionItem": "uD1qEUDuxUJ",
+        "displayShortName": "POC - QLPS - 2. POCUS Experience",
+        "displayName": "POC - QLPS - 2. POCUS Experience",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/dataElements/uD1qEUDuxUJ",
+        "displayFormName": "How did you feel when you were able to see your baby with the ultrasound?",
+        "id": "uD1qEUDuxUJ",
+        "attributeValues": [],
+        "categoryCombo": {
+          "id": "bjDvmb4bfuf"
+        },
+        "dataElementGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "uD1qEUDuxUJ",
+          "name": "POC - QLPS - 2. POCUS Experience",
+          "displayName": "POC - QLPS - 2. POCUS Experience",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - QLPS - 2. POCUS Experience",
+          "to": "POC - QLPS - 2. POC Experience"
+        },
+        "shortName": {
+          "from": "POC - QLPS - 2. POCUS Experience",
+          "to": "POC - QLPS - 2. POC Experience"
+        }
+      }
+    }
+  ],
+  "programIndicators": [
+    {
+      "id": "vgEm9JDy1P5",
+      "object": {
+        "name": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+        "created": "2026-03-11T22:39:02.102",
+        "lastUpdated": "2026-03-11T22:39:02.102",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "rw------"
+        },
+        "shortName": "QM recommend very likely",
+        "description": "Count of midwife survey responses where recommending POCUS to a colleague was Very likely.",
+        "dimensionItemType": "PROGRAM_INDICATOR",
+        "legendSets": [],
+        "aggregationType": "COUNT",
+        "program": {
+          "id": "qd0vN0vV8G1"
+        },
+        "expression": "V{event_count}",
+        "filter": "#{x1b6OtRwhHp.rrssrDQ8KC0} == 'POCUS_RECOMMEND_POCUS_3_POINT__POCUS_RECOMMEND_POCUS_3_POINT_VERY_LIKELY'",
+        "analyticsType": "EVENT",
+        "analyticsPeriodBoundaries": [],
+        "dimensionItem": "vgEm9JDy1P5",
+        "displayShortName": "QM recommend very likely",
+        "displayDescription": "Count of midwife survey responses where recommending POCUS to a colleague was Very likely.",
+        "displayName": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/vgEm9JDy1P5",
+        "displayFormName": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+        "id": "vgEm9JDy1P5",
+        "attributeValues": [],
+        "programIndicatorGroups": []
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": false
+        },
+        "object": {
+          "id": "vgEm9JDy1P5",
+          "name": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+          "displayName": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+          "publicAccess": "rw------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Quantitative Midwife Survey - Recommend POCUS very likely",
+          "to": "POC - Quantitative Midwife Survey - Recommend POC very likely"
+        }
+      }
+    }
+  ],
+  "eventCharts": [
+    {
+      "id": "Re8yXWY5Pku",
+      "object": {
+        "name": "POC - Survey Findings - Recommend POCUS very likely",
+        "created": "2026-03-13T11:58:52.522",
+        "lastUpdated": "2026-03-13T20:57:10.298",
+        "translations": [],
+        "createdBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "owner": "s46BZ8oU923",
+          "external": false,
+          "users": {},
+          "userGroups": {},
+          "public": "--------"
+        },
+        "regressionType": "NONE",
+        "rawPeriods": [
+          "LAST_12_MONTHS"
+        ],
+        "sortOrder": 0,
+        "topLimit": 0,
+        "hideEmptyRows": false,
+        "showHierarchy": false,
+        "userOrganisationUnit": false,
+        "userOrganisationUnitChildren": false,
+        "userOrganisationUnitGrandChildren": false,
+        "completedOnly": false,
+        "skipRounding": false,
+        "filterDimensions": [],
+        "dataDimensionItems": [],
+        "organisationUnits": [],
+        "periods": [],
+        "dataElementGroupSetDimensions": [],
+        "organisationUnitGroupSetDimensions": [],
+        "organisationUnitLevels": [],
+        "categoryDimensions": [],
+        "categoryOptionGroupSetDimensions": [],
+        "attributeDimensions": [],
+        "dataElementDimensions": [],
+        "programIndicatorDimensions": [],
+        "itemOrganisationUnitGroups": [],
+        "subscribers": [],
+        "digitGroupSeparator": "SPACE",
+        "hideEmptyRowItems": "NONE",
+        "hideLegend": false,
+        "noSpaceBetweenColumns": false,
+        "cumulativeValues": false,
+        "percentStackedValues": false,
+        "showData": true,
+        "colTotals": false,
+        "rowTotals": false,
+        "rowSubTotals": false,
+        "colSubTotals": false,
+        "hideTitle": true,
+        "hideSubtitle": false,
+        "showDimensionLabels": false,
+        "interpretations": [],
+        "type": "SINGLE_VALUE",
+        "yearlySeries": [],
+        "program": {
+          "id": "qd0vN0vV8G1"
+        },
+        "programStage": {
+          "id": "x1b6OtRwhHp"
+        },
+        "columnDimensions": [],
+        "rowDimensions": [],
+        "collapseDataDimensions": false,
+        "hideNaData": false,
+        "eventStatus": "COMPLETED",
+        "legacy": true,
+        "filters": [],
+        "parentGraphMap": {},
+        "rows": [],
+        "columns": [],
+        "displayName": "POC - Survey Findings - Recommend POCUS very likely",
+        "access": {
+          "manage": true,
+          "externalize": true,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "user": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/eventCharts/Re8yXWY5Pku",
+        "subscribed": false,
+        "displayFormName": "POC - Survey Findings - Recommend POCUS very likely",
+        "id": "Re8yXWY5Pku",
+        "attributeValues": [],
+        "relativePeriods": {
+          "thisDay": false,
+          "yesterday": false,
+          "last3Days": false,
+          "last7Days": false,
+          "last14Days": false,
+          "last30Days": false,
+          "last60Days": false,
+          "last90Days": false,
+          "last180Days": false,
+          "thisMonth": false,
+          "lastMonth": false,
+          "thisBimonth": false,
+          "lastBimonth": false,
+          "thisQuarter": false,
+          "lastQuarter": false,
+          "thisSixMonth": false,
+          "lastSixMonth": false,
+          "weeksThisYear": false,
+          "monthsThisYear": false,
+          "biMonthsThisYear": false,
+          "quartersThisYear": false,
+          "thisYear": false,
+          "monthsLastYear": false,
+          "quartersLastYear": false,
+          "lastYear": false,
+          "last5Years": false,
+          "last10Years": false,
+          "last12Months": true,
+          "last6Months": false,
+          "last3Months": false,
+          "last6BiMonths": false,
+          "last4Quarters": false,
+          "last2SixMonths": false,
+          "thisFinancialYear": false,
+          "lastFinancialYear": false,
+          "last5FinancialYears": false,
+          "last10FinancialYears": false,
+          "thisWeek": false,
+          "lastWeek": false,
+          "thisBiWeek": false,
+          "lastBiWeek": false,
+          "last4Weeks": false,
+          "last4BiWeeks": false,
+          "last12Weeks": false,
+          "last52Weeks": false
+        }
+      },
+      "sharing": {
+        "meta": {
+          "allowPublicAccess": true,
+          "allowExternalAccess": true
+        },
+        "object": {
+          "id": "Re8yXWY5Pku",
+          "name": "POC - Survey Findings - Recommend POCUS very likely",
+          "displayName": "POC - Survey Findings - Recommend POCUS very likely",
+          "publicAccess": "--------",
+          "user": {
+            "id": "s46BZ8oU923",
+            "name": "Sean Atibuni"
+          },
+          "userGroupAccesses": [],
+          "userAccesses": [],
+          "externalAccess": false
+        }
+      },
+      "changes": {
+        "name": {
+          "from": "POC - Survey Findings - Recommend POCUS very likely",
+          "to": "POC - Survey Findings - Recommend POC very likely"
+        }
+      }
+    }
+  ]
+}

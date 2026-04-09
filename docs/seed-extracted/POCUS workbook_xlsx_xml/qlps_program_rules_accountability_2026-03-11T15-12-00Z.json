@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-03-11T15:12:00Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+  "objectIdsTouched": [
+    "xWjBU4KMR4f",
+    "vSOaCUeMbEt",
+    "HuLuGPaAuHc",
+    "rzj69I9tqJx",
+    "qW3ROIwpTA8",
+    "IvpmtFynMC3"
+  ],
+  "backupArtifactPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/qlps_program_rules_backup_pre_create_2026-03-11T15-09-43Z.json",
+  "mutationSummary": "Created QLPS program rule variables and hide-field rules for first-ultrasound, scan-difference, and scan-preference branching.",
+  "verificationSummary": {
+    "variables": 3,
+    "rules": 3,
+    "ruleActions": 8,
+    "firstRuleTargets": [
+      "V3R4D4CeSgM",
+      "wVrUTg4Xll9",
+      "tpgWsxWsQ6l",
+      "ILOhYICcIBH"
+    ],
+    "differenceRuleTargets": [
+      "wVrUTg4Xll9",
+      "tpgWsxWsQ6l",
+      "ILOhYICcIBH"
+    ],
+    "preferenceRuleTargets": [
+      "ILOhYICcIBH"
+    ]
+  },
+  "protectedSurfacesTouched": false,
+  "userApprovalObtained": true,
+  "notes": "The action-create succeeded. A subsequent minimal link update returned 409 because this instance requires full required fields on ProgramRule updates, but the live rules already contain the linked actions."
+}

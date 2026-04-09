@@ -1,0 +1,125 @@
+{
+  "event": "Fud8k0gIzS5",
+  "status": "ACTIVE",
+  "program": "sRT2req8SUi",
+  "programStage": "tT75nSXNpoz",
+  "enrollment": "Sz925gg2c7t",
+  "enrollmentStatus": "ACTIVE",
+  "orgUnit": "GZhFMFsLCxH",
+  "orgUnitName": "Bo Government Hospital",
+  "relationships": [],
+  "eventDate": "2026-03-17T00:00:00.000",
+  "dataValues": [
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "1",
+      "dataElement": "lUjMglhUbUo",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "true",
+      "dataElement": "y2ChfxvkPyS",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "126642",
+      "dataElement": "ba7lCMCocNt",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.142",
+      "lastUpdated": "2026-03-17T09:25:21.142",
+      "value": "1",
+      "dataElement": "yQhkPguZUHa",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.140",
+      "lastUpdated": "2026-03-17T09:25:21.140",
+      "value": "1992-03-17",
+      "dataElement": "HwHsXzALoY2",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "0",
+      "dataElement": "YbQFwMNP4t5",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "4",
+      "dataElement": "rFM7wki3kU9",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "Repeat scan",
+      "dataElement": "t2HGLwwv1t4",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "Yes",
+      "dataElement": "N1S9F9bfIST",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "Waz",
+      "dataElement": "bkmyj9gBH7v",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "2",
+      "dataElement": "PM4wENr5Y0B",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.139",
+      "lastUpdated": "2026-03-17T09:25:21.139",
+      "value": "Antenatal Clinic",
+      "dataElement": "UxKnKEaTE2G",
+      "providedElsewhere": false
+    },
+    {
+      "created": "2026-03-17T09:25:21.141",
+      "lastUpdated": "2026-03-17T09:25:21.141",
+      "value": "4",
+      "dataElement": "boEOdK3qNCp",
+      "providedElsewhere": false
+    }
+  ],
+  "notes": [],
+  "followup": false,
+  "deleted": false,
+  "created": "2026-03-17T09:25:21.139",
+  "createdByUserInfo": {
+    "uid": "s46BZ8oU923",
+    "username": "sean.atibuni@gmail.com",
+    "firstName": "Sean",
+    "surname": "Atibuni"
+  },
+  "lastUpdated": "2026-03-17T09:25:21.139",
+  "lastUpdatedByUserInfo": {
+    "uid": "s46BZ8oU923",
+    "username": "sean.atibuni@gmail.com",
+    "firstName": "Sean",
+    "surname": "Atibuni"
+  },
+  "attributeOptionCombo": "HllvX50cXC0",
+  "attributeCategoryOptions": "xYerKDKCefk",
+  "href": "https://dev-dhis2.seedglobalhealth.org/api/events/Fud8k0gIzS5"
+}

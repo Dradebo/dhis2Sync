@@ -1,0 +1,64 @@
+sortOrder,deUid,valueType,name,formName,section,status,notes
+1,ba7lCMCocNt,TEXT,POC - IPDCF - Patient study number,,1 Patient record,live,
+2,HwHsXzALoY2,AGE,POC - IPDCF - 1. Patient age,,1 Patient record,live,
+3,bkmyj9gBH7v,TEXT,POC - IPDCF - Reviewer name,,1 Patient record,live,
+4,rFM7wki3kU9,INTEGER,POC - IPDCF - 2a. Previous pregnancies,Number of times pregnant before most recent pregnancy,2-3 History,live,
+5,boEOdK3qNCp,INTEGER,POC - IPDCF - 2b. Living children,Number of living children (not counting newborn from recent pregnancy),2-3 History,live,
+6,YbQFwMNP4t5,INTEGER,POC - IPDCF - 2c. Miscarriages,Number of miscarriages/pregnancy losses,2-3 History,live,
+7,lUjMglhUbUo,INTEGER,POC - IPDCF - 2d. Preterm deliveries,Number of preterm deliveries (<37 weeks gestational age),2-3 History,live,
+8,PM4wENr5Y0B,INTEGER,POC - IPDCF - 2e. Vaginal deliveries,Number of previous vaginal deliveries,2-3 History,live,
+9,yQhkPguZUHa,INTEGER,POC - IPDCF - 2f. Cesarean deliveries,Number of previous cesarean deliveries? ,2-3 History,live,
+10,mRV4zDFtfBY,INTEGER,POC - IPDCF - 2f. i) Cesarean deliveries - planned,Number of previous planned cesareans? ,2-3 History,live,
+11,YFr8WuCBsB6,LONG_TEXT,POC - IPDCF - 2f. i) a) Cesarean deliveries - planned - narrative,For what indication(s)? ,2-3 History,live,
+12,bRU1bVg4w3m,INTEGER,POC - IPDCF - 2f. ii) Cesarean deliveries - emergent,Number of previous emergent cesareans?,2-3 History,live,
+13,ikeL7RSuIV3,LONG_TEXT,POC - IPDCF - 2f. ii) a) Cesarean deliveries - emergent - narrative,For what indication(s)? ,2-3 History,live,
+14,oGdGYjTKhcm,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Gestational diabetes,Gestational diabetes,2-3 History,live,
+15,XuV7SYXKOyx,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Gestational hypertension,Gestational hypertension,2-3 History,live,
+16,SHxIwQM5eap,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Preeclampsia (or eclampsia),Preeclampsia (or eclampsia),2-3 History,live,
+17,kbE2VJDkBXI,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Blood clot (leg or lung),Blood clot (leg or lung),2-3 History,live,
+18,zvnVT4YUDNT,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Placenta previa,Placenta previa,2-3 History,live,
+19,n3auIolZ4JU,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Placental abruption,Placental abruption,2-3 History,live,
+20,BdcJbbRPbVH,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Post-partum hemorrhage,Post-partum hemorrhage,2-3 History,live,
+21,c6wP3d5MkKe,INTEGER,POC - IPDCF - 2g. Conditions during pregnancy - Newborn baby required transfer to neonatal intensive care unit (NICU),Newborn baby required transfer to neonatal intensive care unit (NICU) ,2-3 History,live,
+22,yjQ2ogIyitx,LONG_TEXT,POC - IPDCF - 2g. Conditions during pregnancy - Other complications of past pregnancy,Other complications of past pregnancy,2-3 History,live,
+23,RqrsstrADH8,TRUE_ONLY,POC - IPDCF - 3. Other medical history - Chronic hypertension (not pregnancy-associated),Chronic hypertension (not pregnancy-associated),2-3 History,live,
+24,qmQ5s3rTka3,TRUE_ONLY,POC - IPDCF - 3. Other medical history - Diabetes (not pregnancy-associated),Diabetes (not pregnancy-associated),2-3 History,live,
+25,zbccKoIO2YO,TRUE_ONLY,POC - IPDCF - 3. Other medical history - Tobacco use,Tobacco use,2-3 History,live,
+26,b2ZTz4fNDb7,TRUE_ONLY,POC - IPDCF - 3. Other medical history - Alcohol use,Alcohol use,2-3 History,live,
+27,XpQc4gy8JgO,TRUE_ONLY,POC - IPDCF - 3. Other medical history - Other recreational drug use,Other recreational drug use,2-3 History,live,
+28,JYOQAyCuOAV,TEXT,POC - IPDCF - 3. Other medical history - Other chronic medical condition,Other chronic medical condition,2-3 History,live,
+29,XcisSPcGyIw,INTEGER,POC - IPDCF - 4. Prenatal visits,How many prenatal visits did the patient complete prior to her delivery?  (all clinic visits where pregnancy was addressed; but do not include her admission for delivery):,4-8 Most recent pregnancy,live,
+30,rROr1Y9FMBj,TRUE_ONLY,POC - IPDCF - 5a. Gestational diabetes,Gestational diabetes,4-8 Most recent pregnancy,live,
+31,zbQdVH7ehpG,TRUE_ONLY,POC - IPDCF - 5b. Gestational hypertension,Gestational hypertension,4-8 Most recent pregnancy,live,
+32,teUog6D2sLF,TRUE_ONLY,POC - IPDCF - 5c. Preeclampsia (or eclampsia),Preeclampsia (or eclampsia),4-8 Most recent pregnancy,live,
+33,vRLML4tslWe,TRUE_ONLY,POC - IPDCF - 5d. Blood clot (leg or lung),Blood clot (leg or lung),4-8 Most recent pregnancy,live,
+34,sLbVyZKEkTZ,TRUE_ONLY,POC - IPDCF - 5e. Placenta previa,Placenta previa,4-8 Most recent pregnancy,live,
+35,DxwV3pPbawu,TRUE_ONLY,POC - IPDCF - 5f. Placental abruption,Placental abruption,4-8 Most recent pregnancy,live,
+36,WszJZLXrSXj,TEXT,POC - IPDCF - 5g. Other,Other,4-8 Most recent pregnancy,live,
+37,FW2tez1sZIT,AGE,POC - IPDCF - 6. Delivery gestational age,At what gestational age did the patient deliver?,4-8 Most recent pregnancy,live,
+38,U3sQtkriN9m,TRUE_ONLY,POC - IPDCF - 7. Mode of delivery - spontaneous vaginal,Spontaneous vaginal,4-8 Most recent pregnancy,live,
+39,WEVaSX4NCgn,TRUE_ONLY,POC - IPDCF - 7. Mode of delivery - induced vaginal,Induced vaginal,4-8 Most recent pregnancy,live,
+40,NCShMZGHwdH,TRUE_ONLY,POC - IPDCF - 7. Mode of delivery - planned cesarean,Planned cesarean,4-8 Most recent pregnancy,live,
+41,LmPhd0drmHt,TRUE_ONLY,POC - IPDCF - 7. Mode of delivery - emergent cesarean,Emergent cesarean,4-8 Most recent pregnancy,live,
+42,TVZjKFfvYeP,TRUE_ONLY,POC - IPDCF - 8a. Delivery complications - post-partum hemorrhage,Post-partum hemorrhage,4-8 Most recent pregnancy,live,
+43,UmV4wxeowN1,TRUE_ONLY,POC - IPDCF - 8b. Delivery complications - need for emergent cesarean (for any reason),Need for emergent cesarean (for any reason) ,4-8 Most recent pregnancy,live,
+44,ALX9YJi8Bmt,TRUE_ONLY,POC - IPDCF - 8c. Delivery complications - need for baby to be transferred to neonatal intensive care unit (NICU),Need for baby to be transferred to neonatal intensive care unit (NICU) ,4-8 Most recent pregnancy,live,
+45,N1S9F9bfIST,TEXT,POC - IPDCF - 9. Pregnancy-related ultrasound received,Did the patient receive a pregnancy-related ultrasound at any time during this pregnancy?,9 Ultrasound findings,live,question 9 yes/no field
+46,qbduZoODxGZ,INTEGER,POC - IPDCF - 9a. Number of ultrasound scans,Number of ultrasound scans during this pregnancy,9 Ultrasound findings,live,
+47,ZJnwwVtlPCz,AGE,POC - IPDCF - 9b. Gestational age of the first ultrasound,What was the gestational age of the first ultrasound during this pregnancy?,9 Ultrasound findings,live,
+48,UxKnKEaTE2G,TEXT,POCUS - IPDCF - 9c. Fetal malpresentation - Scan location,Fetal malpresentation(scan location),9 Ultrasound findings,live,9c linked live
+49,t2HGLwwv1t4,TEXT,POCUS - IPDCF - 9c. Fetal malpresentation - Complication management,Fetal malpresentation(Complication management),9 Ultrasound findings,live,9c linked live
+50,cxjKNvQ1hd9,TEXT,POCUS - IPDCF - 9c. Placental previa - Scan location,Placental previa(scan location),9 Ultrasound findings,live,9c linked live
+51,GthOFPrBAV0,TEXT,POCUS - IPDCF - 9c. Placental previa - Complication management,Placental previa(Complication management),9 Ultrasound findings,live,9c linked live
+52,Py5iuZBDG1x,TEXT,POCUS - IPDCF - 9c. Low-lying placenta - Scan location,Low-lying placenta(scan location),9 Ultrasound findings,live,9c linked live
+53,P5Sk8gU2EQ2,TEXT,POCUS - IPDCF - 9c. Low-lying placenta - Complication management,Low-lying placenta(Complication management),9 Ultrasound findings,live,9c linked live
+54,ZQGIgGjInHl,TEXT,POCUS - IPDCF - 9c. Multiple gestations - Scan location,Multiple gestations (scan location),9 Ultrasound findings,live,9c linked live
+55,xNvPJ34bxB0,TEXT,POCUS - IPDCF - 9c. Multiple gestations - Complication management,Multiple gestations (Complication management),9 Ultrasound findings,live,9c linked live
+56,YXO6rU5Pdal,TEXT,POCUS - IPDCF - 9c. Abnormal amniotic fluid volume - Scan location,Abnormal amniotic fluid volume (scan location),9 Ultrasound findings,live,9c linked live
+57,MPGxINKBc4t,TEXT,POCUS - IPDCF - 9c. Abnormal amniotic fluid volume - Complication management,Abnormal amniotic fluid volume (Complication management),9 Ultrasound findings,live,9c linked live
+58,hSSHkD4IwBJ,TEXT,POCUS - IPDCF - 9c. Abnormal fetal heart rate - Scan location,Abnormal fetal heart rate (scan location),9 Ultrasound findings,live,9c linked live
+59,sAk1WaAYwJo,TEXT,POCUS - IPDCF - 9c. Abnormal fetal heart rate - Complication management,Abnormal fetal heart rate (Complication management),9 Ultrasound findings,live,9c linked live
+60,zHnSCNyjylc,TEXT,POCUS - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Scan location,Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates (scan location),9 Ultrasound findings,live,9c linked live
+61,SRXG1bxZzsA,TEXT,POCUS - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Complication management,Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates(Complication management),9 Ultrasound findings,live,9c linked live
+62,chQmdIdv8DD,TRUE_ONLY,POC - IPDCF - 9d.i) Complication result - emergent cesarean,For any of the above complications found on ultrasound; did this ultrasound finding result in an emergent cesarean?,9 Ultrasound findings,live,
+63,y2ChfxvkPyS,TRUE_ONLY,POC - IPDCF - 9d.ii) Complication result - planned cesarean,For any of the above complications found on ultrasound; did this ultrasound finding result in an planned cesarean?,9 Ultrasound findings,live,

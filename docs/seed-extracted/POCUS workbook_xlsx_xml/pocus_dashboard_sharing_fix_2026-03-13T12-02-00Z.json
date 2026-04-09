@@ -1,0 +1,470 @@
+[
+  {
+    "endpoint": "eventCharts",
+    "id": "YQ9AY2FDH53",
+    "name": "POCUS - Clinical Record Review - Emergent cesarean deliveries",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "v8fAvayOnnJ",
+    "name": "POCUS - Clinical Record Review - Gestational diabetes in most recent pregnancy",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "vWjMWyRTGCE",
+    "name": "POCUS - Clinical Record Review - Mean prenatal visits",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "X7CiySxmWDs",
+    "name": "POCUS - Clinical Record Review - Mean previous cesareans",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "svzHaOWaDgJ",
+    "name": "POCUS - Clinical Record Review - Mean previous pregnancies",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "Uky1ecXXnnu",
+    "name": "POCUS - Clinical Record Review - Mean scans per reviewed record",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "r6PUQX5KY7J",
+    "name": "POCUS - Clinical Record Review - Placenta previa in most recent pregnancy",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "B3UTXv9Vk5a",
+    "name": "POCUS - Clinical Record Review - Planned cesarean deliveries",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "hpsB80ReOUc",
+    "name": "POCUS - Clinical Record Review - Records with pregnancy-related ultrasound received",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "Q7nmC92etPl",
+    "name": "POCUS - Clinical Record Review - Records with ultrasound use",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "bbY7VBiLLRq",
+    "name": "POCUS - Clinical Record Review - Reviewed records",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "iUcbAzBPHeB",
+    "name": "POCUS - Survey Findings - Current use never",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "YxYXyDPSWOw",
+    "name": "POCUS - Survey Findings - Midwife response volume",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "aqrJOhCUFrU",
+    "name": "POCUS - Survey Findings - Overall opinion positive",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "UPODVgPJCSz",
+    "name": "POCUS - Survey Findings - Patient response volume",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "vbnVQeio1Zz",
+    "name": "POCUS - Survey Findings - Procedure explained before scan",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "Re8yXWY5Pku",
+    "name": "POCUS - Survey Findings - Recommend POCUS very likely",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "aWqfmZvwING",
+    "name": "POCUS - Survey Findings - Recommend ultrasound likely",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "ynqlN8aS2Ja",
+    "name": "POCUS - Survey Findings - Very satisfied with care today",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "MWS6pPjPZer",
+    "name": "POCUS - Survey Findings - Very satisfied with ultrasound today",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "EBbtER9we1h",
+    "name": "POCUS - Survey Findings - Would return for future ultrasound",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "uVir0JLa3uo",
+    "name": "POCUS - Training Outcomes - OSCE evaluation count",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "lsbvqZ6E9IT",
+    "name": "POCUS - Training Outcomes - OSCE mean score",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "ig1hjoBKvMo",
+    "name": "POCUS - Training Outcomes - OSCE pass rate",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "SQZJjfeCKir",
+    "name": "POCUS - Training Outcomes - OSCE score percentage",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "dbOvXRAwD0v",
+    "name": "POCUS - Training Outcomes - Post-test mean score",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "yU64NmT8xMl",
+    "name": "POCUS - Training Outcomes - Post-test score percentage",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "QfMRRDrTkpe",
+    "name": "POCUS - Training Outcomes - Post-test submissions",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "wnka8otes5t",
+    "name": "POCUS - Training Outcomes - Pre-test mean score",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "VV94uzChIDS",
+    "name": "POCUS - Training Outcomes - Pre-test score percentage",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "eventCharts",
+    "id": "a7nkaO97lZw",
+    "name": "POCUS - Training Outcomes - Pre-test submissions",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "J3cGsaIFcKh",
+    "name": "POCUS - Facility Logbook Review - Additional imaging referral share",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "xOD1cgLb4jD",
+    "name": "POCUS - Facility Logbook Review - Emergent cesarean rate per scan",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "FhV7awOg1bg",
+    "name": "POCUS - Facility Logbook Review - Fetal distress share among emergent cesareans",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "grbcHxEkEC7",
+    "name": "POCUS - Facility Logbook Review - Hospital referral share",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "ipmMIYqOaC0",
+    "name": "POCUS - Facility Logbook Review - Planned cesarean rate per scan",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "WFbUgB57yLp",
+    "name": "POCUS - Facility Logbook Review - Preterm vaginal share",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "JAsQs67qlL3",
+    "name": "POCUS - Facility Logbook Review - Referral rate",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  },
+  {
+    "endpoint": "visualizations",
+    "id": "QLrfgQXHY2R",
+    "name": "POCUS - Facility Logbook Review - Specialist referral share",
+    "status": 200,
+    "body": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "message": "Access control set"
+    }
+  }
+]

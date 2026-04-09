@@ -1,0 +1,59 @@
+{
+  "timestampUtc": "2026-03-23T15-18-18Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org/api",
+  "scope": {
+    "dataSets": [
+      "cvbuXhPaoXv",
+      "kiRLtIkWxiT"
+    ],
+    "sections": [
+      "jsDVTbKb6nc",
+      "XmtPdMOBEGN",
+      "l2KOajAYXYo",
+      "LdOQWvGkCMD",
+      "mRAsneE7NWR",
+      "aUSdELv001A",
+      "DeZ7CbMsugU",
+      "fpBfoBGTsob",
+      "xSgvbv0QgRl"
+    ]
+  },
+  "userApproval": {
+    "approved": true,
+    "message": "proceed",
+    "dateLocal": "2026-03-23"
+  },
+  "protectedSurfacesTouched": {
+    "customFormHtmlCss": false,
+    "sectionComposition": true
+  },
+  "backups": {
+    "livePreRestore": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_dataset_live_backup_pre_restore_2026-03-23T15-17-02Z.json",
+    "sourceBackupUsedForRestore": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_dataset_backup_2026-03-23T14-50-08Z.json"
+  },
+  "mutation": {
+    "tool": "pocus_restore_aggregate_datasets_from_backup.py",
+    "applyReport": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_dataset_restore_apply_2026-03-23T15-17-12Z.json",
+    "summary": "Restored dataSetElements and Section.dataElements for 2 aggregate datasets using metadata import; added required Section.dataSet references in restore payload."
+  },
+  "verification": {
+    "postSnapshot": "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_live_snapshot_2026-03-23T15-17-56Z.json",
+    "result": {
+      "cvbuXhPaoXv": {
+        "dataSetElements": 5,
+        "sections": 5,
+        "sectionDataElements": 5
+      },
+      "kiRLtIkWxiT": {
+        "dataSetElements": 13,
+        "sections": 4,
+        "sectionDataElements": 11
+      }
+    }
+  },
+  "sharingVerification": {
+    "capturedInLivePreRestoreBackup": true,
+    "restoredViaDatasetPayload": true,
+    "notes": "Dataset sharing fields were included in the restore payload using current live dataset values to avoid wiping access."
+  }
+}

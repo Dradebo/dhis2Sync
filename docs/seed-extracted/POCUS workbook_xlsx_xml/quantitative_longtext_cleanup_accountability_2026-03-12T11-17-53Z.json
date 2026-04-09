@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-03-12T11:17:53Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "object_ids": [
+    "SqSumwABrtB",
+    "iAx3uBlZHss"
+  ],
+  "backup_artifact_paths": [
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qps_form_backup_pre_widget_rebuild_2026-03-12T11-17-22Z.json",
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qmws_form_backup_pre_widget_rebuild_2026-03-12T11-17-23Z.json"
+  ],
+  "mutation_summary": "Cleared visible seed text from long-text textarea fields in the two live quantitative survey custom forms so textareas render empty by default.",
+  "verification_summary": {
+    "SqSumwABrtB": {
+      "lastUpdated": "2026-03-12T11:17:25.186",
+      "visible_long_text_seed_removed": true,
+      "textarea_retained": true
+    },
+    "iAx3uBlZHss": {
+      "lastUpdated": "2026-03-12T11:17:25.186",
+      "visible_long_text_seed_removed": true,
+      "textarea_retained": true
+    }
+  },
+  "protected_surfaces_touched": true,
+  "user_approval_obtained": true
+}

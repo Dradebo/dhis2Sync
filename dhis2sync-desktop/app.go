@@ -120,8 +120,8 @@ func (a *App) startup(ctx context.Context) {
 // ====================================================================================
 
 // StartAudit initiates a background audit
-func (a *App) StartAudit(profileID string, datasetID string, periods []string) (string, error) {
-	return a.auditService.StartAudit(profileID, datasetID, periods)
+func (a *App) StartAudit(profileID string, datasetID string, periods []string, programID string, programType string) (string, error) {
+	return a.auditService.StartAudit(profileID, datasetID, periods, programID, programType)
 }
 
 // GetAuditProgress retrieves audit progress
@@ -184,6 +184,10 @@ func (a *App) GetProfile(profileID string) (*models.ConnectionProfile, error) {
 // NOTE: Frontend should call TestConnection() for both source and destination before calling this method
 // to validate credentials and URLs before saving to database
 func (a *App) CreateProfile(req CreateProfileRequest) error {
+	if strings.TrimSpace(req.Owner) == "" {
+		return errors.New("owner is required")
+	}
+
 	// Validate encryption is initialized
 	if !crypto.IsInitialized() {
 		return errors.New("encryption system not initialized - cannot save profiles")
@@ -219,6 +223,10 @@ func (a *App) UpdateProfile(profileID string, req CreateProfileRequest) error {
 	var profile models.ConnectionProfile
 	if err := a.db.Where("id = ?", profileID).First(&profile).Error; err != nil {
 		return err
+	}
+
+	if strings.TrimSpace(req.Owner) == "" {
+		return errors.New("owner is required")
 	}
 
 	// Update fields
@@ -476,6 +484,11 @@ func (a *App) BuildMetadataPayloadPreview(profileID string, types []metadata.Met
 	return a.metadataService.BuildPayloadPreview(profileID, types, mappings)
 }
 
+// BuildDependencyPayloadPreview generates a metadata payload for a dataset or program and its dependencies.
+func (a *App) BuildDependencyPayloadPreview(profileID string, dependencyType string, dependencyID string) (*metadata.PayloadPreviewResponse, error) {
+	return a.metadataService.BuildDependencyPayloadPreview(profileID, dependencyType, dependencyID)
+}
+
 // MetadataDryRun performs a dry-run metadata import
 func (a *App) MetadataDryRun(profileID string, payload map[metadata.MetadataType][]map[string]interface{}, importStrategy, atomicMode string) (*metadata.ImportReport, error) {
 	return a.metadataService.DryRun(profileID, payload, importStrategy, atomicMode)
@@ -723,4 +736,46 @@ func (a *App) TestConnection(req TestConnectionRequest) TestConnectionResponse {
 		Success:  true,
 		UserName: "Connected User",
 	}
+}
+
+// TestProfileConnection tests a stored connection profile without exposing passwords
+func (a *App) TestProfileConnection(profileID string, target string) TestConnectionResponse {
+	var profile models.ConnectionProfile
+	if err := a.db.Where("id = ?", profileID).First(&profile).Error; err != nil {
+		return TestConnectionResponse{
+			Success: false,
+			Error:   fmt.Sprintf("Profile not found: %v", err),
+		}
+	}
+
+	var url, username, encPassword string
+	switch target {
+	case "source":
+		url = profile.SourceURL
+		username = profile.SourceUsername
+		encPassword = profile.SourcePasswordEnc
+	case "dest", "destination":
+		url = profile.DestURL
+		username = profile.DestUsername
+		encPassword = profile.DestPasswordEnc
+	default:
+		return TestConnectionResponse{
+			Success: false,
+			Error:   "Invalid target (use 'source' or 'dest')",
+		}
+	}
+
+	password, err := crypto.DecryptPassword(encPassword)
+	if err != nil {
+		return TestConnectionResponse{
+			Success: false,
+			Error:   fmt.Sprintf("Failed to decrypt password: %v", err),
+		}
+	}
+
+	return a.TestConnection(TestConnectionRequest{
+		URL:      url,
+		Username: username,
+		Password: password,
+	})
 }

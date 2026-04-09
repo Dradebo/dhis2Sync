@@ -1,0 +1,9 @@
+severity,category,itemType,itemId,itemName,field,expected,actual,details
+BLOCKER,ProgramStageForm,ProgramStage,ineqolLMBO2,POC - Quantitative Midwife Survey,dataEntryForm.id,non-empty,,Program stage has no dataEntryForm linked
+WARN,ProgramStages,Program,qd0vN0vV8G1,POC - Quantitative Midwife Survey,programStages.length,1,2,Event program has more than one stage
+BLOCKER,ProgramStageForm,ProgramStage,HN7mWOm3liV,POC - Quantitative Patient Survey,dataEntryForm.id,non-empty,,Program stage has no dataEntryForm linked
+WARN,ProgramStages,Program,fkKwvjpL9lL,POC - Quantitative Patient Survey,programStages.length,1,2,Event program has more than one stage
+BLOCKER,ProgramStageForm,ProgramStage,yaJ1Uy75WJH,Course progress,dataEntryForm.id,non-empty,,Program stage has no dataEntryForm linked
+BLOCKER,ProgramStageForm,ProgramStage,PKSwRZ8G4B6,POC - Test,dataEntryForm.id,non-empty,,Program stage has no dataEntryForm linked
+BLOCKER,ProgramStageForm,ProgramStage,ZqHWdbIE9f5,POC - OSCE Evaluation,dataEntryForm.id,non-empty,,Program stage has no dataEntryForm linked
+BLOCKER,ProgramStageForm,ProgramStage,VnJpYVszysY,POC- UltraSound logbook,dataEntryForm.id,non-empty,,Program stage has no dataEntryForm linked

@@ -11,6 +11,8 @@ import {scheduler} from '../models';
 
 export function BuildCOCMapping(arg1:string,arg2:string,arg3:string):Promise<Record<string, string>>;
 
+export function BuildDependencyPayloadPreview(arg1:string,arg2:string,arg3:string):Promise<metadata.PayloadPreviewResponse>;
+
 export function BuildMetadataPayloadPreview(arg1:string,arg2:Array<metadata.MetadataType>,arg3:Record<metadata.MetadataType, Record<string, string>>):Promise<metadata.PayloadPreviewResponse>;
 
 export function CancelTransfer(arg1:string):Promise<void>;
@@ -85,7 +87,7 @@ export function SearchOrgUnits(arg1:string,arg2:string,arg3:string,arg4:number):
 
 export function SelectProfile(arg1:string):Promise<void>;
 
-export function StartAudit(arg1:string,arg2:string,arg3:Array<string>):Promise<string>;
+export function StartAudit(arg1:string,arg2:string,arg3:Array<string>,arg4:string,arg5:string):Promise<string>;
 
 export function StartCompletenessAssessment(arg1:completeness.AssessmentRequest):Promise<string>;
 
@@ -98,6 +100,8 @@ export function StartTrackerTransfer(arg1:tracker.TransferRequest):Promise<strin
 export function StartTransfer(arg1:transfer.TransferRequest):Promise<string>;
 
 export function TestConnection(arg1:main.TestConnectionRequest):Promise<main.TestConnectionResponse>;
+
+export function TestProfileConnection(arg1:string,arg2:string):Promise<main.TestConnectionResponse>;
 
 export function UpdateProfile(arg1:string,arg2:main.CreateProfileRequest):Promise<void>;
 

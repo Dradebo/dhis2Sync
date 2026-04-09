@@ -73,6 +73,7 @@ export namespace audit {
 	export class AuditResult {
 	    missing_org_units: MissingItem[];
 	    missing_cocs: MissingItem[];
+	    missing_program_metadata: MissingItem[];
 	    data_issues: DataIssue[];
 	
 	    static createFrom(source: any = {}) {
@@ -83,6 +84,7 @@ export namespace audit {
 	        if ('string' === typeof source) source = JSON.parse(source);
 	        this.missing_org_units = this.convertValues(source["missing_org_units"], MissingItem);
 	        this.missing_cocs = this.convertValues(source["missing_cocs"], MissingItem);
+	        this.missing_program_metadata = this.convertValues(source["missing_program_metadata"], MissingItem);
 	        this.data_issues = this.convertValues(source["data_issues"], DataIssue);
 	    }
 	
@@ -979,6 +981,7 @@ export namespace tracker {
 	    status?: string;
 	    preview_cap: number;
 	    page_size: number;
+	    mode?: string;
 	
 	    static createFrom(source: any = {}) {
 	        return new PreviewRequest(source);
@@ -996,6 +999,7 @@ export namespace tracker {
 	        this.status = source["status"];
 	        this.preview_cap = source["preview_cap"];
 	        this.page_size = source["page_size"];
+	        this.mode = source["mode"];
 	    }
 	}
 	export class PreviewResponse {
@@ -1141,6 +1145,7 @@ export namespace tracker {
 	    end_date: string;
 	    program_stage?: string;
 	    status?: string;
+	    mode?: string;
 	    dry_run: boolean;
 	    batch_size: number;
 	    max_pages: number;
@@ -1159,6 +1164,7 @@ export namespace tracker {
 	        this.end_date = source["end_date"];
 	        this.program_stage = source["program_stage"];
 	        this.status = source["status"];
+	        this.mode = source["mode"];
 	        this.dry_run = source["dry_run"];
 	        this.batch_size = source["batch_size"];
 	        this.max_pages = source["max_pages"];

@@ -1,0 +1,159 @@
+{
+  "backupPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_direct_repair_backup_2026-04-08T10-34-32Z.json",
+  "sectionResults": [
+    {
+      "id": "kc2cjYv8TKw",
+      "name": "Scanner Details",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "kc2cjYv8TKw",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "L9tyb2pnonK",
+      "name": "Pregnancy details",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "L9tyb2pnonK",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "bBnN8X9kELr",
+      "name": "Scan Details",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "bBnN8X9kELr",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "hkqzgfeJkt7",
+      "name": "Complications Found on Ultrasound",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "hkqzgfeJkt7",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "RKwPP4GFw86",
+      "name": "Management of complications identified",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "RKwPP4GFw86",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "Jbwh0K6LUjL",
+      "name": "Other information",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "Jbwh0K6LUjL",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "Jf35LlQLF9a",
+      "name": "Comments",
+      "http": 201,
+      "response": {
+        "httpStatus": "Created",
+        "httpStatusCode": 201,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "Jf35LlQLF9a",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    }
+  ],
+  "programPut": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "lJj7Mehwwdg",
+        "klass": "org.hisp.dhis.program.Program",
+        "errorReports": []
+      }
+    }
+  },
+  "tetPut": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "ixhzvloogMw",
+        "klass": "org.hisp.dhis.trackedentity.TrackedEntityType",
+        "errorReports": []
+      }
+    }
+  },
+  "stagePut": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "dx45RwFv7CA",
+        "klass": "org.hisp.dhis.program.ProgramStage",
+        "errorReports": []
+      }
+    }
+  }
+}

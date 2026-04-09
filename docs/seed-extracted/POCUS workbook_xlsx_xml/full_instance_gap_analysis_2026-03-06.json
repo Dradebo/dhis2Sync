@@ -1,0 +1,66 @@
+{
+  "generatedAtUTC": "2026-03-05T23:15:35.374367+00:00",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "summary": {
+    "programs": 7,
+    "programStages": 9,
+    "dataSets": 2,
+    "optionSets": 22,
+    "blockers": 5,
+    "warnings": 0
+  },
+  "blockers": [
+    {
+      "kind": "form_missing",
+      "where": "programStage",
+      "id": "PKSwRZ8G4B6",
+      "name": "POCUS - Pretest",
+      "details": "No custom form HTML on stage"
+    },
+    {
+      "kind": "form_missing",
+      "where": "programStage",
+      "id": "ZqHWdbIE9f5",
+      "name": "POCUS - OSCE Evaluation",
+      "details": "No custom form HTML on stage"
+    },
+    {
+      "kind": "form_missing",
+      "where": "programStage",
+      "id": "P6RW7ZCku9T",
+      "name": "POCUS - Post-test",
+      "details": "No custom form HTML on stage"
+    },
+    {
+      "kind": "form_missing",
+      "where": "dataSet",
+      "id": "cvbuXhPaoXv",
+      "name": "POCUS - Maternity Ward Logbook",
+      "details": "No custom form HTML on dataset"
+    },
+    {
+      "kind": "form_missing",
+      "where": "dataSet",
+      "id": "kiRLtIkWxiT",
+      "name": "POCUS - Ultrasound Logbook",
+      "details": "No custom form HTML on dataset"
+    }
+  ],
+  "warnings": [],
+  "dataSetFormAudit": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POCUS - Maternity Ward Logbook",
+      "expectedCells": 0,
+      "renderedInputs": 0,
+      "missingInputsCount": 0
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POCUS - Ultrasound Logbook",
+      "expectedCells": 0,
+      "renderedInputs": 0,
+      "missingInputsCount": 0
+    }
+  ]
+}

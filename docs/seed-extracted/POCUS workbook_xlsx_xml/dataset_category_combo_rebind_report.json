@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-03-05T22:21:47.538952Z",
+    "forms_updated": 2,
+    "import_http": 200,
+    "import_status": "OK",
+    "import_stats": {
+      "created": 0,
+      "updated": 2,
+      "deleted": 0,
+      "ignored": 0,
+      "total": 2
+    },
+    "datasets": [
+      {
+        "dataSetId": "cvbuXhPaoXv",
+        "dataSetName": "POCUS - Maternity Ward Logbook",
+        "expectedCells": 22,
+        "renderedInputs": 22
+      },
+      {
+        "dataSetId": "kiRLtIkWxiT",
+        "dataSetName": "POCUS - Ultrasound Logbook",
+        "expectedCells": 81,
+        "renderedInputs": 81
+      }
+    ],
+    "blockers": 0
+  },
+  "issues": [],
+  "categoryComboMappingUsed": {
+    "Qrd4ZkoSi24": "POCUS Scan Location/Complication found",
+    "kKBIgmw8ekr": "POCUS Location",
+    "TiSJTF64TeB": "Reason for emergent cesarean",
+    "RkZYRd9ufFO": "Reason for planned cesarean"
+  }
+}

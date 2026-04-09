@@ -1,0 +1,103 @@
+{
+  "timestampUtc": "2026-03-24T11-55-46Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "protectedSurfacesTouched": [
+    "dataEntryForms.htmlCode",
+    "dataEntryForms CSS",
+    "layout structure",
+    "question ordering"
+  ],
+  "userApprovalObtained": true,
+  "previewArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_hybrid_form_preview_2026-03-24T11-55-46Z.json",
+  "backupArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_hybrid_form_backup_pre_apply_2026-03-24T11-55-46Z.json",
+  "dryRun": {
+    "http": 200,
+    "payload": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 2,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 2
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 200,
+    "payload": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 2,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 2
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "verification": {
+    "mwlb": {
+      "dataSetId": "cvbuXhPaoXv",
+      "formId": "imVxeoNYbsK",
+      "orgUnitCount": 46,
+      "publicAccess": null,
+      "formPublicAccess": null,
+      "userAccessCount": 0,
+      "userGroupAccessCount": 0,
+      "expectedFieldCount": 22,
+      "renderedFieldCount": 22,
+      "allExpectedFieldsPresent": true
+    },
+    "uslb": {
+      "dataSetId": "kiRLtIkWxiT",
+      "formId": "X8MJWt6fcjM",
+      "orgUnitCount": 46,
+      "publicAccess": null,
+      "formPublicAccess": null,
+      "userAccessCount": 0,
+      "userGroupAccessCount": 0,
+      "expectedFieldCount": 86,
+      "renderedFieldCount": 86,
+      "allExpectedFieldsPresent": true
+    }
+  }
+}

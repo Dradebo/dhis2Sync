@@ -1,0 +1,190 @@
+{
+  "http": 409,
+  "response": {
+    "httpStatus": "Conflict",
+    "httpStatusCode": 409,
+    "status": "WARNING",
+    "message": "One or more errors occurred, please see full details in import report.",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "ERROR",
+      "stats": {
+        "created": 0,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 4,
+        "total": 4
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.program.ProgramStage",
+          "stats": {
+            "created": 0,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 2,
+            "total": 2
+          },
+          "objectReports": [
+            {
+              "klass": "org.hisp.dhis.program.ProgramStage",
+              "index": 0,
+              "uid": "dx45RwFv7CA",
+              "errorReports": [
+                {
+                  "message": "Invalid reference Comments [CZIm6qDOywy] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Comments [CZIm6qDOywy] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Comments [CZIm6qDOywy] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                },
+                {
+                  "message": "Invalid reference Scanner Details [dqVH7ElNyoL] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Scanner Details [dqVH7ElNyoL] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Scanner Details [dqVH7ElNyoL] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                },
+                {
+                  "message": "Invalid reference Scan Details [CWzweClJMlS] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Scan Details [CWzweClJMlS] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Scan Details [CWzweClJMlS] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                },
+                {
+                  "message": "Invalid reference Complications Found on Ultrasound [ovjvOg1ZUjT] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Complications Found on Ultrasound [ovjvOg1ZUjT] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Complications Found on Ultrasound [ovjvOg1ZUjT] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                },
+                {
+                  "message": "Invalid reference Management of complications identified [vDjC0r2RE62] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Management of complications identified [vDjC0r2RE62] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Management of complications identified [vDjC0r2RE62] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                },
+                {
+                  "message": "Invalid reference Pregnancy details [FNKprSsEvkF] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Pregnancy details [FNKprSsEvkF] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Pregnancy details [FNKprSsEvkF] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                },
+                {
+                  "message": "Invalid reference Other information [egM8VhEflKC] (ProgramStageSection) on object Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage) for association `programStageSection`",
+                  "mainKlass": "org.hisp.dhis.program.ProgramStage",
+                  "mainId": "dx45RwFv7CA",
+                  "errorKlass": "org.hisp.dhis.program.ProgramStageSection",
+                  "errorProperty": "programStageSection",
+                  "errorProperties": [
+                    "Other information [egM8VhEflKC] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ],
+                  "errorCode": "E5002",
+                  "args": [
+                    "Other information [egM8VhEflKC] (ProgramStageSection)",
+                    "Ultrasound Scan Visit [dx45RwFv7CA] (ProgramStage)",
+                    "programStageSection"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "klass": "org.hisp.dhis.program.Program",
+          "stats": {
+            "created": 0,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 1,
+            "total": 1
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.trackedentity.TrackedEntityType",
+          "stats": {
+            "created": 0,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 1,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "payloadPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_parent_update_payload_2026-04-08T10-30-06Z.json"
+}

@@ -1,0 +1,448 @@
+{
+  "name": "POCUS - OSCE Evaluation",
+  "programStageDataElements": [
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Chooses correct preset",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "HI6eScfUW4E"
+      },
+      "compulsory": true,
+      "sortOrder": 1
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Optimizes image depth",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "NN145Rb0kk6"
+      },
+      "compulsory": true,
+      "sortOrder": 2
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Optimizes image gain",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "WuIorkr3xtI"
+      },
+      "compulsory": true,
+      "sortOrder": 3
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Obtains and identifies fetal head correctly",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "KHzGaRgmgMf"
+      },
+      "compulsory": true,
+      "sortOrder": 4
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately determines correct fetal number",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "nGK1h39c5pF"
+      },
+      "compulsory": true,
+      "sortOrder": 5
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly performs Overview scan",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "S4nOKkPO3gt"
+      },
+      "compulsory": true,
+      "sortOrder": 6
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately interprets fetal presentation",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "jBKNlDjFR5z"
+      },
+      "compulsory": true,
+      "sortOrder": 7
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Obtains image of fetal heart (centered on screen, zoomed in)",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "D1I6ylyJ7fm"
+      },
+      "compulsory": true,
+      "sortOrder": 8
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately measures FHR using M-mode",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "viVxP3PCaa1"
+      },
+      "compulsory": true,
+      "sortOrder": 9
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately measures SDP without any obstructing structures",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "v3aDWtmOelT"
+      },
+      "compulsory": true,
+      "sortOrder": 10
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly locates single deepest pocket with probe held vertically",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "G3URMq2VXBC"
+      },
+      "compulsory": true,
+      "sortOrder": 11
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly locates and identifies placenta",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "F7P1A9dIC93"
+      },
+      "compulsory": true,
+      "sortOrder": 12
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately determines presence/absence of placenta previa/low-lying placenta",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "uR121g9mbss"
+      },
+      "compulsory": true,
+      "sortOrder": 13
+    }
+  ],
+  "dataEntryForm": {
+    "name": "POCUS - Form - OSCE Evaluation",
+    "lastUpdated": "2026-03-11T13:57:20.894",
+    "lastUpdatedBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "htmlCode": "<div class='pocus-form'>\n<style>\n.pocus-form{font-family:Arial,sans-serif;line-height:1.45;color:#111827}\n.pocus-head{margin:0 0 6px 0;font-size:20px}\n.pocus-sub{margin:0 0 14px 0;color:#4b5563;font-size:12px}\n.pocus-sec{margin:0 0 14px 0;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;background:#fff}\n.pocus-sec h3{margin:0;padding:10px 12px;background:#f3f4f6;font-size:14px;border-bottom:1px solid #e5e7eb}\n.pocus-table-wrap{overflow-x:auto}\n.pocus-table{width:100%;min-width:980px;border-collapse:collapse}\n.pocus-table td,.pocus-table th{padding:8px 10px;border-top:1px solid #eceff3;vertical-align:top}\n.pocus-table th{font-size:12px;background:#fafafa;text-align:left}\n.pocus-col{min-width:170px}\n.pocus-q{font-size:13px;font-weight:600}\n.pocus-subq{font-size:12px;color:#4b5563;margin-top:2px}\n.entryfield{width:98%;min-height:28px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px}\n.pocus-instr{font-size:12px;color:#4b5563;margin:8px 12px}\n.pocus-empty{background:#f8fafc}\n\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n\n</style>\n<h2 class='pocus-head'>POCUS - OSCE Evaluation</h2>\n<p class='pocus-sub'>POCUS - OSCE Evaluation - data collection tool</p>\n<section class='pocus-sec'>\n<h3>Image Optimization</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>1.</span><span>Chooses correct preset</span></div></td><td>[HI6eScfUW4E]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>2.</span><span>Optimizes image depth</span></div></td><td>[NN145Rb0kk6]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>3.</span><span>Optimizes image gain</span></div></td><td>[WuIorkr3xtI]</td></tr>\n</table>\n</section>\n<section class='pocus-sec'>\n<h3>Overview and Presentation</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>4.</span><span>Obtains and identifies fetal head correctly</span></div></td><td>[KHzGaRgmgMf]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>5.</span><span>Accurately determines correct fetal number</span></div></td><td>[nGK1h39c5pF]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>6.</span><span>Correctly performs Overview scan</span></div></td><td>[S4nOKkPO3gt]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>7.</span><span>Accurately interprets fetal presentation</span></div></td><td>[jBKNlDjFR5z]</td></tr>\n</table>\n</section>\n<section class='pocus-sec'>\n<h3>Fetal Heart Rate</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>8.</span><span>Obtains image of fetal heart (centered on screen, zoomed in)</span></div></td><td>[D1I6ylyJ7fm]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>9.</span><span>Accurately measures FHR using M-mode</span></div></td><td>[viVxP3PCaa1]</td></tr>\n</table>\n</section>\n<section class='pocus-sec'>\n<h3>Placental and Fluid Assessment</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>10.</span><span>Accurately measures SDP without any obstructing structures</span></div></td><td>[v3aDWtmOelT]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>11.</span><span>Correctly locates single deepest pocket with probe held vertically</span></div></td><td>[G3URMq2VXBC]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>12.</span><span>Correctly locates and identifies placenta</span></div></td><td>[F7P1A9dIC93]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>13.</span><span>Accurately determines presence/absence of placenta previa/low-lying placenta</span></div></td><td>[uR121g9mbss]</td></tr>\n</table>\n</section>\n</div>",
+    "id": "yQkP5ABjk4U"
+  },
+  "id": "ZqHWdbIE9f5"
+}

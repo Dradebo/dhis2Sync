@@ -1,0 +1,20 @@
+{
+  "program": [],
+  "trackedEntityType": [],
+  "trackedEntityAttributes": [
+    {
+      "name": "POCUS - Name",
+      "shortName": "POCUS Name",
+      "formName": "Name",
+      "valueType": "TEXT",
+      "id": "RfWNHJjZirX"
+    },
+    {
+      "name": "POCUS - Age",
+      "shortName": "POCUS Age",
+      "formName": "Age",
+      "valueType": "INTEGER",
+      "id": "ulCIV0LTRgR"
+    }
+  ]
+}

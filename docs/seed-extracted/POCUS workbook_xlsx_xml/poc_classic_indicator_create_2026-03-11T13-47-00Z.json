@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-03-11T13:47:00Z",
+  "action": "create classic indicators on live QA instance",
+  "created": [
+    {
+      "id": "jO1WvmlJxxB",
+      "name": "POC - USLB - Referral rate",
+      "code": "POC_USLB_REFERRAL_RATE"
+    },
+    {
+      "id": "UuYbbtdv5ps",
+      "name": "POC - USLB - Hospital referral share",
+      "code": "POC_USLB_HOSPITAL_REFERRAL_SHARE"
+    },
+    {
+      "id": "KaXk9DPApZK",
+      "name": "POC - USLB - Specialist referral share",
+      "code": "POC_USLB_SPECIALIST_REFERRAL_SHARE"
+    },
+    {
+      "id": "fH9w1bBIHNI",
+      "name": "POC - USLB - Additional imaging referral share",
+      "code": "POC_USLB_ADDITIONAL_IMAGING_REFERRAL_SHARE"
+    },
+    {
+      "id": "YtVcK2k2q7L",
+      "name": "POC - USLB - Planned cesarean rate per scan",
+      "code": "POC_USLB_PLANNED_CS_RATE"
+    },
+    {
+      "id": "DcO3RLKsqqd",
+      "name": "POC - USLB - Emergent cesarean rate per scan",
+      "code": "POC_USLB_EMERGENT_CS_RATE"
+    },
+    {
+      "id": "BmrkgIDBId2",
+      "name": "POC - USLB - Fetal distress share among emergent cesareans",
+      "code": "POC_USLB_FETAL_DISTRESS_EMERGENT_CS_SHARE"
+    },
+    {
+      "id": "yaOKo2G81pp",
+      "name": "POC - USLB - Detected complications requiring hospital referral rate",
+      "code": "POC_USLB_COMPLICATION_HOSPITAL_REFERRAL_RATE"
+    },
+    {
+      "id": "rkE6F1PKL6K",
+      "name": "POC - USLB - Detected complications requiring specialist referral rate",
+      "code": "POC_USLB_COMPLICATION_SPECIALIST_REFERRAL_RATE"
+    },
+    {
+      "id": "xk3NgTAtHzu",
+      "name": "POC - USLB - Detected complications requiring additional imaging rate",
+      "code": "POC_USLB_COMPLICATION_ADDITIONAL_IMAGING_RATE"
+    },
+    {
+      "id": "sZ9XMDiHO21",
+      "name": "POC - USLB - Detected complications leading to planned cesarean rate",
+      "code": "POC_USLB_COMPLICATION_PLANNED_CS_RATE"
+    },
+    {
+      "id": "Uqj4PA2zbXn",
+      "name": "POC - USLB - Detected complications leading to emergent cesarean rate",
+      "code": "POC_USLB_COMPLICATION_EMERGENT_CS_RATE"
+    },
+    {
+      "id": "oF6m0SNP6G5",
+      "name": "POC - USLB - Detected complications other rate",
+      "code": "POC_USLB_COMPLICATION_OTHER_RATE"
+    },
+    {
+      "id": "qKNCDBCXvzy",
+      "name": "POC - MWLB - Preterm vaginal share",
+      "code": "POC_MWLB_PRETERM_VAGINAL_SHARE"
+    }
+  ],
+  "notes": [
+    "Created via POST /api/indicators using Percentage indicator type Qaanoac1X6x.",
+    "Program indicator layer remains unimplemented live."
+  ]
+}

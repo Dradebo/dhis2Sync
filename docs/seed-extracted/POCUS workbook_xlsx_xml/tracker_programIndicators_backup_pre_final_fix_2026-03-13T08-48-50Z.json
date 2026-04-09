@@ -1,0 +1,614 @@
+{
+  "programIndicators": [
+    {
+      "name": "POC - Tracker - OSCE evaluation count",
+      "created": "2026-03-11T13:53:14.482",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC OSCE count",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "MvqD37wwf64",
+      "displayShortName": "POC OSCE count",
+      "displayName": "POC - Tracker - OSCE evaluation count",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/MvqD37wwf64",
+      "displayFormName": "POC - Tracker - OSCE evaluation count",
+      "id": "MvqD37wwf64",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - OSCE mean score",
+      "created": "2026-03-11T13:53:15.022",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC OSCE mean score",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "hzjIJjzih0w",
+      "displayShortName": "POC OSCE mean score",
+      "displayName": "POC - Tracker - OSCE mean score",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/hzjIJjzih0w",
+      "displayFormName": "POC - Tracker - OSCE mean score",
+      "id": "hzjIJjzih0w",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - OSCE pass rate",
+      "created": "2026-03-12T12:24:33.741",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC OSCE pass %",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "qxinQdimDYM",
+      "displayShortName": "POC OSCE pass %",
+      "displayName": "POC - Tracker - OSCE pass rate",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/qxinQdimDYM",
+      "displayFormName": "POC - Tracker - OSCE pass rate",
+      "id": "qxinQdimDYM",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - OSCE score percentage",
+      "created": "2026-03-11T13:53:15.567",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC OSCE score %",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "vMPEk6zlD1Z",
+      "displayShortName": "POC OSCE score %",
+      "displayName": "POC - Tracker - OSCE score percentage",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/vMPEk6zlD1Z",
+      "displayFormName": "POC - Tracker - OSCE score percentage",
+      "id": "vMPEk6zlD1Z",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - Post-test mean score",
+      "created": "2026-03-12T12:24:32.249",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC post-test mean",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "w7E0US5SSBM",
+      "displayShortName": "POC post-test mean",
+      "displayName": "POC - Tracker - Post-test mean score",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/w7E0US5SSBM",
+      "displayFormName": "POC - Tracker - Post-test mean score",
+      "id": "w7E0US5SSBM",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - Post-test score percentage",
+      "created": "2026-03-12T12:24:32.993",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC post-test %",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "Faepk24k5oz",
+      "displayShortName": "POC post-test %",
+      "displayName": "POC - Tracker - Post-test score percentage",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/Faepk24k5oz",
+      "displayFormName": "POC - Tracker - Post-test score percentage",
+      "id": "Faepk24k5oz",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - Post-test submissions",
+      "created": "2026-03-11T13:53:13.947",
+      "lastUpdated": "2026-03-12T12:43:47.596",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC post-test submissions",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "eFaQSjgPAqG",
+      "displayShortName": "POC post-test submissions",
+      "displayName": "POC - Tracker - Post-test submissions",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/eFaQSjgPAqG",
+      "displayFormName": "POC - Tracker - Post-test submissions",
+      "id": "eFaQSjgPAqG",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - Pre-test mean score",
+      "created": "2026-03-12T12:24:30.734",
+      "lastUpdated": "2026-03-12T12:43:47.597",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC pre-test mean",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "XsoTnbV7ZkL",
+      "displayShortName": "POC pre-test mean",
+      "displayName": "POC - Tracker - Pre-test mean score",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/XsoTnbV7ZkL",
+      "displayFormName": "POC - Tracker - Pre-test mean score",
+      "id": "XsoTnbV7ZkL",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - Pre-test score percentage",
+      "created": "2026-03-12T12:24:31.510",
+      "lastUpdated": "2026-03-12T12:43:47.597",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC pre-test %",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "EzVaz4JrMTd",
+      "displayShortName": "POC pre-test %",
+      "displayName": "POC - Tracker - Pre-test score percentage",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/EzVaz4JrMTd",
+      "displayFormName": "POC - Tracker - Pre-test score percentage",
+      "id": "EzVaz4JrMTd",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    },
+    {
+      "name": "POC - Tracker - Pre-test submissions",
+      "created": "2026-03-11T13:53:13.415",
+      "lastUpdated": "2026-03-12T12:43:47.597",
+      "translations": [],
+      "createdBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "favorites": [],
+      "lastUpdatedBy": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC pre-test submissions",
+      "dimensionItemType": "PROGRAM_INDICATOR",
+      "legendSets": [],
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "displayInForm": true,
+      "analyticsType": "EVENT",
+      "analyticsPeriodBoundaries": [],
+      "dimensionItem": "RylWgYo6hMd",
+      "displayShortName": "POC pre-test submissions",
+      "displayName": "POC - Tracker - Pre-test submissions",
+      "access": {
+        "manage": true,
+        "externalize": false,
+        "write": true,
+        "read": true,
+        "update": true,
+        "delete": true
+      },
+      "favorite": false,
+      "user": {
+        "id": "s46BZ8oU923",
+        "code": null,
+        "name": "Sean Atibuni",
+        "displayName": "Sean Atibuni",
+        "username": "sean.atibuni@gmail.com"
+      },
+      "href": "https://dev-dhis2.seedglobalhealth.org/api/programIndicators/RylWgYo6hMd",
+      "displayFormName": "POC - Tracker - Pre-test submissions",
+      "id": "RylWgYo6hMd",
+      "attributeValues": [],
+      "programIndicatorGroups": []
+    }
+  ]
+}

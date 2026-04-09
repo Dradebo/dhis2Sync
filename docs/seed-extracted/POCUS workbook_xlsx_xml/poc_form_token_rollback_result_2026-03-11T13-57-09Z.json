@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-03-11T13-57-09Z",
+  "stages": [
+    {
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POCUS - Course Assessment",
+      "formId": "uqS5woWHHXe",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "W59n2jjtC96",
+      "stageName": "POCUS - Qualitative Midwife Survey",
+      "formId": "uRIxNh34kd5",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POCUS - Qualitative Patient Survey",
+      "formId": "v2bOOZ2WfiL",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POCUS - Quantitative Midwife Survey",
+      "formId": "iAx3uBlZHss",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POCUS - Quantitative Patient Survey",
+      "formId": "SqSumwABrtB",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "POCUS - Test",
+      "formId": "FzoZ9yWlDNk",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "POCUS - OSCE Evaluation",
+      "formId": "yQkP5ABjk4U",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POCUS - Individual Patient Data Collection Form",
+      "formId": "i0YZ6nO0lVd",
+      "status": 200,
+      "updated": true
+    }
+  ],
+  "dataSets": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POCUS - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "status": 200,
+      "updated": true
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POCUS - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "status": 200,
+      "updated": true
+    }
+  ]
+}

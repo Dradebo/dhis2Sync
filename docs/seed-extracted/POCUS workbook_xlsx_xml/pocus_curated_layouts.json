@@ -1,0 +1,1237 @@
+{
+  "forms": {
+    "v2bOOZ2WfiL": {
+      "curated": true,
+      "authoritative": true,
+      "paperDerived": false,
+      "paperMatchRatio": 1.0,
+      "sections": [
+        {
+          "name": "Previous Scan Comparison",
+          "items": [
+            {
+              "de_id": "SPPllZS2AqH",
+              "questionKey": "q1",
+              "questionLabel": "Was today's ultrasound exam your first ultrasound of this current pregnancy?",
+              "label": "Was today's ultrasound exam your first ultrasound of this current pregnancy?"
+            },
+            {
+              "de_id": "V3R4D4CeSgM",
+              "questionKey": "q2",
+              "questionLabel": "Did you notice any differences between this ultrasound scan and the previous scan?",
+              "label": "Did you notice any differences between this ultrasound scan and the previous scan?"
+            },
+            {
+              "de_id": "wVrUTg4Xll9",
+              "questionKey": "q3",
+              "questionLabel": "If yes, how did this ultrasound scan compare with your previous ultrasound scan?",
+              "label": "If yes, how did this ultrasound scan compare with your previous ultrasound scan?"
+            },
+            {
+              "de_id": "tpgWsxWsQ6l",
+              "questionKey": "q4",
+              "questionLabel": "Do you prefer one scan over the other?",
+              "label": "Do you prefer one scan over the other?"
+            },
+            {
+              "de_id": "ILOhYICcIBH",
+              "questionKey": "q5",
+              "questionLabel": "If yes, why?",
+              "label": "If yes, why?"
+            }
+          ]
+        },
+        {
+          "name": "Current Experience Narrative",
+          "items": [
+            {
+              "de_id": "uD1qEUDuxUJ",
+              "questionKey": "q6",
+              "questionLabel": "How did you feel when you were able to see your baby with the ultrasound?",
+              "label": "How did you feel when you were able to see your baby with the ultrasound?"
+            }
+          ]
+        }
+      ]
+    },
+    "i0YZ6nO0lVd": {
+      "curated": true,
+      "authoritative": true,
+      "paperDerived": false,
+      "paperMatchRatio": 1.0,
+      "sections": [
+        {
+          "name": "Patient Record",
+          "items": [
+            {
+              "de_id": "ba7lCMCocNt",
+              "questionKey": "q1_record_context",
+              "questionLabel": "Patient record context",
+              "subLabel": "Patient study number",
+              "label": "Patient study number"
+            },
+            {
+              "de_id": "HwHsXzALoY2",
+              "questionKey": "q1_record_context",
+              "questionLabel": "Patient record context",
+              "subLabel": "Patient age (years)",
+              "label": "Patient age (years)"
+            },
+            {
+              "de_id": "bkmyj9gBH7v",
+              "questionKey": "q1_record_context",
+              "questionLabel": "Patient record context",
+              "subLabel": "Reviewer name",
+              "label": "Reviewer name"
+            }
+          ]
+        },
+        {
+          "name": "Previous Pregnancy History",
+          "items": [
+            {
+              "de_id": "rFM7wki3kU9",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of times pregnant before most recent pregnancy",
+              "label": "Number of times pregnant before most recent pregnancy"
+            },
+            {
+              "de_id": "boEOdK3qNCp",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of living children",
+              "label": "Number of living children"
+            },
+            {
+              "de_id": "YbQFwMNP4t5",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of miscarriages or pregnancy losses",
+              "label": "Number of miscarriages or pregnancy losses"
+            },
+            {
+              "de_id": "lUjMglhUbUo",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of preterm deliveries (<37 weeks)",
+              "label": "Number of preterm deliveries (<37 weeks)"
+            },
+            {
+              "de_id": "PM4wENr5Y0B",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of previous vaginal deliveries",
+              "label": "Number of previous vaginal deliveries"
+            },
+            {
+              "de_id": "yQhkPguZUHa",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of previous cesarean deliveries",
+              "label": "Number of previous cesarean deliveries"
+            },
+            {
+              "de_id": "mRV4zDFtfBY",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of previous planned cesareans",
+              "label": "Number of previous planned cesareans"
+            },
+            {
+              "de_id": "YFr8WuCBsB6",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Indication(s) for previous planned cesareans",
+              "label": "Indication(s) for previous planned cesareans"
+            },
+            {
+              "de_id": "bRU1bVg4w3m",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Number of previous emergent cesareans",
+              "label": "Number of previous emergent cesareans"
+            },
+            {
+              "de_id": "ikeL7RSuIV3",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Indication(s) for previous emergent cesareans",
+              "label": "Indication(s) for previous emergent cesareans"
+            },
+            {
+              "de_id": "oGdGYjTKhcm",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: gestational diabetes",
+              "label": "Prior pregnancy conditions: gestational diabetes"
+            },
+            {
+              "de_id": "XuV7SYXKOyx",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: gestational hypertension",
+              "label": "Prior pregnancy conditions: gestational hypertension"
+            },
+            {
+              "de_id": "SHxIwQM5eap",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: preeclampsia or eclampsia",
+              "label": "Prior pregnancy conditions: preeclampsia or eclampsia"
+            },
+            {
+              "de_id": "kbE2VJDkBXI",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: blood clot (leg or lung)",
+              "label": "Prior pregnancy conditions: blood clot (leg or lung)"
+            },
+            {
+              "de_id": "zvnVT4YUDNT",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: placenta previa",
+              "label": "Prior pregnancy conditions: placenta previa"
+            },
+            {
+              "de_id": "n3auIolZ4JU",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: placental abruption",
+              "label": "Prior pregnancy conditions: placental abruption"
+            },
+            {
+              "de_id": "BdcJbbRPbVH",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: post-partum hemorrhage",
+              "label": "Prior pregnancy conditions: post-partum hemorrhage"
+            },
+            {
+              "de_id": "c6wP3d5MkKe",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: newborn transferred to NICU",
+              "label": "Prior pregnancy conditions: newborn transferred to NICU"
+            },
+            {
+              "de_id": "yjQ2ogIyitx",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Prior pregnancy conditions: other complications",
+              "label": "Prior pregnancy conditions: other complications"
+            },
+            {
+              "de_id": "RqrsstrADH8",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Chronic conditions: chronic hypertension (not pregnancy-associated)",
+              "label": "Chronic conditions: chronic hypertension (not pregnancy-associated)"
+            },
+            {
+              "de_id": "qmQ5s3rTka3",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Chronic conditions: diabetes (not pregnancy-associated)",
+              "label": "Chronic conditions: diabetes (not pregnancy-associated)"
+            },
+            {
+              "de_id": "zbccKoIO2YO",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Chronic conditions: tobacco use",
+              "label": "Chronic conditions: tobacco use"
+            },
+            {
+              "de_id": "b2ZTz4fNDb7",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Chronic conditions: alcohol use",
+              "label": "Chronic conditions: alcohol use"
+            },
+            {
+              "de_id": "XpQc4gy8JgO",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Chronic conditions: other recreational drug use",
+              "label": "Chronic conditions: other recreational drug use"
+            },
+            {
+              "de_id": "JYOQAyCuOAV",
+              "questionKey": "q2_history",
+              "questionLabel": "History from previous pregnancies and chronic conditions",
+              "subLabel": "Chronic conditions: other chronic medical condition",
+              "label": "Chronic conditions: other chronic medical condition"
+            }
+          ]
+        },
+        {
+          "name": "Most Recent Pregnancy",
+          "items": [
+            {
+              "de_id": "XcisSPcGyIw",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Number of prenatal visits before delivery",
+              "label": "Number of prenatal visits before delivery"
+            },
+            {
+              "de_id": "rROr1Y9FMBj",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: gestational diabetes",
+              "label": "Conditions during this pregnancy: gestational diabetes"
+            },
+            {
+              "de_id": "zbQdVH7ehpG",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: gestational hypertension",
+              "label": "Conditions during this pregnancy: gestational hypertension"
+            },
+            {
+              "de_id": "teUog6D2sLF",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: preeclampsia or eclampsia",
+              "label": "Conditions during this pregnancy: preeclampsia or eclampsia"
+            },
+            {
+              "de_id": "vRLML4tslWe",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: blood clot (leg or lung)",
+              "label": "Conditions during this pregnancy: blood clot (leg or lung)"
+            },
+            {
+              "de_id": "sLbVyZKEkTZ",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: placenta previa",
+              "label": "Conditions during this pregnancy: placenta previa"
+            },
+            {
+              "de_id": "DxwV3pPbawu",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: placental abruption",
+              "label": "Conditions during this pregnancy: placental abruption"
+            },
+            {
+              "de_id": "WszJZLXrSXj",
+              "questionKey": "q3_recent_pregnancy",
+              "questionLabel": "Most recent pregnancy details",
+              "subLabel": "Conditions during this pregnancy: other",
+              "label": "Conditions during this pregnancy: other"
+            }
+          ]
+        },
+        {
+          "name": "Delivery Outcomes",
+          "items": [
+            {
+              "de_id": "FW2tez1sZIT",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Delivery gestational age",
+              "label": "Delivery gestational age"
+            },
+            {
+              "de_id": "U3sQtkriN9m",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Mode of delivery: spontaneous vaginal",
+              "label": "Mode of delivery: spontaneous vaginal"
+            },
+            {
+              "de_id": "WEVaSX4NCgn",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Mode of delivery: induced vaginal",
+              "label": "Mode of delivery: induced vaginal"
+            },
+            {
+              "de_id": "NCShMZGHwdH",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Mode of delivery: planned cesarean",
+              "label": "Mode of delivery: planned cesarean"
+            },
+            {
+              "de_id": "LmPhd0drmHt",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Mode of delivery: emergent cesarean",
+              "label": "Mode of delivery: emergent cesarean"
+            },
+            {
+              "de_id": "TVZjKFfvYeP",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Delivery complications: post-partum hemorrhage",
+              "label": "Delivery complications: post-partum hemorrhage"
+            },
+            {
+              "de_id": "UmV4wxeowN1",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Delivery complications: need for emergent cesarean",
+              "label": "Delivery complications: need for emergent cesarean"
+            },
+            {
+              "de_id": "ALX9YJi8Bmt",
+              "questionKey": "q4_delivery_outcomes",
+              "questionLabel": "Delivery outcomes",
+              "subLabel": "Delivery complications: baby transferred to NICU",
+              "label": "Delivery complications: baby transferred to NICU"
+            }
+          ]
+        },
+        {
+          "name": "Ultrasound Findings",
+          "items": [
+            {
+              "de_id": "qbduZoODxGZ",
+              "questionKey": "q5_ultrasound_findings",
+              "questionLabel": "Ultrasound use and resulting complications",
+              "subLabel": "Number of ultrasound scans during this pregnancy",
+              "label": "Number of ultrasound scans during this pregnancy"
+            },
+            {
+              "de_id": "ZJnwwVtlPCz",
+              "questionKey": "q5_ultrasound_findings",
+              "questionLabel": "Ultrasound use and resulting complications",
+              "subLabel": "Gestational age at first ultrasound",
+              "label": "Gestational age at first ultrasound"
+            },
+            {
+              "de_id": "chQmdIdv8DD",
+              "questionKey": "q5_ultrasound_findings",
+              "questionLabel": "Ultrasound use and resulting complications",
+              "subLabel": "Ultrasound complication result: emergent cesarean",
+              "label": "Ultrasound complication result: emergent cesarean"
+            },
+            {
+              "de_id": "y2ChfxvkPyS",
+              "questionKey": "q5_ultrasound_findings",
+              "questionLabel": "Ultrasound use and resulting complications",
+              "subLabel": "Ultrasound complication result: planned cesarean",
+              "label": "Ultrasound complication result: planned cesarean"
+            }
+          ]
+        }
+      ]
+    },
+    "iAx3uBlZHss": {
+      "curated": true,
+      "authoritative": true,
+      "paperDerived": false,
+      "paperMatchRatio": 1.0,
+      "sections": [
+        {
+          "name": "Background",
+          "items": [
+            {
+              "de_id": "j1YyeFRToD3",
+              "label": "Midwife: Years worked since graduating"
+            },
+            {
+              "de_id": "S00wH4v9CVu",
+              "label": "Midwife: Years served as preceptor"
+            },
+            {
+              "de_id": "z8quhHnVlH5",
+              "label": "Midwife: Ultrasound scans performed prior to training"
+            },
+            {
+              "de_id": "jKxQpw5Cj7t",
+              "label": "Midwife: Time using POCUS (weeks)"
+            },
+            {
+              "de_id": "ykMSX6R2akz",
+              "label": "Midwife: POCUS scans since initial training"
+            },
+            {
+              "de_id": "BVvqcw1caJl",
+              "label": "Midwife: Time using POCUS (months)"
+            }
+          ]
+        },
+        {
+          "name": "Confidence (Matrix)",
+          "items": [
+            {
+              "de_id": "lUsnyJGT4nm",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Turning device on/off",
+              "label": "Turning device on/off"
+            },
+            {
+              "de_id": "JxtRC0JusvT",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Adjusting gain and depth",
+              "label": "Adjusting gain and depth"
+            },
+            {
+              "de_id": "NbmthocPqcf",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Performing overview scan",
+              "label": "Performing overview scan"
+            },
+            {
+              "de_id": "zM8QXfiJtMt",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Assessing fetal number",
+              "label": "Assessing fetal number"
+            },
+            {
+              "de_id": "zhZf33s7iB3",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Assessing fetal position (cephalic, breech)",
+              "label": "Assessing fetal position (cephalic, breech)"
+            },
+            {
+              "de_id": "ZVoxsEIBeYL",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Locating the placenta",
+              "label": "Locating the placenta"
+            },
+            {
+              "de_id": "kmsWd0N7MZM",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Identifying a placenta that is at risk for being low-lying or previa",
+              "label": "Identifying a placenta that is at risk for being low-lying or previa"
+            },
+            {
+              "de_id": "E3gmC12zk8D",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Assessing amniotic fluid volume using single deepest pocket method",
+              "label": "Assessing amniotic fluid volume using single deepest pocket method"
+            },
+            {
+              "de_id": "Ol4jdFC7HaY",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Assessing fetal heart rate using M-mode",
+              "label": "Assessing fetal heart rate using M-mode"
+            },
+            {
+              "de_id": "OkC3I332Thz",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Estimating 1st trimester gestational age using crown-rump length",
+              "label": "Estimating 1st trimester gestational age using crown-rump length"
+            },
+            {
+              "de_id": "IX85xb9uCX6",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Sharing images with other providers",
+              "label": "Sharing images with other providers"
+            },
+            {
+              "de_id": "q3IjyS8dlla",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Cleaning the probe after use",
+              "label": "Cleaning the probe after use"
+            },
+            {
+              "de_id": "qnWBp9vhvjG",
+              "questionKey": "confidence",
+              "questionLabel": "How confident (or not confident) do you feel with the following POCUS tasks?",
+              "subLabel": "Charging the probe after use",
+              "label": "Charging the probe after use"
+            }
+          ]
+        },
+        {
+          "name": "Usage",
+          "items": [
+            {
+              "de_id": "SlfoyUw1AKK",
+              "label": "Midwife: POCUS changed management frequency"
+            },
+            {
+              "de_id": "UU1DatgAJTn",
+              "label": "Midwife: Current POCUS use frequency"
+            }
+          ]
+        },
+        {
+          "name": "Findings Frequency (Matrix)",
+          "items": [
+            {
+              "de_id": "NFUiqLRWAb9",
+              "questionKey": "findings_frequency",
+              "questionLabel": "Reflecting on your use of POCUS in your practice, how often have you identified any of the following?",
+              "subLabel": "Fetal distress",
+              "label": "Fetal distress"
+            },
+            {
+              "de_id": "uWLxmB8x8ls",
+              "questionKey": "findings_frequency",
+              "questionLabel": "Reflecting on your use of POCUS in your practice, how often have you identified any of the following?",
+              "subLabel": "Malpresentation (breech or transverse lie)",
+              "label": "Malpresentation (breech or transverse lie)"
+            },
+            {
+              "de_id": "nP2YW5lt6je",
+              "questionKey": "findings_frequency",
+              "questionLabel": "Reflecting on your use of POCUS in your practice, how often have you identified any of the following?",
+              "subLabel": "Low-lying placenta or previa",
+              "label": "Low-lying placenta or previa"
+            },
+            {
+              "de_id": "NbINrdTngQb",
+              "questionKey": "findings_frequency",
+              "questionLabel": "Reflecting on your use of POCUS in your practice, how often have you identified any of the following?",
+              "subLabel": "Multiple gestation",
+              "label": "Multiple gestation"
+            },
+            {
+              "de_id": "KgiMpLuHV33",
+              "questionKey": "findings_frequency",
+              "questionLabel": "Reflecting on your use of POCUS in your practice, how often have you identified any of the following?",
+              "subLabel": "Other abnormalities",
+              "label": "Other abnormalities"
+            }
+          ]
+        },
+        {
+          "name": "Barriers (Multi-select)",
+          "items": [
+            {
+              "de_id": "grrO7grEuON",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Probe malfunction",
+              "label": "Probe malfunction"
+            },
+            {
+              "de_id": "IWbcqYHc2ag",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Probe not charged",
+              "label": "Probe not charged"
+            },
+            {
+              "de_id": "BDfYdJCiQxi",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Tablet malfunction",
+              "label": "Tablet malfunction"
+            },
+            {
+              "de_id": "apn4AU0UOls",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Tablet not charged",
+              "label": "Tablet not charged"
+            },
+            {
+              "de_id": "Rey3kWSNHbt",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Probe won\u2019t connect to tablet",
+              "label": "Probe won\u2019t connect to tablet"
+            },
+            {
+              "de_id": "D2IXq0SLZxK",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Probe overheating",
+              "label": "Probe overheating"
+            },
+            {
+              "de_id": "rzZFjTRZLuV",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Lack of internet to connect to Butterfly cloud",
+              "label": "Lack of internet to connect to Butterfly cloud"
+            },
+            {
+              "de_id": "QkEuVH11Dgb",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Lack of electricity to charge probe or tablet",
+              "label": "Lack of electricity to charge probe or tablet"
+            },
+            {
+              "de_id": "UDvtWagO3Rf",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Lack of gel",
+              "label": "Lack of gel"
+            },
+            {
+              "de_id": "UacQQLk1nEM",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Probe missing",
+              "label": "Probe missing"
+            },
+            {
+              "de_id": "IOyz6YqEaBy",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Tablet missing",
+              "label": "Tablet missing"
+            },
+            {
+              "de_id": "RLsMTjUyvSl",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Charger missing",
+              "label": "Charger missing"
+            },
+            {
+              "de_id": "bIUoBTssbYq",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Troubles with the Butterfly app:  won\u2019t open, can\u2019t login, no longer on tablet",
+              "label": "Troubles with the Butterfly app:  won\u2019t open, can\u2019t login, no longer on tablet"
+            },
+            {
+              "de_id": "INOBiwOCsNi",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Don\u2019t know how to perform needed scan",
+              "label": "Don\u2019t know how to perform needed scan"
+            },
+            {
+              "de_id": "EQoQcZzS7A5",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Don\u2019t know how to interpret images",
+              "label": "Don\u2019t know how to interpret images"
+            },
+            {
+              "de_id": "qM4RB87conb",
+              "questionKey": "barriers",
+              "questionLabel": "What barriers have you encountered when using POCUS in your practice?",
+              "subLabel": "Other (description)",
+              "label": "Other (description)"
+            }
+          ]
+        },
+        {
+          "name": "Overall",
+          "items": [
+            {
+              "de_id": "rrssrDQ8KC0",
+              "label": "Midwife: Recommend POCUS to colleague"
+            },
+            {
+              "de_id": "Ryi8GxT6GOP",
+              "label": "Midwife: Overall opinion of POCUS in practice"
+            }
+          ]
+        }
+      ]
+    },
+    "SqSumwABrtB": {
+      "curated": true,
+      "authoritative": true,
+      "paperDerived": false,
+      "paperMatchRatio": 1.0,
+      "sections": [
+        {
+          "name": "Consent & Demographics",
+          "items": [
+            {
+              "de_id": "mGahk4g2iHc",
+              "label": "Patient: Town or village"
+            },
+            {
+              "de_id": "uN9lssdFEMK",
+              "label": "Patient: Age (years)"
+            },
+            {
+              "de_id": "QH6s7aODUXU",
+              "label": "Patient: Education level"
+            },
+            {
+              "de_id": "wQVGeYMLlDq",
+              "label": "Patient: Referred from another facility"
+            },
+            {
+              "de_id": "uIMTxvPdj0W",
+              "label": "Patient: Referred from where"
+            },
+            {
+              "de_id": "QVtTnBXGi2i",
+              "label": "Patient: ANC visits this pregnancy"
+            },
+            {
+              "de_id": "uU0Y5FwAi5u",
+              "label": "Patient: Referral reason"
+            },
+            {
+              "de_id": "kjsOvqITJ5e",
+              "label": "Patient: Consent given"
+            },
+            {
+              "de_id": "mtJ570YqKqH",
+              "label": "Patient: Gestation category"
+            }
+          ]
+        },
+        {
+          "name": "Previous Pregnancies",
+          "items": [
+            {
+              "de_id": "vS19AKfhbNI",
+              "label": "Patient: First pregnancy"
+            },
+            {
+              "de_id": "OVZ0x7XHGu0",
+              "label": "Patient: Times pregnant previously"
+            },
+            {
+              "de_id": "EHw9d8qz6i6",
+              "label": "Patient: Reason for cesarean section"
+            },
+            {
+              "de_id": "Ex5shgqYTqj",
+              "label": "Patient: Had ultrasound in previous pregnancies"
+            },
+            {
+              "de_id": "EtZxnzJFZd8",
+              "label": "Patient: # pregnancies with ultrasound"
+            },
+            {
+              "de_id": "DXZVtsim6k7",
+              "label": "Patient: Ultrasounds per pregnancy (avg)"
+            },
+            {
+              "de_id": "fU8i7fuTY3P",
+              "label": "Patient: Other complication description"
+            },
+            {
+              "de_id": "N8CAAoSGEfv",
+              "questionKey": "prev_outcomes",
+              "questionLabel": "What was the outcome of your previous pregnancies?",
+              "subLabel": "Outcome don't know",
+              "label": "Outcome don't know"
+            },
+            {
+              "de_id": "Wto8bU992P4",
+              "questionKey": "prev_outcomes",
+              "questionLabel": "What was the outcome of your previous pregnancies?",
+              "subLabel": "Cesarean sections",
+              "label": "Cesarean sections"
+            },
+            {
+              "de_id": "CGe8XCgExu7",
+              "questionKey": "prev_outcomes",
+              "questionLabel": "What was the outcome of your previous pregnancies?",
+              "subLabel": "Miscarriage or stillbirth",
+              "label": "Miscarriage or stillbirth"
+            },
+            {
+              "de_id": "bUMiYTxdXZl",
+              "questionKey": "prev_outcomes",
+              "questionLabel": "What was the outcome of your previous pregnancies?",
+              "subLabel": "Preterm deliveries",
+              "label": "Preterm deliveries"
+            },
+            {
+              "de_id": "D6miecvR9xd",
+              "questionKey": "prev_outcomes",
+              "questionLabel": "What was the outcome of your previous pregnancies?",
+              "subLabel": "Term deliveries",
+              "label": "Term deliveries"
+            }
+          ]
+        },
+        {
+          "name": "Previous Pregnancies (Multi-select)",
+          "items": [
+            {
+              "de_id": "cYsIlqPfwPb",
+              "questionKey": "prev_conditions",
+              "questionLabel": "Have you had any of the following conditions in your previous pregnancies?",
+              "subLabel": "Twins/multiple gestation",
+              "label": "Twins/multiple gestation"
+            },
+            {
+              "de_id": "azfrN8VRjkz",
+              "questionKey": "prev_conditions",
+              "questionLabel": "Have you had any of the following conditions in your previous pregnancies?",
+              "subLabel": "Breech delivery",
+              "label": "Breech delivery"
+            },
+            {
+              "de_id": "a8CelKG5UyC",
+              "questionKey": "prev_conditions",
+              "questionLabel": "Have you had any of the following conditions in your previous pregnancies?",
+              "subLabel": "Preterm delivery",
+              "label": "Preterm delivery"
+            },
+            {
+              "de_id": "o5KAwVxjZKu",
+              "questionKey": "prev_conditions",
+              "questionLabel": "Have you had any of the following conditions in your previous pregnancies?",
+              "subLabel": "Placenta problems",
+              "label": "Placenta problems"
+            },
+            {
+              "de_id": "sjZBgRAdx06",
+              "questionKey": "prev_conditions",
+              "questionLabel": "Have you had any of the following conditions in your previous pregnancies?",
+              "subLabel": "Needed cesarean section",
+              "label": "Needed cesarean section"
+            },
+            {
+              "de_id": "csB2iEj0LF5",
+              "questionKey": "prev_conditions",
+              "questionLabel": "Have you had any of the following conditions in your previous pregnancies?",
+              "subLabel": "Other complication",
+              "label": "Other complication"
+            },
+            {
+              "de_id": "VozSus0Qmgt",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Don't know",
+              "label": "Don't know"
+            },
+            {
+              "de_id": "OnoQsW50KqU",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Dating",
+              "label": "Dating"
+            },
+            {
+              "de_id": "wbSnK680AE5",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Fetal concern",
+              "label": "Fetal concern"
+            },
+            {
+              "de_id": "T3pCvu44RYm",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Placental concern",
+              "label": "Placental concern"
+            },
+            {
+              "de_id": "AsW0C97dMhj",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Labor complication",
+              "label": "Labor complication"
+            },
+            {
+              "de_id": "F39LDdgu4Z9",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Other",
+              "label": "Other"
+            },
+            {
+              "de_id": "X2ANqaniodo",
+              "questionKey": "prior_ultrasound_reason",
+              "questionLabel": "What was the reason an ultrasound was performed in previous pregnancies?",
+              "subLabel": "Other description",
+              "label": "Other description"
+            }
+          ]
+        },
+        {
+          "name": "Today's Scan Experience",
+          "items": [
+            {
+              "de_id": "tsXQVzWJvig",
+              "label": "Patient: Satisfaction with ultrasound today"
+            },
+            {
+              "de_id": "TkNnAJOLgUV",
+              "label": "Patient: Anxiety before scan"
+            },
+            {
+              "de_id": "o0UXITZ8Wpd",
+              "label": "Patient: Anxiety during scan"
+            },
+            {
+              "de_id": "sFLYNiY2RjF",
+              "label": "Patient: Scan made patient uncomfortable"
+            },
+            {
+              "de_id": "JO0zC81s1is",
+              "label": "Patient: Worried scan may harm baby"
+            },
+            {
+              "de_id": "a3z6SbidS0L",
+              "label": "Patient: Still worried after scan"
+            },
+            {
+              "de_id": "YDU9IGSw45c",
+              "label": "Patient: Able to see ultrasound screen"
+            },
+            {
+              "de_id": "lqgNATTnvTI",
+              "label": "Patient: Screen explained by midwife"
+            },
+            {
+              "de_id": "waV4vVj6IIg",
+              "label": "Patient: Ultrasound results told"
+            },
+            {
+              "de_id": "MR4xYjkNTkk",
+              "label": "Patient: Concern described"
+            },
+            {
+              "de_id": "pzZEOWfnjeN",
+              "label": "Patient: Confidence pregnancy healthy"
+            },
+            {
+              "de_id": "TO3zUxztktZ",
+              "label": "Patient: Belief: improves safe delivery"
+            },
+            {
+              "de_id": "cfdJCKRNwYH",
+              "label": "Patient: Belief: improves healthy baby"
+            },
+            {
+              "de_id": "axQdnB0Tej1",
+              "label": "Patient: Care improved by today's scan"
+            },
+            {
+              "de_id": "Vjinc9cECxr",
+              "label": "Patient: Would return for future ultrasound"
+            },
+            {
+              "de_id": "Mo2jOTUSJjc",
+              "label": "Patient: Recommend ultrasound to family/friends"
+            },
+            {
+              "de_id": "Cfi212r3T10",
+              "label": "Patient: Satisfaction with care today"
+            },
+            {
+              "de_id": "YnPKamSG9S5",
+              "label": "Patient: Procedure explained before scan"
+            }
+          ]
+        }
+      ]
+    },
+    "imVxeoNYbsK": {
+      "curated": true,
+      "authoritative": true,
+      "paperDerived": false,
+      "paperMatchRatio": 1.0,
+      "sections": [
+        {
+          "name": "Regarding the review period",
+          "items": [
+            {
+              "de_id": "teJ972S0TMK",
+              "questionLabel": "How many vaginal deliveries were performed? deliveries",
+              "label": "How many vaginal deliveries were performed? deliveries",
+              "questionKey": "q1"
+            },
+            {
+              "de_id": "AMlXMmAfnW7",
+              "questionLabel": "How many of these were preterm (<37 weeks gestational age): deliveries",
+              "label": "How many of these were preterm (<37 weeks gestational age): deliveries",
+              "questionKey": "q2"
+            },
+            {
+              "de_id": "L8dC1ZxCqkt",
+              "questionLabel": "Reason for planned cesarean",
+              "label": "Reason for planned cesarean",
+              "questionKey": "q3"
+            },
+            {
+              "de_id": "Qt1gQGIBwdZ",
+              "questionLabel": "Reason for emergent cesarean",
+              "label": "Reason for emergent cesarean",
+              "questionKey": "q4"
+            },
+            {
+              "de_id": "ZWzSFoybB5S",
+              "questionLabel": "How many post-partum hemorrhages (\u2265500mL) occurred? hemorrhages",
+              "label": "How many post-partum hemorrhages (\u2265500mL) occurred? hemorrhages",
+              "questionKey": "q5"
+            },
+            {
+              "de_id": "MWoF3Rv4tJ7",
+              "questionLabel": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)?",
+              "label": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)?",
+              "questionKey": "q6"
+            }
+          ]
+        }
+      ],
+      "order": [
+        "teJ972S0TMK",
+        "AMlXMmAfnW7",
+        "L8dC1ZxCqkt",
+        "Qt1gQGIBwdZ",
+        "ZWzSFoybB5S",
+        "MWoF3Rv4tJ7"
+      ],
+      "labelById": {
+        "teJ972S0TMK": "How many vaginal deliveries were performed? deliveries",
+        "AMlXMmAfnW7": "How many of these were preterm (<37 weeks gestational age): deliveries",
+        "L8dC1ZxCqkt": "Reason for planned cesarean",
+        "Qt1gQGIBwdZ": "Reason for emergent cesarean",
+        "ZWzSFoybB5S": "How many post-partum hemorrhages (\u2265500mL) occurred? hemorrhages",
+        "MWoF3Rv4tJ7": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)?"
+      }
+    },
+    "X8MJWt6fcjM": {
+      "curated": true,
+      "authoritative": true,
+      "paperDerived": false,
+      "paperMatchRatio": 1.0,
+      "sections": [
+        {
+          "name": "Regarding the review period",
+          "items": [
+            {
+              "de_id": "OtspK3Hb14g",
+              "questionLabel": "How many total ultrasound scans were performed over the entire period? scans",
+              "label": "How many total ultrasound scans were performed over the entire period? scans",
+              "questionKey": "q1"
+            },
+            {
+              "de_id": "AAEyjGeJDBp",
+              "questionLabel": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding? referrals",
+              "label": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding? referrals",
+              "questionKey": "q2"
+            }
+          ]
+        },
+        {
+          "name": "Of those referrals",
+          "items": [
+            {
+              "de_id": "G8h6umGmXGL",
+              "questionLabel": "How many referrals were to a specialist physician at his/her clinic? referrals",
+              "label": "How many referrals were to a specialist physician at his/her clinic? referrals",
+              "questionKey": "q3"
+            },
+            {
+              "de_id": "iUbiSmdmCgX",
+              "questionLabel": "How many referrals were made to the hospital? referrals",
+              "label": "How many referrals were made to the hospital? referrals",
+              "questionKey": "q4"
+            },
+            {
+              "de_id": "mUHRP9lUz2u",
+              "questionLabel": "How many referrals were made for the patient to receive additional imaging?",
+              "label": "How many referrals were made for the patient to receive additional imaging?",
+              "questionKey": "q5"
+            },
+            {
+              "de_id": "KgIqvvzBYoc",
+              "questionLabel": "How many planned (scheduled) cesareans were performed due to an ultrasound scan finding? cesareans",
+              "label": "How many planned (scheduled) cesareans were performed due to an ultrasound scan finding? cesareans",
+              "questionKey": "q6"
+            },
+            {
+              "de_id": "BVvXkuqTi1q",
+              "questionLabel": "How many emergent cesareans were performed due to an ultrasound scan finding? cesareans",
+              "label": "How many emergent cesareans were performed due to an ultrasound scan finding? cesareans",
+              "questionKey": "q7"
+            },
+            {
+              "de_id": "ISQzc0fXLlQ",
+              "questionLabel": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)? cesareans",
+              "label": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)? cesareans",
+              "questionKey": "q8"
+            },
+            {
+              "de_id": "KVAHfYPLeLR",
+              "questionLabel": "How many total complications were detected with ultrasound over this time period? (complete table below):",
+              "label": "How many total complications were detected with ultrasound over this time period? (complete table below):",
+              "questionKey": "q9"
+            }
+          ]
+        },
+        {
+          "name": "Total (#)",
+          "items": [
+            {
+              "de_id": "kI4LTYZQWhc",
+              "questionLabel": "referral to specialist physician at clinic",
+              "label": "referral to specialist physician at clinic",
+              "questionKey": "q10"
+            },
+            {
+              "de_id": "hXRzid66BUw",
+              "questionLabel": "referral to hospital",
+              "label": "referral to hospital",
+              "questionKey": "q11"
+            },
+            {
+              "de_id": "bw7Bywc9LFT",
+              "questionLabel": "referral for additional imaging",
+              "label": "referral for additional imaging",
+              "questionKey": "q12"
+            },
+            {
+              "de_id": "kh18gdWtwXT",
+              "questionLabel": "planned cesarean",
+              "label": "planned cesarean",
+              "questionKey": "q13"
+            },
+            {
+              "de_id": "noe76vlG8kd",
+              "questionLabel": "emergent cesarean",
+              "label": "emergent cesarean",
+              "questionKey": "q14"
+            }
+          ]
+        }
+      ],
+      "order": [
+        "OtspK3Hb14g",
+        "AAEyjGeJDBp",
+        "G8h6umGmXGL",
+        "iUbiSmdmCgX",
+        "mUHRP9lUz2u",
+        "KgIqvvzBYoc",
+        "BVvXkuqTi1q",
+        "ISQzc0fXLlQ",
+        "KVAHfYPLeLR",
+        "kI4LTYZQWhc",
+        "hXRzid66BUw",
+        "bw7Bywc9LFT",
+        "kh18gdWtwXT",
+        "noe76vlG8kd"
+      ],
+      "labelById": {
+        "OtspK3Hb14g": "How many total ultrasound scans were performed over the entire period? scans",
+        "AAEyjGeJDBp": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding? referrals",
+        "G8h6umGmXGL": "How many referrals were to a specialist physician at his/her clinic? referrals",
+        "iUbiSmdmCgX": "How many referrals were made to the hospital? referrals",
+        "mUHRP9lUz2u": "How many referrals were made for the patient to receive additional imaging?",
+        "KgIqvvzBYoc": "How many planned (scheduled) cesareans were performed due to an ultrasound scan finding? cesareans",
+        "BVvXkuqTi1q": "How many emergent cesareans were performed due to an ultrasound scan finding? cesareans",
+        "ISQzc0fXLlQ": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)? cesareans",
+        "KVAHfYPLeLR": "How many total complications were detected with ultrasound over this time period? (complete table below):",
+        "kI4LTYZQWhc": "referral to specialist physician at clinic",
+        "hXRzid66BUw": "referral to hospital",
+        "bw7Bywc9LFT": "referral for additional imaging",
+        "kh18gdWtwXT": "planned cesarean",
+        "noe76vlG8kd": "emergent cesarean"
+      }
+    }
+  }
+}

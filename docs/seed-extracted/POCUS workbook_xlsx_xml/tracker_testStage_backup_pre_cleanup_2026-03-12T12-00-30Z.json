@@ -1,0 +1,246 @@
+{
+  "name": "POCUS - Test",
+  "programStageDataElements": [
+    {
+      "dataElement": {
+        "name": "POC - Test - Is this the pre-test or post test?",
+        "formName": "Is this the pre-test or post test?",
+        "valueType": "TEXT",
+        "optionSet": {
+          "name": "POCUS - Pre/Post Test",
+          "options": [
+            {
+              "code": "Pre-test",
+              "name": "Pre-test",
+              "sortOrder": 0,
+              "id": "DRIbCUqCHiY"
+            },
+            {
+              "code": "Post test",
+              "name": "Post test",
+              "sortOrder": 1,
+              "id": "M8CEjYSERQ6"
+            }
+          ],
+          "id": "qTPidZzy8kz"
+        },
+        "id": "EdIWABOG6de"
+      },
+      "compulsory": true,
+      "sortOrder": 1
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+        "formName": "You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid? ",
+        "valueType": "TEXT",
+        "id": "AHuMaKKhez8"
+      },
+      "compulsory": false,
+      "sortOrder": 2
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+        "formName": "Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate? ",
+        "valueType": "TEXT",
+        "id": "QmNzObupIn1"
+      },
+      "compulsory": false,
+      "sortOrder": 3
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+        "formName": "A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa? ",
+        "valueType": "TEXT",
+        "id": "uqKtqWs55rj"
+      },
+      "compulsory": false,
+      "sortOrder": 4
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+        "formName": "A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+        "valueType": "TEXT",
+        "id": "Yu8CodahFMn"
+      },
+      "compulsory": false,
+      "sortOrder": 5
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+        "formName": "True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+        "valueType": "TEXT",
+        "id": "gXm3hAhJuL1"
+      },
+      "compulsory": false,
+      "sortOrder": 6
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+        "formName": "Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+        "valueType": "TEXT",
+        "id": "G203pdKy1Hq"
+      },
+      "compulsory": false,
+      "sortOrder": 7
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q7. What best describes fetal presentation?",
+        "formName": "What best describes fetal presentation? ",
+        "valueType": "TEXT",
+        "id": "GcxBUorY0ju"
+      },
+      "compulsory": false,
+      "sortOrder": 8
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q8. What structure is visible in blue and red in the image below?",
+        "formName": "What structure is visible in blue and red in the image below? ",
+        "valueType": "TEXT",
+        "id": "dUt8rh8V7YP"
+      },
+      "compulsory": false,
+      "sortOrder": 9
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Q9. What best describes fetal lie?",
+        "formName": "What best describes fetal lie?",
+        "valueType": "TEXT",
+        "id": "yTVOlcI4j7J"
+      },
+      "compulsory": false,
+      "sortOrder": 10
+    },
+    {
+      "dataElement": {
+        "name": "POC - Pre-test Question 10",
+        "valueType": "TEXT",
+        "id": "Ga2AQNKz3Wy"
+      },
+      "compulsory": false,
+      "sortOrder": 11
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?",
+        "formName": "You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid? ",
+        "valueType": "TEXT",
+        "id": "UgVFVyDJcKk"
+      },
+      "compulsory": false,
+      "sortOrder": 12
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?",
+        "formName": "Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate? ",
+        "valueType": "TEXT",
+        "id": "vDdzgEPBzt0"
+      },
+      "compulsory": false,
+      "sortOrder": 13
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?",
+        "formName": "A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa? ",
+        "valueType": "TEXT",
+        "id": "kQpda0s7ZBW"
+      },
+      "compulsory": false,
+      "sortOrder": 14
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+        "formName": "A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?",
+        "valueType": "TEXT",
+        "id": "GnsHwu4wnXq"
+      },
+      "compulsory": false,
+      "sortOrder": 15
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+        "formName": "True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.",
+        "valueType": "TEXT",
+        "id": "ypYu1g25aZF"
+      },
+      "compulsory": false,
+      "sortOrder": 16
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+        "formName": "Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?",
+        "valueType": "TEXT",
+        "id": "CK0EHBbMaX1"
+      },
+      "compulsory": false,
+      "sortOrder": 17
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q7. What best describes fetal presentation?",
+        "formName": "What best describes fetal presentation? ",
+        "valueType": "TEXT",
+        "id": "wOdsKuJXsSd"
+      },
+      "compulsory": false,
+      "sortOrder": 18
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q8. What structure is visible in blue and red in the image below?",
+        "formName": "What structure is visible in blue and red in the image below? ",
+        "valueType": "TEXT",
+        "id": "kVsC2ou7Ujg"
+      },
+      "compulsory": false,
+      "sortOrder": 19
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q9. What best describes fetal lie?",
+        "formName": "What best describes fetal lie?",
+        "valueType": "TEXT",
+        "id": "gcAwhuAbYqa"
+      },
+      "compulsory": false,
+      "sortOrder": 20
+    },
+    {
+      "dataElement": {
+        "name": "POC - Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?",
+        "formName": "What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)? ",
+        "valueType": "TEXT",
+        "id": "CBOEKMU0KvX"
+      },
+      "compulsory": false,
+      "sortOrder": 21
+    }
+  ],
+  "dataEntryForm": {
+    "name": "POCUS - Form - Pretest",
+    "lastUpdated": "2026-03-11T13:57:19.225",
+    "lastUpdatedBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "htmlCode": "<div class='pocus-form'>\n<style>\n.pocus-form{font-family:Arial,sans-serif;line-height:1.45;color:#111827}\n.pocus-head{margin:0 0 6px 0;font-size:20px}\n.pocus-sub{margin:0 0 14px 0;color:#4b5563;font-size:12px}\n.pocus-sec{margin:0 0 14px 0;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;background:#fff}\n.pocus-sec h3{margin:0;padding:10px 12px;background:#f3f4f6;font-size:14px;border-bottom:1px solid #e5e7eb}\n.pocus-table-wrap{overflow-x:auto}\n.pocus-table{width:100%;min-width:980px;border-collapse:collapse}\n.pocus-table td,.pocus-table th{padding:8px 10px;border-top:1px solid #eceff3;vertical-align:top}\n.pocus-table th{font-size:12px;background:#fafafa;text-align:left}\n.pocus-col{min-width:170px}\n.pocus-q{font-size:13px;font-weight:600}\n.pocus-subq{font-size:12px;color:#4b5563;margin-top:2px}\n.entryfield{width:98%;min-height:28px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px}\n.pocus-instr{font-size:12px;color:#4b5563;margin:8px 12px}\n.pocus-empty{background:#f8fafc}\n\n.pocus-q{display:flex;gap:8px;align-items:baseline}\n.pocus-subq{display:flex;gap:8px;align-items:baseline}\n.pocus-qprefix{display:inline-block;min-width:54px;color:#6b7280;font-weight:700}\n.pocus-subprefix{display:inline-block;min-width:54px;color:#9ca3af;font-weight:700}\n.pocus-group-row td{background:#f8fafc;border-top:1px solid #e5e7eb}\n.pocus-group-title{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700}\n.pocus-subrow .pocus-qprefix{color:#9ca3af}\n.pocus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;padding:10px 12px}\n.pocus-grid-item{display:flex;gap:10px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fff}\n.pocus-grid-label{display:flex;gap:8px;align-items:baseline;font-size:12px;color:#111827}\n.pocus-grid-input{flex:0 0 auto;align-self:center}\n.pocus-hidden{display:none !important}\n\n</style>\n<h2 class='pocus-head'>POCUS - Test</h2>\n<p class='pocus-sub'>Select the test type first. Only the matching question block should remain visible.</p>\n<section class='pocus-sec'>\n<h3>Test Type</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span>POCUS - Test - Is this the pre-test or post test?</span></div></td><td>[EdIWABOG6de]</td></tr>\n</table>\n</section>\n<section class='pocus-sec pocus-conditional-section' data-test-section='pre'>\n<h3>Pre-test Questions</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>1.</span><span>POCUS - Pre-test Q1. You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?</span></div></td><td>[AHuMaKKhez8]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>2.</span><span>POCUS - Pre-test Q2. Your 20-year-old patient presents to you at 37 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?</span></div></td><td>[QmNzObupIn1]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>3.</span><span>POCUS - Pre-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?</span></div></td><td>[uqKtqWs55rj]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>4.</span><span>POCUS - Pre-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?</span></div></td><td>[Yu8CodahFMn]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>5.</span><span>POCUS - Pre-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.</span></div></td><td>[gXm3hAhJuL1]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>6.</span><span>POCUS - Pre-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?</span></div></td><td>[G203pdKy1Hq]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>7.</span><span>POCUS - Pre-test Q7. What best describes fetal presentation?</span></div></td><td>[GcxBUorY0ju]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>8.</span><span>POCUS - Pre-test Q8. What structure is visible in blue and red in the image below?</span></div></td><td>[dUt8rh8V7YP]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>9.</span><span>POCUS - Pre-test Q9. What best describes fetal lie?</span></div></td><td>[yTVOlcI4j7J]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>10.</span><span>POCUS - Pre-test Question 10</span></div></td><td>[Ga2AQNKz3Wy]</td></tr>\n</table>\n</section>\n<section class='pocus-sec pocus-conditional-section' data-test-section='post'>\n<h3>Post-test Questions</h3>\n<table class='pocus-table'>\n<tr><th style='width:68%'>Question</th><th>Response</th></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>1.</span><span>POCUS - Post-test Q1.You are performing an amniotic fluid assessment by measuring the single deepest pocket and find it to be within normal range at 4.5cm.  What best describes the sonographic appearance of amniotic fluid?</span></div></td><td>[UgVFVyDJcKk]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>2.</span><span>POCUS - Post-test Q2. Your 20-year-old patient presents to you at 3037 weeks\u2019 gestational age because she is not feeling her baby move anymore.  You assess fetal heart rate.  What best describes the baby\u2019s fetal heart rate?</span></div></td><td>[vDdzgEPBzt0]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>3.</span><span>POCUS - Post-test Q3. A 23 year old G2P1 at 32 weeks\u2019 gestational age is presenting with vaginal bleeding.  You perform an ultrasound above the pubic symphysis.  What letter in the image below is suggestive of placenta previa?</span></div></td><td>[kQpda0s7ZBW]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>4.</span><span>POCUS - Post-test Q4. A 30 year old G3P1 at 35 weeks\u2019 gestation by last menstrual period is being evaluated for the first time by you. This finding highlighted in yellow suggests which of the following?</span></div></td><td>[GnsHwu4wnXq]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>5.</span><span>POCUS - Post-test Q5. True or False.  The single deepest pocket measurement (SDP) is less accurate than amniotic fluid index (AFI) for amniotic fluid assessment.  The SDP leads to more unnecessary labor induction than AFI.</span></div></td><td>[ypYu1g25aZF]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>6.</span><span>POCUS - Post-test Q6. Your patient at 34 weeks gestational age has a fundal height of 28cm.  You perform an ultrasound and find the single deepest pocket to be less than 1.2cm.  What is your diagnosis?</span></div></td><td>[CK0EHBbMaX1]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>7.</span><span>POCUS - Post-test Q7. What best describes fetal presentation?</span></div></td><td>[wOdsKuJXsSd]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>8.</span><span>POCUS - Post-test Q8. What structure is visible in blue and red in the image below?</span></div></td><td>[kVsC2ou7Ujg]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>9.</span><span>POCUS - Post-test Q9. What best describes fetal lie?</span></div></td><td>[gcAwhuAbYqa]</td></tr>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>10.</span><span>POCUS - Post-test Q10. What ultrasound mode is generally used to evaluate fetal heart rate (seen in image below)?</span></div></td><td>[CBOEKMU0KvX]</td></tr>\n</table>\n</section>\n<script type='text/javascript'>\n(function(){\nvar selectorId=\"EdIWABOG6de-val\";\nfunction normalizeValue(v){return (v||'').toString().trim().toLowerCase();}\nfunction currentMode(){var el=document.getElementById(selectorId); if(!el){return '';} return normalizeValue(el.value);}\nfunction toggle(){var mode=currentMode();var pre=document.querySelector('[data-test-section=\"pre\"]');var post=document.querySelector('[data-test-section=\"post\"]');if(pre){pre.classList.toggle('pocus-hidden', mode.indexOf('pre') === -1);}if(post){post.classList.toggle('pocus-hidden', mode.indexOf('post') === -1);}}\nfunction boot(tries){var el=document.getElementById(selectorId);toggle();if(!el && tries < 20){window.setTimeout(function(){boot(tries+1);}, 500); return;}if(el){el.addEventListener('change', toggle); el.addEventListener('input', toggle);}document.addEventListener('change', function(evt){if(evt && evt.target && evt.target.id === selectorId){toggle();}});}\nboot(0);})();\n</script>\n</div>",
+    "id": "FzoZ9yWlDNk"
+  },
+  "id": "PKSwRZ8G4B6"
+}

@@ -13,6 +13,14 @@ const (
 	TypeOptions              MetadataType = "options"
 	TypeDataElements         MetadataType = "dataElements"
 	TypeDataSets             MetadataType = "dataSets"
+	TypePrograms             MetadataType = "programs"
+	TypeProgramStages        MetadataType = "programStages"
+	TypeProgramStageDataElements MetadataType = "programStageDataElements"
+	TypeProgramIndicators    MetadataType = "programIndicators"
+	TypeProgramRules         MetadataType = "programRules"
+	TypeProgramRuleActions   MetadataType = "programRuleActions"
+	TypeTrackedEntityTypes   MetadataType = "trackedEntityTypes"
+	TypeTrackedEntityAttributes MetadataType = "trackedEntityAttributes"
 )
 
 // MetadataObject represents a generic DHIS2 metadata object

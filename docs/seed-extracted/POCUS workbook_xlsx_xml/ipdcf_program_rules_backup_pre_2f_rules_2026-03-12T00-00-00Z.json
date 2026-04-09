@@ -1,0 +1,78 @@
+{
+  "name": "POCUS - Individual Patient Data Collection Form",
+  "programRuleVariables": [
+    {
+      "name": "PRV_IP_PREV_NEED_CS",
+      "dataElement": {
+        "id": "sjZBgRAdx06"
+      },
+      "useCodeForOptionSet": false,
+      "id": "czBmRKtV3dQ",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IPDCF_Q9_ULTRASOUND_RECEIVED",
+      "dataElement": {
+        "id": "N1S9F9bfIST"
+      },
+      "useCodeForOptionSet": true,
+      "id": "aIUqP2DRdds",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM_STAGE"
+    },
+    {
+      "name": "PRV_IP_HAD_PRIOR_ULTRASOUND",
+      "dataElement": {
+        "id": "Ex5shgqYTqj"
+      },
+      "useCodeForOptionSet": true,
+      "id": "c5tCU32hmu6",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_WORRIED_HARM",
+      "dataElement": {
+        "id": "JO0zC81s1is"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cM89PiJLOsD",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_REF_FROM_FACILITY",
+      "dataElement": {
+        "id": "wQVGeYMLlDq"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cbwJy7kZhVd",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_US_RESULT_TOLD",
+      "dataElement": {
+        "id": "waV4vVj6IIg"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cfEk7ScdKZY",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_FIRST_PREGNANCY",
+      "dataElement": {
+        "id": "vS19AKfhbNI"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cHHzZYNkVk2",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    },
+    {
+      "name": "PRV_IP_PREV_OTHER_COMP",
+      "dataElement": {
+        "id": "csB2iEj0LF5"
+      },
+      "useCodeForOptionSet": false,
+      "id": "cqunETmOgOj",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    }
+  ],
+  "id": "sRT2req8SUi"
+}

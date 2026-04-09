@@ -1,0 +1,357 @@
+{
+  "timestamp_utc": "2026-03-11T13-28-25Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "mode": "apply",
+  "summary": {
+    "programsChecked": 7,
+    "facilityOuCount": 46,
+    "sourceLayoutsLoaded": 11,
+    "questionMapSize": 226,
+    "formsPrepared": 10,
+    "programStagesPrepared": 8,
+    "datasetsPrepared": 2,
+    "stagesPrepared": 8,
+    "dryRunHttp": 200,
+    "applyHttp": 200,
+    "ouOps": 0,
+    "blockers": 0
+  },
+  "sourceLayoutPayload": "docs/seed-extracted/POCUS workbook_xlsx_xml/custom_forms_metadata_payload.json",
+  "datasetRepair": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POCUS - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "expectedCells": 22,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": true,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": 1.0,
+      "currentOuCount": 46,
+      "targetFacilityOuCount": 46,
+      "toAddCount": 0,
+      "toDeleteCount": 0,
+      "status": "prepared"
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POCUS - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "expectedCells": 81,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": true,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": 1.0,
+      "currentOuCount": 46,
+      "targetFacilityOuCount": 46,
+      "toAddCount": 0,
+      "toDeleteCount": 0,
+      "status": "prepared"
+    }
+  ],
+  "stageRepair": [
+    {
+      "programId": "vIlDkm2XZ47",
+      "programName": "POCUS - Course Assessment",
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POCUS - Course Assessment",
+      "formId": "uqS5woWHHXe",
+      "expectedFields": 12,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": false,
+      "paperLayoutUsed": true,
+      "paperMatchRatio": 0.833,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "sRT2req8SUi",
+      "programName": "POCUS - Individual Patient Data Collection Form",
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POCUS - Individual Patient Data Collection Form",
+      "formId": "i0YZ6nO0lVd",
+      "expectedFields": 48,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": true,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": 1.0,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "ZAoGcrlSMJ8",
+      "programName": "POCUS - Qualitative Midwife Survey",
+      "stageId": "W59n2jjtC96",
+      "stageName": "POCUS - Qualitative Midwife Survey",
+      "formId": "uRIxNh34kd5",
+      "expectedFields": 2,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": false,
+      "paperLayoutUsed": true,
+      "paperMatchRatio": 1.0,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "UbTzr1GOEvp",
+      "programName": "POCUS - Qualitative Patient Survey",
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POCUS - Qualitative Patient Survey",
+      "formId": "v2bOOZ2WfiL",
+      "expectedFields": 6,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": true,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": 1.0,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "qd0vN0vV8G1",
+      "programName": "POCUS - Quantitative Midwife Survey",
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POCUS - Quantitative Midwife Survey",
+      "formId": "iAx3uBlZHss",
+      "expectedFields": 44,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": true,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": 1.0,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "fkKwvjpL9lL",
+      "programName": "POCUS - Quantitative Patient Survey",
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POCUS - Quantitative Patient Survey",
+      "formId": "SqSumwABrtB",
+      "expectedFields": 52,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": true,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": 1.0,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "POCUS - Test",
+      "formId": "FzoZ9yWlDNk",
+      "expectedFields": 21,
+      "sourceLayoutUsed": false,
+      "curatedLayoutUsed": false,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": null,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "POCUS - OSCE Evaluation",
+      "formId": "yQkP5ABjk4U",
+      "expectedFields": 13,
+      "sourceLayoutUsed": true,
+      "curatedLayoutUsed": false,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": null,
+      "osceExpanded": false,
+      "sourceExpanded": false,
+      "status": "prepared"
+    }
+  ],
+  "dryRun": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 18,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 18
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 10,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 10
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.program.ProgramStage",
+            "stats": {
+              "created": 0,
+              "updated": 8,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 8
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 18,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 18
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 10,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 10
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.program.ProgramStage",
+            "stats": {
+              "created": 0,
+              "updated": 8,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 8
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "ouOps": [],
+  "datasetVerify": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "formId": "imVxeoNYbsK",
+      "expectedCells": 22,
+      "renderedCells": 22,
+      "missingCells": 0,
+      "ouCountAfter": 46,
+      "targetFacilityOuCount": 46,
+      "status": "ok"
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "formId": "X8MJWt6fcjM",
+      "expectedCells": 81,
+      "renderedCells": 81,
+      "missingCells": 0,
+      "ouCountAfter": 46,
+      "targetFacilityOuCount": 46,
+      "status": "ok"
+    }
+  ],
+  "stageVerify": [
+    {
+      "stageId": "IbTUtwOtAv9",
+      "formId": "uqS5woWHHXe",
+      "expectedFields": 12,
+      "renderedFields": 12,
+      "missingFields": 0,
+      "linkedFieldCount": 12,
+      "status": "ok"
+    },
+    {
+      "stageId": "tT75nSXNpoz",
+      "formId": "i0YZ6nO0lVd",
+      "expectedFields": 48,
+      "renderedFields": 48,
+      "missingFields": 0,
+      "linkedFieldCount": 48,
+      "status": "ok"
+    },
+    {
+      "stageId": "W59n2jjtC96",
+      "formId": "uRIxNh34kd5",
+      "expectedFields": 2,
+      "renderedFields": 2,
+      "missingFields": 0,
+      "linkedFieldCount": 2,
+      "status": "ok"
+    },
+    {
+      "stageId": "rEEiNX9vsPu",
+      "formId": "v2bOOZ2WfiL",
+      "expectedFields": 6,
+      "renderedFields": 6,
+      "missingFields": 0,
+      "linkedFieldCount": 6,
+      "status": "ok"
+    },
+    {
+      "stageId": "x1b6OtRwhHp",
+      "formId": "iAx3uBlZHss",
+      "expectedFields": 44,
+      "renderedFields": 44,
+      "missingFields": 0,
+      "linkedFieldCount": 44,
+      "status": "ok"
+    },
+    {
+      "stageId": "u8uTN2UL2cC",
+      "formId": "SqSumwABrtB",
+      "expectedFields": 52,
+      "renderedFields": 52,
+      "missingFields": 0,
+      "linkedFieldCount": 52,
+      "status": "ok"
+    },
+    {
+      "stageId": "PKSwRZ8G4B6",
+      "formId": "FzoZ9yWlDNk",
+      "expectedFields": 21,
+      "renderedFields": 21,
+      "missingFields": 0,
+      "linkedFieldCount": 21,
+      "status": "ok"
+    },
+    {
+      "stageId": "ZqHWdbIE9f5",
+      "formId": "yQkP5ABjk4U",
+      "expectedFields": 13,
+      "renderedFields": 13,
+      "missingFields": 0,
+      "linkedFieldCount": 13,
+      "status": "ok"
+    }
+  ]
+}

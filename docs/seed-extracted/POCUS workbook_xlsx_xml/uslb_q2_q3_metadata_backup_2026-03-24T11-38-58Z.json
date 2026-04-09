@@ -1,0 +1,499 @@
+{
+  "timestampUtc": "2026-03-24T11-38-58Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "dataset": {
+    "name": "POC - Ultrasound Logbook",
+    "sharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "rw------"
+    },
+    "shortName": "POC - Ultrasound Logbook",
+    "periodType": "Monthly",
+    "dataSetElements": [
+      {
+        "dataElement": {
+          "id": "bw7Bywc9LFT"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "G8h6umGmXGL"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "ISQzc0fXLlQ"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "OtspK3Hb14g"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "o5guhet8rw2"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "KgIqvvzBYoc"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "mUHRP9lUz2u"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "nbFsoEW6DVs"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "TLfXeTSoJD2"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "BVvXkuqTi1q"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "AAEyjGeJDBp"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "KVAHfYPLeLR"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "hXRzid66BUw"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "kh18gdWtwXT"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "PQ7eKB7mmyP"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "ANraaoVe9a8"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "iUbiSmdmCgX"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "noe76vlG8kd"
+        }
+      },
+      {
+        "dataElement": {
+          "id": "kI4LTYZQWhc"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "name": "Ultrasound scans performed",
+        "dataElements": [
+          {
+            "id": "OtspK3Hb14g"
+          },
+          {
+            "id": "AAEyjGeJDBp"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "aUSdELv001A"
+      },
+      {
+        "name": "Ultrasound referrals and subsequent actions",
+        "dataElements": [],
+        "sortOrder": 2,
+        "id": "DeZ7CbMsugU"
+      },
+      {
+        "name": "Cesareans due to an ultrasound finding",
+        "dataElements": [
+          {
+            "id": "ISQzc0fXLlQ"
+          }
+        ],
+        "sortOrder": 3,
+        "id": "fpBfoBGTsob"
+      },
+      {
+        "name": "Complications detected and actions taken",
+        "dataElements": [
+          {
+            "id": "kI4LTYZQWhc"
+          },
+          {
+            "id": "hXRzid66BUw"
+          },
+          {
+            "id": "bw7Bywc9LFT"
+          },
+          {
+            "id": "kh18gdWtwXT"
+          },
+          {
+            "id": "noe76vlG8kd"
+          },
+          {
+            "id": "KVAHfYPLeLR"
+          }
+        ],
+        "sortOrder": 4,
+        "id": "xSgvbv0QgRl"
+      }
+    ],
+    "categoryCombo": {
+      "name": "default",
+      "id": "bjDvmb4bfuf"
+    },
+    "mobile": false,
+    "dataEntryForm": {
+      "name": "POC - Form - POC - Ultrasound Logbook",
+      "id": "X8MJWt6fcjM"
+    },
+    "expiryDays": 0,
+    "timelyDays": 0.0,
+    "notifyCompletingUser": false,
+    "openFuturePeriods": 0,
+    "openPeriodsAfterCoEndDate": 0,
+    "fieldCombinationRequired": false,
+    "validCompleteOnly": false,
+    "noValueRequiresComment": false,
+    "skipOffline": false,
+    "dataElementDecoration": false,
+    "renderAsTabs": false,
+    "renderHorizontally": false,
+    "compulsoryFieldsCompleteOnly": false,
+    "id": "kiRLtIkWxiT",
+    "organisationUnits": [
+      {
+        "id": "SGD2CcCHq47"
+      },
+      {
+        "id": "kHAbaiprolW"
+      },
+      {
+        "id": "KFoQRXGnEtB"
+      },
+      {
+        "id": "UlpympgCKph"
+      },
+      {
+        "id": "FPs2ZV3RlGE"
+      },
+      {
+        "id": "HvmcepdXEXN"
+      },
+      {
+        "id": "sqwUNKfNVhc"
+      },
+      {
+        "id": "XOC2qeexplh"
+      },
+      {
+        "id": "arxXFJSBU7A"
+      },
+      {
+        "id": "YrDXgZ7qFrL"
+      },
+      {
+        "id": "T4aNB9NSDOS"
+      },
+      {
+        "id": "Q91CoETcDsy"
+      },
+      {
+        "id": "ZL8ISRHeoKR"
+      },
+      {
+        "id": "Hj1NBjzLXtz"
+      },
+      {
+        "id": "awBf1jXavvf"
+      },
+      {
+        "id": "gUdfPrMXWQ2"
+      },
+      {
+        "id": "wlM8e6r6iK8"
+      },
+      {
+        "id": "qwQ38rpZ4pZ"
+      },
+      {
+        "id": "UkcZ0r4lkh1"
+      },
+      {
+        "id": "ESyqNZu7Xmp"
+      },
+      {
+        "id": "BmV1rCvJ0Ix"
+      },
+      {
+        "id": "CRJkh9F7BcA"
+      },
+      {
+        "id": "vxvULJMQWkB"
+      },
+      {
+        "id": "RbII364C2r5"
+      },
+      {
+        "id": "BbEmDFnxTRJ"
+      },
+      {
+        "id": "pVRc3p767PQ"
+      },
+      {
+        "id": "Af6K2WDStjQ"
+      },
+      {
+        "id": "koHTTpl760i"
+      },
+      {
+        "id": "GPleE20RcK5"
+      },
+      {
+        "id": "YSrPVyLTm9D"
+      },
+      {
+        "id": "MA7MtZnoI9y"
+      },
+      {
+        "id": "N1SqltxHYJr"
+      },
+      {
+        "id": "etlkYp0P1HU"
+      },
+      {
+        "id": "AWy08shvGKx"
+      },
+      {
+        "id": "YCKYPZoA0c0"
+      },
+      {
+        "id": "ek1GU8Iu0aj"
+      },
+      {
+        "id": "KtkJoAo2IHL"
+      },
+      {
+        "id": "kZHkX6bjzqA"
+      },
+      {
+        "id": "Lm5nqVTOLTw"
+      },
+      {
+        "id": "Ra1b1HnHRs3"
+      },
+      {
+        "id": "GZhFMFsLCxH"
+      },
+      {
+        "id": "rqefsSYyT0W"
+      },
+      {
+        "id": "Z8K8NXEQSSv"
+      },
+      {
+        "id": "K0Lpxbfd1xe"
+      },
+      {
+        "id": "fST2xmgSZc5"
+      },
+      {
+        "id": "Gf1sJ834XUf"
+      }
+    ]
+  },
+  "form": {
+    "name": "POC - Form - POC - Ultrasound Logbook",
+    "lastUpdated": "2026-03-24T11:37:49.893",
+    "lastUpdatedBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "sharing": {
+      "external": false,
+      "users": {},
+      "userGroups": {}
+    },
+    "htmlCode": "<div class='pocus-form'>\n<style>\n.pocus-form{font-family:Arial,sans-serif;line-height:1.45;color:#1f2933;max-width:980px;margin:0 auto}\n.pocus-head{margin:0 0 6px 0;font-size:20px;color:#1f2933}\n.pocus-sub{display:none}\n.pocus-sec{margin:0 0 16px 0;border:1px solid #d8dfdb;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04)}\n.pocus-sec h3{margin:0;padding:10px 12px;background:#eef2ef;font-size:14px;color:#24323d;border-bottom:1px solid #dce4df}\n.pocus-instr{font-size:12px;color:#55626d;margin:8px 12px}\n.pocus-table{width:100%;border-collapse:collapse}\n.pocus-table td,.pocus-table th{padding:10px 12px;border-top:1px solid #eceff3;vertical-align:middle}\n.pocus-table th{font-size:12px;background:#f8faf9;text-align:left;color:#33424d}\n.pocus-table tbody tr:not(.pocus-group-header):hover td{background-color:#eef3f7;transition:background-color .15s ease}\n.col-question{width:75%}\n.col-response{width:25%;text-align:right}\n.pocus-q{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:600;color:#24323d}\n.pocus-qprefix{display:inline-block;min-width:32px;color:#697782;font-weight:700}\n.pocus-sub-item td:first-child{padding-left:48px;font-size:13px;color:#3a4752}\n.entryfield{width:82px;min-height:28px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px;text-align:center;box-sizing:border-box}\n.matrix-input{width:42px;min-height:26px;padding:4px;border:1px solid #cbd5e1;border-radius:4px;text-align:center;font-size:12px;box-sizing:border-box}\n.matrix-table-wrap{overflow-x:auto;max-width:100%;position:relative}\n.matrix-table{border-collapse:collapse;width:100%;table-layout:fixed}\n.matrix-table th{font-size:11px;background:#f8faf9;text-align:center;padding:7px 4px;border:1px solid #e6ecf1;vertical-align:bottom;line-height:1.15;color:#31414d}\n.matrix-table td{padding:6px 4px;border:1px solid #e6ecf1;vertical-align:middle;font-size:12px;text-align:center}\n.sticky-col{position:sticky;left:0;background:#f8faf9;z-index:2;border-right:2px solid #cbd5e1;text-align:left !important;font-weight:600;font-size:12px;padding-left:10px !important;color:#24323d;width:130px;min-width:130px}\n.matrix-table tbody tr:hover td{background-color:#eef3f7;transition:background-color .15s ease}\n.matrix-table tbody tr:hover .sticky-col{background-color:#eef3f7}\n.th-group{border-bottom:1px solid #d4ddd8 !important}\n.anc-mw-lbl{font-size:10px;color:#697782}\n.summary-table-wrap{overflow-x:auto;max-width:100%}\n.summary-table{width:100%;border-collapse:collapse}\n.summary-table th,.summary-table td{padding:9px 10px;border:1px solid #e6ecf1;vertical-align:middle}\n.summary-table th{background:#f8faf9;color:#31414d;font-size:11px;text-align:center}\n.summary-table td:first-child{font-weight:600;text-align:left;background:#fbfcfb}\n.summary-input{width:72px;min-height:28px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px;text-align:center;box-sizing:border-box}\n.summary-row-label{min-width:220px}\n.summary-stack{display:grid;gap:14px;padding:0 12px 12px}\n</style>\n<h2 class='pocus-head'>POC - Ultrasound Logbook</h2>\n<p class='pocus-sub'>POC - Ultrasound Logbook</p>\n<section class='pocus-sec'>\n<h3>Question 1. Ultrasound scans performed during the review period</h3>\n<div class='pocus-instr'>Capture total ultrasound activity for the review period.</div>\n<table class='pocus-table'>\n<thead>\n<tr><th class='col-question'>Question</th><th class='col-response' style='text-align:left;'>Response</th></tr>\n</thead>\n<tbody>\n<tr class='pocus-group-header'><td colspan='2'><div class='pocus-q'><span class='pocus-qprefix'>1.</span><span>How many total ultrasound scans were performed over the entire period?</span></div></td></tr>\n<tr class='pocus-sub-item'><td>Antenatal clinic</td><td class='col-response'><input id=\"OtspK3Hb14g-kyvWNhEHANJ-val\" name=\"entryfield\" class=\"entryfield\" title=\"How many total ultrasound scans were performed over the entire period? - Antenatal clinic\" value=\"[How many total ultrasound scans were performed over the entire period? - Antenatal clinic]\" /></td></tr>\n<tr class='pocus-sub-item'><td>Maternity ward</td><td class='col-response'><input id=\"OtspK3Hb14g-C0iSAJSA3VG-val\" name=\"entryfield\" class=\"entryfield\" title=\"How many total ultrasound scans were performed over the entire period? - Maternity ward\" value=\"[How many total ultrasound scans were performed over the entire period? - Maternity ward]\" /></td></tr>\n</tbody>\n</table>\n</section>\n<section class='pocus-sec'>\n<h3>Question 2. Referrals and cesarean summary</h3>\n<div class='pocus-instr'>Use the regrouped tables from the source tool. Keep the complications-and-actions matrix unchanged below.</div>\n<table class='pocus-table'>\n<thead>\n<tr><th class='col-question'>Question</th><th class='col-response' style='text-align:left;'>Response</th></tr>\n</thead>\n<tbody>\n<tr><td><div class='pocus-q'><span class='pocus-qprefix'>2.</span><span>For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?</span></div></td><td class='col-response'><input id=\"AAEyjGeJDBp-HllvX50cXC0-val\" name=\"entryfield\" class=\"entryfield\" title=\"For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?\" value=\"[For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?]\" /></td></tr>\n</tbody>\n</table>\n<div class='summary-stack'>\n<div class='summary-table-wrap'>\n<table class='summary-table'>\n<thead><tr><th class='summary-row-label'>Referrals</th><th>Antenatal</th><th>Maternity Ward</th></tr></thead>\n<tbody>\n<tr><td>Referral to hospital</td><td><input id=\"WzBKqxvdDQi-JcSsbmReHze-val\" name=\"entryfield\" class=\"summary-input\" title=\"Referral to hospital - Antenatal\" value=\"[Referral to hospital - Antenatal]\" /></td><td></td></tr>\n<tr><td>Referral to specialist physician at clinic</td><td><input id=\"WzBKqxvdDQi-bOekiGc1dz4-val\" name=\"entryfield\" class=\"summary-input\" title=\"Referral to specialist physician at clinic - Antenatal\" value=\"[Referral to specialist physician at clinic - Antenatal]\" /></td><td></td></tr>\n<tr><td>Referral for additional imaging</td><td><input id=\"WzBKqxvdDQi-dip2jKu6NUD-val\" name=\"entryfield\" class=\"summary-input\" title=\"Referral for additional imaging - Antenatal\" value=\"[Referral for additional imaging - Antenatal]\" /></td><td></td></tr>\n</tbody>\n</table>\n</div>\n<div class='summary-table-wrap'>\n<table class='summary-table'>\n<thead><tr><th class='summary-row-label'>Cesarean Sections</th><th>Planned</th><th>Emergent</th></tr></thead>\n<tbody>\n<tr><td>Due to ultrasound scan finding</td><td><input id=\"NmLvCcKZ1Wf-SPaliYy8IRn-val\" name=\"entryfield\" class=\"summary-input\" title=\"Due to ultrasound scan finding - Planned\" value=\"[Due to ultrasound scan finding - Planned]\" /></td><td><input id=\"NmLvCcKZ1Wf-WBxddYFs80K-val\" name=\"entryfield\" class=\"summary-input\" title=\"Due to ultrasound scan finding - Emergent\" value=\"[Due to ultrasound scan finding - Emergent]\" /></td></tr>\n<tr><td>Other cesarean</td><td></td><td></td></tr>\n</tbody>\n</table>\n</div>\n<table class='pocus-table'>\n<thead>\n<tr><th class='col-question'>Question</th><th class='col-response' style='text-align:left;'>Response</th></tr>\n</thead>\n<tbody>\n<tr class='pocus-sub-item'><td>How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?</td><td class='col-response'><input id=\"ISQzc0fXLlQ-HllvX50cXC0-val\" name=\"entryfield\" class=\"entryfield\" title=\"How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?\" value=\"[How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?]\" /></td></tr>\n</tbody>\n</table>\n</div>\n</section>\n<section class='pocus-sec'>\n<h3>Question 3. Complications detected and resulting actions</h3>\n<div class='pocus-instr'>Log the actions taken across complication types and locations. ANC = Antenatal clinic | MW = Maternity ward.</div>\n<div class='matrix-table-wrap'>\n<table class='matrix-table'>\n<thead>\n<tr>\n<th rowspan='2' class='sticky-col'>Resulting action</th>\n<th colspan='2' class='th-group'>Abnormal amniotic<br>fluid volume</th>\n<th colspan='2' class='th-group'>Abnormal fetal<br>heart rate</th>\n<th colspan='2' class='th-group'>Fetal<br>malpresentation</th>\n<th colspan='2' class='th-group'>Low-lying<br>placenta</th>\n<th colspan='2' class='th-group'>Placental<br>previa</th>\n<th colspan='2' class='th-group'>Multiple<br>gestations</th>\n</tr>\n<tr class='anc-mw-lbl'>\n<th>ANC</th>\n<th>MW</th>\n<th>ANC</th>\n<th>MW</th>\n<th>ANC</th>\n<th>MW</th>\n<th>ANC</th>\n<th>MW</th>\n<th>ANC</th>\n<th>MW</th>\n<th>ANC</th>\n<th>MW</th>\n</tr>\n</thead>\n<tbody>\n<tr><td class='sticky-col'>Total Detected</td><td><input id=\"KVAHfYPLeLR-uf67GPnlUF4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Antenatal clinic, Abnormal amniotic fluid volume\" value=\"[Total Detected - Antenatal clinic, Abnormal amniotic fluid volume]\" /></td><td><input id=\"KVAHfYPLeLR-Rm63c5dkbwP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Maternity ward, Abnormal amniotic fluid volume\" value=\"[Total Detected - Maternity ward, Abnormal amniotic fluid volume]\" /></td><td><input id=\"KVAHfYPLeLR-gmM594JH6OP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Antenatal clinic, Abnormal fetal heart rate\" value=\"[Total Detected - Antenatal clinic, Abnormal fetal heart rate]\" /></td><td><input id=\"KVAHfYPLeLR-LJ16D9mvQkd-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Maternity ward, Abnormal fetal heart rate\" value=\"[Total Detected - Maternity ward, Abnormal fetal heart rate]\" /></td><td><input id=\"KVAHfYPLeLR-L16U3vySBd4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Antenatal clinic, Fetal malpresentation\" value=\"[Total Detected - Antenatal clinic, Fetal malpresentation]\" /></td><td><input id=\"KVAHfYPLeLR-o28MeI9Xfs2-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Maternity ward, Fetal malpresentation\" value=\"[Total Detected - Maternity ward, Fetal malpresentation]\" /></td><td><input id=\"KVAHfYPLeLR-aKVRsoN9sgy-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Antenatal clinic, Low-lying placenta\" value=\"[Total Detected - Antenatal clinic, Low-lying placenta]\" /></td><td><input id=\"KVAHfYPLeLR-VKdYSszg8On-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Maternity ward, Low-lying placenta\" value=\"[Total Detected - Maternity ward, Low-lying placenta]\" /></td><td><input id=\"KVAHfYPLeLR-eN5eOIqArzf-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Antenatal clinic, Placental previa\" value=\"[Total Detected - Antenatal clinic, Placental previa]\" /></td><td><input id=\"KVAHfYPLeLR-zf4at3YvZBm-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Maternity ward, Placental previa\" value=\"[Total Detected - Maternity ward, Placental previa]\" /></td><td><input id=\"KVAHfYPLeLR-aa75VDYkUu3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Antenatal clinic, Multiple gestations\" value=\"[Total Detected - Antenatal clinic, Multiple gestations]\" /></td><td><input id=\"KVAHfYPLeLR-h1DWzdUGUF3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Total Detected - Maternity ward, Multiple gestations\" value=\"[Total Detected - Maternity ward, Multiple gestations]\" /></td></tr>\n<tr><td class='sticky-col'>Referral (Hospital)</td><td><input id=\"hXRzid66BUw-uf67GPnlUF4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Antenatal clinic, Abnormal amniotic fluid volume\" value=\"[Referral (Hospital) - Antenatal clinic, Abnormal amniotic fluid volume]\" /></td><td><input id=\"hXRzid66BUw-Rm63c5dkbwP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Maternity ward, Abnormal amniotic fluid volume\" value=\"[Referral (Hospital) - Maternity ward, Abnormal amniotic fluid volume]\" /></td><td><input id=\"hXRzid66BUw-gmM594JH6OP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Antenatal clinic, Abnormal fetal heart rate\" value=\"[Referral (Hospital) - Antenatal clinic, Abnormal fetal heart rate]\" /></td><td><input id=\"hXRzid66BUw-LJ16D9mvQkd-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Maternity ward, Abnormal fetal heart rate\" value=\"[Referral (Hospital) - Maternity ward, Abnormal fetal heart rate]\" /></td><td><input id=\"hXRzid66BUw-L16U3vySBd4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Antenatal clinic, Fetal malpresentation\" value=\"[Referral (Hospital) - Antenatal clinic, Fetal malpresentation]\" /></td><td><input id=\"hXRzid66BUw-o28MeI9Xfs2-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Maternity ward, Fetal malpresentation\" value=\"[Referral (Hospital) - Maternity ward, Fetal malpresentation]\" /></td><td><input id=\"hXRzid66BUw-aKVRsoN9sgy-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Antenatal clinic, Low-lying placenta\" value=\"[Referral (Hospital) - Antenatal clinic, Low-lying placenta]\" /></td><td><input id=\"hXRzid66BUw-VKdYSszg8On-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Maternity ward, Low-lying placenta\" value=\"[Referral (Hospital) - Maternity ward, Low-lying placenta]\" /></td><td><input id=\"hXRzid66BUw-eN5eOIqArzf-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Antenatal clinic, Placental previa\" value=\"[Referral (Hospital) - Antenatal clinic, Placental previa]\" /></td><td><input id=\"hXRzid66BUw-zf4at3YvZBm-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Maternity ward, Placental previa\" value=\"[Referral (Hospital) - Maternity ward, Placental previa]\" /></td><td><input id=\"hXRzid66BUw-aa75VDYkUu3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Antenatal clinic, Multiple gestations\" value=\"[Referral (Hospital) - Antenatal clinic, Multiple gestations]\" /></td><td><input id=\"hXRzid66BUw-h1DWzdUGUF3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Hospital) - Maternity ward, Multiple gestations\" value=\"[Referral (Hospital) - Maternity ward, Multiple gestations]\" /></td></tr>\n<tr><td class='sticky-col'>Referral (Specialist)</td><td><input id=\"kI4LTYZQWhc-uf67GPnlUF4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Antenatal clinic, Abnormal amniotic fluid volume\" value=\"[Referral (Specialist) - Antenatal clinic, Abnormal amniotic fluid volume]\" /></td><td><input id=\"kI4LTYZQWhc-Rm63c5dkbwP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Maternity ward, Abnormal amniotic fluid volume\" value=\"[Referral (Specialist) - Maternity ward, Abnormal amniotic fluid volume]\" /></td><td><input id=\"kI4LTYZQWhc-gmM594JH6OP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Antenatal clinic, Abnormal fetal heart rate\" value=\"[Referral (Specialist) - Antenatal clinic, Abnormal fetal heart rate]\" /></td><td><input id=\"kI4LTYZQWhc-LJ16D9mvQkd-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Maternity ward, Abnormal fetal heart rate\" value=\"[Referral (Specialist) - Maternity ward, Abnormal fetal heart rate]\" /></td><td><input id=\"kI4LTYZQWhc-L16U3vySBd4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Antenatal clinic, Fetal malpresentation\" value=\"[Referral (Specialist) - Antenatal clinic, Fetal malpresentation]\" /></td><td><input id=\"kI4LTYZQWhc-o28MeI9Xfs2-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Maternity ward, Fetal malpresentation\" value=\"[Referral (Specialist) - Maternity ward, Fetal malpresentation]\" /></td><td><input id=\"kI4LTYZQWhc-aKVRsoN9sgy-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Antenatal clinic, Low-lying placenta\" value=\"[Referral (Specialist) - Antenatal clinic, Low-lying placenta]\" /></td><td><input id=\"kI4LTYZQWhc-VKdYSszg8On-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Maternity ward, Low-lying placenta\" value=\"[Referral (Specialist) - Maternity ward, Low-lying placenta]\" /></td><td><input id=\"kI4LTYZQWhc-eN5eOIqArzf-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Antenatal clinic, Placental previa\" value=\"[Referral (Specialist) - Antenatal clinic, Placental previa]\" /></td><td><input id=\"kI4LTYZQWhc-zf4at3YvZBm-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Maternity ward, Placental previa\" value=\"[Referral (Specialist) - Maternity ward, Placental previa]\" /></td><td><input id=\"kI4LTYZQWhc-aa75VDYkUu3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Antenatal clinic, Multiple gestations\" value=\"[Referral (Specialist) - Antenatal clinic, Multiple gestations]\" /></td><td><input id=\"kI4LTYZQWhc-h1DWzdUGUF3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Specialist) - Maternity ward, Multiple gestations\" value=\"[Referral (Specialist) - Maternity ward, Multiple gestations]\" /></td></tr>\n<tr><td class='sticky-col'>Referral (Imaging)</td><td><input id=\"bw7Bywc9LFT-uf67GPnlUF4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Antenatal clinic, Abnormal amniotic fluid volume\" value=\"[Referral (Imaging) - Antenatal clinic, Abnormal amniotic fluid volume]\" /></td><td><input id=\"bw7Bywc9LFT-Rm63c5dkbwP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Maternity ward, Abnormal amniotic fluid volume\" value=\"[Referral (Imaging) - Maternity ward, Abnormal amniotic fluid volume]\" /></td><td><input id=\"bw7Bywc9LFT-gmM594JH6OP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Antenatal clinic, Abnormal fetal heart rate\" value=\"[Referral (Imaging) - Antenatal clinic, Abnormal fetal heart rate]\" /></td><td><input id=\"bw7Bywc9LFT-LJ16D9mvQkd-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Maternity ward, Abnormal fetal heart rate\" value=\"[Referral (Imaging) - Maternity ward, Abnormal fetal heart rate]\" /></td><td><input id=\"bw7Bywc9LFT-L16U3vySBd4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Antenatal clinic, Fetal malpresentation\" value=\"[Referral (Imaging) - Antenatal clinic, Fetal malpresentation]\" /></td><td><input id=\"bw7Bywc9LFT-o28MeI9Xfs2-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Maternity ward, Fetal malpresentation\" value=\"[Referral (Imaging) - Maternity ward, Fetal malpresentation]\" /></td><td><input id=\"bw7Bywc9LFT-aKVRsoN9sgy-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Antenatal clinic, Low-lying placenta\" value=\"[Referral (Imaging) - Antenatal clinic, Low-lying placenta]\" /></td><td><input id=\"bw7Bywc9LFT-VKdYSszg8On-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Maternity ward, Low-lying placenta\" value=\"[Referral (Imaging) - Maternity ward, Low-lying placenta]\" /></td><td><input id=\"bw7Bywc9LFT-eN5eOIqArzf-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Antenatal clinic, Placental previa\" value=\"[Referral (Imaging) - Antenatal clinic, Placental previa]\" /></td><td><input id=\"bw7Bywc9LFT-zf4at3YvZBm-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Maternity ward, Placental previa\" value=\"[Referral (Imaging) - Maternity ward, Placental previa]\" /></td><td><input id=\"bw7Bywc9LFT-aa75VDYkUu3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Antenatal clinic, Multiple gestations\" value=\"[Referral (Imaging) - Antenatal clinic, Multiple gestations]\" /></td><td><input id=\"bw7Bywc9LFT-h1DWzdUGUF3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Referral (Imaging) - Maternity ward, Multiple gestations\" value=\"[Referral (Imaging) - Maternity ward, Multiple gestations]\" /></td></tr>\n<tr><td class='sticky-col'>Planned Cesarean</td><td><input id=\"kh18gdWtwXT-uf67GPnlUF4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Antenatal clinic, Abnormal amniotic fluid volume\" value=\"[Planned Cesarean - Antenatal clinic, Abnormal amniotic fluid volume]\" /></td><td><input id=\"kh18gdWtwXT-Rm63c5dkbwP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Maternity ward, Abnormal amniotic fluid volume\" value=\"[Planned Cesarean - Maternity ward, Abnormal amniotic fluid volume]\" /></td><td><input id=\"kh18gdWtwXT-gmM594JH6OP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Antenatal clinic, Abnormal fetal heart rate\" value=\"[Planned Cesarean - Antenatal clinic, Abnormal fetal heart rate]\" /></td><td><input id=\"kh18gdWtwXT-LJ16D9mvQkd-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Maternity ward, Abnormal fetal heart rate\" value=\"[Planned Cesarean - Maternity ward, Abnormal fetal heart rate]\" /></td><td><input id=\"kh18gdWtwXT-L16U3vySBd4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Antenatal clinic, Fetal malpresentation\" value=\"[Planned Cesarean - Antenatal clinic, Fetal malpresentation]\" /></td><td><input id=\"kh18gdWtwXT-o28MeI9Xfs2-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Maternity ward, Fetal malpresentation\" value=\"[Planned Cesarean - Maternity ward, Fetal malpresentation]\" /></td><td><input id=\"kh18gdWtwXT-aKVRsoN9sgy-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Antenatal clinic, Low-lying placenta\" value=\"[Planned Cesarean - Antenatal clinic, Low-lying placenta]\" /></td><td><input id=\"kh18gdWtwXT-VKdYSszg8On-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Maternity ward, Low-lying placenta\" value=\"[Planned Cesarean - Maternity ward, Low-lying placenta]\" /></td><td><input id=\"kh18gdWtwXT-eN5eOIqArzf-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Antenatal clinic, Placental previa\" value=\"[Planned Cesarean - Antenatal clinic, Placental previa]\" /></td><td><input id=\"kh18gdWtwXT-zf4at3YvZBm-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Maternity ward, Placental previa\" value=\"[Planned Cesarean - Maternity ward, Placental previa]\" /></td><td><input id=\"kh18gdWtwXT-aa75VDYkUu3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Antenatal clinic, Multiple gestations\" value=\"[Planned Cesarean - Antenatal clinic, Multiple gestations]\" /></td><td><input id=\"kh18gdWtwXT-h1DWzdUGUF3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Planned Cesarean - Maternity ward, Multiple gestations\" value=\"[Planned Cesarean - Maternity ward, Multiple gestations]\" /></td></tr>\n<tr><td class='sticky-col'>Emergent Cesarean</td><td><input id=\"noe76vlG8kd-uf67GPnlUF4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Antenatal clinic, Abnormal amniotic fluid volume\" value=\"[Emergent Cesarean - Antenatal clinic, Abnormal amniotic fluid volume]\" /></td><td><input id=\"noe76vlG8kd-Rm63c5dkbwP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Maternity ward, Abnormal amniotic fluid volume\" value=\"[Emergent Cesarean - Maternity ward, Abnormal amniotic fluid volume]\" /></td><td><input id=\"noe76vlG8kd-gmM594JH6OP-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Antenatal clinic, Abnormal fetal heart rate\" value=\"[Emergent Cesarean - Antenatal clinic, Abnormal fetal heart rate]\" /></td><td><input id=\"noe76vlG8kd-LJ16D9mvQkd-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Maternity ward, Abnormal fetal heart rate\" value=\"[Emergent Cesarean - Maternity ward, Abnormal fetal heart rate]\" /></td><td><input id=\"noe76vlG8kd-L16U3vySBd4-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Antenatal clinic, Fetal malpresentation\" value=\"[Emergent Cesarean - Antenatal clinic, Fetal malpresentation]\" /></td><td><input id=\"noe76vlG8kd-o28MeI9Xfs2-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Maternity ward, Fetal malpresentation\" value=\"[Emergent Cesarean - Maternity ward, Fetal malpresentation]\" /></td><td><input id=\"noe76vlG8kd-aKVRsoN9sgy-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Antenatal clinic, Low-lying placenta\" value=\"[Emergent Cesarean - Antenatal clinic, Low-lying placenta]\" /></td><td><input id=\"noe76vlG8kd-VKdYSszg8On-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Maternity ward, Low-lying placenta\" value=\"[Emergent Cesarean - Maternity ward, Low-lying placenta]\" /></td><td><input id=\"noe76vlG8kd-eN5eOIqArzf-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Antenatal clinic, Placental previa\" value=\"[Emergent Cesarean - Antenatal clinic, Placental previa]\" /></td><td><input id=\"noe76vlG8kd-zf4at3YvZBm-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Maternity ward, Placental previa\" value=\"[Emergent Cesarean - Maternity ward, Placental previa]\" /></td><td><input id=\"noe76vlG8kd-aa75VDYkUu3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Antenatal clinic, Multiple gestations\" value=\"[Emergent Cesarean - Antenatal clinic, Multiple gestations]\" /></td><td><input id=\"noe76vlG8kd-h1DWzdUGUF3-val\" name=\"entryfield\" class=\"matrix-input\" title=\"Emergent Cesarean - Maternity ward, Multiple gestations\" value=\"[Emergent Cesarean - Maternity ward, Multiple gestations]\" /></td></tr>\n</tbody>\n</table>\n</div>\n</section>\n</div>",
+    "id": "X8MJWt6fcjM"
+  },
+  "affectedDataElements": {
+    "G8h6umGmXGL": {
+      "name": "POC - USLB - 2a. i) Ultrasound referrals - specialist physician",
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "Ultrasound referrals - specialist physician",
+      "formName": "How many referrals were to a specialist physician at his/her clinic?",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "G8h6umGmXGL",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf"
+      }
+    },
+    "iUbiSmdmCgX": {
+      "name": "POC - USLB - 2a. ii) Ultrasound referrals - hospital",
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "Ultrasound referrals - hospital",
+      "formName": "How many referrals were made to the hospital?",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "iUbiSmdmCgX",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf"
+      }
+    },
+    "mUHRP9lUz2u": {
+      "name": "POC - USLB - 2a. iii) Ultrasound referrals - additional imaging",
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "Ultrasound referrals - additional imaging",
+      "formName": "How many referrals were made for the patient to receive additional imaging?",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "mUHRP9lUz2u",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf"
+      }
+    },
+    "KgIqvvzBYoc": {
+      "name": "POC - USLB - 3. Planned cesareans",
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC - USLB - 3. Planned cesareans",
+      "formName": "How many planned (scheduled) cesareans were performed due to an ultrasound scan finding?",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "KgIqvvzBYoc",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf"
+      }
+    },
+    "BVvXkuqTi1q": {
+      "name": "POC - USLB - 4. Emergent cesareans",
+      "sharing": {
+        "owner": "s46BZ8oU923",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "POC - USLB - 4. Emergent cesareans",
+      "formName": "How many emergent cesareans were performed due to an ultrasound scan finding?",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "BVvXkuqTi1q",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf"
+      }
+    },
+    "WzBKqxvdDQi": {
+      "name": "POC - USLB - Legacy combined antenatal referral outcome",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "Legacy combined ANC referral outcome",
+      "formName": "Legacy combined antenatal referral outcome (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "WzBKqxvdDQi",
+      "categoryCombo": {
+        "name": "Referral to hospital, specialist, additional imaging",
+        "id": "xSAOKwRoC53"
+      }
+    },
+    "NmLvCcKZ1Wf": {
+      "name": "POC - USLB - Legacy combined cesarean summary",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "shortName": "Legacy combined cesarean summary",
+      "formName": "Legacy combined cesarean summary (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "AGGREGATE",
+      "zeroIsSignificant": false,
+      "id": "NmLvCcKZ1Wf",
+      "categoryCombo": {
+        "name": "Planned and emergent ceserean",
+        "id": "Ajr7MXkK8jU"
+      }
+    }
+  }
+}

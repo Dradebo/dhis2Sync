@@ -1,0 +1,707 @@
+{
+  "trackedEntityTypes": [
+    {
+      "id": "ixhzvloogMw",
+      "name": "POC - Ultrasound Patient",
+      "shortName": "US Patient",
+      "sharing": {
+        "public": "--------",
+        "external": false,
+        "users": {},
+        "userGroups": {}
+      },
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ],
+  "trackedEntityAttributes": [
+    {
+      "id": "yscVMd9U54I",
+      "name": "POC - US Patient - Gravida",
+      "shortName": "US gravida",
+      "formName": "Gravida",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "aggregationType": "NONE",
+      "unique": false,
+      "confidential": false,
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "pn4yS4cYlmf",
+      "name": "POC - US Patient - Parity",
+      "shortName": "US parity",
+      "formName": "Parity",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "aggregationType": "NONE",
+      "unique": false,
+      "confidential": false,
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "B3xiIToPsRD",
+      "name": "POC - US Patient - Address",
+      "shortName": "US address",
+      "formName": "Address",
+      "valueType": "TEXT",
+      "aggregationType": "NONE",
+      "unique": false,
+      "confidential": false,
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    },
+    {
+      "id": "z4V6bt4pWwO",
+      "name": "POC - US Patient - Composite key",
+      "shortName": "US composite key",
+      "formName": "Composite key",
+      "valueType": "TEXT",
+      "aggregationType": "NONE",
+      "unique": false,
+      "confidential": false,
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ],
+  "trackedEntityTypeAttributes": [
+    {
+      "id": "i9fdsl8bWND",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "trackedEntityAttribute": {
+        "id": "RfWNHJjZirX"
+      },
+      "mandatory": true,
+      "searchable": true
+    },
+    {
+      "id": "Gm5PUlqm5l6",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "trackedEntityAttribute": {
+        "id": "yscVMd9U54I"
+      },
+      "mandatory": false,
+      "searchable": true
+    },
+    {
+      "id": "EKJPhPXhFmx",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "trackedEntityAttribute": {
+        "id": "pn4yS4cYlmf"
+      },
+      "mandatory": false,
+      "searchable": true
+    },
+    {
+      "id": "v22ZvpvFnYK",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "trackedEntityAttribute": {
+        "id": "B3xiIToPsRD"
+      },
+      "mandatory": false,
+      "searchable": true
+    },
+    {
+      "id": "U860OPoOLRi",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "trackedEntityAttribute": {
+        "id": "ulCIV0LTRgR"
+      },
+      "mandatory": false,
+      "searchable": false
+    },
+    {
+      "id": "pEzRtwX0Lnv",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "trackedEntityAttribute": {
+        "id": "z4V6bt4pWwO"
+      },
+      "mandatory": false,
+      "searchable": true
+    }
+  ],
+  "programs": [
+    {
+      "id": "lJj7Mehwwdg",
+      "name": "POC - Ultrasound Patient Tracker",
+      "shortName": "US Patient Tracker",
+      "programType": "WITH_REGISTRATION",
+      "trackedEntityType": {
+        "id": "ixhzvloogMw"
+      },
+      "displayIncidentDate": true,
+      "displayEnrollmentDate": true,
+      "onlyEnrollOnce": false,
+      "selectEnrollmentDatesInFuture": false,
+      "selectIncidentDatesInFuture": false,
+      "skipOffline": false,
+      "useFirstStageDuringRegistration": false,
+      "captureCoordinates": false,
+      "orgUnitLabel": "Facility",
+      "enrollmentLabel": "Patient registration",
+      "programStageLabel": "Scan visit",
+      "completeEventsExpiryDays": 0,
+      "expiryDays": 0,
+      "organisationUnits": [
+        {
+          "name": "Bo Government Hospital",
+          "id": "GZhFMFsLCxH"
+        }
+      ],
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ],
+  "programTrackedEntityAttributes": [
+    {
+      "id": "ZisAGv8FdkU",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "trackedEntityAttribute": {
+        "id": "RfWNHJjZirX"
+      },
+      "mandatory": true,
+      "searchable": true,
+      "displayInList": true
+    },
+    {
+      "id": "I4yInHTSGVO",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "trackedEntityAttribute": {
+        "id": "yscVMd9U54I"
+      },
+      "mandatory": false,
+      "searchable": true,
+      "displayInList": true
+    },
+    {
+      "id": "IckXEKueugj",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "trackedEntityAttribute": {
+        "id": "pn4yS4cYlmf"
+      },
+      "mandatory": false,
+      "searchable": true,
+      "displayInList": true
+    },
+    {
+      "id": "i5z3pZN65PV",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "trackedEntityAttribute": {
+        "id": "B3xiIToPsRD"
+      },
+      "mandatory": false,
+      "searchable": true,
+      "displayInList": true
+    },
+    {
+      "id": "q9qAOkNjXLO",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "trackedEntityAttribute": {
+        "id": "ulCIV0LTRgR"
+      },
+      "mandatory": false,
+      "searchable": false,
+      "displayInList": false
+    },
+    {
+      "id": "Wx8J6Wo009K",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "trackedEntityAttribute": {
+        "id": "z4V6bt4pWwO"
+      },
+      "mandatory": false,
+      "searchable": true,
+      "displayInList": false
+    }
+  ],
+  "programStages": [
+    {
+      "id": "YS8ZhVwOE3X",
+      "name": "Ultrasound Scan Visit",
+      "shortName": "US Scan Visit",
+      "program": {
+        "id": "lJj7Mehwwdg"
+      },
+      "repeatable": true,
+      "generatedByEnrollmentDate": false,
+      "allowGenerateNextVisit": false,
+      "openAfterEnrollment": false,
+      "remindCompleted": false,
+      "standardInterval": 0,
+      "displayGenerateEventBox": false,
+      "captureCoordinates": false,
+      "blockEntryForm": false,
+      "executionDateLabel": "Scan date",
+      "publicAccess": "--------",
+      "externalAccess": false,
+      "userGroupAccesses": [],
+      "userAccesses": []
+    }
+  ],
+  "programStageSections": [
+    {
+      "id": "U7ZUtCdoj3A",
+      "name": "Scanner Details",
+      "sortOrder": 1,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": [
+        {
+          "id": "X2ZzOzjJXGh"
+        },
+        {
+          "id": "Uu0zgcjwOQ6"
+        }
+      ]
+    },
+    {
+      "id": "YqcJFfGFOeW",
+      "name": "Pregnancy details",
+      "sortOrder": 2,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": [
+        {
+          "id": "cGnLmkpAOR7"
+        },
+        {
+          "id": "nEj4hAlU3ue"
+        }
+      ]
+    },
+    {
+      "id": "tBbsVdUW5Nd",
+      "name": "Scan Details",
+      "sortOrder": 3,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": [
+        {
+          "id": "IwIjFYFc4m8"
+        },
+        {
+          "id": "tElgeMjECaR"
+        },
+        {
+          "id": "w7lY7wb0Ige"
+        },
+        {
+          "id": "Wilacs1NJHs"
+        }
+      ]
+    },
+    {
+      "id": "gsqm1X3cXzR",
+      "name": "Complications Found on Ultrasound",
+      "sortOrder": 4,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": [
+        {
+          "id": "JguMnNFruQq"
+        },
+        {
+          "id": "slQUNUCM3XF"
+        },
+        {
+          "id": "ydb1KFtvSoR"
+        },
+        {
+          "id": "JTXkFUKkNPL"
+        },
+        {
+          "id": "MA3bYzRV5mg"
+        },
+        {
+          "id": "WViWptK0O14"
+        },
+        {
+          "id": "JMpH00MPwYk"
+        }
+      ]
+    },
+    {
+      "id": "CenwSmxpHLr",
+      "name": "Management of complications identified",
+      "sortOrder": 5,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": [
+        {
+          "id": "kxUoA25t6Ts"
+        },
+        {
+          "id": "JbV9Q7CicAT"
+        },
+        {
+          "id": "xJENXeMABWR"
+        },
+        {
+          "id": "gaIPgIifKof"
+        },
+        {
+          "id": "RVnfpGxopAB"
+        }
+      ]
+    },
+    {
+      "id": "LcJW7GuFojh",
+      "name": "Other information",
+      "sortOrder": 6,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": []
+    },
+    {
+      "id": "kz5qNIZaHla",
+      "name": "Comments",
+      "sortOrder": 7,
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElements": [
+        {
+          "id": "wCppq6mZBeX"
+        }
+      ]
+    }
+  ],
+  "programStageDataElements": [
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "IwIjFYFc4m8"
+      },
+      "sortOrder": 1,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "X2ZzOzjJXGh"
+      },
+      "sortOrder": 2,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "tElgeMjECaR"
+      },
+      "sortOrder": 3,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "Uu0zgcjwOQ6"
+      },
+      "sortOrder": 4,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "w7lY7wb0Ige"
+      },
+      "sortOrder": 5,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "JguMnNFruQq"
+      },
+      "sortOrder": 6,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "slQUNUCM3XF"
+      },
+      "sortOrder": 7,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "ydb1KFtvSoR"
+      },
+      "sortOrder": 8,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "JTXkFUKkNPL"
+      },
+      "sortOrder": 9,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "MA3bYzRV5mg"
+      },
+      "sortOrder": 10,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "WViWptK0O14"
+      },
+      "sortOrder": 11,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "cGnLmkpAOR7"
+      },
+      "sortOrder": 12,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "nEj4hAlU3ue"
+      },
+      "sortOrder": 13,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "kxUoA25t6Ts"
+      },
+      "sortOrder": 14,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "JbV9Q7CicAT"
+      },
+      "sortOrder": 15,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "xJENXeMABWR"
+      },
+      "sortOrder": 16,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "gaIPgIifKof"
+      },
+      "sortOrder": 17,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "RVnfpGxopAB"
+      },
+      "sortOrder": 18,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "Wilacs1NJHs"
+      },
+      "sortOrder": 19,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "wCppq6mZBeX"
+      },
+      "sortOrder": 20,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    },
+    {
+      "programStage": {
+        "id": "YS8ZhVwOE3X"
+      },
+      "dataElement": {
+        "id": "JMpH00MPwYk"
+      },
+      "sortOrder": 21,
+      "compulsory": false,
+      "allowProvidedElsewhere": false,
+      "displayInReports": false,
+      "renderOptionsAsRadio": false,
+      "skipSynchronization": false
+    }
+  ]
+}

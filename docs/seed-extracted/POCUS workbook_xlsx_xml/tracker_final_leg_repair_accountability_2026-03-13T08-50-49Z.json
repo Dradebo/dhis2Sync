@@ -1,0 +1,152 @@
+{
+  "formResult": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 2,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 2
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 0,
+            "updated": 2,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 2
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "stageResult": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 1,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 1
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.program.ProgramStage",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "indicatorResult": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 10,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 10
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "stats": {
+            "created": 0,
+            "updated": 10,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 10
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "verification": {
+    "testFormLastUpdated": "2026-03-13T08:50:54.608",
+    "testFormImgCount": 0,
+    "osceFormLastUpdated": "2026-03-13T08:50:54.608",
+    "osceFormHasCommentsLabel": true,
+    "osceFormHasTextarea": true,
+    "osceStageDataEntryForm": {
+      "name": "POCUS - Form - OSCE Evaluation",
+      "id": "yQkP5ABjk4U"
+    },
+    "osceCommentCountInStage": 7,
+    "indicatorCount": 10,
+    "indicatorDisplayInFormTrue": 10,
+    "indicatorCodesPresent": 10,
+    "indicatorExpressionsPresent": 10,
+    "indicatorFiltersPresent": 8
+  },
+  "accountability": {
+    "timestamp": "2026-03-13T08-50-49Z",
+    "instanceUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+    "objectIdsTouched": {
+      "dataEntryForms": [
+        "FzoZ9yWlDNk",
+        "yQkP5ABjk4U"
+      ],
+      "programStages": [
+        "ZqHWdbIE9f5"
+      ],
+      "programIndicatorsProgram": "l2ID8Y8XC3M"
+    },
+    "backupArtifactPaths": [
+      "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_test_form_backup_pre_final_fix_2026-03-13T08-48-50Z.json",
+      "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osce_form_backup_pre_final_fix_2026-03-13T08-48-50Z.json",
+      "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_testStage_backup_pre_final_fix_2026-03-13T08-48-50Z.json",
+      "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osceStage_backup_pre_final_fix_2026-03-13T08-48-50Z.json",
+      "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_programIndicators_backup_pre_final_fix_2026-03-13T08-48-50Z.json",
+      "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_programIndicators_backup_pre_display_2026-03-12T12-43-46Z.json"
+    ],
+    "mutationSummary": {
+      "reappliedTrackerForms": true,
+      "reattachedOsceStageForm": true,
+      "restoredTrackerIndicatorBodies": true
+    },
+    "verificationSummary": {
+      "testFormLastUpdated": "2026-03-13T08:50:54.608",
+      "testFormImgCount": 0,
+      "osceFormLastUpdated": "2026-03-13T08:50:54.608",
+      "osceFormHasCommentsLabel": true,
+      "osceFormHasTextarea": true,
+      "osceStageDataEntryForm": {
+        "name": "POCUS - Form - OSCE Evaluation",
+        "id": "yQkP5ABjk4U"
+      },
+      "osceCommentCountInStage": 7,
+      "indicatorCount": 10,
+      "indicatorDisplayInFormTrue": 10,
+      "indicatorCodesPresent": 10,
+      "indicatorExpressionsPresent": 10,
+      "indicatorFiltersPresent": 8
+    },
+    "protectedSurfacesTouched": true,
+    "userApprovalObtained": true
+  }
+}

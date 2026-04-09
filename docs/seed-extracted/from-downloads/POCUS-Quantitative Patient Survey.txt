@@ -1,0 +1,142 @@
+Patient POCUS (Quantitative) Survey
+Bo Government Hospital
+Instructions: This survey is designed to be administered verbally among patients who receive an obstetric point-of-care ultrasound (POCUS) at Bo Government Hospital. Please review study consent form for the patient’s consent. If patient has given consent and signed consent form, read each question as it is written. For multiple choice questions, circle the letter that corresponds to the patient’s answer.
+Do you agree to participate in this brief survey?
+I agree
+I do not agree
+What is the name of your town or village?: ___________________________________
+What is your age? _______________________
+What is the highest level of education you’ve completed?
+None
+Primary
+Post-primary/vocational
+Secondary
+University
+Were you referred to Bo Government Hospital from another facility?
+Yes
+From where were you referred? _________________________________
+Why were you referred here? ________________________________________________________________________________________________________________________
+No
+I don’t know
+How far along are you in your pregnancy currently?
+1-3 months (1st trimester)
+4-6 months (2nd trimester)
+Greater than 6 months (3rd trimester)
+In labor currently
+I don’t know
+Is this your first pregnancy?
+Yes
+No
+How many times have you been pregnant previously? _______________
+Have you had any of the following conditions in your previous pregnancies? (circle all that apply)
+Twins (or multiple gestation of any number)
+Breech delivery
+Preterm delivery
+Problems with the placenta
+Need for cesarean section
+What was the reason for your needing a cesarean section?
+________________________________________________________________________________________________
+Other complication:
+____________________________________________________________________________________________________________
+What was the outcome of your previous pregnancies? (circle all that apply, and write in number of pregnancies it applies to)
+Miscarriage or stillbirth (Number: _____)
+Preterm delivery (Number: _____)
+Term delivery (Number: _____)
+Cesarean section (Number: _____)
+I don’t know
+In previous pregnancies, did you ever have an ultrasound performed?
+Yes
+If yes, in how many of your pregnancies have you had an ultrasound performed? ___________________________
+How many ultrasounds did you have during each pregnancy on average?
+1
+2
+3 or more
+What was the reason an ultrasound was performed in previous pregnancies?
+Dating
+Fetal concern
+Placental concern
+Labor complication
+Other: ____________________________________________________________________________________
+I don’t know
+No
+I don’t know
+How many times have you been seen by a healthcare worker during this pregnancy for pregnancy-related care?
+This is my first time
+1 other time
+2 other times
+3 other times
+4 or more other times
+Did the midwife explain the ultrasound procedure before doing it today?
+Yes
+No
+Did you have any anxiety about the ultrasound scan before it began?
+No
+A little bit
+Some
+A lot
+Did you have any anxiety about the ultrasound scan during the scan itself?
+No
+A little bit
+Some
+A lot
+Did the ultrasound scan make you feel uncomfortable in any way?
+Yes
+No
+Were you worried that the ultrasound scan may harm you or your baby?
+Yes
+If yes, do you still feel that way now after the scan?
+Yes
+No
+No
+Were you able to see the ultrasound screen during today’s scan?
+Yes
+No
+Did the midwife explain what was on the ultrasound screen to you?
+Yes
+No
+During today’s visit, what did the midwife tell you about the results of your ultrasound?
+Everything was normal
+Something was abnormal
+What was the concern? ________________________________________________________________________________________________________________________
+I don’t know
+How much does an ultrasound help you feel confident that your pregnancy is healthy?
+Not at all confident
+A little bit confident
+Moderately confident
+Extremely confident
+How much, if at all, do you believe an ultrasound improves the chances that you will have a safe delivery?
+Not at all
+A little bit
+Somewhat
+A lot
+How much, if at all, do you believe an ultrasound improves the chances that you will deliver a healthy baby?
+Not at all
+A little bit
+Somewhat
+A lot
+How much, if at all, do you feel that your pregnancy care was improved by today’s ultrasound scan?
+Not at all
+A little bit
+Somewhat
+A lot
+Would you come back for another ultrasound scan during a future pregnancy?
+Yes
+No
+Overall, how satisfied are you with the ultrasound you received today?
+Very unsatisfied
+Somewhat unsatisfied
+Neither satisfied nor unsatisfied
+somewhat satisfied
+Very satisfied
+How likely is it that you would recommend an ultrasound scan like this one to any family or friends who are pregnant?
+Extremely unlikely
+Somewhat unlikely
+I don’t feel strongly either way
+Somewhat likely
+Extremely likely
+Overall, how satisfied are you with the care you received today?
+Very unsatisfied
+Somewhat unsatisfied
+Neither satisfied nor unsatisfied
+somewhat satisfied
+Very satisfied

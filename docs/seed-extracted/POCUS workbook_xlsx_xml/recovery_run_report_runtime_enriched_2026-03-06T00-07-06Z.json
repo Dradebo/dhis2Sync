@@ -1,0 +1,142 @@
+{
+  "timestamp_utc": "2026-03-06T00-07-06Z",
+  "payload_path": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/recovery_payload_runtime_enriched_2026-03-06T00-07-06Z.json",
+  "counts_from_artifacts": {
+    "programStages": {
+      "PKSwRZ8G4B6": 10,
+      "P6RW7ZCku9T": 10,
+      "ZqHWdbIE9f5": 3
+    },
+    "dataSets": {
+      "cvbuXhPaoXv": 6,
+      "kiRLtIkWxiT": 14
+    }
+  },
+  "dry_run": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 5,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 5
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.program.ProgramStage",
+            "stats": {
+              "created": 0,
+              "updated": 3,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 3
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 5,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 5
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.program.ProgramStage",
+            "stats": {
+              "created": 0,
+              "updated": 3,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 3
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "verification": {
+    "programStages": [
+      {
+        "id": "PKSwRZ8G4B6",
+        "http": 200,
+        "name": "POCUS - Pretest",
+        "formId": "FzoZ9yWlDNk",
+        "deCount": 10
+      },
+      {
+        "id": "P6RW7ZCku9T",
+        "http": 200,
+        "name": "POCUS - Post-test",
+        "formId": "VzJcI1oTn2W",
+        "deCount": 10
+      },
+      {
+        "id": "ZqHWdbIE9f5",
+        "http": 200,
+        "name": "POCUS - OSCE Evaluation",
+        "formId": "yQkP5ABjk4U",
+        "deCount": 3
+      }
+    ],
+    "dataSets": [
+      {
+        "id": "cvbuXhPaoXv",
+        "http": 200,
+        "name": "POCUS - Maternity Ward Logbook",
+        "formId": "imVxeoNYbsK",
+        "deCount": 6
+      },
+      {
+        "id": "kiRLtIkWxiT",
+        "http": 200,
+        "name": "POCUS - Ultrasound Logbook",
+        "formId": "X8MJWt6fcjM",
+        "deCount": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-03-05T00:00:00Z",
+  "instance": "dev-dhis2.seedglobalhealth.org",
+  "objective": "Post-import QA + gap remediation for POCUS data collection forms",
+  "findings": {
+    "program_count": {"expected_prefix_pocus": 7, "actual": 7, "ok": true},
+    "program_prefix_check": [
+      "POCUS - Course Assessment",
+      "POCUS - Individual Patient Data Collection Form",
+      "POCUS - Qualitative Midwife Survey",
+      "POCUS - Qualitative Patient Survey",
+      "POCUS - Quantitative Midwife Survey",
+      "POCUS - Quantitative Patient Survey",
+      "POCUS Trainee Progress Tracker"
+    ],
+    "stage_fix": {
+      "target_program": "sRT2req8SUi",
+      "target_stage": "tT75nSXNpoz",
+      "status": "resolved",
+      "before": 0,
+      "after": 52,
+      "action": "copied existing mappings from POCUS patient stage u8uTN2UL2cC with order and required flags"
+    },
+    "stage_counts_after_fix": {
+      "IbTUtwOtAv9": 12,
+      "P6RW7ZCku9T": 10,
+      "PKSwRZ8G4B6": 10,
+      "W59n2jjtC96": 2,
+      "rEEiNX9vsPu": 6,
+      "tT75nSXNpoz": 52,
+      "u8uTN2UL2cC": 52,
+      "x1b6OtRwhHp": 44,
+      "ZqHWdbIE9f5": 13
+    }
+  },
+  "notes": [
+    "Program and stage seed CSVs were regenerated from live API as source of truth: Program.csv, Program stages.csv, ProgramStageDataElements.csv.",
+    "Old document UIDs and mappings no longer reflected the live DHIS2 IDs; stale IDs were replaced with current instance values.",
+    "DataElement codes are not present on many live DEs referenced in stage mappings, so ProgramStageDataElements.csv keeps blank code field where unavailable.",
+    "No remaining hard blocker found for the individual patient stage after remediating this gap."
+  ]
+}

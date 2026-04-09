@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-03-12T12-25-07Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "objectIdsTouched": {
+    "program": "l2ID8Y8XC3M",
+    "createdProgramIndicators": {
+      "POC_PI_TRACKER_PRETEST_MEAN_SCORE": "XsoTnbV7ZkL",
+      "POC_PI_TRACKER_PRETEST_SCORE_PERCENT": "EzVaz4JrMTd",
+      "POC_PI_TRACKER_POSTTEST_MEAN_SCORE": "w7E0US5SSBM",
+      "POC_PI_TRACKER_POSTTEST_SCORE_PERCENT": "Faepk24k5oz",
+      "POC_PI_TRACKER_OSCE_PASS_RATE": "qxinQdimDYM"
+    }
+  },
+  "backupArtifactPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_programIndicators_backup_pre_create_2026-03-12T12-24-28Z.json",
+  "mutationSummary": [
+    "Created pre-test mean score indicator.",
+    "Created pre-test score percentage indicator.",
+    "Created post-test mean score indicator.",
+    "Created post-test score percentage indicator.",
+    "Created OSCE pass rate indicator using the 70 percent threshold."
+  ],
+  "verificationSummary": {
+    "createResult": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_program_indicator_create_2026-03-12T12-24-33Z.json",
+    "readbackConfirmedCodes": [
+      "POC_PI_TRACKER_PRETEST_MEAN_SCORE",
+      "POC_PI_TRACKER_PRETEST_SCORE_PERCENT",
+      "POC_PI_TRACKER_POSTTEST_MEAN_SCORE",
+      "POC_PI_TRACKER_POSTTEST_SCORE_PERCENT",
+      "POC_PI_TRACKER_OSCE_PASS_RATE"
+    ],
+    "notes": [
+      "Existing tracker submission-count and OSCE summary indicators were left intact.",
+      "Cross-event pre/post improvement indicators were not created in this pass because the canonical live model stores pre-test and post-test as separate events in one merged stage without a dedicated derived score DE."
+    ]
+  },
+  "protectedSurfacesTouched": false,
+  "userApprovalObtained": true
+}

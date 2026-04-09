@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-03-12T09:55:29Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "object_ids": [
+    "SqSumwABrtB",
+    "iAx3uBlZHss"
+  ],
+  "backup_artifact_paths": [
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qps_form_backup_pre_widget_rebuild_2026-03-12T09-54-45Z.json",
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qmws_form_backup_pre_widget_rebuild_2026-03-12T09-54-47Z.json"
+  ],
+  "mutation_summary": "Updated live quantitative custom form HTML/CSS to improve option-set alignment, reduce overflow and horizontal scrolling, and replace technical table wording with paper-tool language.",
+  "verification_summary": {
+    "SqSumwABrtB": {
+      "lastUpdated": "2026-03-12T09:54:48.793",
+      "answer_header_present": true,
+      "technical_instruction_removed": true,
+      "responsive_radio_grid_present": true,
+      "reduced_matrix_min_width_present": true
+    },
+    "iAx3uBlZHss": {
+      "lastUpdated": "2026-03-12T09:54:48.793",
+      "answer_header_present": true,
+      "paper_wording_present": true,
+      "responsive_radio_grid_present": true,
+      "reduced_matrix_min_width_present": true
+    }
+  },
+  "protected_surfaces_touched": true,
+  "user_approval_obtained": true
+}

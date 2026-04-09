@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-03-12T09:38:49Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "object_ids": [
+    "SqSumwABrtB",
+    "iAx3uBlZHss"
+  ],
+  "backup_artifact_paths": [
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qps_form_backup_pre_widget_rebuild_2026-03-12T09-38-19Z.json",
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qmws_form_backup_pre_widget_rebuild_2026-03-12T09-38-20Z.json"
+  ],
+  "mutation_summary": "Updated live custom form HTML for the two quantitative POCUS survey dataEntryForms to use stage-prefixed tracker entryfield IDs and preserve the custom widget layout.",
+  "verification_summary": {
+    "SqSumwABrtB": {
+      "lastUpdated": "2026-03-12T09:38:22.220",
+      "has_stage_prefixed_token": true,
+      "has_bare_token_pattern": false
+    },
+    "iAx3uBlZHss": {
+      "lastUpdated": "2026-03-12T09:38:22.220",
+      "has_stage_prefixed_token": true,
+      "has_bare_token_pattern": false
+    }
+  },
+  "protected_surfaces_touched": true,
+  "user_approval_obtained": true
+}

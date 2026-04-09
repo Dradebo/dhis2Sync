@@ -6,6 +6,10 @@ export function BuildCOCMapping(arg1, arg2, arg3) {
   return window['go']['main']['App']['BuildCOCMapping'](arg1, arg2, arg3);
 }
 
+export function BuildDependencyPayloadPreview(arg1, arg2, arg3) {
+  return window['go']['main']['App']['BuildDependencyPayloadPreview'](arg1, arg2, arg3);
+}
+
 export function BuildMetadataPayloadPreview(arg1, arg2, arg3) {
   return window['go']['main']['App']['BuildMetadataPayloadPreview'](arg1, arg2, arg3);
 }
@@ -154,8 +158,8 @@ export function SelectProfile(arg1) {
   return window['go']['main']['App']['SelectProfile'](arg1);
 }
 
-export function StartAudit(arg1, arg2, arg3) {
-  return window['go']['main']['App']['StartAudit'](arg1, arg2, arg3);
+export function StartAudit(arg1, arg2, arg3, arg4, arg5) {
+  return window['go']['main']['App']['StartAudit'](arg1, arg2, arg3, arg4, arg5);
 }
 
 export function StartCompletenessAssessment(arg1) {
@@ -180,6 +184,10 @@ export function StartTransfer(arg1) {
 
 export function TestConnection(arg1) {
   return window['go']['main']['App']['TestConnection'](arg1);
+}
+
+export function TestProfileConnection(arg1, arg2) {
+  return window['go']['main']['App']['TestProfileConnection'](arg1, arg2);
 }
 
 export function UpdateProfile(arg1, arg2) {

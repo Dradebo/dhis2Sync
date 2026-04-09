@@ -1,0 +1,191 @@
+{
+  "backup": "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_to_poc_live_backup_2026-03-13T20-52-30Z.json",
+  "results": [
+    {
+      "type": "programStage",
+      "id": "HN7mWOm3liV",
+      "name": "POC - Quantitative Patient Survey",
+      "psdeCount": 52
+    },
+    {
+      "type": "programStage",
+      "id": "u8uTN2UL2cC",
+      "name": "POC - Quantitative Patient Survey",
+      "psdeCount": 52
+    },
+    {
+      "type": "programStage",
+      "id": "PKSwRZ8G4B6",
+      "name": "POC - Test",
+      "psdeCount": 21
+    },
+    {
+      "type": "dataElement",
+      "id": "MPGxINKBc4t",
+      "name": "POC - IPDCF - 9c. Abnormal amniotic fluid volume - Complication management",
+      "shortName": "POC - IPDCF - 9c. Abnormal amniotic fluid (Mgt)",
+      "formName": "Abnormal amniotic fluid volume (Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "YXO6rU5Pdal",
+      "name": "POC - IPDCF - 9c. Abnormal amniotic fluid volume - Scan location",
+      "shortName": "POC - IPDCF - 9c. Abnormal amniotic fluid (Scan)",
+      "formName": "Abnormal amniotic fluid volume (scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "sAk1WaAYwJo",
+      "name": "POC - IPDCF - 9c. Abnormal fetal heart rate - Complication management",
+      "shortName": "POC - IPDCF - 9c. Abnormal fetal heart rate(Mgt)",
+      "formName": "Abnormal fetal heart rate (Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "hSSHkD4IwBJ",
+      "name": "POC - IPDCF - 9c. Abnormal fetal heart rate - Scan location",
+      "shortName": "POC - IPDCF- 9c. Abnormal fetal heart rate(Scan)",
+      "formName": "Abnormal fetal heart rate (scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "SRXG1bxZzsA",
+      "name": "POC - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Complication management",
+      "shortName": "POC - IPDCF - 9c. Discrepancy in dates(Mgt)",
+      "formName": "Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates(Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "zHnSCNyjylc",
+      "name": "POC - IPDCF - 9c. Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates - Scan location",
+      "shortName": "POC - IPDCF- 9c. Discrepancy in dates(Scan)",
+      "formName": "Discrepancy between 1st trimester ultrasound dates and patient-reported last menstrual period dates (scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "t2HGLwwv1t4",
+      "name": "POC - IPDCF - 9c. Fetal malpresentation - Complication management",
+      "shortName": "POC - IPDCF - 9c. Fetal malpresentation (Mgt)",
+      "formName": "Fetal malpresentation(Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "UxKnKEaTE2G",
+      "name": "POC - IPDCF - 9c. Fetal malpresentation - Scan location",
+      "shortName": "POC - IPDCF - 9c. Fetal malpresentation (Scan)",
+      "formName": "Fetal malpresentation(scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "P5Sk8gU2EQ2",
+      "name": "POC - IPDCF - 9c. Low-lying placenta - Complication management",
+      "shortName": "POC - IPDCF - 9c. Low-lying placenta (Mgt)",
+      "formName": "Low-lying placenta(Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "Py5iuZBDG1x",
+      "name": "POC - IPDCF - 9c. Low-lying placenta - Scan location",
+      "shortName": "POC - IPDCF - 9c. Low-lying placenta (Scan)",
+      "formName": "Low-lying placenta(scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "xNvPJ34bxB0",
+      "name": "POC - IPDCF - 9c. Multiple gestations - Complication management",
+      "shortName": "POC - IPDCF - 9c. Multiple gestations (Mgt)",
+      "formName": "Multiple gestations (Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "ZQGIgGjInHl",
+      "name": "POC - IPDCF - 9c. Multiple gestations - Scan location",
+      "shortName": "POC - IPDCF - 9c. Multiple gestations (Scan)",
+      "formName": "Multiple gestations (scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "GthOFPrBAV0",
+      "name": "POC - IPDCF - 9c. Placental previa - Complication management",
+      "shortName": "POC - IPDCF - 9c. Placental previa (Mgt)",
+      "formName": "Placental previa(Complication management)"
+    },
+    {
+      "type": "dataElement",
+      "id": "cxjKNvQ1hd9",
+      "name": "POC - IPDCF - 9c. Placental previa - Scan location",
+      "shortName": "POC - IPDCF - 9c. Placental previa (Scan)",
+      "formName": "Placental previa(scan location)"
+    },
+    {
+      "type": "dataElement",
+      "id": "eS3lAQH2gGQ",
+      "name": "POC - OSCE assessor ID",
+      "shortName": "Assessor ID",
+      "formName": "OSCE Evaluation"
+    },
+    {
+      "type": "dataElement",
+      "id": "RfWNHJjZirX",
+      "name": "POC - OSCE global result",
+      "shortName": "OSCE result",
+      "formName": "OSCE Evaluation"
+    },
+    {
+      "type": "dataElement",
+      "id": "ulCIV0LTRgR",
+      "name": "POC - OSCE total score",
+      "shortName": "OSCE score",
+      "formName": "OSCE Evaluation"
+    },
+    {
+      "type": "dataElement",
+      "id": "PpIDauMRg4j",
+      "name": "POC - Pr_228 Patients recieving only POCUS (228N)",
+      "shortName": "Patients recieving only POCUS (228N)",
+      "formName": "Patients recieving only POCUS (228N)"
+    },
+    {
+      "type": "dataElement",
+      "id": "iJIEIv9bEnp",
+      "name": "POC - Qual MW free text",
+      "shortName": "MW qual text",
+      "formName": "Qualitative Interview"
+    },
+    {
+      "type": "dataElement",
+      "id": "auEv6OgAOec",
+      "name": "POC - Qual MW main sentiment",
+      "shortName": "MW qual sent",
+      "formName": "Qualitative Interview"
+    },
+    {
+      "type": "dataElement",
+      "id": "uT8NPU2WQ6C",
+      "name": "POC - Qual MW main theme",
+      "shortName": "MW qual theme",
+      "formName": "Qualitative Interview"
+    },
+    {
+      "type": "dataElement",
+      "id": "VdgsBC07PEo",
+      "name": "POC - Qual PT free text",
+      "shortName": "PT qual text",
+      "formName": "Qualitative Interview"
+    },
+    {
+      "type": "dataElement",
+      "id": "BHIv2OosGMx",
+      "name": "POC - Qual PT main sentiment",
+      "shortName": "PT qual sent",
+      "formName": "Qualitative Interview"
+    },
+    {
+      "type": "dataElement",
+      "id": "HDywvtEb376",
+      "name": "POC - Qual PT main theme",
+      "shortName": "PT qual theme",
+      "formName": "Qualitative Interview"
+    }
+  ]
+}

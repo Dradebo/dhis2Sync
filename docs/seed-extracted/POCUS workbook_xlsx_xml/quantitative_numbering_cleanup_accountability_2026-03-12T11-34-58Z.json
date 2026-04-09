@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-03-12T11:34:58Z",
+  "instance_url": "https://dev-dhis2.seedglobalhealth.org",
+  "object_ids": [
+    "SqSumwABrtB",
+    "iAx3uBlZHss"
+  ],
+  "backup_artifact_paths": [
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qps_form_backup_pre_widget_rebuild_2026-03-12T11-34-23Z.json",
+    "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/qmws_form_backup_pre_widget_rebuild_2026-03-12T11-34-25Z.json"
+  ],
+  "mutation_summary": "Removed invented nested numbering labels from the quantitative patient survey custom form so numbering matches the paper tool structure.",
+  "verification_summary": {
+    "SqSumwABrtB": {
+      "lastUpdated": "2026-03-12T11:34:26.974",
+      "invented_labels_removed": [
+        "7.2.5.1",
+        "7.2.6.1",
+        "7.4.3.5.1"
+      ]
+    },
+    "iAx3uBlZHss": {
+      "lastUpdated": "2026-03-12T11:34:26.974",
+      "invented_labels_removed": [
+        "7.2.5.1",
+        "7.2.6.1",
+        "7.4.3.5.1"
+      ]
+    }
+  },
+  "protected_surfaces_touched": true,
+  "user_approval_obtained": true
+}

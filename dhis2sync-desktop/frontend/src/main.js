@@ -43,6 +43,10 @@ class DHIS2SyncApp {
         this.audit = new AuditModule(this);
         this.dataOUPicker = null; // Transfer tab org unit picker
         this.trackerOUPicker = null;  // Tracker tab org unit picker
+        this.trackerMode = 'event_only';
+        this.dependencyPayload = null;
+        this.dependencyPreview = null;
+        this.dependencySelection = null;
 
         this.init();
     }
@@ -70,23 +74,25 @@ class DHIS2SyncApp {
             // Apply tooltips from centralized content map
             applyTooltips();
 
-            // Dispose existing tooltips first to prevent memory leaks
-            const existingTooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
-            existingTooltips.forEach(el => {
-                const existingInstance = bootstrap.Tooltip.getInstance(el);
-                if (existingInstance) {
-                    existingInstance.dispose();
-                }
-            });
-
-            // Initialize new tooltips with enhanced configuration
+            // Initialize tooltips without disposing active instances to avoid bootstrap trigger races
             const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
-            [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl, {
-                delay: { show: 500, hide: 100 }, // Delay show to avoid accidental tooltips
-                html: false, // Keep as text for security
-                trigger: 'hover focus', // Show on both hover and focus for accessibility
-                placement: tooltipTriggerEl.getAttribute('data-bs-placement') || 'top'
-            }));
+            [...tooltipTriggerList].forEach(tooltipTriggerEl => {
+                const existingInstance = bootstrap.Tooltip.getInstance(tooltipTriggerEl);
+                if (existingInstance) {
+                    const title = tooltipTriggerEl.getAttribute('data-bs-title');
+                    if (title) {
+                        existingInstance.setContent({ '.tooltip-inner': title });
+                    }
+                    return;
+                }
+
+                new bootstrap.Tooltip(tooltipTriggerEl, {
+                    delay: { show: 500, hide: 100 }, // Delay show to avoid accidental tooltips
+                    html: false, // Keep as text for security
+                    trigger: 'hover focus', // Show on both hover and focus for accessibility
+                    placement: tooltipTriggerEl.getAttribute('data-bs-placement') || 'top'
+                });
+            });
         } catch (error) {
             console.error('Error initializing tooltips:', error);
         }
@@ -363,9 +369,9 @@ class DHIS2SyncApp {
                                                     <input type="text" class="form-control" id="profile_name" placeholder="e.g., Production ↔ Staging" required data-tooltip="profile_name">
                                                 </div>
 
-                                                <div class="mb-3">
-                                                    <label for="profile_owner" class="form-label">Owner <span class="optional-badge">Optional</span></label>
-                                                    <input type="text" class="form-control" id="profile_owner" placeholder="Your name" data-tooltip="profile_owner">
+                                                <div class="mb-3 field-required">
+                                                    <label for="profile_owner" class="form-label">Owner</label>
+                                                    <input type="text" class="form-control" id="profile_owner" placeholder="Your name" required data-tooltip="profile_owner">
                                                 </div>
 
                                                 <div class="mb-4">
@@ -429,7 +435,7 @@ class DHIS2SyncApp {
                                                     <button type="button" class="btn btn-outline-secondary" onclick="app.goToProfileFormStep(1)">
                                                         <i class="bi bi-arrow-left me-1"></i>Back
                                                     </button>
-                                                    <button type="button" class="btn btn-success" onclick="app.saveProfile()">
+                                                    <button type="button" class="btn btn-success" id="save-profile-btn" onclick="app.saveProfile()" disabled>
                                                         <i class="bi bi-check me-1"></i>Save Profile
                                                     </button>
                                                 </div>
@@ -731,6 +737,52 @@ class DHIS2SyncApp {
                                             </div>
                                         </form>
 
+                                        <div class="card bg-light border-0 p-3 mb-3" id="metadata-dependency-card">
+                                            <div class="d-flex align-items-center gap-2 mb-2">
+                                                <i class="bi bi-box-seam"></i>
+                                                <h6 class="mb-0">Dependency Transfer</h6>
+                                            </div>
+                                            <div class="row g-2 align-items-end">
+                                                <div class="col-md-3">
+                                                    <label class="form-label">Type</label>
+                                                    <select id="metadata-dependency-type" class="form-select" onchange="app.onMetadataDependencyTypeChange()">
+                                                        <option value="dataset">Dataset</option>
+                                                        <option value="program">Program</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-md-5" id="metadata-dependency-dataset-wrap">
+                                                    <label class="form-label">Dataset</label>
+                                                    <select id="metadata-dependency-dataset" class="form-select">
+                                                        <option value="">Choose a dataset...</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-md-5" id="metadata-dependency-program-wrap" style="display: none;">
+                                                    <label class="form-label">Program</label>
+                                                    <select id="metadata-dependency-program" class="form-select">
+                                                        <option value="">Choose a program...</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex gap-2 flex-wrap mt-3">
+                                                <button type="button" class="btn btn-outline-dark" onclick="app.previewDependencyPayload()">
+                                                    <i class="bi bi-eye me-1"></i>Preview Dependency Payload
+                                                </button>
+                                                <button type="button" class="btn btn-outline-primary" onclick="app.runDependencyDryRun()">
+                                                    <i class="bi bi-play-circle me-1"></i>Dry-Run Dependency Import
+                                                </button>
+                                                <button type="button" class="btn btn-success" onclick="app.applyDependencyImport()">
+                                                    <i class="bi bi-check2-circle me-1"></i>Apply Dependency Import
+                                                </button>
+                                                <button type="button" class="btn btn-outline-warning" onclick="app.runDependencyCleanupDryRun()">
+                                                    <i class="bi bi-trash me-1"></i>Cleanup Dry-Run
+                                                </button>
+                                                <button type="button" class="btn btn-danger" onclick="app.applyDependencyCleanup()">
+                                                    <i class="bi bi-trash-fill me-1"></i>Cleanup Apply
+                                                </button>
+                                            </div>
+                                            <div class="form-text mt-2">Transfers the selected dataset or program and required metadata dependencies. Cleanup removes the same metadata from the destination.</div>
+                                        </div>
+
                                         <!-- Progress Display -->
                                         <div id="metadata-progress" class="mb-3"></div>
 
@@ -768,10 +820,10 @@ class DHIS2SyncApp {
                                             </a>
                                             <div class="collapse" id="trackerHelpContent">
                                                 <div class="help-panel-content">
-                                                    <p>Transfer individual events from event-only programs:</p>
+                                                    <p>Choose the correct program type before transferring:</p>
                                                     <ul>
-                                                        <li><strong>Event Programs:</strong> Best for single-event data (e.g., Surveys, Daily Registers).</li>
-                                                        <li><strong>Tracker Programs:</strong> Currently standard transfer only supports basic event data.</li>
+                                                        <li><strong>Event Programs:</strong> Transfers standalone events.</li>
+                                                        <li><strong>Tracker Programs:</strong> Transfers tracked entities, enrollments, and events.</li>
                                                     </ul>
                                                 </div>
                                             </div>
@@ -780,14 +832,22 @@ class DHIS2SyncApp {
                                         <form id="tracker-form" class="mb-3">
                                             <!-- Program Selection -->
                                             <div class="row g-3">
-                                                <div class="col-md-6 field-required">
+                                                <div class="col-md-4 field-required">
+                                                    <label class="form-label">Program Type</label>
+                                                    <select class="form-select" id="trk-mode">
+                                                        <option value="event_only">Event Program</option>
+                                                        <option value="full_tracker">Tracker Program</option>
+                                                    </select>
+                                                    <div class="form-text">Choose event-only or full tracker transfers</div>
+                                                </div>
+                                                <div class="col-md-4 field-required">
                                                     <label class="form-label">Program (source)</label>
                                                     <select class="form-select" id="trk-program" data-tooltip="tracker_program">
                                                         <option value="">Choose a program...</option>
                                                     </select>
                                                     <div class="form-text">Event-only programs recommended. List loads from source.</div>
                                                 </div>
-                                                <div class="col-md-6">
+                                                <div class="col-md-4">
                                                     <label class="form-label">Program Stage <span class="optional-badge">Optional</span></label>
                                                     <select class="form-select" id="trk-stage" data-tooltip="tracker_stage">
                                                         <option value="">Any stage</option>
@@ -1039,6 +1099,18 @@ class DHIS2SyncApp {
                 setTimeout(() => this.initTooltips(), 100);
             });
         });
+
+        const trackerMode = document.getElementById('trk-mode');
+        if (trackerMode) {
+            trackerMode.addEventListener('change', async () => {
+                this.trackerMode = trackerMode.value || 'event_only';
+                const stageSelect = document.getElementById('trk-stage');
+                if (stageSelect) {
+                    stageSelect.innerHTML = '<option value="">Any stage</option>';
+                }
+                await this.loadTrackerPrograms();
+            });
+        }
     }
 
     /**
@@ -1151,7 +1223,7 @@ class DHIS2SyncApp {
         if (!content) return;
 
         try {
-            const profiles = await window.go.main.App.ListProfiles();
+            const profiles = await App.ListProfiles();
 
             if (!profiles || profiles.length === 0) {
                 content.innerHTML = `
@@ -1223,7 +1295,7 @@ class DHIS2SyncApp {
 
     async selectProfile(id) {
         try {
-            await window.go.main.App.SelectProfile(id);
+            await App.SelectProfile(id);
 
             // Fetch profiles to get the selected one
             const profiles = await App.ListProfiles();
@@ -1290,6 +1362,7 @@ class DHIS2SyncApp {
         this.loadDatasets();
         this.loadDestinationDatasets();
         this.loadTrackerPrograms();
+        this.loadMetadataDependencyOptions();
         this.initCompletenessOUPicker();
     }
 
@@ -1472,6 +1545,8 @@ class DHIS2SyncApp {
         await this.loadDatasets();
         await this.loadDestinationDatasets();
         await this.loadTrackerPrograms();
+        await this.loadMetadataDependencyOptions();
+        this.onMetadataDependencyTypeChange();
         // Note: initTrackerOUPicker() is now called when Tracker subtab becomes visible
         // This ensures the picker is initialized when its container is in the DOM and visible
     }
@@ -2462,6 +2537,243 @@ class DHIS2SyncApp {
         }
     }
 
+    onMetadataDependencyTypeChange() {
+        const type = document.getElementById('metadata-dependency-type')?.value || 'dataset';
+        const datasetWrap = document.getElementById('metadata-dependency-dataset-wrap');
+        const programWrap = document.getElementById('metadata-dependency-program-wrap');
+        if (datasetWrap) {
+            datasetWrap.style.display = type === 'dataset' ? 'block' : 'none';
+        }
+        if (programWrap) {
+            programWrap.style.display = type === 'program' ? 'block' : 'none';
+        }
+    }
+
+    async loadMetadataDependencyOptions() {
+        const datasetSelect = document.getElementById('metadata-dependency-dataset');
+        const programSelect = document.getElementById('metadata-dependency-program');
+        if (!datasetSelect || !programSelect) return;
+
+        if (!this.currentProfile) {
+            datasetSelect.innerHTML = '<option value="">No profile selected - go to Settings</option>';
+            programSelect.innerHTML = '<option value="">No profile selected - go to Settings</option>';
+            return;
+        }
+
+        try {
+            datasetSelect.innerHTML = '<option value="">Loading datasets...</option>';
+            const datasets = await App.ListDatasets(this.currentProfile.id, 'source');
+            datasetSelect.innerHTML = '<option value="">Choose a dataset...</option>';
+            (datasets || []).forEach(ds => {
+                const option = document.createElement('option');
+                option.value = ds.id;
+                option.textContent = ds.displayName || ds.name || ds.id;
+                datasetSelect.appendChild(option);
+            });
+        } catch (error) {
+            console.error('Failed to load dependency datasets:', error);
+            datasetSelect.innerHTML = '<option value="">Error loading datasets</option>';
+        }
+
+        try {
+            programSelect.innerHTML = '<option value="">Loading programs...</option>';
+            const programs = await App.ListTrackerPrograms(this.currentProfile.id, 'source', true, '');
+            programSelect.innerHTML = '<option value="">Choose a program...</option>';
+            (programs || []).forEach(program => {
+                const option = document.createElement('option');
+                option.value = program.id;
+                option.textContent = program.displayName || program.name || program.id;
+                programSelect.appendChild(option);
+            });
+        } catch (error) {
+            console.error('Failed to load dependency programs:', error);
+            programSelect.innerHTML = '<option value="">Error loading programs</option>';
+        }
+    }
+
+    getMetadataDependencySelection() {
+        const type = document.getElementById('metadata-dependency-type')?.value || 'dataset';
+        const datasetID = document.getElementById('metadata-dependency-dataset')?.value;
+        const programID = document.getElementById('metadata-dependency-program')?.value;
+        const id = type === 'program' ? programID : datasetID;
+        if (!id) {
+            return null;
+        }
+        return { type, id };
+    }
+
+    async ensureDependencyPreview() {
+        if (!this.currentProfile) {
+            toast.error('No profile selected');
+            return null;
+        }
+
+        const selection = this.getMetadataDependencySelection();
+        if (!selection) {
+            toast.warning('Select a dataset or program first.');
+            return null;
+        }
+
+        if (this.dependencyPayload && this.dependencySelection &&
+            this.dependencySelection.type === selection.type &&
+            this.dependencySelection.id === selection.id) {
+            return this.dependencyPreview;
+        }
+
+        const preview = await App.BuildDependencyPayloadPreview(this.currentProfile.id, selection.type, selection.id);
+        this.dependencySelection = selection;
+        this.dependencyPreview = preview;
+        this.dependencyPayload = preview?.payload || null;
+        return preview;
+    }
+
+    renderDependencyPreview(preview) {
+        const counts = preview?.counts || {};
+        const summary = Object.entries(counts)
+            .map(([key, value]) => `${key}: ${value}`)
+            .join('\n');
+        const snippet = JSON.stringify(preview?.payload || {}, null, 2).slice(0, 3000);
+        document.getElementById('metadata-results').innerHTML = `
+            <div class="card mt-3">
+                <div class="card-header"><strong>Dependency Payload Preview</strong></div>
+                <div class="card-body">
+                    <div class="mb-2"><strong>Counts by type</strong></div>
+                    <pre style="white-space: pre-wrap;">${this.escapeHtml(summary || 'No payload generated')}</pre>
+                    <div class="mb-2"><strong>Payload (truncated)</strong></div>
+                    <pre style="white-space: pre-wrap;">${this.escapeHtml(snippet)}</pre>
+                </div>
+            </div>
+        `;
+    }
+
+    async previewDependencyPayload() {
+        const progressDiv = document.getElementById('metadata-progress');
+        if (progressDiv) {
+            progressDiv.innerHTML = '<div class="alert alert-info"><i class="bi bi-hourglass-split me-2"></i>Building dependency payload...</div>';
+        }
+
+        try {
+            const preview = await this.ensureDependencyPreview();
+            if (!preview) return;
+            this.renderDependencyPreview(preview);
+        } catch (error) {
+            console.error('Dependency preview error:', error);
+            document.getElementById('metadata-results').innerHTML = `<div class="alert alert-danger" > Dependency preview failed: ${this.escapeHtml(String(error))}</div> `;
+        } finally {
+            if (progressDiv) {
+                progressDiv.innerHTML = '';
+            }
+        }
+    }
+
+    async runDependencyDryRun() {
+        const progressDiv = document.getElementById('metadata-progress');
+        if (progressDiv) {
+            progressDiv.innerHTML = '<div class="alert alert-info"><i class="bi bi-hourglass-split me-2"></i>Running dependency dry-run...</div>';
+        }
+
+        try {
+            const preview = await this.ensureDependencyPreview();
+            if (!preview) return;
+            const report = await App.MetadataDryRun(this.currentProfile.id, preview.payload, 'CREATE_AND_UPDATE', 'ALL');
+            document.getElementById('metadata-results').innerHTML = this.renderImportReport('Dependency Dry-Run Report', report);
+        } catch (error) {
+            console.error('Dependency dry-run error:', error);
+            document.getElementById('metadata-results').innerHTML = `<div class="alert alert-danger" > Dependency dry-run failed: ${this.escapeHtml(String(error))}</div> `;
+        } finally {
+            if (progressDiv) {
+                progressDiv.innerHTML = '';
+            }
+        }
+    }
+
+    async applyDependencyImport() {
+        const confirmed = await this.confirmAction({
+            title: 'Apply dependency import',
+            message: 'This will write dependency metadata to the destination instance. Run a dry-run first and review the report.',
+            confirmLabel: 'Apply dependency import',
+            confirmVariant: 'danger'
+        });
+        if (!confirmed) {
+            return;
+        }
+
+        const progressDiv = document.getElementById('metadata-progress');
+        if (progressDiv) {
+            progressDiv.innerHTML = '<div class="alert alert-warning"><i class="bi bi-exclamation-triangle me-2"></i>Applying dependency metadata...</div>';
+        }
+
+        try {
+            const preview = await this.ensureDependencyPreview();
+            if (!preview) return;
+            const report = await App.MetadataApply(this.currentProfile.id, preview.payload, 'CREATE_AND_UPDATE', 'ALL');
+            document.getElementById('metadata-results').innerHTML = this.renderImportReport('Dependency Apply Report', report);
+            toast.success('Dependency metadata applied successfully!');
+        } catch (error) {
+            console.error('Dependency apply error:', error);
+            document.getElementById('metadata-results').innerHTML = `<div class="alert alert-danger" > Dependency apply failed: ${this.escapeHtml(String(error))}</div> `;
+            toast.error('Dependency metadata apply failed!');
+        } finally {
+            if (progressDiv) {
+                progressDiv.innerHTML = '';
+            }
+        }
+    }
+
+    async runDependencyCleanupDryRun() {
+        const progressDiv = document.getElementById('metadata-progress');
+        if (progressDiv) {
+            progressDiv.innerHTML = '<div class="alert alert-warning"><i class="bi bi-exclamation-triangle me-2"></i>Running cleanup dry-run...</div>';
+        }
+
+        try {
+            const preview = await this.ensureDependencyPreview();
+            if (!preview) return;
+            const report = await App.MetadataDryRun(this.currentProfile.id, preview.payload, 'DELETE', 'ALL');
+            document.getElementById('metadata-results').innerHTML = this.renderImportReport('Cleanup Dry-Run Report', report);
+        } catch (error) {
+            console.error('Cleanup dry-run error:', error);
+            document.getElementById('metadata-results').innerHTML = `<div class="alert alert-danger" > Cleanup dry-run failed: ${this.escapeHtml(String(error))}</div> `;
+        } finally {
+            if (progressDiv) {
+                progressDiv.innerHTML = '';
+            }
+        }
+    }
+
+    async applyDependencyCleanup() {
+        const confirmed = await this.confirmAction({
+            title: 'Apply metadata cleanup',
+            message: 'This will delete dependency metadata from the destination instance. Run a cleanup dry-run first.',
+            confirmLabel: 'Apply cleanup',
+            confirmVariant: 'danger'
+        });
+        if (!confirmed) {
+            return;
+        }
+
+        const progressDiv = document.getElementById('metadata-progress');
+        if (progressDiv) {
+            progressDiv.innerHTML = '<div class="alert alert-danger"><i class="bi bi-trash-fill me-2"></i>Applying cleanup...</div>';
+        }
+
+        try {
+            const preview = await this.ensureDependencyPreview();
+            if (!preview) return;
+            const report = await App.MetadataApply(this.currentProfile.id, preview.payload, 'DELETE', 'ALL');
+            document.getElementById('metadata-results').innerHTML = this.renderImportReport('Cleanup Apply Report', report);
+            toast.success('Metadata cleanup applied.');
+        } catch (error) {
+            console.error('Cleanup apply error:', error);
+            document.getElementById('metadata-results').innerHTML = `<div class="alert alert-danger" > Cleanup apply failed: ${this.escapeHtml(String(error))}</div> `;
+            toast.error('Cleanup apply failed!');
+        } finally {
+            if (progressDiv) {
+                progressDiv.innerHTML = '';
+            }
+        }
+    }
+
     /**
      * Render DHIS2 import report (for metadata dry-run/apply)
      */
@@ -2547,19 +2859,30 @@ class DHIS2SyncApp {
         try {
             programSelect.innerHTML = '<option value="">Loading programs...</option>';
 
-            const programs = await App.ListTrackerPrograms(this.currentProfile.id, 'source', false, '');
+            const programs = await App.ListTrackerPrograms(this.currentProfile.id, 'source', true, '');
 
             if (!programs || programs.length === 0) {
                 programSelect.innerHTML = '<option value="">No programs found</option>';
                 return;
             }
 
+            const modeSelect = document.getElementById('trk-mode');
+            const mode = modeSelect ? modeSelect.value : 'event_only';
+            this.trackerMode = mode;
+
+            const filtered = programs.filter(prog => {
+                if (mode === 'full_tracker') {
+                    return prog.programType === 'WITH_REGISTRATION';
+                }
+                return prog.programType === 'WITHOUT_REGISTRATION';
+            });
+
             programSelect.innerHTML = '<option value="">Choose a program...</option>';
-            programs.forEach(prog => {
+            filtered.forEach(prog => {
                 const option = document.createElement('option');
                 option.value = prog.id;
                 option.textContent = prog.displayName || prog.name;
-                option.dataset.withRegistration = prog.withRegistration;
+                option.dataset.programType = prog.programType;
                 programSelect.appendChild(option);
             });
 
@@ -2616,10 +2939,10 @@ class DHIS2SyncApp {
         const stageId = document.getElementById('trk-stage')?.value || '';
         const startDate = document.getElementById('trk-start-date')?.value;
         const endDate = document.getElementById('trk-end-date')?.value;
+        const mode = document.getElementById('trk-mode')?.value || 'event_only';
 
         // Get selected org units from picker
         const selectedOUs = this.trackerOUPicker ? this.trackerOUPicker.getSelectedIds() : [];
-        const orgUnit = selectedOUs.join(',');
 
         if (!programId || selectedOUs.length === 0 || !startDate || !endDate) {
             toast.warning('Please fill in all required fields');
@@ -2637,13 +2960,15 @@ class DHIS2SyncApp {
 
             const request = {
                 profile_id: this.currentProfile.id,
+                instance: 'source',
                 program_id: programId,
-                program_stage_id: stageId,
-                org_unit: orgUnit,
+                program_stage: stageId,
+                org_units: selectedOUs,
                 start_date: startDate,
                 end_date: endDate,
-                include_descendants: true,
-                dry_run: false
+                preview_cap: 1000,
+                page_size: 200,
+                mode: mode
             };
 
             const preview = await App.PreviewTrackerEvents(request);
@@ -2661,22 +2986,22 @@ class DHIS2SyncApp {
                         <div class="row g-2 mb-3">
                             <div class="col-md-3">
                                 <div class="text-muted small">Events Found</div>
-                                <div class="fs-4 fw-bold">${preview.total || 0}</div>
+                                <div class="fs-4 fw-bold">${preview.estimate_total || 0}</div>
                             </div>
                             <div class="col-md-3">
                                 <div class="text-muted small">Program</div>
-                                <div class="small">${this.escapeHtml(preview.program_name || 'N/A')}</div>
+                                <div class="small">${this.escapeHtml(programName || 'N/A')}</div>
                             </div>
                             <div class="col-md-3">
                                 <div class="text-muted small">Org Units</div>
-                                <div class="small">${preview.org_unit_count || 1}</div>
+                                <div class="small">${selectedOUs.length}</div>
                             </div>
                             <div class="col-md-3">
                                 <div class="text-muted small">Date Range</div>
                                 <div class="small">${startDate} to ${endDate}</div>
                             </div>
                         </div>
-                        ${preview.events && preview.events.length > 0 ? `
+                        ${preview.sample && preview.sample.length > 0 ? `
                             <div class="mb-2"><strong>Sample Events (first 5):</strong></div>
                             <div class="table-responsive">
                                 <table class="table table-sm table-striped">
@@ -2689,7 +3014,7 @@ class DHIS2SyncApp {
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        ${preview.events.slice(0, 5).map(evt => `
+                                        ${preview.sample.slice(0, 5).map(evt => `
                                             <tr>
                                                 <td><small>${this.escapeHtml(evt.event || evt.uid || 'N/A')}</small></td>
                                                 <td><small>${this.escapeHtml(evt.orgUnit || 'N/A')}</small></td>
@@ -2705,7 +3030,7 @@ class DHIS2SyncApp {
                 </div>
             `;
 
-            toast.success(`Found ${preview.total || 0} events`);
+            toast.success(`Found ${preview.estimate_total || 0} events`);
 
         } catch (error) {
             console.error('Failed to preview events:', error);
@@ -2726,10 +3051,10 @@ class DHIS2SyncApp {
         const stageId = document.getElementById('trk-stage')?.value || '';
         const startDate = document.getElementById('trk-start-date')?.value;
         const endDate = document.getElementById('trk-end-date')?.value;
+        const mode = document.getElementById('trk-mode')?.value || 'event_only';
 
         // Get selected org units from picker
         const selectedOUs = this.trackerOUPicker ? this.trackerOUPicker.getSelectedIds() : [];
-        const orgUnit = selectedOUs.join(',');
 
         if (!programId || selectedOUs.length === 0 || !startDate || !endDate) {
             toast.warning('Please fill in all required fields');
@@ -2742,9 +3067,12 @@ class DHIS2SyncApp {
         }
 
         if (!dryRun) {
+            const confirmMessage = mode === 'full_tracker'
+                ? 'This will push tracker entities and enrollments to the destination instance.'
+                : 'This will push tracker events to the destination instance.';
             const confirmed = await this.confirmAction({
                 title: 'Start tracker transfer',
-                message: 'This will push tracker events to the destination instance.',
+                message: confirmMessage,
                 confirmLabel: 'Start transfer',
                 confirmVariant: 'primary'
             });
@@ -2759,12 +3087,12 @@ class DHIS2SyncApp {
             const request = {
                 profile_id: this.currentProfile.id,
                 program_id: programId,
-                program_stage_id: stageId,
-                org_unit: orgUnit,
+                program_stage: stageId,
+                org_units: selectedOUs,
                 start_date: startDate,
                 end_date: endDate,
-                include_descendants: true,
-                dry_run: dryRun
+                dry_run: dryRun,
+                mode: mode
             };
 
             const taskId = await App.StartTrackerTransfer(request);
@@ -3083,7 +3411,7 @@ class DHIS2SyncApp {
 
     goToProfileFormStep(step) {
         if (step === 2) {
-            const requiredFields = ['profile_name', 'source_url', 'source_username', 'source_password'];
+        const requiredFields = ['profile_name', 'profile_owner', 'source_url', 'source_username', 'source_password'];
             const missing = requiredFields.filter(id => {
                 const el = document.getElementById(id);
                 return !el || !el.value;
@@ -4215,6 +4543,8 @@ class DHIS2SyncApp {
         const destStatus = document.getElementById('dest-test-status');
         if (sourceStatus) sourceStatus.innerHTML = '';
         if (destStatus) destStatus.innerHTML = '';
+        this.clearPasswordPlaceholders();
+        this.updateProfileSaveState();
 
         // Scroll to form
         try {
@@ -4226,6 +4556,7 @@ class DHIS2SyncApp {
 
         // Reinitialize tooltips for the form
         setTimeout(() => this.initTooltips(), 100);
+        this.bindProfileFormListeners();
     }
 
     /**
@@ -4258,16 +4589,17 @@ class DHIS2SyncApp {
                 'profile_owner': profile.owner || '',
                 'source_url': profile.source_url,
                 'source_username': profile.source_username,
-                'source_password': profile.source_password,
                 'dest_url': profile.dest_url,
-                'dest_username': profile.dest_username,
-                'dest_password': profile.dest_password
+                'dest_username': profile.dest_username
             };
 
             Object.entries(fields).forEach(([id, value]) => {
                 const element = document.getElementById(id);
                 if (element) element.value = value || '';
             });
+
+            this.setPasswordPlaceholder('source_password', true);
+            this.setPasswordPlaceholder('dest_password', true);
 
             // Update form UI
             if (formTitle) formTitle.textContent = 'Edit Profile';
@@ -4289,6 +4621,7 @@ class DHIS2SyncApp {
             const destStatus = document.getElementById('dest-test-status');
             if (sourceStatus) sourceStatus.innerHTML = '';
             if (destStatus) destStatus.innerHTML = '';
+            this.updateProfileSaveState();
 
             // Scroll to form
             try {
@@ -4299,11 +4632,42 @@ class DHIS2SyncApp {
 
             // Reinitialize tooltips for the form
             setTimeout(() => this.initTooltips(), 100);
+            this.bindProfileFormListeners();
 
         } catch (error) {
             console.error('Failed to load profile for editing:', error);
             toast.error(`Failed to load profile: ${error}`);
         }
+    }
+
+    bindProfileFormListeners() {
+        const form = document.getElementById('connection-form');
+        if (!form || form.dataset.listenersBound === 'true') {
+            this.updateProfileSaveState();
+            return;
+        }
+
+        const inputs = form.querySelectorAll('input');
+        inputs.forEach(input => {
+            input.addEventListener('input', () => {
+                const id = input.id;
+                if (id === 'source_password') {
+                    this.setPasswordPlaceholder('source_password', false);
+                    this.sourceConnectionTested = false;
+                } else if (id === 'dest_password') {
+                    this.setPasswordPlaceholder('dest_password', false);
+                    this.destConnectionTested = false;
+                } else if (id === 'source_url' || id === 'source_username') {
+                    this.sourceConnectionTested = false;
+                } else if (id === 'dest_url' || id === 'dest_username') {
+                    this.destConnectionTested = false;
+                }
+                this.updateProfileSaveState();
+            });
+        });
+
+        form.dataset.listenersBound = 'true';
+        this.updateProfileSaveState();
     }
 
     /**
@@ -4331,6 +4695,7 @@ class DHIS2SyncApp {
         const destStatus = document.getElementById('dest-test-status');
         if (sourceStatus) sourceStatus.innerHTML = '';
         if (destStatus) destStatus.innerHTML = '';
+        this.clearPasswordPlaceholders();
 
         // Clear editing state
         this.editingProfileId = null;
@@ -4345,9 +4710,10 @@ class DHIS2SyncApp {
         const sourceUrl = document.getElementById('source_url')?.value;
         const sourceUsername = document.getElementById('source_username')?.value;
         const sourcePassword = document.getElementById('source_password')?.value;
+        const useStored = this.shouldUseStoredPassword('source_password');
 
         // Validate fields are filled
-        if (!sourceUrl || !sourceUsername || !sourcePassword) {
+        if (!sourceUrl || !sourceUsername || (!sourcePassword && !useStored)) {
             if (statusDiv) {
                 statusDiv.innerHTML = `
                     <div class="alert alert-warning alert-sm">
@@ -4371,14 +4737,17 @@ class DHIS2SyncApp {
             }
 
             // Call backend to test connection
-            const result = await App.TestConnection({
-                url: sourceUrl,
-                username: sourceUsername,
-                password: sourcePassword
-            });
+            const result = useStored
+                ? await App.TestProfileConnection(this.editingProfileId, 'source')
+                : await App.TestConnection({
+                    url: sourceUrl,
+                    username: sourceUsername,
+                    password: sourcePassword
+                });
 
             if (result.success) {
                 this.sourceConnectionTested = true;
+                this.maybeAutofillOwner(result.user_name);
                 if (statusDiv) {
                     statusDiv.innerHTML = `
                         <div class="alert alert-success alert-sm">
@@ -4400,6 +4769,7 @@ class DHIS2SyncApp {
                 }
                 toast.error(`Source connection failed: ${result.error}`);
             }
+            this.updateProfileSaveState();
 
         } catch (error) {
             this.sourceConnectionTested = false;
@@ -4424,9 +4794,10 @@ class DHIS2SyncApp {
         const destUrl = document.getElementById('dest_url')?.value;
         const destUsername = document.getElementById('dest_username')?.value;
         const destPassword = document.getElementById('dest_password')?.value;
+        const useStored = this.shouldUseStoredPassword('dest_password');
 
         // Validate fields are filled
-        if (!destUrl || !destUsername || !destPassword) {
+        if (!destUrl || !destUsername || (!destPassword && !useStored)) {
             if (statusDiv) {
                 statusDiv.innerHTML = `
                     <div class="alert alert-warning alert-sm">
@@ -4450,14 +4821,17 @@ class DHIS2SyncApp {
             }
 
             // Call backend to test connection
-            const result = await App.TestConnection({
-                url: destUrl,
-                username: destUsername,
-                password: destPassword
-            });
+            const result = useStored
+                ? await App.TestProfileConnection(this.editingProfileId, 'dest')
+                : await App.TestConnection({
+                    url: destUrl,
+                    username: destUsername,
+                    password: destPassword
+                });
 
             if (result.success) {
                 this.destConnectionTested = true;
+                this.maybeAutofillOwner(result.user_name);
                 if (statusDiv) {
                     statusDiv.innerHTML = `
                         <div class="alert alert-success alert-sm">
@@ -4479,6 +4853,7 @@ class DHIS2SyncApp {
                 }
                 toast.error(`Destination connection failed: ${result.error}`);
             }
+            this.updateProfileSaveState();
 
         } catch (error) {
             this.destConnectionTested = false;
@@ -4512,7 +4887,11 @@ class DHIS2SyncApp {
         const destPassword = document.getElementById('dest_password')?.value;
 
         // Validate required fields
-        if (!name || !sourceUrl || !sourceUsername || !sourcePassword || !destUrl || !destUsername || !destPassword) {
+        const ownerValue = (owner || '').trim();
+        const isEditing = !!this.editingProfileId;
+        const requireSourcePassword = !isEditing || !this.shouldUseStoredPassword('source_password');
+        const requireDestPassword = !isEditing || !this.shouldUseStoredPassword('dest_password');
+        if (!name || !ownerValue || !sourceUrl || !sourceUsername || (requireSourcePassword && !sourcePassword) || !destUrl || !destUsername || (requireDestPassword && !destPassword)) {
             if (formStatus) {
                 formStatus.innerHTML = `
                     <div class="alert alert-warning">
@@ -4524,21 +4903,19 @@ class DHIS2SyncApp {
             return;
         }
 
-        // Warn if connections haven't been tested (recommended but not required)
+        // Require connections to be tested before saving
         if (!this.sourceConnectionTested || !this.destConnectionTested) {
             if (formStatus) {
                 formStatus.innerHTML = `
                     <div class="alert alert-warning">
                         <i class="bi bi-info-circle me-2"></i>
-                        <strong>Recommendation:</strong> Test both connections before saving to ensure credentials are valid.
-                        You can still save without testing, but invalid credentials will be discovered later.
+                        Please test both connections before saving to ensure credentials are valid.
                     </div>
                 `;
             }
-            toast.warning('Consider testing connections before saving');
+            toast.warning('Test both connections before saving');
+            return;
         }
-
-        const isEditing = !!this.editingProfileId;
 
         try {
             // Show loading state
@@ -4553,19 +4930,18 @@ class DHIS2SyncApp {
 
             const profileData = {
                 name: name,
-                owner: owner || '',
+                owner: ownerValue,
                 source_url: sourceUrl,
                 source_username: sourceUsername,
-                source_password: sourcePassword,
+                source_password: requireSourcePassword ? sourcePassword : '',
                 dest_url: destUrl,
                 dest_username: destUsername,
-                dest_password: destPassword
+                dest_password: requireDestPassword ? destPassword : ''
             };
 
             if (isEditing) {
                 // Update existing profile
-                profileData.id = this.editingProfileId;
-                await App.UpdateProfile(profileData);
+                await App.UpdateProfile(this.editingProfileId, profileData);
                 toast.success('Profile updated successfully!');
             } else {
                 // Create new profile
@@ -4591,6 +4967,64 @@ class DHIS2SyncApp {
             }
             toast.error(`Failed to ${isEditing ? 'update' : 'create'} profile: ${error}`);
         }
+    }
+
+    setPasswordPlaceholder(fieldId, useStored) {
+        const input = document.getElementById(fieldId);
+        if (!input) return;
+        if (useStored) {
+            input.value = '';
+            input.placeholder = '******** (unchanged)';
+            input.dataset.useStored = 'true';
+        } else {
+            input.placeholder = '';
+            input.dataset.useStored = 'false';
+        }
+    }
+
+    clearPasswordPlaceholders() {
+        this.setPasswordPlaceholder('source_password', false);
+        this.setPasswordPlaceholder('dest_password', false);
+    }
+
+    shouldUseStoredPassword(fieldId) {
+        const input = document.getElementById(fieldId);
+        return !!(this.editingProfileId && input && input.dataset.useStored === 'true' && !input.value);
+    }
+
+    maybeAutofillOwner(userName) {
+        const ownerInput = document.getElementById('profile_owner');
+        if (!ownerInput) return;
+        if (!ownerInput.value.trim() && userName) {
+            ownerInput.value = userName;
+        }
+    }
+
+    updateProfileSaveState() {
+        const saveBtn = document.getElementById('save-profile-btn');
+        if (!saveBtn) return;
+        const name = document.getElementById('profile_name')?.value || '';
+        const owner = document.getElementById('profile_owner')?.value || '';
+        const sourceUrl = document.getElementById('source_url')?.value || '';
+        const sourceUsername = document.getElementById('source_username')?.value || '';
+        const sourcePassword = document.getElementById('source_password')?.value || '';
+        const destUrl = document.getElementById('dest_url')?.value || '';
+        const destUsername = document.getElementById('dest_username')?.value || '';
+        const destPassword = document.getElementById('dest_password')?.value || '';
+        const requireSourcePassword = !this.shouldUseStoredPassword('source_password');
+        const requireDestPassword = !this.shouldUseStoredPassword('dest_password');
+
+        const hasRequired =
+            name.trim() &&
+            owner.trim() &&
+            sourceUrl.trim() &&
+            sourceUsername.trim() &&
+            (!requireSourcePassword || sourcePassword.trim()) &&
+            destUrl.trim() &&
+            destUsername.trim() &&
+            (!requireDestPassword || destPassword.trim());
+
+        saveBtn.disabled = !(hasRequired && this.sourceConnectionTested && this.destConnectionTested);
     }
 
 

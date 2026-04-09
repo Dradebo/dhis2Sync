@@ -1,0 +1,549 @@
+{
+  "name": "POCUS - OSCE Evaluation",
+  "program": {
+    "name": "POCUS Trainee Progress Tracker",
+    "id": "l2ID8Y8XC3M"
+  },
+  "programStageDataElements": [
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Chooses correct preset",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "HI6eScfUW4E"
+      },
+      "compulsory": true,
+      "sortOrder": 1,
+      "allowFutureDate": false,
+      "id": "doh7j6875ip"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Optimizes image depth",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "NN145Rb0kk6"
+      },
+      "compulsory": true,
+      "sortOrder": 2,
+      "allowFutureDate": false,
+      "id": "KU1HpolxQTV"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Optimizes image gain",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "WuIorkr3xtI"
+      },
+      "compulsory": true,
+      "sortOrder": 3,
+      "allowFutureDate": false,
+      "id": "RcZbjffGIRg"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_IMAGE_OPTIMIZATION_COMMENTS",
+        "name": "POC - OSCE - Image optimization comments",
+        "valueType": "LONG_TEXT",
+        "id": "NzLOtXN4CEu"
+      },
+      "compulsory": false,
+      "sortOrder": 4,
+      "allowFutureDate": false,
+      "id": "YrhqDUoQNeY"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly performs Overview scan",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "S4nOKkPO3gt"
+      },
+      "compulsory": true,
+      "sortOrder": 5,
+      "allowFutureDate": false,
+      "id": "BNzGlj1LNYL"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately determines correct fetal number",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "nGK1h39c5pF"
+      },
+      "compulsory": true,
+      "sortOrder": 6,
+      "allowFutureDate": false,
+      "id": "EmDI0O2F5xR"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_OVERVIEW_FETAL_NUMBER_COMMENTS",
+        "name": "POC - OSCE - Overview scan/fetal number comments",
+        "valueType": "LONG_TEXT",
+        "id": "tQOIrxA8nzY"
+      },
+      "compulsory": false,
+      "sortOrder": 7,
+      "allowFutureDate": false,
+      "id": "AhFSRNsoOVh"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Obtains and identifies fetal head correctly",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "KHzGaRgmgMf"
+      },
+      "compulsory": true,
+      "sortOrder": 8,
+      "allowFutureDate": false,
+      "id": "r98NIuhJYLF"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately interprets fetal presentation",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "jBKNlDjFR5z"
+      },
+      "compulsory": true,
+      "sortOrder": 9,
+      "allowFutureDate": false,
+      "id": "tWBtQH1cssu"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_FETAL_PRESENTATION_COMMENTS",
+        "name": "POC - OSCE - Fetal presentation comments",
+        "valueType": "LONG_TEXT",
+        "id": "drAouJzreGf"
+      },
+      "compulsory": false,
+      "sortOrder": 10,
+      "allowFutureDate": false,
+      "id": "fobWeEh5Uop"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Obtains image of fetal heart (centered on screen, zoomed in)",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "D1I6ylyJ7fm"
+      },
+      "compulsory": true,
+      "sortOrder": 11,
+      "allowFutureDate": false,
+      "id": "bHdAsTVpfAJ"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately measures FHR using M-mode",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "viVxP3PCaa1"
+      },
+      "compulsory": true,
+      "sortOrder": 12,
+      "allowFutureDate": false,
+      "id": "oJWCPkQAW3Y"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_FETAL_HEART_RATE_COMMENTS",
+        "name": "POC - OSCE - Fetal heart rate comments",
+        "valueType": "LONG_TEXT",
+        "id": "vF7knzHkPkU"
+      },
+      "compulsory": false,
+      "sortOrder": 13,
+      "allowFutureDate": false,
+      "id": "AKpmZaMvO5L"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly locates and identifies placenta",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "F7P1A9dIC93"
+      },
+      "compulsory": true,
+      "sortOrder": 14,
+      "allowFutureDate": false,
+      "id": "FMh52KsgQ0c"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately determines presence/absence of placenta previa/low-lying placenta",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "uR121g9mbss"
+      },
+      "compulsory": true,
+      "sortOrder": 15,
+      "allowFutureDate": false,
+      "id": "fFudMc7TiHs"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_PLACENTAL_LOCATION_COMMENTS",
+        "name": "POC - OSCE - Placental location comments",
+        "valueType": "LONG_TEXT",
+        "id": "XaP4A2UDbUy"
+      },
+      "compulsory": false,
+      "sortOrder": 16,
+      "allowFutureDate": false,
+      "id": "OBEDR3FIcvS"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Correctly locates single deepest pocket with probe held vertically",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "G3URMq2VXBC"
+      },
+      "compulsory": true,
+      "sortOrder": 17,
+      "allowFutureDate": false,
+      "id": "jqPWFGOPC7i"
+    },
+    {
+      "dataElement": {
+        "name": "POC - OSCE - Accurately measures SDP without any obstructing structures",
+        "valueType": "INTEGER_ZERO_OR_POSITIVE",
+        "optionSet": {
+          "name": "Profeciency",
+          "options": [
+            {
+              "code": "2",
+              "name": "Mastered",
+              "sortOrder": 0,
+              "id": "zC2oHNidiSa"
+            },
+            {
+              "code": "1",
+              "name": "Profecient",
+              "sortOrder": 1,
+              "id": "qfui97weTo8"
+            },
+            {
+              "code": "0",
+              "name": "Unsatisfactory",
+              "sortOrder": 2,
+              "id": "bzF1SJXkDH0"
+            }
+          ],
+          "id": "A11QQzSN9MT"
+        },
+        "id": "v3aDWtmOelT"
+      },
+      "compulsory": true,
+      "sortOrder": 18,
+      "allowFutureDate": false,
+      "id": "Nc6aEHGOBNy"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_AMNIOTIC_FLUID_COMMENTS",
+        "name": "POC - OSCE - Amniotic fluid assessment comments",
+        "valueType": "LONG_TEXT",
+        "id": "XQCBLscgLzj"
+      },
+      "compulsory": false,
+      "sortOrder": 19,
+      "allowFutureDate": false,
+      "id": "PwcAWitbA3Q"
+    },
+    {
+      "dataElement": {
+        "code": "POC_DE_OSCE_FINAL_COMMENTS",
+        "name": "POC - OSCE - Final comments",
+        "valueType": "LONG_TEXT",
+        "id": "hpQc8tCsx6Z"
+      },
+      "compulsory": false,
+      "sortOrder": 20,
+      "allowFutureDate": false,
+      "id": "fBpuVV8cTkt"
+    }
+  ],
+  "id": "ZqHWdbIE9f5"
+}

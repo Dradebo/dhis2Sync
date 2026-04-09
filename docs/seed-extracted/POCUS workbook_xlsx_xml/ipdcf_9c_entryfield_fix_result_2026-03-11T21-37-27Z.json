@@ -1,0 +1,18 @@
+{
+  "putResponse": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ObjectReport",
+      "uid": "i0YZ6nO0lVd",
+      "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+      "errorReports": []
+    }
+  },
+  "verify": {
+    "lastUpdated": "2026-03-11T21:37:29.227",
+    "rawTokenCount": 0,
+    "entryfieldCount": 62
+  }
+}

@@ -44,9 +44,10 @@ type AuditProgress struct {
 
 // AuditResult contains the findings of the audit
 type AuditResult struct {
-	MissingOrgUnits []MissingItem `json:"missing_org_units"`
-	MissingCOCs     []MissingItem `json:"missing_cocs"`
-	DataIssues      []DataIssue   `json:"data_issues"`
+	MissingOrgUnits       []MissingItem `json:"missing_org_units"`
+	MissingCOCs           []MissingItem `json:"missing_cocs"`
+	MissingProgramMetadata []MissingItem `json:"missing_program_metadata"`
+	DataIssues            []DataIssue   `json:"data_issues"`
 }
 
 type MissingItem struct {
@@ -67,6 +68,52 @@ type DataIssue struct {
 	Value         string `json:"value"`
 	IssueType     string `json:"issue_type"` // "invalid_email", "invalid_phone"
 	Count         int    `json:"count"`
+}
+
+type programDetail struct {
+	ID          string `json:"id"`
+	DisplayName string `json:"displayName"`
+	ProgramType string `json:"programType"`
+	TrackedEntityType struct {
+		ID          string `json:"id"`
+		DisplayName string `json:"displayName"`
+	} `json:"trackedEntityType"`
+	ProgramTrackedEntityAttributes []struct {
+		TrackedEntityAttribute struct {
+			ID          string `json:"id"`
+			DisplayName string `json:"displayName"`
+		} `json:"trackedEntityAttribute"`
+	} `json:"programTrackedEntityAttributes"`
+	ProgramStages []struct {
+		ID          string `json:"id"`
+		DisplayName string `json:"displayName"`
+		ProgramStageDataElements []struct {
+			DataElement struct {
+				ID          string `json:"id"`
+				DisplayName string `json:"displayName"`
+				OptionSet struct {
+					ID          string `json:"id"`
+					DisplayName string `json:"displayName"`
+					Options     []struct {
+						ID          string `json:"id"`
+						DisplayName string `json:"displayName"`
+					} `json:"options"`
+				} `json:"optionSet"`
+			} `json:"dataElement"`
+		} `json:"programStageDataElements"`
+	} `json:"programStages"`
+	ProgramRules []struct {
+		ID                 string `json:"id"`
+		DisplayName        string `json:"displayName"`
+		ProgramRuleActions []struct {
+			ID          string `json:"id"`
+			DisplayName string `json:"displayName"`
+		} `json:"programRuleActions"`
+	} `json:"programRules"`
+	ProgramIndicators []struct {
+		ID          string `json:"id"`
+		DisplayName string `json:"displayName"`
+	} `json:"programIndicators"`
 }
 
 // ResolveRequest describes a manual mapping submitted from the UI.
@@ -92,7 +139,7 @@ var (
 )
 
 // StartAudit initiates a background audit
-func (s *Service) StartAudit(profileID string, datasetID string, periods []string) (string, error) {
+func (s *Service) StartAudit(profileID string, datasetID string, periods []string, programID string, programType string) (string, error) {
 	taskID := "audit-" + uuid.New().String()
 
 	progress := &AuditProgress{
@@ -110,12 +157,14 @@ func (s *Service) StartAudit(profileID string, datasetID string, periods []strin
 		"profile_id": profileID,
 		"dataset_id": datasetID,
 		"periods":    periods,
+		"program_id": programID,
+		"program_type": programType,
 	}
 	if err := progressstore.CreateTask(database.GetDB(), taskID, "audit", "starting", 0, progress.Messages, payload); err != nil {
 		return "", fmt.Errorf("failed to initialize audit task: %w", err)
 	}
 
-	go s.performAudit(taskID, profileID, datasetID, periods)
+	go s.performAudit(taskID, profileID, datasetID, periods, programID)
 
 	return taskID, nil
 }
@@ -131,7 +180,7 @@ func (s *Service) GetAuditProgress(taskID string) (*AuditProgress, error) {
 	return nil, fmt.Errorf("task not found")
 }
 
-func (s *Service) performAudit(taskID, profileID, datasetID string, periods []string) {
+func (s *Service) performAudit(taskID, profileID, datasetID string, periods []string, programID string) {
 	defer func() {
 		if r := recover(); r != nil {
 			s.updateProgress(taskID, "failed", 0, fmt.Sprintf("Panic during audit: %v", r))
@@ -353,11 +402,23 @@ func (s *Service) performAudit(taskID, profileID, datasetID string, periods []st
 		}
 	}
 
+	missingProgramMeta := []MissingItem{}
+	if programID != "" {
+		s.updateProgress(taskID, "running", 80, "Checking program metadata dependencies...")
+		missingProgramMeta, err = s.findMissingProgramMetadata(sourceClient, destClient, programID)
+		if err != nil {
+			s.updateProgress(taskID, "failed", 0, fmt.Sprintf("Failed to audit program metadata: %v", err))
+			return
+		}
+		s.updateProgress(taskID, "running", 90, fmt.Sprintf("Found %d missing program metadata items", len(missingProgramMeta)))
+	}
+
 	// Save results
 	result := &AuditResult{
-		MissingOrgUnits: missingOUs,
-		MissingCOCs:     missingCOCs,
-		DataIssues:      dataIssues,
+		MissingOrgUnits:        missingOUs,
+		MissingCOCs:            missingCOCs,
+		MissingProgramMetadata: missingProgramMeta,
+		DataIssues:             dataIssues,
 	}
 
 	s.taskMu.Lock()
@@ -559,6 +620,169 @@ func (s *Service) findBestMatch(client *api.Client, resource, name string) (*Mat
 	}
 
 	return nil, nil
+}
+
+func (s *Service) findMissingProgramMetadata(sourceClient, destClient *api.Client, programID string) ([]MissingItem, error) {
+	detail, err := s.fetchProgramDetail(sourceClient, programID)
+	if err != nil {
+		return nil, err
+	}
+
+	itemsByType := make(map[string]map[string]MissingItem)
+	addItem := func(itemType, id, name string) {
+		if id == "" {
+			return
+		}
+		if _, ok := itemsByType[itemType]; !ok {
+			itemsByType[itemType] = make(map[string]MissingItem)
+		}
+		if _, exists := itemsByType[itemType][id]; !exists {
+			itemsByType[itemType][id] = MissingItem{
+				ID:   id,
+				Name: name,
+				Type: itemType,
+			}
+		}
+	}
+
+	addItem("program", detail.ID, detail.DisplayName)
+
+	for _, stage := range detail.ProgramStages {
+		addItem("programStage", stage.ID, stage.DisplayName)
+		for _, psde := range stage.ProgramStageDataElements {
+			de := psde.DataElement
+			addItem("dataElement", de.ID, de.DisplayName)
+			if de.OptionSet.ID != "" {
+				addItem("optionSet", de.OptionSet.ID, de.OptionSet.DisplayName)
+				for _, opt := range de.OptionSet.Options {
+					addItem("option", opt.ID, opt.DisplayName)
+				}
+			}
+		}
+	}
+
+	if detail.TrackedEntityType.ID != "" {
+		addItem("trackedEntityType", detail.TrackedEntityType.ID, detail.TrackedEntityType.DisplayName)
+	}
+	for _, ptea := range detail.ProgramTrackedEntityAttributes {
+		attr := ptea.TrackedEntityAttribute
+		addItem("trackedEntityAttribute", attr.ID, attr.DisplayName)
+	}
+
+	for _, rule := range detail.ProgramRules {
+		addItem("programRule", rule.ID, rule.DisplayName)
+		for _, action := range rule.ProgramRuleActions {
+			addItem("programRuleAction", action.ID, action.DisplayName)
+		}
+	}
+
+	for _, indicator := range detail.ProgramIndicators {
+		addItem("programIndicator", indicator.ID, indicator.DisplayName)
+	}
+
+	suggestionTypes := map[string]bool{
+		"program":               true,
+		"programStage":          true,
+		"dataElement":           true,
+		"optionSet":             true,
+		"trackedEntityType":     true,
+		"trackedEntityAttribute": true,
+		"programRule":           true,
+		"programIndicator":      true,
+	}
+
+	missing := []MissingItem{}
+	for itemType, items := range itemsByType {
+		resource := programResourceForType(itemType)
+		if resource == "" {
+			continue
+		}
+		ids := make([]string, 0, len(items))
+		for id := range items {
+			ids = append(ids, id)
+		}
+
+		found, err := s.checkExistence(destClient, resource, ids)
+		if err != nil {
+			return nil, err
+		}
+
+		for id, item := range items {
+			if !found[id] {
+				if suggestionTypes[itemType] && item.Name != "" {
+					if suggestion, _ := s.findBestMatch(destClient, resource, item.Name); suggestion != nil {
+						item.Suggestion = suggestion
+					}
+				}
+				missing = append(missing, item)
+			}
+		}
+	}
+
+	return missing, nil
+}
+
+func (s *Service) fetchProgramDetail(client *api.Client, programID string) (*programDetail, error) {
+	if programID == "" {
+		return nil, fmt.Errorf("missing program id")
+	}
+
+	fields := strings.Join([]string{
+		"id",
+		"displayName",
+		"programType",
+		"trackedEntityType[id,displayName]",
+		"programTrackedEntityAttributes[trackedEntityAttribute[id,displayName]]",
+		"programStages[id,displayName,programStageDataElements[dataElement[id,displayName,optionSet[id,displayName,options[id,displayName]]]]]",
+		"programRules[id,displayName,programRuleActions[id,displayName]]",
+		"programIndicators[id,displayName]",
+	}, ",")
+
+	params := map[string]string{
+		"fields": fields,
+	}
+
+	resp, err := client.Get(fmt.Sprintf("api/programs/%s", programID), params)
+	if err != nil {
+		return nil, err
+	}
+	if !resp.IsSuccess() {
+		return nil, fmt.Errorf("program lookup failed: HTTP %d", resp.StatusCode())
+	}
+
+	var detail programDetail
+	if err := json.Unmarshal(resp.Body(), &detail); err != nil {
+		return nil, fmt.Errorf("failed to parse program detail: %w", err)
+	}
+
+	return &detail, nil
+}
+
+func programResourceForType(itemType string) string {
+	switch itemType {
+	case "program":
+		return "programs"
+	case "programStage":
+		return "programStages"
+	case "dataElement":
+		return "dataElements"
+	case "optionSet":
+		return "optionSets"
+	case "option":
+		return "options"
+	case "trackedEntityType":
+		return "trackedEntityTypes"
+	case "trackedEntityAttribute":
+		return "trackedEntityAttributes"
+	case "programRule":
+		return "programRules"
+	case "programRuleAction":
+		return "programRuleActions"
+	case "programIndicator":
+		return "programIndicators"
+	default:
+		return ""
+	}
 }
 
 func (s *Service) updateProgress(taskID, status string, progress int, msg string) {

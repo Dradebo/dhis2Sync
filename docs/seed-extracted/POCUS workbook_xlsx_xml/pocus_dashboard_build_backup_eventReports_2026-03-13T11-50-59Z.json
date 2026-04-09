@@ -1,0 +1,56 @@
+{
+  "eventReports": [
+    {
+      "name": "Students' Enrolment",
+      "sharing": {
+        "owner": "g5PwARS2zPN",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "program": {
+        "name": "Student Enrolment",
+        "id": "xRpRjGW9oNc"
+      },
+      "programStage": {
+        "name": "Degree, Yearly Progress and Graduation",
+        "id": "KmwSzFO0BGL"
+      },
+      "user": {
+        "id": "g5PwARS2zPN",
+        "code": null,
+        "name": "Geofrey Ssekalembe",
+        "displayName": "Geofrey Ssekalembe",
+        "username": "gssekalembe@seedglobalhealth.org"
+      },
+      "id": "bPiiZqqDSFL"
+    },
+    {
+      "name": "backlog graduate data - Ind",
+      "sharing": {
+        "owner": "g5PwARS2zPN",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "program": {
+        "name": "Student Enrolment",
+        "id": "xRpRjGW9oNc"
+      },
+      "programStage": {
+        "name": "Degree, Yearly Progress and Graduation",
+        "id": "KmwSzFO0BGL"
+      },
+      "user": {
+        "id": "g5PwARS2zPN",
+        "code": null,
+        "name": "Geofrey Ssekalembe",
+        "displayName": "Geofrey Ssekalembe",
+        "username": "gssekalembe@seedglobalhealth.org"
+      },
+      "id": "EZ4kHJuw21u"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+Name,Short Name,Domain Type,Value Type,Aggregation Type,UID,code,description,Form Name,zeroIsSignificant,Option Set
+Trainee age band,Trainee age band,TRACKER,TEXT,NONE,CDNEmVB7TVP,DE_T_AGE,Trainee age band at enrollment,Enrollment & Demographics,false,OS_AGE_BAND
+Trainee cadre,Trainee cadre,TRACKER,TEXT,NONE,aM5Y8QtMpDp,DE_T_CADRE,Professional cadre of trainee,Enrollment & Demographics,false,
+Trainee facility,Trainee facility,TRACKER,TEXT,NONE,b1wmhiHJ3b5,DE_T_FAC,Facility where trainee works,Enrollment & Demographics,false,
+Years of experience,Experience yrs,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,FSamHmc9z2S,DE_T_EXP,Years of clinical experience,Enrollment & Demographics,false,
+Prior ultrasound experience,Prior US exp,TRACKER,TEXT,NONE,JntbLDsrKcb,DE_T_PRIOR_US,Self-reported prior ultrasound experience,Enrollment & Demographics,false,
+Pre-test total score,Pre score,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,KOr7V0LxA4B,DE_PRE_SCORE,Total score on pre-test,Pre-test,false,
+Post-test total score,Post score,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,lPKcZiximBy,DE_POST_SCORE,Total score on post-test,Post-test,false,
+OSCE global result,OSCE result,TRACKER,TEXT,NONE,RfWNHJjZirX,DE_OSCE_RES,Overall OSCE result (pass/fail),OSCE Evaluation,false,OS_OSCE_RES
+OSCE total score,OSCE score,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,ulCIV0LTRgR,DE_OSCE_SCORE,Total OSCE score,OSCE Evaluation,false,
+OSCE assessor ID,Assessor ID,TRACKER,TEXT,NONE,eS3lAQH2gGQ,DE_OSCE_ASMT,Identifier of OSCE assessor,OSCE Evaluation,false,
+Course satisfaction (overall),Course sat,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,dmGp3K7MD1l,DE_CRS_SAT,Overall satisfaction with course,Course Feedback,false,OS_LIKERT_1_5
+Qual MW main sentiment,MW qual sent,TRACKER,TEXT,NONE,auEv6OgAOec,DE_QMW_SENT,Main sentiment of midwife qualitative feedback,Qualitative Interview,false,OS_SENT_3
+Qual MW main theme,MW qual theme,TRACKER,TEXT,NONE,uT8NPU2WQ6C,DE_QMW_THEME,Main theme of midwife qualitative feedback,Qualitative Interview,false,OS_THEME
+Qual MW free text,MW qual text,TRACKER,LONG_TEXT,NONE,iJIEIv9bEnp,DE_QMW_TEXT,Free-text midwife feedback,Qualitative Interview,false,
+Qual PT main sentiment,PT qual sent,TRACKER,TEXT,NONE,BHIv2OosGMx,DE_QPT_SENT,Main sentiment of patient qualitative feedback,Qualitative Interview,false,OS_SENT_3
+Qual PT main theme,PT qual theme,TRACKER,TEXT,NONE,HDywvtEb376,DE_QPT_THEME,Main theme of patient qualitative feedback,Qualitative Interview,false,OS_THEME
+Qual PT free text,PT qual text,TRACKER,LONG_TEXT,NONE,VdgsBC07PEo,DE_QPT_TEXT,Free-text patient feedback,Qualitative Interview,false,
+Quant MW workflow score,MW workflow,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,HxJhqVht6xv,DE_QMW_WF,Midwife rating of workflow impact,Quantitative Survey,false,OS_LIKERT_1_5
+Quant MW confidence score,MW conf,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,ASfkcl1rpXv,DE_QMW_CONF,Midwife rating of diagnostic confidence,Quantitative Survey,false,OS_LIKERT_1_5
+Quant MW overall score,MW overall,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,cJiFHaG12lm,DE_QMW_OVR,Overall midwife survey score,Quantitative Survey,false,OS_LIKERT_1_5
+Quant PT experience score,PT exp,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,nlffeF61vPa,DE_QPT_EXP,Patient rating of experience,Quantitative Survey,false,OS_LIKERT_1_5
+Quant PT understanding score,PT understand,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,qRCIakYoB4F,DE_QPT_UND,Patient understanding of scan purpose,Quantitative Survey,false,OS_LIKERT_1_5
+Quant PT overall score,PT overall,TRACKER,INTEGER_ZERO_OR_POSITIVE,AVERAGE,HI6eScfUW4E,DE_QPT_OVR,Overall patient survey score,Quantitative Survey,false,OS_LIKERT_1_5
+Hist age band,Hist age band,TRACKER,TEXT,NONE,NN145Rb0kk6,DE_HIST_AGE,Age band of reviewed patient record,Record Review,false,OS_AGE_BAND
+Hist parity band,Hist parity band,TRACKER,TEXT,NONE,WuIorkr3xtI,DE_HIST_PAR,Parity band of reviewed patient record,Record Review,false,OS_PARITY
+Hist complication type,Hist compl,TRACKER,TEXT,NONE,S4nOKkPO3gt,DE_HIST_COMP,Complication category in reviewed record,Record Review,false,OS_COMP_TYPE
+Hist outcome category,Hist outcome,TRACKER,TEXT,NONE,nGK1h39c5pF,DE_HIST_OUT,Outcome category in reviewed record,Record Review,false,OS_OUTCOME
+Hist POCUS used,Hist POCUS,TRACKER,TEXT,NONE,KHzGaRgmgMf,DE_HIST_POCUS,Whether POCUS was used in reviewed case,Record Review,false,OS_YN
+Mat births SVD,Mat births SVD,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,jBKNlDjFR5z,DE_MAT_SVD,Number of spontaneous vaginal deliveries,Maternity Ward Logbook,true,
+Mat births CS,Mat births CS,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,D1I6ylyJ7fm,DE_MAT_CS,Number of caesarean sections,Maternity Ward Logbook,true,
+Mat births assisted,Mat births asst,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,viVxP3PCaa1,DE_MAT_AST,Number of assisted deliveries,Maternity Ward Logbook,true,
+Mat PPH cases,Mat PPH,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,F7P1A9dIC93,DE_MAT_PPH,Number of postpartum haemorrhage cases,Maternity Ward Logbook,true,
+Mat NICU admissions,Mat NICU,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,uR121g9mbss,DE_MAT_NICU,Number of NICU admissions,Maternity Ward Logbook,true,
+US scans total,US scans,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,G3URMq2VXBC,DE_US_SCAN,Number of ultrasound scans performed,Ultrasound Logbook,true,
+US complications detected,US compl,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,v3aDWtmOelT,DE_US_COMP,Number of complications detected via ultrasound,Ultrasound Logbook,true,
+US interventions done,US interv,AGGREGATE,INTEGER_ZERO_OR_POSITIVE,SUM,AHuMaKKhez8,DE_US_INT,Number of interventions triggered by ultrasound findings,Ultrasound Logbook,true,

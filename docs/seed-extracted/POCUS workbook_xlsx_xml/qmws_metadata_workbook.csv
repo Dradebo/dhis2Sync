@@ -1,0 +1,45 @@
+sortOrder,dataElementId,valueType,name,formName,optionSet,status
+1,j1YyeFRToD3,INTEGER_POSITIVE,POC - Midwife: Years worked since graduating,,,live
+2,S00wH4v9CVu,INTEGER_POSITIVE,POC - Midwife: Years served as preceptor,,,live
+3,z8quhHnVlH5,TEXT,POC - Midwife: Ultrasound scans performed prior to training,,POCUS - Prior scans performed,live
+4,jKxQpw5Cj7t,INTEGER_POSITIVE,POC - Midwife: Time using POCUS (weeks),,,live
+5,ykMSX6R2akz,TEXT,POC - Midwife: POCUS scans since initial training,,POCUS - Scans since training,live
+6,BVvqcw1caJl,INTEGER_POSITIVE,POC - Midwife: Time using POCUS (months),,,live
+7,lUsnyJGT4nm,TEXT,POC - Midwife: Confidence: Turning device on/off,,POCUS - Midwife confidence 5-point,live
+8,JxtRC0JusvT,TEXT,POC - Midwife: Confidence: Adjusting gain and depth,,POCUS - Midwife confidence 5-point,live
+9,NbmthocPqcf,TEXT,POC - Midwife: Confidence: Performing overview scan,,POCUS - Midwife confidence 5-point,live
+10,zM8QXfiJtMt,TEXT,POC - Midwife: Confidence: Assessing fetal number,,POCUS - Midwife confidence 5-point,live
+11,zhZf33s7iB3,TEXT,"POC - Midwife: Confidence: Assessing fetal position (cephalic, breech)",,POCUS - Midwife confidence 5-point,live
+12,ZVoxsEIBeYL,TEXT,POC - Midwife: Confidence: Locating the placenta,,POCUS - Midwife confidence 5-point,live
+13,kmsWd0N7MZM,TEXT,POC - Midwife: Confidence: Identifying a placenta that is at risk for being low-lying or previa,,POCUS - Midwife confidence 5-point,live
+14,E3gmC12zk8D,TEXT,POC - Midwife: Confidence: Assessing amniotic fluid volume using single deepest pocket method,,POCUS - Midwife confidence 5-point,live
+15,Ol4jdFC7HaY,TEXT,POC - Midwife: Confidence: Assessing fetal heart rate using M-mode,,POCUS - Midwife confidence 5-point,live
+16,OkC3I332Thz,TEXT,POC - Midwife: Confidence: Estimating 1st trimester gestational age using crown-rump length,,POCUS - Midwife confidence 5-point,live
+17,IX85xb9uCX6,TEXT,POC - Midwife: Confidence: Sharing images with other providers,,POCUS - Midwife confidence 5-point,live
+18,q3IjyS8dlla,TEXT,POC - Midwife: Confidence: Cleaning the probe after use,,POCUS - Midwife confidence 5-point,live
+19,qnWBp9vhvjG,TEXT,POC - Midwife: Confidence: Charging the probe after use,,POCUS - Midwife confidence 5-point,live
+20,SlfoyUw1AKK,TEXT,POC - Midwife: POCUS changed management frequency,,POCUS - Management change frequency,live
+21,UU1DatgAJTn,TEXT,POC - Midwife: Current POCUS use frequency,,POCUS - Current use frequency,live
+22,NFUiqLRWAb9,TEXT,POC - Midwife: Finding frequency: Fetal distress,,POCUS - Findings frequency,live
+23,uWLxmB8x8ls,TEXT,POC - Midwife: Finding frequency: Malpresentation (breech or transverse lie),,POCUS - Findings frequency,live
+24,nP2YW5lt6je,TEXT,POC - Midwife: Finding frequency: Low-lying placenta or previa,,POCUS - Findings frequency,live
+25,NbINrdTngQb,TEXT,POC - Midwife: Finding frequency: Multiple gestation,,POCUS - Findings frequency,live
+26,KgiMpLuHV33,TEXT,POC - Midwife: Finding frequency: Other abnormalities,,POCUS - Findings frequency,live
+27,grrO7grEuON,TRUE_ONLY,POC - Midwife: Barrier: Probe malfunction,,,live
+28,IWbcqYHc2ag,TRUE_ONLY,POC - Midwife: Barrier: Probe not charged,,,live
+29,BDfYdJCiQxi,TRUE_ONLY,POC - Midwife: Barrier: Tablet malfunction,,,live
+30,apn4AU0UOls,TRUE_ONLY,POC - Midwife: Barrier: Tablet not charged,,,live
+31,Rey3kWSNHbt,TRUE_ONLY,POC - Midwife: Barrier: Probe won’t connect to tablet,,,live
+32,D2IXq0SLZxK,TRUE_ONLY,POC - Midwife: Barrier: Probe overheating,,,live
+33,rzZFjTRZLuV,TRUE_ONLY,POC - Midwife: Barrier: Lack of internet to connect to Butterfly cloud,,,live
+34,QkEuVH11Dgb,TRUE_ONLY,POC - Midwife: Barrier: Lack of electricity to charge probe or tablet,,,live
+35,UDvtWagO3Rf,TRUE_ONLY,POC - Midwife: Barrier: Lack of gel,,,live
+36,UacQQLk1nEM,TRUE_ONLY,POC - Midwife: Barrier: Probe missing,,,live
+37,IOyz6YqEaBy,TRUE_ONLY,POC - Midwife: Barrier: Tablet missing,,,live
+38,RLsMTjUyvSl,TRUE_ONLY,POC - Midwife: Barrier: Charger missing,,,live
+39,bIUoBTssbYq,TRUE_ONLY,"POC - Midwife: Barrier: Troubles with the Butterfly app:  won’t open, can’t login, no longer on tablet",,,live
+40,INOBiwOCsNi,TRUE_ONLY,POC - Midwife: Barrier: Don’t know how to perform needed scan,,,live
+41,EQoQcZzS7A5,TRUE_ONLY,POC - Midwife: Barrier: Don’t know how to interpret images,,,live
+42,qM4RB87conb,LONG_TEXT,POC - Midwife: Barrier: Other (description),,,live
+43,rrssrDQ8KC0,TEXT,POC - Midwife: Recommend POCUS to colleague,,POCUS - Recommend POCUS (3-point),live
+44,Ryi8GxT6GOP,TEXT,POC - Midwife: Overall opinion of POCUS in practice,,POCUS - Overall opinion (5-point),live

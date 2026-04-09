@@ -1,0 +1,74 @@
+{
+  "timestampUtc": "2026-03-24T14-50-21Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "backupArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/uslb_legacy_de_backup_pre_delete_2026-03-24T14-50-21Z.json",
+  "objectIds": [
+    "WzBKqxvdDQi",
+    "KgIqvvzBYoc",
+    "BVvXkuqTi1q",
+    "ANraaoVe9a8",
+    "TLfXeTSoJD2"
+  ],
+  "mutationSummary": "Deleted unbound legacy USLB data elements after combined-DE cleanup",
+  "protectedSurfacesTouched": false,
+  "userApprovalObtained": true,
+  "ops": [
+    {
+      "id": "WzBKqxvdDQi",
+      "name": "POC - USLB - Legacy combined antenatal referral outcome",
+      "http": 200,
+      "response": "{\"httpStatus\":\"OK\",\"httpStatusCode\":200,\"status\":\"OK\",\"response\":{\"responseType\":\"ObjectReport\",\"uid\":\"WzBKqxvdDQi\",\"klass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorReports\":[]}}"
+    },
+    {
+      "id": "KgIqvvzBYoc",
+      "name": "POC - USLB - Legacy planned cesareans due to ultrasound finding",
+      "http": 409,
+      "response": "{\"httpStatus\":\"Conflict\",\"httpStatusCode\":409,\"status\":\"WARNING\",\"message\":\"One or more errors occurred, please see full details in import report.\",\"response\":{\"responseType\":\"ObjectReport\",\"uid\":\"KgIqvvzBYoc\",\"klass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorReports\":[{\"message\":\"Object could not be deleted because it is associated with another object: Indicator (POC - USLB - Planned cesarean rate per scan)\",\"args\":[],\"mainKlass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorCode\":\"E4030\",\"errorProperties\":[]}]}}"
+    },
+    {
+      "id": "BVvXkuqTi1q",
+      "name": "POC - USLB - Legacy emergent cesareans due to ultrasound finding",
+      "http": 409,
+      "response": "{\"httpStatus\":\"Conflict\",\"httpStatusCode\":409,\"status\":\"WARNING\",\"message\":\"One or more errors occurred, please see full details in import report.\",\"response\":{\"responseType\":\"ObjectReport\",\"uid\":\"BVvXkuqTi1q\",\"klass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorReports\":[{\"message\":\"Object could not be deleted because it is associated with another object: Indicator (POC - USLB - Emergent cesarean rate per scan)\",\"args\":[],\"mainKlass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorCode\":\"E4030\",\"errorProperties\":[]}]}}"
+    },
+    {
+      "id": "ANraaoVe9a8",
+      "name": "POC - USLB - Legacy planned other cesareans",
+      "http": 200,
+      "response": "{\"httpStatus\":\"OK\",\"httpStatusCode\":200,\"status\":\"OK\",\"response\":{\"responseType\":\"ObjectReport\",\"uid\":\"ANraaoVe9a8\",\"klass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorReports\":[]}}"
+    },
+    {
+      "id": "TLfXeTSoJD2",
+      "name": "POC - USLB - Legacy emergent other cesareans",
+      "http": 200,
+      "response": "{\"httpStatus\":\"OK\",\"httpStatusCode\":200,\"status\":\"OK\",\"response\":{\"responseType\":\"ObjectReport\",\"uid\":\"TLfXeTSoJD2\",\"klass\":\"org.hisp.dhis.dataelement.DataElement\",\"errorReports\":[]}}"
+    }
+  ],
+  "verification": [
+    {
+      "id": "WzBKqxvdDQi",
+      "exists": false,
+      "http": 404
+    },
+    {
+      "id": "KgIqvvzBYoc",
+      "exists": true,
+      "http": 200
+    },
+    {
+      "id": "BVvXkuqTi1q",
+      "exists": true,
+      "http": 200
+    },
+    {
+      "id": "ANraaoVe9a8",
+      "exists": false,
+      "http": 404
+    },
+    {
+      "id": "TLfXeTSoJD2",
+      "exists": false,
+      "http": 404
+    }
+  ]
+}

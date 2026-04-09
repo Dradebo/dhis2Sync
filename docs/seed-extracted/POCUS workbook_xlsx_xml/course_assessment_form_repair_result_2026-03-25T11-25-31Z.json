@@ -1,0 +1,36 @@
+{
+  "result": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 1,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 1
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "backup": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/course_assessment_form_backup_2026-03-25T11-25-31Z.json",
+  "verification": {
+    "lastUpdated": "2026-03-25T11:25:35.339",
+    "hasFieldWrapperFallback": true
+  }
+}

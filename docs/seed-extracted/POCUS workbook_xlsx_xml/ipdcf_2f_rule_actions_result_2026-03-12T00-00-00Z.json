@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "status": 200,
+  "body": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 6,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 6
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleAction",
+          "stats": {
+            "created": 6,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 6
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  }
+}

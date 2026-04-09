@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-03-05T18:12:06.633784Z",
+    "import": {
+      "http": 200,
+      "status": "OK",
+      "stats": {
+        "created": 22,
+        "updated": 32,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 54
+      }
+    },
+    "pocus_programs": 7,
+    "pocus_stages": 9,
+    "pocus_datasets": 2,
+    "stages_with_form": 9,
+    "stages_with_des": 9,
+    "datasets_with_form": 2,
+    "blockers": 0,
+    "warnings": 2
+  },
+  "stage_de_map_counts": {
+    "IbTUtwOtAv9": 12,
+    "PKSwRZ8G4B6": 10,
+    "P6RW7ZCku9T": 10,
+    "W59n2jjtC96": 3,
+    "rEEiNX9vsPu": 3,
+    "ZqHWdbIE9f5": 3
+  },
+  "import": {
+    "http": 200,
+    "status": "OK",
+    "stats": {
+      "created": 22,
+      "updated": 32,
+      "deleted": 0,
+      "ignored": 0,
+      "total": 54
+    },
+    "resp": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 22,
+          "updated": 32,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 54
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.option.Option",
+            "stats": {
+              "created": 10,
+              "updated": 0,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 10
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 6,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 6
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.program.ProgramStage",
+            "stats": {
+              "created": 0,
+              "updated": 6,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 6
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataelement.DataElement",
+            "stats": {
+              "created": 9,
+              "updated": 20,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 29
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.option.OptionSet",
+            "stats": {
+              "created": 3,
+              "updated": 0,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 3
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  }
+}

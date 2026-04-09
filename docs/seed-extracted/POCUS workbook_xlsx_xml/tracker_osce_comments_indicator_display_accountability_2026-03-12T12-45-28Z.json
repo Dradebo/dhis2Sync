@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-03-12T12-45-28Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "objectIdsTouched": {
+    "programStage": "ZqHWdbIE9f5",
+    "dataEntryForm": "yQkP5ABjk4U",
+    "newDataElements": {
+      "POC_DE_OSCE_IMAGE_OPTIMIZATION_COMMENTS": "NzLOtXN4CEu",
+      "POC_DE_OSCE_OVERVIEW_FETAL_NUMBER_COMMENTS": "tQOIrxA8nzY",
+      "POC_DE_OSCE_FETAL_PRESENTATION_COMMENTS": "drAouJzreGf",
+      "POC_DE_OSCE_FETAL_HEART_RATE_COMMENTS": "vF7knzHkPkU",
+      "POC_DE_OSCE_PLACENTAL_LOCATION_COMMENTS": "XaP4A2UDbUy",
+      "POC_DE_OSCE_AMNIOTIC_FLUID_COMMENTS": "XQCBLscgLzj",
+      "POC_DE_OSCE_FINAL_COMMENTS": "hpQc8tCsx6Z"
+    },
+    "trackerProgramIndicatorsUpdated": 10
+  },
+  "backupArtifactPath": {
+    "stage": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osceStage_backup_pre_comments_2026-03-12T12-43-42Z.json",
+    "form": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osce_form_backup_pre_comments_2026-03-12T12-43-43Z.json",
+    "programIndicators": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_programIndicators_backup_pre_display_2026-03-12T12-43-46Z.json"
+  },
+  "mutationSummary": [
+    "Created seven LONG_TEXT OSCE comment data elements.",
+    "Added the comment data elements to the live OSCE stage in section-aligned order.",
+    "Rebuilt the live OSCE custom form to render one comment textarea per section and one final-comments textarea.",
+    "Updated all ten tracker program indicators to display in form within Capture."
+  ],
+  "verificationSummary": {
+    "resultArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osce_comments_and_indicator_display_result_2026-03-12T12-43-49Z.json",
+    "osceStageCount": 20,
+    "osceFormTextareas": 7,
+    "osceFormLastUpdated": "2026-03-12T12:43:45.840",
+    "trackerIndicatorsDisplayInForm": true,
+    "note": "displayInForm persisted on all tracker indicators; a programStage association did not read back from the API and is therefore not claimed as configured."
+  },
+  "protectedSurfacesTouched": true,
+  "userApprovalObtained": true
+}

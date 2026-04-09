@@ -1,0 +1,180 @@
+{
+  "timestamp_utc": "2026-03-06T00:29:09.066789+00:00",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "webApps": {
+    "dataEntry": {
+      "path": "/dhis-web-dataentry/index.action",
+      "http": 200,
+      "finalUrl": "https://dev-dhis2.seedglobalhealth.org/dhis-web-login/",
+      "title": "Login app | DHIS2",
+      "loginPageDetected": true
+    },
+    "trackerCapture": {
+      "path": "/dhis-web-capture/index.html",
+      "http": 200,
+      "finalUrl": "https://dev-dhis2.seedglobalhealth.org/dhis-web-login/",
+      "title": "Login app | DHIS2",
+      "loginPageDetected": true
+    },
+    "capture": {
+      "path": "/dhis-web-event-capture/index.html",
+      "http": 200,
+      "finalUrl": "https://dev-dhis2.seedglobalhealth.org/dhis-web-login/",
+      "title": "Login app | DHIS2",
+      "loginPageDetected": true
+    }
+  },
+  "datasets": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POCUS - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "hasForm": true,
+      "expectedCells": 22,
+      "renderedCells": 22,
+      "missingCells": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POCUS - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "hasForm": true,
+      "expectedCells": 81,
+      "renderedCells": 81,
+      "missingCells": 0,
+      "status": "ok",
+      "missingSample": []
+    }
+  ],
+  "stages": [
+    {
+      "programId": "vIlDkm2XZ47",
+      "programName": "POCUS - Course Assessment",
+      "programType": "WITHOUT_REGISTRATION",
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POCUS - Course Assessment",
+      "formId": "uqS5woWHHXe",
+      "expectedFields": 12,
+      "renderedFields": 12,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "sRT2req8SUi",
+      "programName": "POCUS - Individual Patient Data Collection Form",
+      "programType": "WITHOUT_REGISTRATION",
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POCUS - Individual Patient Data Collection Form",
+      "formId": "i0YZ6nO0lVd",
+      "expectedFields": 52,
+      "renderedFields": 52,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "ZAoGcrlSMJ8",
+      "programName": "POCUS - Qualitative Midwife Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "stageId": "W59n2jjtC96",
+      "stageName": "POCUS - Qualitative Midwife Survey",
+      "formId": "uRIxNh34kd5",
+      "expectedFields": 3,
+      "renderedFields": 3,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "UbTzr1GOEvp",
+      "programName": "POCUS - Qualitative Patient Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POCUS - Qualitative Patient Survey",
+      "formId": "v2bOOZ2WfiL",
+      "expectedFields": 3,
+      "renderedFields": 3,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "qd0vN0vV8G1",
+      "programName": "POCUS - Quantitative Midwife Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POCUS - Quantitative Midwife Survey",
+      "formId": "iAx3uBlZHss",
+      "expectedFields": 44,
+      "renderedFields": 44,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "fkKwvjpL9lL",
+      "programName": "POCUS - Quantitative Patient Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POCUS - Quantitative Patient Survey",
+      "formId": "SqSumwABrtB",
+      "expectedFields": 52,
+      "renderedFields": 52,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "programType": "WITH_REGISTRATION",
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "POCUS - Pretest",
+      "formId": "FzoZ9yWlDNk",
+      "expectedFields": 10,
+      "renderedFields": 10,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "programType": "WITH_REGISTRATION",
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "POCUS - OSCE Evaluation",
+      "formId": "yQkP5ABjk4U",
+      "expectedFields": 3,
+      "renderedFields": 3,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "programType": "WITH_REGISTRATION",
+      "stageId": "P6RW7ZCku9T",
+      "stageName": "POCUS - Post-test",
+      "formId": "VzJcI1oTn2W",
+      "expectedFields": 10,
+      "renderedFields": 10,
+      "missingFields": 0,
+      "status": "ok",
+      "missingSample": []
+    }
+  ],
+  "summary": {
+    "webAppReachabilityBlockers": 0,
+    "datasetFormCoverageBlockers": 0,
+    "stageFormCoverageBlockers": 0,
+    "totalBlockers": 0
+  },
+  "auth": {
+    "http": 200,
+    "user": "sean.atibuni@gmail.com"
+  }
+}

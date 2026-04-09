@@ -1,0 +1,73 @@
+{
+  "program": {
+    "id": "fkKwvjpL9lL",
+    "name": "POCUS - Quantitative Patient Survey"
+  },
+  "programStage": {
+    "id": "u8uTN2UL2cC",
+    "name": "POCUS - Quantitative Patient Survey"
+  },
+  "dataEntryForm": {
+    "name": "POCUS - Form - POCUS - Quantitative Patient Survey",
+    "lastUpdated": "2026-03-11T23:14:33.307",
+    "id": "SqSumwABrtB"
+  },
+  "benchmark": {
+    "liveDataElementCount": 52,
+    "programRuleVariableCount": 7,
+    "programRuleCount": 7,
+    "programIndicatorCount": 6,
+    "usesCustomForm": true,
+    "explicitEntryFieldCount": 52,
+    "entryFieldTreatment": "explicit entryfield markup across all live questions"
+  },
+  "programIndicators": [
+    {
+      "name": "POC - Quantitative Patient Survey - Procedure explained before scan",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.YnPKamSG9S5} == true",
+      "analyticsType": "EVENT",
+      "id": "Mwk6i2crYuG"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Recommend ultrasound likely",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_SOMEWHAT_LIKELY' || #{u8uTN2UL2cC.Mo2jOTUSJjc} == 'POCUS_RECOMMEND_LIKELIHOOD_5_POINT__POCUS_RECOMMEND_LIKELIHOOD_5_POINT_EXTREMELY_LIKELY'",
+      "analyticsType": "EVENT",
+      "id": "I9RPKiZhBoC"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Response volume",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "analyticsType": "EVENT",
+      "id": "L1xpAEZOQx5"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Very satisfied with care today",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.Cfi212r3T10} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+      "analyticsType": "EVENT",
+      "id": "BA88rU1NTKb"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Very satisfied with ultrasound today",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.tsXQVzWJvig} == 'POCUS_SATISFACTION_5_POINT__POCUS_SATISFACTION_5_POINT_VERY_SATISFIED'",
+      "analyticsType": "EVENT",
+      "id": "ZT9jFYvpPJR"
+    },
+    {
+      "name": "POC - Quantitative Patient Survey - Would return for future ultrasound",
+      "aggregationType": "COUNT",
+      "expression": "V{event_count}",
+      "filter": "#{u8uTN2UL2cC.Vjinc9cECxr} == true",
+      "analyticsType": "EVENT",
+      "id": "GldLJ1mrzHg"
+    }
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "timestamp": "2026-04-08T10-45-03Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "objectIdsTouched": {
+    "program": "lJj7Mehwwdg",
+    "stage": "dx45RwFv7CA",
+    "sectionIds": [
+      "UmJtJHukkmm",
+      "bPaeoyG8QUH",
+      "aJ0zlYiWFNi",
+      "lkLxiDYrNzh",
+      "LHScgafnTLU",
+      "WhujjGWb6Tr",
+      "XTs1USHiQvV"
+    ]
+  },
+  "backupArtifactPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_section_repair_backup_2026-04-08T10-45-03Z.json",
+  "payloadPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/ultrasound_tracker_section_repair_payload_2026-04-08T10-45-03Z.json",
+  "dryRunPath": null,
+  "applySummary": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 7,
+          "updated": 0,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 7
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.program.ProgramStageSection",
+            "stats": {
+              "created": 7,
+              "updated": 0,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 7
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "deleteResults": [
+    {
+      "id": "AaTestSec01",
+      "name": "Scanner Details Test A",
+      "http": 200,
+      "response": {
+        "httpStatus": "OK",
+        "httpStatusCode": 200,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "AaTestSec01",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    },
+    {
+      "id": "AaTestSec02",
+      "name": "Scanner Details Test B",
+      "http": 200,
+      "response": {
+        "httpStatus": "OK",
+        "httpStatusCode": 200,
+        "status": "OK",
+        "response": {
+          "responseType": "ObjectReport",
+          "uid": "AaTestSec02",
+          "klass": "org.hisp.dhis.program.ProgramStageSection",
+          "errorReports": []
+        }
+      }
+    }
+  ],
+  "verificationSummary": {
+    "sourceStageSections": [
+      {
+        "name": "Patient Demographics",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Name of patient",
+            "formName": "Name of patient",
+            "id": "ehiaUX7CdEW"
+          },
+          {
+            "name": "POC - US - Age",
+            "formName": "Age",
+            "id": "ivDd2DvdAOL"
+          },
+          {
+            "name": "POC - US - Address",
+            "formName": "Address",
+            "id": "hdngAAEJnHS"
+          }
+        ],
+        "sortOrder": 0,
+        "id": "F2LoSOj23Ca"
+      },
+      {
+        "name": "Scanner Details",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Name of Scanner",
+            "formName": "Name of Scanner",
+            "id": "Uu0zgcjwOQ6"
+          },
+          {
+            "name": "POC - US - Designation",
+            "formName": "Designation",
+            "id": "X2ZzOzjJXGh"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "upjSMYiTX9Q"
+      },
+      {
+        "name": "Pregnancy details",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Gravida",
+            "formName": "Gravida",
+            "id": "U7az32tvPfm"
+          },
+          {
+            "name": "POC - US Parity",
+            "formName": "Parity",
+            "id": "C4uSCKQOcR4"
+          },
+          {
+            "name": "POC - US Gestational age",
+            "formName": "Gestational age",
+            "id": "nEj4hAlU3ue"
+          }
+        ],
+        "sortOrder": 2,
+        "id": "ceD6N0lLHai"
+      },
+      {
+        "name": "Scan Details",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Location scan performed",
+            "formName": "Location scan performed",
+            "id": "tElgeMjECaR"
+          },
+          {
+            "name": "POC - US - Reason scan performed",
+            "formName": "Reason scan performed",
+            "id": "w7lY7wb0Ige"
+          },
+          {
+            "name": "POC - US - All ultrasound findings NORMAL",
+            "formName": "All ultrasound findings NORMAL",
+            "id": "IwIjFYFc4m8"
+          }
+        ],
+        "sortOrder": 3,
+        "id": "ULRtSttlHyL"
+      },
+      {
+        "name": "Complications Found on Ultrasound",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Complications found on ultrasound - Fetal malpresentation",
+            "formName": "Fetal malpresentation",
+            "id": "ydb1KFtvSoR"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Placenta Previa",
+            "formName": "Placenta Previa",
+            "id": "WViWptK0O14"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Low-lying placenta",
+            "formName": "Low-lying placenta",
+            "id": "JTXkFUKkNPL"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Multiple gestation",
+            "formName": "Multiple gestation",
+            "id": "MA3bYzRV5mg"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal amniotic fluid volume",
+            "formName": "Abnormal amniotic fluid volume",
+            "id": "JMpH00MPwYk"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal fetal heart rate",
+            "formName": "Abnormal fetal heart rate",
+            "id": "JguMnNFruQq"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "formName": "Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "id": "slQUNUCM3XF"
+          },
+          {
+            "name": "POC - US New Finding?",
+            "formName": "New Finding",
+            "id": "Wilacs1NJHs"
+          }
+        ],
+        "sortOrder": 4,
+        "id": "kWExh62CeTI"
+      },
+      {
+        "name": "Management of complications identified",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Management of complications identified Referal to Specialist Doctor/SACHO  at clinic",
+            "formName": "Referal to Specialist Doctor/SACHO  at clinic",
+            "id": "gaIPgIifKof"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal to hospital",
+            "formName": "Referal to hospital",
+            "id": "RVnfpGxopAB"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal for additional imaging",
+            "formName": "Referal for additional imaging",
+            "id": "xJENXeMABWR"
+          },
+          {
+            "name": "POC - US Management of complications identified Planned cesarean",
+            "formName": "Planned cesarean",
+            "id": "JbV9Q7CicAT"
+          },
+          {
+            "name": "POC - US Management of complications identified Emergent cesarean",
+            "formName": "Emergent cesarean",
+            "id": "kxUoA25t6Ts"
+          }
+        ],
+        "sortOrder": 5,
+        "id": "imaB1uiHAoB"
+      },
+      {
+        "name": "Other information",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US First scan in pregnancy",
+            "formName": "First scan in pregnancy",
+            "id": "cGnLmkpAOR7"
+          }
+        ],
+        "sortOrder": 6,
+        "id": "qg74gbdMeJC"
+      },
+      {
+        "name": "Comments",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Comments",
+            "formName": "Comments",
+            "id": "wCppq6mZBeX"
+          }
+        ],
+        "sortOrder": 7,
+        "id": "OcXwIk2VyEH"
+      }
+    ],
+    "sourceStageSectionsViaCollection": [
+      {
+        "name": "Comments",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Comments",
+            "formName": "Comments",
+            "id": "wCppq6mZBeX"
+          }
+        ],
+        "sortOrder": 7,
+        "id": "OcXwIk2VyEH"
+      },
+      {
+        "name": "Complications Found on Ultrasound",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Complications found on ultrasound - Fetal malpresentation",
+            "formName": "Fetal malpresentation",
+            "id": "ydb1KFtvSoR"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Placenta Previa",
+            "formName": "Placenta Previa",
+            "id": "WViWptK0O14"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Low-lying placenta",
+            "formName": "Low-lying placenta",
+            "id": "JTXkFUKkNPL"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Multiple gestation",
+            "formName": "Multiple gestation",
+            "id": "MA3bYzRV5mg"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal amniotic fluid volume",
+            "formName": "Abnormal amniotic fluid volume",
+            "id": "JMpH00MPwYk"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal fetal heart rate",
+            "formName": "Abnormal fetal heart rate",
+            "id": "JguMnNFruQq"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "formName": "Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "id": "slQUNUCM3XF"
+          },
+          {
+            "name": "POC - US New Finding?",
+            "formName": "New Finding",
+            "id": "Wilacs1NJHs"
+          }
+        ],
+        "sortOrder": 4,
+        "id": "kWExh62CeTI"
+      },
+      {
+        "name": "Management of complications identified",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Management of complications identified Referal to Specialist Doctor/SACHO  at clinic",
+            "formName": "Referal to Specialist Doctor/SACHO  at clinic",
+            "id": "gaIPgIifKof"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal to hospital",
+            "formName": "Referal to hospital",
+            "id": "RVnfpGxopAB"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal for additional imaging",
+            "formName": "Referal for additional imaging",
+            "id": "xJENXeMABWR"
+          },
+          {
+            "name": "POC - US Management of complications identified Planned cesarean",
+            "formName": "Planned cesarean",
+            "id": "JbV9Q7CicAT"
+          },
+          {
+            "name": "POC - US Management of complications identified Emergent cesarean",
+            "formName": "Emergent cesarean",
+            "id": "kxUoA25t6Ts"
+          }
+        ],
+        "sortOrder": 5,
+        "id": "imaB1uiHAoB"
+      },
+      {
+        "name": "Other information",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US First scan in pregnancy",
+            "formName": "First scan in pregnancy",
+            "id": "cGnLmkpAOR7"
+          }
+        ],
+        "sortOrder": 6,
+        "id": "qg74gbdMeJC"
+      },
+      {
+        "name": "Patient Demographics",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Name of patient",
+            "formName": "Name of patient",
+            "id": "ehiaUX7CdEW"
+          },
+          {
+            "name": "POC - US - Age",
+            "formName": "Age",
+            "id": "ivDd2DvdAOL"
+          },
+          {
+            "name": "POC - US - Address",
+            "formName": "Address",
+            "id": "hdngAAEJnHS"
+          }
+        ],
+        "sortOrder": 0,
+        "id": "F2LoSOj23Ca"
+      },
+      {
+        "name": "Pregnancy details",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Gravida",
+            "formName": "Gravida",
+            "id": "U7az32tvPfm"
+          },
+          {
+            "name": "POC - US Parity",
+            "formName": "Parity",
+            "id": "C4uSCKQOcR4"
+          },
+          {
+            "name": "POC - US Gestational age",
+            "formName": "Gestational age",
+            "id": "nEj4hAlU3ue"
+          }
+        ],
+        "sortOrder": 2,
+        "id": "ceD6N0lLHai"
+      },
+      {
+        "name": "Scan Details",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Location scan performed",
+            "formName": "Location scan performed",
+            "id": "tElgeMjECaR"
+          },
+          {
+            "name": "POC - US - Reason scan performed",
+            "formName": "Reason scan performed",
+            "id": "w7lY7wb0Ige"
+          },
+          {
+            "name": "POC - US - All ultrasound findings NORMAL",
+            "formName": "All ultrasound findings NORMAL",
+            "id": "IwIjFYFc4m8"
+          }
+        ],
+        "sortOrder": 3,
+        "id": "ULRtSttlHyL"
+      },
+      {
+        "name": "Scanner Details",
+        "programStage": {
+          "name": "POC- UltraSound logbook",
+          "id": "VnJpYVszysY"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Name of Scanner",
+            "formName": "Name of Scanner",
+            "id": "Uu0zgcjwOQ6"
+          },
+          {
+            "name": "POC - US - Designation",
+            "formName": "Designation",
+            "id": "X2ZzOzjJXGh"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "upjSMYiTX9Q"
+      }
+    ],
+    "targetStageSections": [
+      {
+        "name": "Scanner Details Test A",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Name of Scanner",
+            "formName": "Name of Scanner",
+            "id": "Uu0zgcjwOQ6"
+          },
+          {
+            "name": "POC - US - Designation",
+            "formName": "Designation",
+            "id": "X2ZzOzjJXGh"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "AaTestSec01"
+      },
+      {
+        "name": "Scanner Details Test B",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [],
+        "sortOrder": 1,
+        "id": "AaTestSec02"
+      },
+      {
+        "name": "Scanner Details",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Designation",
+            "formName": "Designation",
+            "id": "X2ZzOzjJXGh"
+          },
+          {
+            "name": "POC - US - Name of Scanner",
+            "formName": "Name of Scanner",
+            "id": "Uu0zgcjwOQ6"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "UmJtJHukkmm"
+      },
+      {
+        "name": "Pregnancy details",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Gestational age",
+            "formName": "Gestational age",
+            "id": "nEj4hAlU3ue"
+          }
+        ],
+        "sortOrder": 2,
+        "id": "bPaeoyG8QUH"
+      },
+      {
+        "name": "Scan Details",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - All ultrasound findings NORMAL",
+            "formName": "All ultrasound findings NORMAL",
+            "id": "IwIjFYFc4m8"
+          },
+          {
+            "name": "POC - US - Location scan performed",
+            "formName": "Location scan performed",
+            "id": "tElgeMjECaR"
+          },
+          {
+            "name": "POC - US - Reason scan performed",
+            "formName": "Reason scan performed",
+            "id": "w7lY7wb0Ige"
+          }
+        ],
+        "sortOrder": 3,
+        "id": "aJ0zlYiWFNi"
+      },
+      {
+        "name": "Complications Found on Ultrasound",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal fetal heart rate",
+            "formName": "Abnormal fetal heart rate",
+            "id": "JguMnNFruQq"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "formName": "Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "id": "slQUNUCM3XF"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Fetal malpresentation",
+            "formName": "Fetal malpresentation",
+            "id": "ydb1KFtvSoR"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Low-lying placenta",
+            "formName": "Low-lying placenta",
+            "id": "JTXkFUKkNPL"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Multiple gestation",
+            "formName": "Multiple gestation",
+            "id": "MA3bYzRV5mg"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Placenta Previa",
+            "formName": "Placenta Previa",
+            "id": "WViWptK0O14"
+          },
+          {
+            "name": "POC - US New Finding?",
+            "formName": "New Finding",
+            "id": "Wilacs1NJHs"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal amniotic fluid volume",
+            "formName": "Abnormal amniotic fluid volume",
+            "id": "JMpH00MPwYk"
+          }
+        ],
+        "sortOrder": 4,
+        "id": "lkLxiDYrNzh"
+      },
+      {
+        "name": "Management of complications identified",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Management of complications identified Emergent cesarean",
+            "formName": "Emergent cesarean",
+            "id": "kxUoA25t6Ts"
+          },
+          {
+            "name": "POC - US Management of complications identified Planned cesarean",
+            "formName": "Planned cesarean",
+            "id": "JbV9Q7CicAT"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal for additional imaging",
+            "formName": "Referal for additional imaging",
+            "id": "xJENXeMABWR"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal to Specialist Doctor/SACHO  at clinic",
+            "formName": "Referal to Specialist Doctor/SACHO  at clinic",
+            "id": "gaIPgIifKof"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal to hospital",
+            "formName": "Referal to hospital",
+            "id": "RVnfpGxopAB"
+          }
+        ],
+        "sortOrder": 5,
+        "id": "LHScgafnTLU"
+      },
+      {
+        "name": "Other information",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US First scan in pregnancy",
+            "formName": "First scan in pregnancy",
+            "id": "cGnLmkpAOR7"
+          }
+        ],
+        "sortOrder": 6,
+        "id": "WhujjGWb6Tr"
+      },
+      {
+        "name": "Comments",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Comments",
+            "formName": "Comments",
+            "id": "wCppq6mZBeX"
+          }
+        ],
+        "sortOrder": 7,
+        "id": "XTs1USHiQvV"
+      }
+    ],
+    "targetStageSectionsViaCollection": [
+      {
+        "name": "Comments",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Comments",
+            "formName": "Comments",
+            "id": "wCppq6mZBeX"
+          }
+        ],
+        "sortOrder": 7,
+        "id": "XTs1USHiQvV"
+      },
+      {
+        "name": "Complications Found on Ultrasound",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal fetal heart rate",
+            "formName": "Abnormal fetal heart rate",
+            "id": "JguMnNFruQq"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "formName": "Discrepency (>1 week)  btw LMP & ultrasound dating in 1st trimester",
+            "id": "slQUNUCM3XF"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Fetal malpresentation",
+            "formName": "Fetal malpresentation",
+            "id": "ydb1KFtvSoR"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Low-lying placenta",
+            "formName": "Low-lying placenta",
+            "id": "JTXkFUKkNPL"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Multiple gestation",
+            "formName": "Multiple gestation",
+            "id": "MA3bYzRV5mg"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Placenta Previa",
+            "formName": "Placenta Previa",
+            "id": "WViWptK0O14"
+          },
+          {
+            "name": "POC - US New Finding?",
+            "formName": "New Finding",
+            "id": "Wilacs1NJHs"
+          },
+          {
+            "name": "POC - US Complications found on ultrasound - Abnormal amniotic fluid volume",
+            "formName": "Abnormal amniotic fluid volume",
+            "id": "JMpH00MPwYk"
+          }
+        ],
+        "sortOrder": 4,
+        "id": "lkLxiDYrNzh"
+      },
+      {
+        "name": "Management of complications identified",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Management of complications identified Emergent cesarean",
+            "formName": "Emergent cesarean",
+            "id": "kxUoA25t6Ts"
+          },
+          {
+            "name": "POC - US Management of complications identified Planned cesarean",
+            "formName": "Planned cesarean",
+            "id": "JbV9Q7CicAT"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal for additional imaging",
+            "formName": "Referal for additional imaging",
+            "id": "xJENXeMABWR"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal to Specialist Doctor/SACHO  at clinic",
+            "formName": "Referal to Specialist Doctor/SACHO  at clinic",
+            "id": "gaIPgIifKof"
+          },
+          {
+            "name": "POC - US Management of complications identified Referal to hospital",
+            "formName": "Referal to hospital",
+            "id": "RVnfpGxopAB"
+          }
+        ],
+        "sortOrder": 5,
+        "id": "LHScgafnTLU"
+      },
+      {
+        "name": "Other information",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US First scan in pregnancy",
+            "formName": "First scan in pregnancy",
+            "id": "cGnLmkpAOR7"
+          }
+        ],
+        "sortOrder": 6,
+        "id": "WhujjGWb6Tr"
+      },
+      {
+        "name": "Pregnancy details",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US Gestational age",
+            "formName": "Gestational age",
+            "id": "nEj4hAlU3ue"
+          }
+        ],
+        "sortOrder": 2,
+        "id": "bPaeoyG8QUH"
+      },
+      {
+        "name": "Scan Details",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - All ultrasound findings NORMAL",
+            "formName": "All ultrasound findings NORMAL",
+            "id": "IwIjFYFc4m8"
+          },
+          {
+            "name": "POC - US - Location scan performed",
+            "formName": "Location scan performed",
+            "id": "tElgeMjECaR"
+          },
+          {
+            "name": "POC - US - Reason scan performed",
+            "formName": "Reason scan performed",
+            "id": "w7lY7wb0Ige"
+          }
+        ],
+        "sortOrder": 3,
+        "id": "aJ0zlYiWFNi"
+      },
+      {
+        "name": "Scanner Details",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Designation",
+            "formName": "Designation",
+            "id": "X2ZzOzjJXGh"
+          },
+          {
+            "name": "POC - US - Name of Scanner",
+            "formName": "Name of Scanner",
+            "id": "Uu0zgcjwOQ6"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "UmJtJHukkmm"
+      },
+      {
+        "name": "Scanner Details Test A",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [
+          {
+            "name": "POC - US - Name of Scanner",
+            "formName": "Name of Scanner",
+            "id": "Uu0zgcjwOQ6"
+          },
+          {
+            "name": "POC - US - Designation",
+            "formName": "Designation",
+            "id": "X2ZzOzjJXGh"
+          }
+        ],
+        "sortOrder": 1,
+        "id": "AaTestSec01"
+      },
+      {
+        "name": "Scanner Details Test B",
+        "programStage": {
+          "name": "Ultrasound Scan Visit",
+          "id": "dx45RwFv7CA"
+        },
+        "dataElements": [],
+        "sortOrder": 1,
+        "id": "AaTestSec02"
+      }
+    ]
+  },
+  "sharingVerificationSummary": {
+    "programSharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "rw------"
+    },
+    "stageSharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "rw------"
+    }
+  },
+  "protectedSurfacesTouched": true,
+  "userApprovalObtained": true,
+  "notes": [
+    "Section headings/order were aligned to the live ultrasound event program, excluding Patient Demographics because those fields now live as TEAs.",
+    "ProgramStageSection dry-run was skipped because a dry-run probe persisted test sections on this instance earlier on 2026-04-08."
+  ]
+}

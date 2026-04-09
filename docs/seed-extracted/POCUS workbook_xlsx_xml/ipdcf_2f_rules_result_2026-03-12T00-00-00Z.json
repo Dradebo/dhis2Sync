@@ -1,0 +1,91 @@
+{
+  "status": 200,
+  "response": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 12,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 12
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleAction",
+          "stats": {
+            "created": 6,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 6
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRuleVariable",
+          "stats": {
+            "created": 3,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 3
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.programrule.ProgramRule",
+          "stats": {
+            "created": 3,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 3
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "summary": [
+    {
+      "variable": "PRV_IPDCF_PREV_CS_TOTAL",
+      "variableId": "s6tyvWdFdSW",
+      "rule": "IPDCF hide previous cesarean detail when no previous cesareans recorded",
+      "ruleId": "bTjhu8ejqMe",
+      "targets": [
+        "mRV4zDFtfBY",
+        "YFr8WuCBsB6",
+        "bRU1bVg4w3m",
+        "ikeL7RSuIV3"
+      ]
+    },
+    {
+      "variable": "PRV_IPDCF_PREV_PLANNED_CS",
+      "variableId": "jmpKIP953MT",
+      "rule": "IPDCF hide planned cesarean indication when no previous planned cesareans recorded",
+      "ruleId": "eCuZKFFMFIU",
+      "targets": [
+        "YFr8WuCBsB6"
+      ]
+    },
+    {
+      "variable": "PRV_IPDCF_PREV_EMERGENT_CS",
+      "variableId": "y0pVdQ4Cp0M",
+      "rule": "IPDCF hide emergent cesarean indication when no previous emergent cesareans recorded",
+      "ruleId": "XP2esc0OSKL",
+      "targets": [
+        "ikeL7RSuIV3"
+      ]
+    }
+  ],
+  "payloadCounts": {
+    "programRuleVariables": 3,
+    "programRules": 3,
+    "programRuleActions": 6
+  }
+}

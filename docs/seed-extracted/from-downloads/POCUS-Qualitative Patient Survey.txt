@@ -1,0 +1,17 @@
+Patient POCUS (Qualitative) Survey
+Bo Government Hospital
+Instructions: This survey is designed to be administered verbally among patients who receive an obstetric point-of-care ultrasound (POCUS) at Bo Government Hospital. Please review study consent form for the patient’s consent. If patient has given consent and signed consent form, read each question as it is written and summarize the patient’s answer in the space given.
+Was today’s ultrasound exam your first ultrasound of this current pregnancy?
+Yes
+No
+Did you notice any differences between this ultrasound scan and the previous scan?
+Yes
+No
+If yes, how did this ultrasound sound compare with your previous ultrasound scan?________________________________________________________________________________________________
+Do you prefer one over the other?
+Yes
+No
+If yes, why?____________________________________________________________________________________________________________
+How did you feel when you were able to see your baby with the ultrasound? _______________________________________________________________________________________________________________________________________________
+_______________________________________________________________________________________________________________________________________________
+_______________________________________________________________________________________________________________________________________________

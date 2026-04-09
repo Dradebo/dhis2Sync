@@ -1,0 +1,39 @@
+OptionSetName,OptionSetUID,OptionSetCode,OptionName,OptionUID,OptionCode,Option Set Value Type,
+Likert 1-5,QmNzObupIn1,OS_LIKERT_1_5,1,UgVFVyDJcKk,OPT_L1,INTEGER
+Likert 1-5,QmNzObupIn1,OS_LIKERT_1_5,2,vDdzgEPBzt0,OPT_L2,INTEGER
+Likert 1-5,QmNzObupIn1,OS_LIKERT_1_5,3,kQpda0s7ZBW,OPT_L3,INTEGER
+Likert 1-5,QmNzObupIn1,OS_LIKERT_1_5,4,GnsHwu4wnXq,OPT_L4,INTEGER
+Likert 1-5,QmNzObupIn1,OS_LIKERT_1_5,5,ypYu1g25aZF,OPT_L5,INTEGER
+Sentiment 3-point,uqKtqWs55rj,OS_SENT_3,Positive,CK0EHBbMaX1,OPT_S_POS,TEXT
+Sentiment 3-point,uqKtqWs55rj,OS_SENT_3,Neutral,wOdsKuJXsSd,OPT_S_NEU,TEXT
+Sentiment 3-point,uqKtqWs55rj,OS_SENT_3,Negative,kVsC2ou7Ujg,OPT_S_NEG,TEXT
+Age band,Yu8CodahFMn,OS_AGE_BAND,<20,gcAwhuAbYqa,OPT_AGE_LT20,TEXT
+Age band,Yu8CodahFMn,OS_AGE_BAND,20-24,CBOEKMU0KvX,OPT_AGE_20_24,TEXT
+Age band,Yu8CodahFMn,OS_AGE_BAND,25-29,l2ID8Y8XC3M,OPT_AGE_25_29,TEXT
+Age band,Yu8CodahFMn,OS_AGE_BAND,30-34,aaxADvRzZq0,OPT_AGE_30_34,TEXT
+Age band,Yu8CodahFMn,OS_AGE_BAND,35-39,PKSwRZ8G4B6,OPT_AGE_35_39,TEXT
+Age band,Yu8CodahFMn,OS_AGE_BAND,40+,P6RW7ZCku9T,OPT_AGE_40P,TEXT
+Parity band,gXm3hAhJuL1,OS_PARITY,0,ZqHWdbIE9f5,OPT_PAR_0,TEXT
+Parity band,gXm3hAhJuL1,OS_PARITY,1-2,GkKTSigsm7K,OPT_PAR_1_2,TEXT
+Parity band,gXm3hAhJuL1,OS_PARITY,3-4,k6TUDV55fM4,OPT_PAR_3_4,TEXT
+Parity band,gXm3hAhJuL1,OS_PARITY,5+,qzT8ongx8C3,OPT_PAR_5P,TEXT
+Complication type,G203pdKy1Hq,OS_COMP_TYPE,None,CCuVRGo0ICw,OPT_COMP_NONE,TEXT
+Complication type,G203pdKy1Hq,OS_COMP_TYPE,PPH,ydw8EPLLyx3,OPT_COMP_PPH,TEXT
+Complication type,G203pdKy1Hq,OS_COMP_TYPE,Eclampsia,xZ5zLQoLG30,OPT_COMP_ECL,TEXT
+Complication type,G203pdKy1Hq,OS_COMP_TYPE,Obstructed labour,Je9ljzjyAFV,OPT_COMP_OBS,TEXT
+Complication type,G203pdKy1Hq,OS_COMP_TYPE,Sepsis,O5NoJ3eGXPl,OPT_COMP_SEPS,TEXT
+Complication type,G203pdKy1Hq,OS_COMP_TYPE,Other,DR3HUcCRi45,OPT_COMP_OTH,TEXT
+Outcome category,GcxBUorY0ju,OS_OUTCOME,Live birth,seyDRQ0w0zC,OPT_OUT_LIVE,TEXT
+Outcome category,GcxBUorY0ju,OS_OUTCOME,Stillbirth,OqgaAOKwt5N,OPT_OUT_SB,TEXT
+Outcome category,GcxBUorY0ju,OS_OUTCOME,Early neonatal death,BHuXsBLx3nF,OPT_OUT_END,TEXT
+Outcome category,GcxBUorY0ju,OS_OUTCOME,Maternal death,DNEBFxQeljS,OPT_OUT_MATD,TEXT
+Outcome category,GcxBUorY0ju,OS_OUTCOME,Unknown,PaT3p57EVoi,OPT_OUT_UNK,TEXT
+Yes/No,dUt8rh8V7YP,OS_YN,Yes,PFRc2Z3bSGY,OPT_YES,TEXT
+Yes/No,dUt8rh8V7YP,OS_YN,No,XhPRtFmsRbO,OPT_NO,TEXT
+OSCE result,yTVOlcI4j7J,OS_OSCE_RES,Pass,mHDhSjlWVDW,OPT_OSCE_PASS,TEXT
+OSCE result,yTVOlcI4j7J,OS_OSCE_RES,Fail,mJBNbzaxfTB,OPT_OSCE_FAIL,TEXT
+Qualitative theme,Ga2AQNKz3Wy,OS_THEME,Workflow,JCAgJIZMfha,OPT_THEME_WF,TEXT
+Qualitative theme,Ga2AQNKz3Wy,OS_THEME,Training,BKVEFEO6EL0,OPT_THEME_TRN,TEXT
+Qualitative theme,Ga2AQNKz3Wy,OS_THEME,Resources,tXLZBd8KizR,OPT_THEME_RES,TEXT
+Qualitative theme,Ga2AQNKz3Wy,OS_THEME,Communication,FwJtFEpYfiv,OPT_THEME_COM,TEXT
+Qualitative theme,Ga2AQNKz3Wy,OS_THEME,Other,ZjCb4I026Gd,OPT_THEME_OTH,TEXT

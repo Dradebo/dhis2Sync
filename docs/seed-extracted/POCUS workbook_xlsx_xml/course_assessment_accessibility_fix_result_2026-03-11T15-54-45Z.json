@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "response": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ObjectReport",
+      "uid": "uqS5woWHHXe",
+      "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+      "errorReports": []
+    }
+  },
+  "verify": {
+    "id": "uqS5woWHHXe",
+    "name": "POCUS - Form - POCUS - Course Assessment",
+    "lastUpdated": "2026-03-11T15:54:48.510",
+    "htmlSnippet": "<div class=\"pocus-form\">\n<style type=\"text/css\">\n.pocus-form{font-family:Arial,sans-serif;line-height:1.45;color:#111827;max-width:1100px;margin:0 auto}\n.pocus-head{margin:0 0 6px 0;font-size:20px}\n.pocus-sub{margin:0 0 14px 0;color:#4b5563;font-size:12px}\n.pocus-sec{margin:0 0 14px 0;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;background:#fff}\n.pocus-sec h3{margin:0;padding:10px 12px;background:#f3f4f6;font-size:14px;border-bottom:1px solid #e5e7eb}\n.pocus-instr{font-size:12px;color:#4b5563;margin:8px 12px}\n.pocus-table{width:100%;border-collapse:collapse;table-layout:fixed}\n.pocus-table td,.pocus-table th{padding:10px 12px;border-top:1px solid #eceff3;vertical-align:top}\n.pocus-table th{font-size:12px;background:#fafafa;text-align:left}\n.pocus-table th:first-child,.pocus-table td:first-child{width:42%}\n.pocus-table th:last-child,.pocus-table td:last-child{width:58%}\n.pocus-q{display:flex;gap:8px;align-items:flex-start;font-size:13px;font-weight:600;line-height:1.45}\n.pocus-qprefix{display:inline-block;min-width:28px;color:#6b7280;font-weight:700}\n.ca-hidden-entry{position:absolute !important;left:-9999px !important;width:1px !important;height:1px !important;opacity:0 !important;pointer-events:none !important}\n.ca-radio-row{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}\n.ca-choice{display:inline-flex;align-items:center;gap:7px;padding:6px 0;font-size:13px;font-weight:500;color:#111827;white-space:nowrap;line-height:1.35}\n.ca-choice input{margin:0;transform:scale(1.08)}\n.ca-legend{display:flex;flex-wrap:wrap;gap:8px 12px;padding:0 12px 10px 12px;font-size:12px;color:#4b5563}\n.ca-legend span{display:inline-flex;align-items:center;gap:4px}\n@media (max-width: 900px){.pocus-table,.pocus-table tbody,.pocus-table tr,.pocus-table td{display:block;width:100%}.pocus-table th{display:none}.pocus-table td{border-top:0;padding-top:8px;padding-bottom:8px}.pocus-table tr{border-top:1px solid #eceff3;padding:6px 0}.ca-radio-row{gap:8px 12px}}\n</style>\n<script type=\"text/javascript\">\nfunction pocusCourseSet(fieldId, value){\n  var input=document.getElementById(fieldId);\n  if(!input){return;}\n  input.value=value;\n  try{input.dispatchEvent(new Event('change',{bubbles:true}));}catch(e){var ev=document.createEvent('HTMLEvents');ev.initEvent('change',true,false);input.dispatchEvent(ev);} \n}\nfunction pocusCourseSync(){\n  var hidden=document.querySelectorAll('.ca-hidden-entry');\n  for(var i=0;i<hidden.length;i++){\n    var field=hidden[i];\n    var val"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-03-05T00:00:00Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "checks": {
+    "programCountMatch": {
+      "status": "pass",
+      "expected": 7,
+      "actual": 7,
+      "message": "Program IDs in docs match live POCUS programs"
+    },
+    "programStageCountMatch": {
+      "status": "pass",
+      "message": "Program\u2192Stage mappings in docs are consistent with live"
+    },
+    "stageDataElementCountsMatch": {
+      "status": "pass",
+      "message": "Program stage DE counts in docs match live"
+    },
+    "optionSetReferences": {
+      "status": "pass",
+      "expected": 185,
+      "message": "POCUS DE optionSet references resolve"
+    },
+    "namingPrefix": {
+      "status": "pass",
+      "mismatchCount": 0,
+      "message": "DE names start with POCUS"
+    }
+  },
+  "overall": {
+    "pass": true,
+    "blockerCount": 0,
+    "warningCount": 1,
+    "issueCount": 1
+  }
+}

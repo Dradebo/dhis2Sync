@@ -1,0 +1,177 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-03-05T19:09:27.361923Z",
+    "restore_import_http": 200,
+    "restore_status": "OK",
+    "restore_stats": {
+      "created": 0,
+      "updated": 9,
+      "deleted": 0,
+      "ignored": 0,
+      "total": 9
+    },
+    "form_import_http": 200,
+    "form_import_status": "OK",
+    "form_import_stats": {
+      "created": 0,
+      "updated": 2,
+      "deleted": 0,
+      "ignored": 0,
+      "total": 2
+    },
+    "stages_total": 9,
+    "datasets_total": 2,
+    "blockers": 0,
+    "warnings": 2
+  },
+  "stages": [
+    {
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POCUS - Course Assessment",
+      "deCount": 12,
+      "formId": "uqS5woWHHXe",
+      "formInputIds": 12,
+      "missing": 0
+    },
+    {
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POCUS - Individual Patient Data Collection Form",
+      "deCount": 52,
+      "formId": "i0YZ6nO0lVd",
+      "formInputIds": 52,
+      "missing": 0
+    },
+    {
+      "stageId": "W59n2jjtC96",
+      "stageName": "POCUS - Qualitative Midwife Survey",
+      "deCount": 3,
+      "formId": "uRIxNh34kd5",
+      "formInputIds": 3,
+      "missing": 0
+    },
+    {
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POCUS - Qualitative Patient Survey",
+      "deCount": 3,
+      "formId": "v2bOOZ2WfiL",
+      "formInputIds": 3,
+      "missing": 0
+    },
+    {
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POCUS - Quantitative Midwife Survey",
+      "deCount": 44,
+      "formId": "iAx3uBlZHss",
+      "formInputIds": 44,
+      "missing": 0
+    },
+    {
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POCUS - Quantitative Patient Survey",
+      "deCount": 52,
+      "formId": "SqSumwABrtB",
+      "formInputIds": 52,
+      "missing": 0
+    },
+    {
+      "stageId": "P6RW7ZCku9T",
+      "stageName": "Post-test",
+      "deCount": 10,
+      "formId": "VzJcI1oTn2W",
+      "formInputIds": 10,
+      "missing": 0
+    },
+    {
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "Pretest",
+      "deCount": 10,
+      "formId": "FzoZ9yWlDNk",
+      "formInputIds": 10,
+      "missing": 0
+    },
+    {
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "OSCE Evaluation",
+      "deCount": 3,
+      "formId": "yQkP5ABjk4U",
+      "formInputIds": 3,
+      "missing": 0
+    }
+  ],
+  "datasets": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POCUS - Maternity Ward Logbook",
+      "dseCount": 6,
+      "sectionDECount": 6,
+      "formId": "imVxeoNYbsK",
+      "formInputIds": 6,
+      "missing": 0
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POCUS - Ultrasound Logbook",
+      "dseCount": 14,
+      "sectionDECount": 14,
+      "formId": "X8MJWt6fcjM",
+      "formInputIds": 14,
+      "missing": 0
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "type": "orphan_stage_with_des",
+      "id": "ineqolLMBO2",
+      "name": "POCUS - Quantitative Midwife Survey",
+      "deCount": 44
+    },
+    {
+      "severity": "warning",
+      "type": "orphan_stage_with_des",
+      "id": "HN7mWOm3liV",
+      "name": "POCUS - Quantitative Patient Survey",
+      "deCount": 52
+    }
+  ],
+  "section_assignment": {
+    "cvbuXhPaoXv": {
+      "aMWdELv001A": [
+        "teJ972S0TMK",
+        "AMlXMmAfnW7"
+      ],
+      "aMWdELv002B": [
+        "L8dC1ZxCqkt",
+        "Qt1gQGIBwdZ"
+      ],
+      "aMWdELv003C": [
+        "ZWzSFoybB5S",
+        "MWoF3Rv4tJ7"
+      ]
+    },
+    "kiRLtIkWxiT": {
+      "aUSdELv001A": [
+        "OtspK3Hb14g"
+      ],
+      "aUSdELv002B": [
+        "AAEyjGeJDBp"
+      ],
+      "aUSdELv003C": [
+        "KgIqvvzBYoc",
+        "BVvXkuqTi1q"
+      ],
+      "aUSdELv004D": [
+        "G8h6umGmXGL",
+        "iUbiSmdmCgX",
+        "mUHRP9lUz2u",
+        "ISQzc0fXLlQ",
+        "noe76vlG8kd",
+        "KVAHfYPLeLR",
+        "kh18gdWtwXT",
+        "bw7Bywc9LFT",
+        "hXRzid66BUw",
+        "kI4LTYZQWhc"
+      ]
+    }
+  }
+}

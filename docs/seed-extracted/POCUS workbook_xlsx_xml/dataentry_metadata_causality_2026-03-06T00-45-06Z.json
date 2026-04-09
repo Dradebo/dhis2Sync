@@ -1,0 +1,181 @@
+{
+  "timestamp_utc": "2026-03-06T00-45-06Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "formIdsTested": [
+    "imVxeoNYbsK",
+    "X8MJWt6fcjM"
+  ],
+  "baselineWebCheck": {
+    "loginStatus": 200,
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "looksJson": false,
+    "hasExceptionPage": true,
+    "bodySnippet": "\n\n\n<html dir=\"ltr\">\n<head>\n  <title>DHIS 2</title>\n  <style>\n  *\n  {\n    font-family: tahoma, sans-serif;\n  }\n\n  .toggle a\n  {\n    font-family: courier, monospace;\n    text-decoration: none;\n  }\n\n  ul\n  {\n    font-size: 10pt;\n    margin-top: 0em;\n  }\n\n  h5\n  {\n    margin-bottom: 0em;\n  }\n  </style>\n  <script type=\"text/javascript\">\n\n  function toggle( idCount )\n  {\n    var stackTraceId = 'stackTrace' + idCount;\n    var toggleId = 'toggle' + idCount;\n    \n    var stackTraceElement = document.getElementById( stackTraceId );\n    var toggleElement = document.getElementById( toggleId );\n    toggleE",
+    "sha256": "5ab3b97f61a32c9cd849d7582867749b90e483f90611a6c87901d77cf0a19595"
+  },
+  "oldFormsImport": {
+    "dryRun": {
+      "status": 200,
+      "json": {
+        "httpStatus": "OK",
+        "httpStatusCode": 200,
+        "status": "OK",
+        "response": {
+          "responseType": "ImportReport",
+          "status": "OK",
+          "stats": {
+            "created": 0,
+            "updated": 2,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 2
+          },
+          "typeReports": [
+            {
+              "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+              "stats": {
+                "created": 0,
+                "updated": 2,
+                "deleted": 0,
+                "ignored": 0,
+                "total": 2
+              },
+              "objectReports": []
+            }
+          ]
+        }
+      }
+    },
+    "apply": {
+      "status": 200,
+      "json": {
+        "httpStatus": "OK",
+        "httpStatusCode": 200,
+        "status": "OK",
+        "response": {
+          "responseType": "ImportReport",
+          "status": "OK",
+          "stats": {
+            "created": 0,
+            "updated": 2,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 2
+          },
+          "typeReports": [
+            {
+              "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+              "stats": {
+                "created": 0,
+                "updated": 2,
+                "deleted": 0,
+                "ignored": 0,
+                "total": 2
+              },
+              "objectReports": []
+            }
+          ]
+        }
+      }
+    }
+  },
+  "webCheckAfterOldForms": {
+    "loginStatus": 200,
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "looksJson": false,
+    "hasExceptionPage": true,
+    "bodySnippet": "\n\n\n<html dir=\"ltr\">\n<head>\n  <title>DHIS 2</title>\n  <style>\n  *\n  {\n    font-family: tahoma, sans-serif;\n  }\n\n  .toggle a\n  {\n    font-family: courier, monospace;\n    text-decoration: none;\n  }\n\n  ul\n  {\n    font-size: 10pt;\n    margin-top: 0em;\n  }\n\n  h5\n  {\n    margin-bottom: 0em;\n  }\n  </style>\n  <script type=\"text/javascript\">\n\n  function toggle( idCount )\n  {\n    var stackTraceId = 'stackTrace' + idCount;\n    var toggleId = 'toggle' + idCount;\n    \n    var stackTraceElement = document.getElementById( stackTraceId );\n    var toggleElement = document.getElementById( toggleId );\n    toggleE",
+    "sha256": "5ab3b97f61a32c9cd849d7582867749b90e483f90611a6c87901d77cf0a19595"
+  },
+  "restoreCurrentFormsImport": {
+    "dryRun": {
+      "status": 200,
+      "json": {
+        "httpStatus": "OK",
+        "httpStatusCode": 200,
+        "status": "OK",
+        "response": {
+          "responseType": "ImportReport",
+          "status": "OK",
+          "stats": {
+            "created": 0,
+            "updated": 2,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 2
+          },
+          "typeReports": [
+            {
+              "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+              "stats": {
+                "created": 0,
+                "updated": 2,
+                "deleted": 0,
+                "ignored": 0,
+                "total": 2
+              },
+              "objectReports": []
+            }
+          ]
+        }
+      }
+    },
+    "apply": {
+      "status": 200,
+      "json": {
+        "httpStatus": "OK",
+        "httpStatusCode": 200,
+        "status": "OK",
+        "response": {
+          "responseType": "ImportReport",
+          "status": "OK",
+          "stats": {
+            "created": 0,
+            "updated": 2,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 2
+          },
+          "typeReports": [
+            {
+              "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+              "stats": {
+                "created": 0,
+                "updated": 2,
+                "deleted": 0,
+                "ignored": 0,
+                "total": 2
+              },
+              "objectReports": []
+            }
+          ]
+        }
+      }
+    }
+  },
+  "webCheckAfterRestore": {
+    "loginStatus": 200,
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "looksJson": false,
+    "hasExceptionPage": true,
+    "bodySnippet": "\n\n\n<html dir=\"ltr\">\n<head>\n  <title>DHIS 2</title>\n  <style>\n  *\n  {\n    font-family: tahoma, sans-serif;\n  }\n\n  .toggle a\n  {\n    font-family: courier, monospace;\n    text-decoration: none;\n  }\n\n  ul\n  {\n    font-size: 10pt;\n    margin-top: 0em;\n  }\n\n  h5\n  {\n    margin-bottom: 0em;\n  }\n  </style>\n  <script type=\"text/javascript\">\n\n  function toggle( idCount )\n  {\n    var stackTraceId = 'stackTrace' + idCount;\n    var toggleId = 'toggle' + idCount;\n    \n    var stackTraceElement = document.getElementById( stackTraceId );\n    var toggleElement = document.getElementById( toggleId );\n    toggleE",
+    "sha256": "5ab3b97f61a32c9cd849d7582867749b90e483f90611a6c87901d77cf0a19595"
+  },
+  "formHtmlHashes": {
+    "currentSnapshotBefore": {
+      "imVxeoNYbsK": "e518f31c91d9df3c306b1c0620948d8b0cc7e4748fa947a828fcbd27612d8eb6",
+      "X8MJWt6fcjM": "13eb05ca475aafaf3825a7e58d12b6b285a4551c5ceb99e58d2b0aff344cfd3b"
+    },
+    "oldPayload": {
+      "imVxeoNYbsK": "b676c98cdb06b043be9b76321b64e187b1062ac176eabe1c8cc77bd2b2d2c801",
+      "X8MJWt6fcjM": "a58314009420f4f2e5f663c64c0940cb2ffa556d2c1f6c7b2b3fcfc131cee280"
+    },
+    "currentOnServerAfterRestore": {
+      "imVxeoNYbsK": "e518f31c91d9df3c306b1c0620948d8b0cc7e4748fa947a828fcbd27612d8eb6",
+      "X8MJWt6fcjM": "13eb05ca475aafaf3825a7e58d12b6b285a4551c5ceb99e58d2b0aff344cfd3b"
+    }
+  }
+}

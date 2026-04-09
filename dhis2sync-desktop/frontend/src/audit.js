@@ -11,6 +11,9 @@ export class AuditModule {
         this.datasets = [];
         this.selectedPeriods = [];
         this.periodPicker = null;
+        this.programs = [];
+        this.selectedProgramId = '';
+        this.selectedProgramType = 'event';
     }
 
     render() {
@@ -69,6 +72,22 @@ export class AuditModule {
                                 <small class="text-muted">For daily or weekly periods you can add a custom range using the calendar.</small>
                             </div>
                         </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Program Type (optional)</label>
+                                <select id="audit_program_type" class="form-select" onchange="window.auditModule.onProgramTypeChange()">
+                                    <option value="event">Event Program</option>
+                                    <option value="tracker">Tracker Program</option>
+                                </select>
+                                <div class="form-text">Include event or tracker program metadata in the audit.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Program (optional)</label>
+                                <select id="audit_program_id" class="form-select" onchange="window.auditModule.onProgramChange()">
+                                    <option value="">Choose a program...</option>
+                                </select>
+                            </div>
+                        </div>
 
                         <!-- Selected Periods (Chips) -->
                         <div class="mb-3">
@@ -120,6 +139,11 @@ export class AuditModule {
                                         Missing COCs <span id="badge-missing-coc" class="badge bg-white text-danger ms-1 border">0</span>
                                     </button>
                                 </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link py-1 px-3" id="tab-missing-program-meta" data-bs-toggle="tab" data-bs-target="#pane-missing-program-meta" type="button" role="tab">
+                                        Missing Program Metadata <span id="badge-missing-program-meta" class="badge bg-white text-danger ms-1 border">0</span>
+                                    </button>
+                                </li>
                             </ul>
                             </div>
                             <button class="btn btn-outline-secondary btn-sm" onclick="window.auditModule.backToConfig()">
@@ -158,6 +182,25 @@ export class AuditModule {
                                             </tr>
                                         </thead>
                                         <tbody id="table-missing-coc">
+                                            <!-- Rows injected here -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Missing Program Metadata Pane -->
+                            <div class="tab-pane fade" id="pane-missing-program-meta" role="tabpanel">
+                                <div class="table-responsive bg-white rounded border">
+                                    <table class="table table-hover table-sm mb-0 align-middle">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th class="ps-3">Type</th>
+                                                <th>Source Name (ID)</th>
+                                                <th>Suggested Match</th>
+                                                <th class="pe-3 text-end">Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="table-missing-program-meta">
                                             <!-- Rows injected here -->
                                         </tbody>
                                     </table>
@@ -202,6 +245,7 @@ export class AuditModule {
 
         await this.loadDatasets();
         this.initPeriodPicker();
+        await this.loadPrograms();
         this.updateStartButtonState();
     }
 
@@ -256,6 +300,52 @@ export class AuditModule {
         if (btn) {
             btn.disabled = !this.canStartAudit();
         }
+    }
+
+    async loadPrograms() {
+        if (!this.app?.currentProfile) return;
+        try {
+            this.programs = await App.ListTrackerPrograms(this.app.currentProfile.id, 'source', true, '');
+            this.renderProgramOptions();
+        } catch (err) {
+            console.error('Failed to load programs for audit:', err);
+            this.programs = [];
+            this.renderProgramOptions();
+        }
+    }
+
+    renderProgramOptions() {
+        const programSelect = document.getElementById('audit_program_id');
+        if (!programSelect) return;
+
+        const programType = this.selectedProgramType === 'tracker' ? 'WITH_REGISTRATION' : 'WITHOUT_REGISTRATION';
+        const options = (this.programs || []).filter(p => p.programType === programType);
+
+        programSelect.innerHTML = '<option value="">Choose a program...</option>';
+        options.forEach(program => {
+            const label = program.displayName || program.name || program.id;
+            programSelect.innerHTML += `<option value="${program.id}">${label}</option>`;
+        });
+
+        if (this.selectedProgramId && options.some(p => p.id === this.selectedProgramId)) {
+            programSelect.value = this.selectedProgramId;
+        } else {
+            this.selectedProgramId = '';
+        }
+    }
+
+    onProgramTypeChange() {
+        const select = document.getElementById('audit_program_type');
+        this.selectedProgramType = select?.value || 'event';
+        this.selectedProgramId = '';
+        this.renderProgramOptions();
+        this.updateStartButtonState();
+    }
+
+    onProgramChange() {
+        const select = document.getElementById('audit_program_id');
+        this.selectedProgramId = select?.value || '';
+        this.updateStartButtonState();
     }
 
     async loadDatasets() {
@@ -331,7 +421,9 @@ export class AuditModule {
         try {
             // Get current profile ID from app
             const profileID = this.app.currentProfile.id;
-            this.activeTaskID = await App.StartAudit(profileID, datasetID, periods);
+            const programID = this.selectedProgramId || '';
+            const programType = this.selectedProgramType || '';
+            this.activeTaskID = await App.StartAudit(profileID, datasetID, periods, programID, programType);
             this.pollProgress();
         } catch (err) {
             console.error(err);
@@ -410,6 +502,7 @@ export class AuditModule {
         // Render tables
         this.renderMissingOUs(results.missing_org_units || []);
         this.renderMissingCOCs(results.missing_cocs || []);
+        this.renderMissingProgramMetadata(results.missing_program_metadata || []);
     }
 
     renderMissingOUs(items) {
@@ -526,20 +619,65 @@ export class AuditModule {
     updateResultBadges() {
         const ouCount = this.auditResults?.missing_org_units?.length || 0;
         const cocCount = this.auditResults?.missing_cocs?.length || 0;
+        const programCount = this.auditResults?.missing_program_metadata?.length || 0;
         const ouBadge = document.getElementById('badge-missing-ou');
         const cocBadge = document.getElementById('badge-missing-coc');
+        const programBadge = document.getElementById('badge-missing-program-meta');
         if (ouBadge) ouBadge.textContent = ouCount;
         if (cocBadge) cocBadge.textContent = cocCount;
+        if (programBadge) programBadge.textContent = programCount;
+    }
+
+    renderMissingProgramMetadata(items) {
+        const tbody = document.getElementById('table-missing-program-meta');
+        if (!tbody) return;
+
+        if (items.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="4" class="text-center text-muted py-3">No missing program metadata found</td></tr>';
+            return;
+        }
+
+        tbody.innerHTML = items.map(item => {
+            const suggestion = item.suggestion ? `
+                <div class="text-success">
+                    <i class="bi bi-check-circle me-1"></i>${this.safeText(item.suggestion.name)}
+                    <small class="text-muted">(${item.suggestion.score}% match)</small>
+                </div>
+            ` : '<span class="text-muted">No match found</span>';
+
+            return `
+                <tr>
+                    <td class="ps-3"><span class="badge bg-secondary">${this.safeText(item.type)}</span></td>
+                    <td>
+                        <div class="fw-medium">${this.safeText(item.name || item.id)}</div>
+                        <small class="text-muted">${this.safeText(item.id)}</small>
+                    </td>
+                    <td>${suggestion}</td>
+                    <td class="pe-3 text-end">
+                        <select class="form-select form-select-sm action-select"
+                                data-id="${item.id}" data-type="programMetadata">
+                            <option value="skip">Skip</option>
+                        </select>
+                    </td>
+                </tr>
+            `;
+        }).join('');
     }
 
     markItemResolved(itemType, sourceId) {
         if (!this.auditResults) return;
-        const listKey = itemType === 'orgUnit' ? 'missing_org_units' : 'missing_cocs';
+        let listKey = 'missing_cocs';
+        if (itemType === 'orgUnit') {
+            listKey = 'missing_org_units';
+        } else if (itemType === 'programMetadata') {
+            listKey = 'missing_program_metadata';
+        }
         const remaining = (this.auditResults[listKey] || []).filter(item => item.id !== sourceId);
         this.auditResults[listKey] = remaining;
         this.updateResultBadges();
         this.renderMissingOUs(this.auditResults.missing_org_units || []);
         this.renderMissingCOCs(this.auditResults.missing_cocs || []);
+        this.renderMissingProgramMetadata(this.auditResults.missing_program_metadata || []);
     }
 
     logManualResolution(itemType, sourceId, destName) {
@@ -654,13 +792,37 @@ export class AuditModule {
         try {
             const profileID = this.app.currentProfile.id;
 
-            // Construct TransferRequest
+            // Persist any mapping selections before transfer
+            for (const resolution of resolutions) {
+                if (!resolution.action || !resolution.action.startsWith('map:')) {
+                    continue;
+                }
+                const destID = resolution.action.split(':')[1];
+                if (!destID) {
+                    continue;
+                }
+
+                const response = await App.ResolveAuditMapping({
+                    profile_id: profileID,
+                    item_type: resolution.type,
+                    source_id: resolution.id,
+                    dest_id: destID
+                });
+                this.logManualResolution(resolution.type, resolution.id, response.dest_name || response.dest_id);
+                this.markItemResolved(resolution.type, resolution.id);
+            }
+
+            // Construct TransferRequest (only OU/COC resolutions are relevant for aggregate transfers)
+            const transferResolutions = resolutions.filter(resolution =>
+                resolution.type === 'orgUnit' || resolution.type === 'coc'
+            );
+
             const req = {
                 profile_id: profileID,
                 source_dataset: datasetID,
                 dest_dataset: datasetID,
                 periods: this.selectedPeriods,
-                resolutions: resolutions,
+                resolutions: transferResolutions,
                 mark_complete: false,
                 element_mapping: {}
             };
@@ -772,6 +934,22 @@ export class AuditModule {
         }
         if (resolvedItems) {
             resolvedItems.innerHTML = '';
+        }
+
+        const datasetID = document.getElementById('audit_dataset_id')?.value;
+        if (!datasetID || !this.periodPicker) {
+            this.resetPeriodPickerPlaceholder();
+            return;
+        }
+
+        const dataset = this.datasets.find(ds => ds.id === datasetID);
+        if (dataset) {
+            this.periodPicker.dropdown.disabled = false;
+            this.periodPicker.setPeriodType(dataset.periodType || 'Monthly');
+        }
+
+        if (this.selectedPeriods.length > 0 && this.periodPicker.getSelectedIds().length === 0) {
+            this.periodPicker.setSelectedPeriods(this.selectedPeriods);
         }
     }
 }

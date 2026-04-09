@@ -1,0 +1,238 @@
+{
+  "program": {
+    "name": "POC - Ultrasound Patient Tracker",
+    "created": "2026-04-08T10:25:17.416",
+    "lastUpdated": "2026-04-08T10:25:17.416",
+    "translations": [],
+    "createdBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "favorites": [],
+    "lastUpdatedBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "sharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "rw------"
+    },
+    "shortName": "US Patient Tracker",
+    "version": 0,
+    "enrollmentLabel": "Patient registration",
+    "orgUnitLabel": "Facility",
+    "programStageLabel": "Scan visit",
+    "programType": "WITH_REGISTRATION",
+    "displayIncidentDate": true,
+    "ignoreOverdueEvents": false,
+    "userRoles": [],
+    "programIndicators": [],
+    "programRuleVariables": [],
+    "onlyEnrollOnce": false,
+    "notificationTemplates": [],
+    "selectEnrollmentDatesInFuture": false,
+    "selectIncidentDatesInFuture": false,
+    "trackedEntityType": {
+      "id": "ixhzvloogMw"
+    },
+    "categoryCombo": {
+      "id": "bjDvmb4bfuf"
+    },
+    "skipOffline": false,
+    "displayFrontPageList": false,
+    "useFirstStageDuringRegistration": false,
+    "expiryDays": 0,
+    "completeEventsExpiryDays": 0,
+    "openDaysAfterCoEndDate": 0,
+    "minAttributesRequiredToSearch": 1,
+    "maxTeiCountToReturn": 0,
+    "accessLevel": "OPEN",
+    "displayProgramStageLabel": "Scan visit",
+    "displayEnrollmentLabel": "Patient registration",
+    "displayOrgUnitLabel": "Facility",
+    "registration": true,
+    "withoutRegistration": false,
+    "displayShortName": "US Patient Tracker",
+    "displayFormName": "POC - Ultrasound Patient Tracker",
+    "displayName": "POC - Ultrasound Patient Tracker",
+    "access": {
+      "manage": true,
+      "externalize": false,
+      "write": true,
+      "read": true,
+      "update": true,
+      "delete": true,
+      "data": {
+        "write": false,
+        "read": false
+      }
+    },
+    "favorite": false,
+    "user": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "href": "https://dev-dhis2.seedglobalhealth.org/api/programs/lJj7Mehwwdg",
+    "id": "lJj7Mehwwdg",
+    "attributeValues": [],
+    "organisationUnits": [
+      {
+        "id": "GZhFMFsLCxH"
+      }
+    ],
+    "programStages": [
+      {
+        "id": "dx45RwFv7CA"
+      }
+    ],
+    "programSections": [],
+    "programTrackedEntityAttributes": []
+  },
+  "tet": {
+    "name": "POC - Ultrasound Patient",
+    "created": "2026-04-08T10:25:17.372",
+    "lastUpdated": "2026-04-08T10:25:17.372",
+    "translations": [],
+    "createdBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "favorites": [],
+    "lastUpdatedBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "sharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "--------"
+    },
+    "trackedEntityTypeAttributes": [],
+    "featureType": "NONE",
+    "minAttributesRequiredToSearch": 1,
+    "maxTeiCountToReturn": 0,
+    "allowAuditLog": false,
+    "displayFormName": "POC - Ultrasound Patient",
+    "displayName": "POC - Ultrasound Patient",
+    "access": {
+      "manage": true,
+      "externalize": false,
+      "write": true,
+      "read": true,
+      "update": true,
+      "delete": true,
+      "data": {
+        "write": false,
+        "read": false
+      }
+    },
+    "favorite": false,
+    "user": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "href": "https://dev-dhis2.seedglobalhealth.org/api/trackedEntityTypes/ixhzvloogMw",
+    "id": "ixhzvloogMw",
+    "attributeValues": []
+  },
+  "stage": {
+    "name": "Ultrasound Scan Visit",
+    "created": "2026-04-08T10:28:43.709",
+    "lastUpdated": "2026-04-08T10:28:44.414",
+    "translations": [],
+    "createdBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "favorites": [],
+    "lastUpdatedBy": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "sharing": {
+      "owner": "s46BZ8oU923",
+      "external": false,
+      "users": {},
+      "userGroups": {},
+      "public": "rw------"
+    },
+    "minDaysFromStart": 0,
+    "program": {
+      "id": "lJj7Mehwwdg"
+    },
+    "programStageDataElements": [],
+    "standardInterval": 0,
+    "executionDateLabel": "Scan date",
+    "autoGenerateEvent": true,
+    "validationStrategy": "ON_COMPLETE",
+    "displayGenerateEventBox": false,
+    "blockEntryForm": false,
+    "preGenerateUID": false,
+    "remindCompleted": false,
+    "generatedByEnrollmentDate": false,
+    "allowGenerateNextVisit": false,
+    "openAfterEnrollment": false,
+    "hideDueDate": false,
+    "enableUserAssignment": false,
+    "referral": false,
+    "formType": "DEFAULT",
+    "displayExecutionDateLabel": "Scan date",
+    "displayFormName": "Ultrasound Scan Visit",
+    "displayName": "Ultrasound Scan Visit",
+    "access": {
+      "manage": true,
+      "externalize": false,
+      "write": true,
+      "read": true,
+      "update": true,
+      "delete": true,
+      "data": {
+        "write": false,
+        "read": false
+      }
+    },
+    "favorite": false,
+    "user": {
+      "id": "s46BZ8oU923",
+      "code": null,
+      "name": "Sean Atibuni",
+      "displayName": "Sean Atibuni",
+      "username": "sean.atibuni@gmail.com"
+    },
+    "href": "https://dev-dhis2.seedglobalhealth.org/api/programStages/dx45RwFv7CA",
+    "id": "dx45RwFv7CA",
+    "attributeValues": [],
+    "repeatable": true,
+    "programStageSections": [],
+    "notificationTemplates": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "timestampUtc": "2026-03-24T14-50-21Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "dataElements": [
+    {
+      "name": "POC - USLB - Legacy combined antenatal referral outcome",
+      "shortName": "Legacy combined ANC referral outcome",
+      "formName": "Legacy combined antenatal referral outcome (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "domainType": "AGGREGATE",
+      "dataSetElements": [],
+      "zeroIsSignificant": false,
+      "id": "WzBKqxvdDQi",
+      "categoryCombo": {
+        "name": "Referral to hospital, specialist, additional imaging",
+        "id": "xSAOKwRoC53",
+        "categoryOptionCombos": [
+          {
+            "name": "Referral to specialist physician at clinic",
+            "id": "bOekiGc1dz4"
+          },
+          {
+            "name": "Referral for additional imaging",
+            "id": "dip2jKu6NUD"
+          },
+          {
+            "name": "Referral to hospital",
+            "id": "JcSsbmReHze"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POC - USLB - Legacy planned cesareans due to ultrasound finding",
+      "shortName": "Legacy planned cesareans",
+      "formName": "Legacy planned cesareans due to ultrasound finding (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "dataSetElements": [],
+      "zeroIsSignificant": false,
+      "id": "KgIqvvzBYoc",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf",
+        "categoryOptionCombos": [
+          {
+            "name": "default",
+            "id": "HllvX50cXC0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POC - USLB - Legacy emergent cesareans due to ultrasound finding",
+      "shortName": "Legacy emergent cesareans",
+      "formName": "Legacy emergent cesareans due to ultrasound finding (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "dataSetElements": [],
+      "zeroIsSignificant": false,
+      "id": "BVvXkuqTi1q",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf",
+        "categoryOptionCombos": [
+          {
+            "name": "default",
+            "id": "HllvX50cXC0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POC - USLB - Legacy planned other cesareans",
+      "shortName": "Legacy planned other cesareans",
+      "formName": "Legacy planned other cesareans (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "dataSetElements": [],
+      "zeroIsSignificant": false,
+      "id": "ANraaoVe9a8",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf",
+        "categoryOptionCombos": [
+          {
+            "name": "default",
+            "id": "HllvX50cXC0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POC - USLB - Legacy emergent other cesareans",
+      "shortName": "Legacy emergent other cesareans",
+      "formName": "Legacy emergent other cesareans (do not use)",
+      "aggregationType": "SUM",
+      "valueType": "INTEGER",
+      "domainType": "AGGREGATE",
+      "dataSetElements": [],
+      "zeroIsSignificant": false,
+      "id": "TLfXeTSoJD2",
+      "categoryCombo": {
+        "name": "default",
+        "id": "bjDvmb4bfuf",
+        "categoryOptionCombos": [
+          {
+            "name": "default",
+            "id": "HllvX50cXC0"
+          }
+        ]
+      }
+    }
+  ]
+}

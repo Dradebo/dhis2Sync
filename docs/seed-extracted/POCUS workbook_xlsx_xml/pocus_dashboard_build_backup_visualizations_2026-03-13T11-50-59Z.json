@@ -1,0 +1,1249 @@
+{
+  "visualizations": [
+    {
+      "name": "Education Indicators, Months this year",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "r-------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "QKDqwtOpnLy"
+    },
+    {
+      "name": "Maternal Near miss cases",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "LINE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "mfWqdcf0jNp"
+    },
+    {
+      "name": "Neonatal Complications",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "LINE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "imi59eU8oFj"
+    },
+    {
+      "name": "Neonatal Health",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "j54v3MA8Doq"
+    },
+    {
+      "name": "Neonatal near miss cases",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "LINE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "dT8swmFmYSX"
+    },
+    {
+      "name": "No. maternal near miss cases (206)",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "SINGLE_VALUE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "M9pS0JfZw3U"
+    },
+    {
+      "name": "No. neonatal complications (211N)",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "SINGLE_VALUE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "GyQJECklpTY"
+    },
+    {
+      "name": "No. neonatal near miss cases (211N2)",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "SINGLE_VALUE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "poMlGs2wxg3"
+    },
+    {
+      "name": "Policy Indicators, Months this year",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "r-------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "V8J2LIzC6rl"
+    },
+    {
+      "name": "Practice Data - Reporting rate from previous month",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "ZzFijCeHXXi"
+    },
+    {
+      "name": "Practice Form - Child Health Reporting Progress",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "I5wolKJZHy9"
+    },
+    {
+      "name": "Practice Form - Child Health Reporting Progress three months",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "COLUMN",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "MeN891k9xvt"
+    },
+    {
+      "name": "Practice Form - Community Health and Family medicine reporting",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "QxeYFVG6cLD"
+    },
+    {
+      "name": "Practice Form - Community Health and Family medicine three months",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "COLUMN",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "McPWSb0Obfp"
+    },
+    {
+      "name": "Practice Form - Emergency medicine",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "WZQkOJ50JbN"
+    },
+    {
+      "name": "Practice Form - Emergency medicine reporting",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "COLUMN",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "H1U8MaioCU0"
+    },
+    {
+      "name": "Practice Form - Maternal Health",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "Re4WaYgilPP"
+    },
+    {
+      "name": "Practice Form - Maternal Health three months",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "COLUMN",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "PnSUVu75XPb"
+    },
+    {
+      "name": "Practice Form - Mental Health",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "LzFjUkdm06D"
+    },
+    {
+      "name": "Practice Form - Mental Health three months",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "COLUMN",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "WssQOBkTByB"
+    },
+    {
+      "name": "Practice Form - Neonatal health",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "bLbRUxYLeWc"
+    },
+    {
+      "name": "Practice Form - Neonatal health 3 months",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "COLUMN",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "AhRoWX8M5eA"
+    },
+    {
+      "name": "Practice Indicators, Months this year",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "r-------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "tBFgWlXuZQa"
+    },
+    {
+      "name": "Student program Data Entry progress",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "NDEvKgrHK9y"
+    },
+    {
+      "name": "Targets Vs Actuals: Malawi - Education",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "qiC2pmxmK6D": {
+            "displayName": "Malawi",
+            "access": "r-------",
+            "id": "qiC2pmxmK6D"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "DiEEc8dZIA5"
+    },
+    {
+      "name": "Targets Vs Actuals: Malawi - Policy",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "qiC2pmxmK6D": {
+            "displayName": "Malawi",
+            "access": "r-------",
+            "id": "qiC2pmxmK6D"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "rrVPq7qhyFZ"
+    },
+    {
+      "name": "Targets Vs Actuals: Malawi - Practice",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "qiC2pmxmK6D": {
+            "displayName": "Malawi",
+            "access": "r-------",
+            "id": "qiC2pmxmK6D"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "dvtGTGbn7RQ"
+    },
+    {
+      "name": "Targets Vs Actuals: Sierra Leone - Education",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "KQzthFZxFsB": {
+            "displayName": "Sierra Leone",
+            "access": "r-------",
+            "id": "KQzthFZxFsB"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "bz40MFQ6T6A"
+    },
+    {
+      "name": "Targets Vs Actuals: Sierra Leone - Policy",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "KQzthFZxFsB": {
+            "displayName": "Sierra Leone",
+            "access": "r-------",
+            "id": "KQzthFZxFsB"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "tAW1N0e7zGO"
+    },
+    {
+      "name": "Targets Vs Actuals: Sierra Leone - Practice",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "KQzthFZxFsB": {
+            "displayName": "Sierra Leone",
+            "access": "r-------",
+            "id": "KQzthFZxFsB"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "hCD0B6S7VBu"
+    },
+    {
+      "name": "Targets Vs Actuals: Uganda - Education",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "QIsnzxSUpi4": {
+            "displayName": "Uganda",
+            "access": "r-------",
+            "id": "QIsnzxSUpi4"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "RdReF67ns6G"
+    },
+    {
+      "name": "Targets Vs Actuals: Uganda - Policy",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "QIsnzxSUpi4": {
+            "displayName": "Uganda",
+            "access": "r-------",
+            "id": "QIsnzxSUpi4"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "nkQuu2k9eOr"
+    },
+    {
+      "name": "Targets Vs Actuals: Uganda - Practice",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "QIsnzxSUpi4": {
+            "displayName": "Uganda",
+            "access": "r-------",
+            "id": "QIsnzxSUpi4"
+          },
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "sxy5RImx3mH"
+    },
+    {
+      "name": "Targets Vs Actuals: Zambia - Education",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "nyYGS1sDzcG": {
+            "displayName": "Zambia",
+            "access": "r-------",
+            "id": "nyYGS1sDzcG"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "tZSZ8uKLjhP"
+    },
+    {
+      "name": "Targets Vs Actuals: Zambia - Policy",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "nyYGS1sDzcG": {
+            "displayName": "Zambia",
+            "access": "r-------",
+            "id": "nyYGS1sDzcG"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "amAV5pag8ck"
+    },
+    {
+      "name": "Targets Vs Actuals: Zambia - Practice",
+      "sharing": {
+        "owner": "Yic1ZxK7Tiy",
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "XjYe0eAE6de": {
+            "displayName": "Global MEL",
+            "access": "r-------",
+            "id": "XjYe0eAE6de"
+          },
+          "nyYGS1sDzcG": {
+            "displayName": "Zambia",
+            "access": "r-------",
+            "id": "nyYGS1sDzcG"
+          },
+          "yBALic1UL9A": {
+            "displayName": "Metadata Manager",
+            "access": "rw------",
+            "id": "yBALic1UL9A"
+          }
+        },
+        "public": "--------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "Yic1ZxK7Tiy",
+        "code": null,
+        "name": "bao-admin bao-admin",
+        "displayName": "bao-admin bao-admin",
+        "username": "bao-admin"
+      },
+      "id": "EsO5L5DotLl"
+    },
+    {
+      "name": "Total Fresh Stillbirth + Very Early Neonatal deaths (209N)",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "LINE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "RJSBI33nv1x"
+    },
+    {
+      "name": "Total Fresh Stillbirth + Very Early Neonatal deaths (209N)",
+      "sharing": {
+        "owner": "VUPPgc1O914",
+        "external": false,
+        "users": {
+          "HelgVhgarLY": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "HelgVhgarLY"
+          },
+          "PWD8XIY98gh": {
+            "displayName": "Gaspar Mbita",
+            "access": "r-------",
+            "id": "PWD8XIY98gh"
+          },
+          "S8NLARNG4WM": {
+            "displayName": "Demo User",
+            "access": "r-------",
+            "id": "S8NLARNG4WM"
+          },
+          "VUPPgc1O914": {
+            "displayName": "Daisy Kusiima",
+            "access": "r-------",
+            "id": "VUPPgc1O914"
+          },
+          "g5PwARS2zPN": {
+            "displayName": "Geofrey Ssekalembe",
+            "access": "r-------",
+            "id": "g5PwARS2zPN"
+          },
+          "k93wheVURyV": {
+            "displayName": "Gaspar Android",
+            "access": "r-------",
+            "id": "k93wheVURyV"
+          }
+        },
+        "userGroups": {},
+        "public": "r-------"
+      },
+      "type": "SINGLE_VALUE",
+      "user": {
+        "id": "VUPPgc1O914",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "dkusiima@seedglobalhealth.org"
+      },
+      "id": "nDDUibiAcbd"
+    },
+    {
+      "name": "Training Data Import Progress",
+      "sharing": {
+        "owner": "HelgVhgarLY",
+        "external": false,
+        "users": {},
+        "userGroups": {},
+        "public": "rw------"
+      },
+      "type": "PIVOT_TABLE",
+      "user": {
+        "id": "HelgVhgarLY",
+        "code": null,
+        "name": "Daisy Kusiima",
+        "displayName": "Daisy Kusiima",
+        "username": "shirleydaizy@gmail.com"
+      },
+      "id": "WrM1htOZR8d"
+    }
+  ]
+}

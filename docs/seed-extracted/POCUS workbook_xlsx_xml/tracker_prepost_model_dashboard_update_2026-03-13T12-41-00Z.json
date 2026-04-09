@@ -1,0 +1,148 @@
+{
+  "status": 200,
+  "report": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ObjectReport",
+      "uid": "ilVLcjxaQ2R",
+      "klass": "org.hisp.dhis.dashboard.Dashboard",
+      "errorReports": []
+    }
+  },
+  "payload": {
+    "id": "ilVLcjxaQ2R",
+    "name": "POCUS - Training Outcomes",
+    "dashboardItems": [
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Pre-test submissions",
+          "id": "a7nkaO97lZw"
+        },
+        "x": 0,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "yeX5vZgyrwV"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Pre-test mean score",
+          "id": "wnka8otes5t"
+        },
+        "x": 12,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "wvPOhuYNSDE"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Pre-test score percentage",
+          "id": "VV94uzChIDS"
+        },
+        "x": 24,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "hCK4M3wfIKx"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Post-test submissions",
+          "id": "QfMRRDrTkpe"
+        },
+        "x": 36,
+        "y": 0,
+        "height": 8,
+        "width": 12,
+        "id": "jxi8FDD2Fws"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Post-test mean score",
+          "id": "dbOvXRAwD0v"
+        },
+        "x": 0,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "n1H5aii5QWU"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - Post-test score percentage",
+          "id": "yU64NmT8xMl"
+        },
+        "x": 12,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "pQWNQghHtf7"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE evaluation count",
+          "id": "uVir0JLa3uo"
+        },
+        "x": 24,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "lBVp86OW6Jk"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE mean score",
+          "id": "lsbvqZ6E9IT"
+        },
+        "x": 36,
+        "y": 8,
+        "height": 8,
+        "width": 12,
+        "id": "cV9ZwOkMLZ9"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE score percentage",
+          "id": "SQZJjfeCKir"
+        },
+        "x": 0,
+        "y": 16,
+        "height": 8,
+        "width": 12,
+        "id": "RUMvrdfvbb1"
+      },
+      {
+        "eventChart": {
+          "name": "POCUS - Training Outcomes - OSCE pass rate",
+          "id": "ig1hjoBKvMo"
+        },
+        "x": 12,
+        "y": 16,
+        "height": 8,
+        "width": 12,
+        "id": "TJOk0dCU2kz"
+      },
+      {
+        "x": 24,
+        "y": 16,
+        "width": 12,
+        "height": 8,
+        "visualization": {
+          "id": "OK7Oc8zflvl"
+        }
+      },
+      {
+        "x": 36,
+        "y": 16,
+        "width": 12,
+        "height": 8,
+        "visualization": {
+          "id": "tRU1stBoC77"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "timestampUTC": "2026-03-05T23:14:50.857467+00:00",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "plannedUpdates": 16,
+  "importHttp": 200,
+  "importResponse": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 16,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 16
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+          "stats": {
+            "created": 0,
+            "updated": 16,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 16
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "teaNameChanges": [
+    {
+      "id": "ulCIV0LTRgR",
+      "name": "POCUS - Age"
+    },
+    {
+      "id": "iJIEIv9bEnp",
+      "name": "POCUS - Current institution you are working at"
+    },
+    {
+      "id": "uT8NPU2WQ6C",
+      "name": "POCUS - Current position/role"
+    },
+    {
+      "id": "qRCIakYoB4F",
+      "name": "POCUS - Email"
+    },
+    {
+      "id": "cJiFHaG12lm",
+      "name": "POCUS - Follow up consent"
+    },
+    {
+      "id": "eS3lAQH2gGQ",
+      "name": "POCUS - Gender"
+    },
+    {
+      "id": "auEv6OgAOec",
+      "name": "POCUS - Issuing Institution"
+    },
+    {
+      "id": "RfWNHJjZirX",
+      "name": "POCUS - Name"
+    },
+    {
+      "id": "BHIv2OosGMx",
+      "name": "POCUS - Ownership of the current institution"
+    },
+    {
+      "id": "lPKcZiximBy",
+      "name": "POCUS - Participant ID"
+    },
+    {
+      "id": "HxJhqVht6xv",
+      "name": "POCUS - Previous education/experience in ultrasound?"
+    },
+    {
+      "id": "dmGp3K7MD1l",
+      "name": "POCUS - Professional Degree"
+    },
+    {
+      "id": "HDywvtEb376",
+      "name": "POCUS - Type of current institution"
+    },
+    {
+      "id": "ASfkcl1rpXv",
+      "name": "POCUS - Ultrasound education/experience"
+    },
+    {
+      "id": "nlffeF61vPa",
+      "name": "POCUS - Whatsapp number"
+    },
+    {
+      "id": "VdgsBC07PEo",
+      "name": "POCUS - Years of experience as a licensed nurse or midwife"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "programStage": {
+    "id": "tT75nSXNpoz",
+    "name": "POCUS - Individual Patient Data Collection Form"
+  },
+  "dataEntryForm": {
+    "id": "i0YZ6nO0lVd",
+    "name": "POCUS - Form - POCUS - Individual Patient Data Collection Form",
+    "lastUpdated": "2026-03-11T21:49:08.384"
+  },
+  "benchmark": {
+    "structure": "paper-aligned grouped custom form",
+    "liveDataElementCount": 63,
+    "usesOverflowVisible": true,
+    "section9cMetadataBacked": true,
+    "section9cRows": 7,
+    "question9Display": "full question text",
+    "section9cRenderer": "standard DHIS2 entryfield markup",
+    "question9DataElementId": "N1S9F9bfIST",
+    "question9Renderer": "standard DHIS2 entryfield markup",
+    "programRuleVariableCount": 11,
+    "programRuleCount": 11,
+    "question9HideRuleId": "TIBJy0o3SxZ",
+    "question9HideRuleActionCount": 18,
+    "question9RuleCondition": "!#{PRV_IPDCF_Q9_ULTRASOUND_RECEIVED} || #{PRV_IPDCF_Q9_ULTRASOUND_RECEIVED} == 'No'",
+    "question9VariableId": "aIUqP2DRdds",
+    "previousCesareanDetailRuleId": "bTjhu8ejqMe",
+    "previousCesareanDetailRuleActionCount": 4,
+    "previousPlannedCesareanNarrativeRuleId": "eCuZKFFMFIU",
+    "previousPlannedCesareanNarrativeRuleActionCount": 1,
+    "previousEmergentCesareanNarrativeRuleId": "XP2esc0OSKL",
+    "previousEmergentCesareanNarrativeRuleActionCount": 1,
+    "programIndicatorCount": 11,
+    "latestIndicatorBatch": {
+      "meanPrenatalVisits": "ZmW3f6SGCHD",
+      "meanPreviousPregnancies": "Ru3K1c0pj8J",
+      "meanPreviousCesareans": "qcdwtUfzDDW",
+      "recordsWithPregnancyRelatedUltrasound": "EpTfHeelQ29",
+      "recordsWithGestationalDiabetes": "onYCCUJGqZk",
+      "recordsWithPlacentaPrevia": "RZUNH5eoh5J",
+      "plannedCesareanDeliveries": "AoWAitAsA2F",
+      "emergentCesareanDeliveries": "ZLtQr6b4anV"
+    }
+  }
+}

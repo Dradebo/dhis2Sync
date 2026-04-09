@@ -1,0 +1,1439 @@
+{
+  "generatedAtUtc": "2026-03-23T14-50-08Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "dataSets": [
+    {
+      "name": "POC - Maternity Ward Logbook",
+      "lastUpdated": "2026-03-23T09:34:29.595",
+      "shortName": "POC - Maternity Ward Logbook",
+      "periodType": "Monthly",
+      "dataSetElements": [
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 4. post-partum hemorrhages",
+            "shortName": "POC - MWLB - 4. post-partum hemorrhages",
+            "formName": "How many post-partum hemorrhages (\u2265500mL) occurred? ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "ZWzSFoybB5S",
+            "categoryCombo": {
+              "name": "default",
+              "id": "bjDvmb4bfuf",
+              "categoryOptionCombos": [
+                {
+                  "code": "default",
+                  "name": "default",
+                  "id": "HllvX50cXC0"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 2. Reason for planned cesarean",
+            "shortName": "POC - MWLB - 2. Reason for planned cesarean",
+            "formName": "How many planned cesareans were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "L8dC1ZxCqkt",
+            "categoryCombo": {
+              "name": "Reason for planned cesarean",
+              "id": "RkZYRd9ufFO",
+              "categoryOptionCombos": [
+                {
+                  "name": "Other",
+                  "id": "gQshcTRaSd4"
+                },
+                {
+                  "name": "Discovery of fetal malpresentation (stable patient, prior to labor)",
+                  "id": "h9Cqq99qW46"
+                },
+                {
+                  "name": "Medical indication for scheduled cesarean (preeclampsia, gestational diabetes, uterine anomaly etc.)",
+                  "id": "WfYJN1JQiVG"
+                },
+                {
+                  "name": "Multiple gestations (stable patient, prior to labor)",
+                  "id": "LV9gEjbalq7"
+                },
+                {
+                  "name": "Discovery of placenta previa (stable patient, prior to labor) ",
+                  "id": "LDdj4hRrsXM"
+                },
+                {
+                  "name": "Repeat cesarean (patient had previous cesarean, desires repeat) ",
+                  "id": "qdIOjyS257k"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 3. Reason for emergent cesarean",
+            "shortName": "POC - MWLB - 3. Reason for emergent cesarean",
+            "formName": "How many emergent cesareans were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "Qt1gQGIBwdZ",
+            "categoryCombo": {
+              "name": "Reason for emergent cesarean",
+              "id": "TiSJTF64TeB",
+              "categoryOptionCombos": [
+                {
+                  "name": "Shoulder dystocia ",
+                  "id": "xHwqzby5aqn"
+                },
+                {
+                  "name": "Uterine rupture",
+                  "id": "YRO20vnpAoy"
+                },
+                {
+                  "name": "Discovery of placenta previa (unstable patient, or in labor)",
+                  "id": "ypzZEi8g6Nt"
+                },
+                {
+                  "name": "Placental abruption ",
+                  "id": "ocPxYBF2qKC"
+                },
+                {
+                  "name": "Severe preeclampsia ",
+                  "id": "t0CYRpiifWZ"
+                },
+                {
+                  "name": "Labor failure to progress",
+                  "id": "UbPkQZ0IKsf"
+                },
+                {
+                  "name": "Fetal distress (or abnormal fetal heart rate) ",
+                  "id": "qiGZ3eTvYTT"
+                },
+                {
+                  "name": "Multiple gestations (unstable patient, or in labor) ",
+                  "id": "PChCAxdDVYL"
+                },
+                {
+                  "name": "Other",
+                  "id": "FjG0ceMrEfy"
+                },
+                {
+                  "name": "3rd trimester bleeding of unknown reason",
+                  "id": "AtxUwayveg8"
+                },
+                {
+                  "name": "Discovery of fetal malpresentation (unstable patient, or in labor) ",
+                  "id": "j66Tw0T2vEM"
+                },
+                {
+                  "name": "Prolapse umbilical cord ",
+                  "id": "TtO4pOmPG2s"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 1. Vaginal deliveries",
+            "shortName": "POC - MWLB - 1. Vaginal deliveries",
+            "formName": "How many vaginal deliveries were performed?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "teJ972S0TMK",
+            "categoryCombo": {
+              "name": "Preterm Nonpreterm",
+              "id": "cBBKbZ9JPG6",
+              "categoryOptionCombos": [
+                {
+                  "name": "Non preterm",
+                  "id": "Fv9UMajwork"
+                },
+                {
+                  "name": "Preterm",
+                  "id": "JahKuE3DXVz"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - MWLB - 5. NICU admissions",
+            "shortName": "POC - MWLB - 5. NICU admissions",
+            "formName": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)? ",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "MWoF3Rv4tJ7",
+            "categoryCombo": {
+              "name": "default",
+              "id": "bjDvmb4bfuf",
+              "categoryOptionCombos": [
+                {
+                  "code": "default",
+                  "name": "default",
+                  "id": "HllvX50cXC0"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "sections": [
+        {
+          "name": "Vaginal Deliveries",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 1. Vaginal deliveries",
+              "shortName": "POC - MWLB - 1. Vaginal deliveries",
+              "formName": "How many vaginal deliveries were performed?",
+              "valueType": "INTEGER",
+              "id": "teJ972S0TMK",
+              "categoryCombo": {
+                "name": "Preterm Nonpreterm",
+                "id": "cBBKbZ9JPG6",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Non preterm",
+                    "id": "Fv9UMajwork"
+                  },
+                  {
+                    "name": "Preterm",
+                    "id": "JahKuE3DXVz"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 1,
+          "id": "jsDVTbKb6nc"
+        },
+        {
+          "name": "Planned Ceseareans",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 2. Reason for planned cesarean",
+              "shortName": "POC - MWLB - 2. Reason for planned cesarean",
+              "formName": "How many planned cesareans were performed?",
+              "valueType": "INTEGER",
+              "id": "L8dC1ZxCqkt",
+              "categoryCombo": {
+                "name": "Reason for planned cesarean",
+                "id": "RkZYRd9ufFO",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Other",
+                    "id": "gQshcTRaSd4"
+                  },
+                  {
+                    "name": "Discovery of fetal malpresentation (stable patient, prior to labor)",
+                    "id": "h9Cqq99qW46"
+                  },
+                  {
+                    "name": "Medical indication for scheduled cesarean (preeclampsia, gestational diabetes, uterine anomaly etc.)",
+                    "id": "WfYJN1JQiVG"
+                  },
+                  {
+                    "name": "Multiple gestations (stable patient, prior to labor)",
+                    "id": "LV9gEjbalq7"
+                  },
+                  {
+                    "name": "Discovery of placenta previa (stable patient, prior to labor) ",
+                    "id": "LDdj4hRrsXM"
+                  },
+                  {
+                    "name": "Repeat cesarean (patient had previous cesarean, desires repeat) ",
+                    "id": "qdIOjyS257k"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 2,
+          "id": "XmtPdMOBEGN"
+        },
+        {
+          "name": "Emergent Cesereans",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 3. Reason for emergent cesarean",
+              "shortName": "POC - MWLB - 3. Reason for emergent cesarean",
+              "formName": "How many emergent cesareans were performed?",
+              "valueType": "INTEGER",
+              "id": "Qt1gQGIBwdZ",
+              "categoryCombo": {
+                "name": "Reason for emergent cesarean",
+                "id": "TiSJTF64TeB",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Shoulder dystocia ",
+                    "id": "xHwqzby5aqn"
+                  },
+                  {
+                    "name": "Uterine rupture",
+                    "id": "YRO20vnpAoy"
+                  },
+                  {
+                    "name": "Discovery of placenta previa (unstable patient, or in labor)",
+                    "id": "ypzZEi8g6Nt"
+                  },
+                  {
+                    "name": "Placental abruption ",
+                    "id": "ocPxYBF2qKC"
+                  },
+                  {
+                    "name": "Severe preeclampsia ",
+                    "id": "t0CYRpiifWZ"
+                  },
+                  {
+                    "name": "Labor failure to progress",
+                    "id": "UbPkQZ0IKsf"
+                  },
+                  {
+                    "name": "Fetal distress (or abnormal fetal heart rate) ",
+                    "id": "qiGZ3eTvYTT"
+                  },
+                  {
+                    "name": "Multiple gestations (unstable patient, or in labor) ",
+                    "id": "PChCAxdDVYL"
+                  },
+                  {
+                    "name": "Other",
+                    "id": "FjG0ceMrEfy"
+                  },
+                  {
+                    "name": "3rd trimester bleeding of unknown reason",
+                    "id": "AtxUwayveg8"
+                  },
+                  {
+                    "name": "Discovery of fetal malpresentation (unstable patient, or in labor) ",
+                    "id": "j66Tw0T2vEM"
+                  },
+                  {
+                    "name": "Prolapse umbilical cord ",
+                    "id": "TtO4pOmPG2s"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 3,
+          "id": "l2KOajAYXYo"
+        },
+        {
+          "name": "Post partum hemorrhages",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 4. post-partum hemorrhages",
+              "shortName": "POC - MWLB - 4. post-partum hemorrhages",
+              "formName": "How many post-partum hemorrhages (\u2265500mL) occurred? ",
+              "valueType": "INTEGER",
+              "id": "ZWzSFoybB5S",
+              "categoryCombo": {
+                "name": "default",
+                "id": "bjDvmb4bfuf",
+                "categoryOptionCombos": [
+                  {
+                    "code": "default",
+                    "name": "default",
+                    "id": "HllvX50cXC0"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 4,
+          "id": "LdOQWvGkCMD"
+        },
+        {
+          "name": "NICU admissions",
+          "dataElements": [
+            {
+              "name": "POC - MWLB - 5. NICU admissions",
+              "shortName": "POC - MWLB - 5. NICU admissions",
+              "formName": "How many newborn babies required transfer to the neonatal intensive care unit (NICU)? ",
+              "valueType": "INTEGER",
+              "id": "MWoF3Rv4tJ7",
+              "categoryCombo": {
+                "name": "default",
+                "id": "bjDvmb4bfuf",
+                "categoryOptionCombos": [
+                  {
+                    "code": "default",
+                    "name": "default",
+                    "id": "HllvX50cXC0"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 5,
+          "id": "mRAsneE7NWR"
+        }
+      ],
+      "id": "cvbuXhPaoXv"
+    },
+    {
+      "name": "POC - Ultrasound Logbook",
+      "lastUpdated": "2026-03-23T09:52:49.867",
+      "shortName": "POC - Ultrasound Logbook",
+      "periodType": "Monthly",
+      "dataSetElements": [
+        {
+          "dataElement": {
+            "name": "POC - USLB - 2. Ultrasound referrals made due to an ultrasound scan finding",
+            "shortName": "Ultrasound referrals due to ultrasound finding",
+            "formName": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "AAEyjGeJDBp",
+            "categoryCombo": {
+              "name": "default",
+              "id": "bjDvmb4bfuf",
+              "categoryOptionCombos": [
+                {
+                  "code": "default",
+                  "name": "default",
+                  "id": "HllvX50cXC0"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 3. Cesareans due to an ultrasound finding",
+            "shortName": "Cesareans due to an ultrasound finding",
+            "formName": "How many cesareans were performed due to an ultrasound scan finding",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER_ZERO_OR_POSITIVE",
+            "id": "NmLvCcKZ1Wf",
+            "categoryCombo": {
+              "name": "Planned and emergent ceserean",
+              "id": "Ajr7MXkK8jU",
+              "categoryOptionCombos": [
+                {
+                  "name": "Emergent ceserean",
+                  "id": "WBxddYFs80K"
+                },
+                {
+                  "name": "Planned cesarean",
+                  "id": "SPaliYy8IRn"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Planned cesarean",
+            "shortName": "Detected complications - Planned cesarean",
+            "formName": "Planned cesarean\u00a0",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "kh18gdWtwXT",
+            "categoryCombo": {
+              "name": "POCUS Scan Location/Complication found",
+              "id": "Qrd4ZkoSi24",
+              "categoryOptionCombos": [
+                {
+                  "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                  "id": "Rm63c5dkbwP"
+                },
+                {
+                  "name": "Antenatal clinic, Fetal Malpresentation ",
+                  "id": "L16U3vySBd4"
+                },
+                {
+                  "name": "Antenatal clinic, Low-lying placenta",
+                  "id": "aKVRsoN9sgy"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal fetal heart rate",
+                  "id": "gmM594JH6OP"
+                },
+                {
+                  "name": "Maternity ward, Placental previa",
+                  "id": "zf4at3YvZBm"
+                },
+                {
+                  "name": "Antenatal clinic, Multiple gestations",
+                  "id": "aa75VDYkUu3"
+                },
+                {
+                  "name": "Maternity ward, Multiple gestations",
+                  "id": "h1DWzdUGUF3"
+                },
+                {
+                  "name": "Antenatal clinic, Placental previa",
+                  "id": "eN5eOIqArzf"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                  "id": "uf67GPnlUF4"
+                },
+                {
+                  "name": "Maternity ward, Abnormal fetal heart rate",
+                  "id": "LJ16D9mvQkd"
+                },
+                {
+                  "name": "Maternity ward, Low-lying placenta",
+                  "id": "VKdYSszg8On"
+                },
+                {
+                  "name": "Maternity ward, Fetal Malpresentation ",
+                  "id": "o28MeI9Xfs2"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Other",
+            "shortName": "Detected complications - Other",
+            "formName": "Other",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "KVAHfYPLeLR",
+            "categoryCombo": {
+              "name": "POCUS Scan Location/Complication found",
+              "id": "Qrd4ZkoSi24",
+              "categoryOptionCombos": [
+                {
+                  "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                  "id": "Rm63c5dkbwP"
+                },
+                {
+                  "name": "Antenatal clinic, Fetal Malpresentation ",
+                  "id": "L16U3vySBd4"
+                },
+                {
+                  "name": "Antenatal clinic, Low-lying placenta",
+                  "id": "aKVRsoN9sgy"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal fetal heart rate",
+                  "id": "gmM594JH6OP"
+                },
+                {
+                  "name": "Maternity ward, Placental previa",
+                  "id": "zf4at3YvZBm"
+                },
+                {
+                  "name": "Antenatal clinic, Multiple gestations",
+                  "id": "aa75VDYkUu3"
+                },
+                {
+                  "name": "Maternity ward, Multiple gestations",
+                  "id": "h1DWzdUGUF3"
+                },
+                {
+                  "name": "Antenatal clinic, Placental previa",
+                  "id": "eN5eOIqArzf"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                  "id": "uf67GPnlUF4"
+                },
+                {
+                  "name": "Maternity ward, Abnormal fetal heart rate",
+                  "id": "LJ16D9mvQkd"
+                },
+                {
+                  "name": "Maternity ward, Low-lying placenta",
+                  "id": "VKdYSszg8On"
+                },
+                {
+                  "name": "Maternity ward, Fetal Malpresentation ",
+                  "id": "o28MeI9Xfs2"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - Antenatal ultrasound referral outcome",
+            "shortName": "Antenatal ultrasound referral outcome",
+            "formName": "How many referrals were to",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER_ZERO_OR_POSITIVE",
+            "id": "WzBKqxvdDQi",
+            "categoryCombo": {
+              "name": "Referral to hospital, specialist, additional imaging",
+              "id": "xSAOKwRoC53",
+              "categoryOptionCombos": [
+                {
+                  "name": "Referral to specialist physician at clinic",
+                  "id": "bOekiGc1dz4"
+                },
+                {
+                  "name": "Referral for additional imaging",
+                  "id": "dip2jKu6NUD"
+                },
+                {
+                  "name": "Referral to hospital",
+                  "id": "JcSsbmReHze"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 1. Total ultrasound scans",
+            "shortName": "POC - USLB - 1. Total ultrasound scans",
+            "formName": "How many total ultrasound scans were performed over the entire period?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "OtspK3Hb14g",
+            "categoryCombo": {
+              "name": "POCUS Location",
+              "id": "kKBIgmw8ekr",
+              "categoryOptionCombos": [
+                {
+                  "name": "Antenatal clinic",
+                  "id": "kyvWNhEHANJ"
+                },
+                {
+                  "name": "Maternity ward",
+                  "id": "C0iSAJSA3VG"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Referral to hospital",
+            "shortName": "Detected complications - Referral to hospital",
+            "formName": "Referral to hospital\u00a0\u00a0",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "hXRzid66BUw",
+            "categoryCombo": {
+              "name": "POCUS Scan Location/Complication found",
+              "id": "Qrd4ZkoSi24",
+              "categoryOptionCombos": [
+                {
+                  "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                  "id": "Rm63c5dkbwP"
+                },
+                {
+                  "name": "Antenatal clinic, Fetal Malpresentation ",
+                  "id": "L16U3vySBd4"
+                },
+                {
+                  "name": "Antenatal clinic, Low-lying placenta",
+                  "id": "aKVRsoN9sgy"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal fetal heart rate",
+                  "id": "gmM594JH6OP"
+                },
+                {
+                  "name": "Maternity ward, Placental previa",
+                  "id": "zf4at3YvZBm"
+                },
+                {
+                  "name": "Antenatal clinic, Multiple gestations",
+                  "id": "aa75VDYkUu3"
+                },
+                {
+                  "name": "Maternity ward, Multiple gestations",
+                  "id": "h1DWzdUGUF3"
+                },
+                {
+                  "name": "Antenatal clinic, Placental previa",
+                  "id": "eN5eOIqArzf"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                  "id": "uf67GPnlUF4"
+                },
+                {
+                  "name": "Maternity ward, Abnormal fetal heart rate",
+                  "id": "LJ16D9mvQkd"
+                },
+                {
+                  "name": "Maternity ward, Low-lying placenta",
+                  "id": "VKdYSszg8On"
+                },
+                {
+                  "name": "Maternity ward, Fetal Malpresentation ",
+                  "id": "o28MeI9Xfs2"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 4. Emergent cesareans",
+            "shortName": "POC - USLB - 4. Emergent cesareans",
+            "formName": "How many emergent cesareans were performed due to an ultrasound scan finding?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "BVvXkuqTi1q",
+            "categoryCombo": {
+              "name": "default",
+              "id": "bjDvmb4bfuf",
+              "categoryOptionCombos": [
+                {
+                  "code": "default",
+                  "name": "default",
+                  "id": "HllvX50cXC0"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Referral to specialist physician at clinic",
+            "shortName": "Detected complications - specialist physician",
+            "formName": "Referral to specialist physician at clinic\u00a0",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "kI4LTYZQWhc",
+            "categoryCombo": {
+              "name": "POCUS Scan Location/Complication found",
+              "id": "Qrd4ZkoSi24",
+              "categoryOptionCombos": [
+                {
+                  "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                  "id": "Rm63c5dkbwP"
+                },
+                {
+                  "name": "Antenatal clinic, Fetal Malpresentation ",
+                  "id": "L16U3vySBd4"
+                },
+                {
+                  "name": "Antenatal clinic, Low-lying placenta",
+                  "id": "aKVRsoN9sgy"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal fetal heart rate",
+                  "id": "gmM594JH6OP"
+                },
+                {
+                  "name": "Maternity ward, Placental previa",
+                  "id": "zf4at3YvZBm"
+                },
+                {
+                  "name": "Antenatal clinic, Multiple gestations",
+                  "id": "aa75VDYkUu3"
+                },
+                {
+                  "name": "Maternity ward, Multiple gestations",
+                  "id": "h1DWzdUGUF3"
+                },
+                {
+                  "name": "Antenatal clinic, Placental previa",
+                  "id": "eN5eOIqArzf"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                  "id": "uf67GPnlUF4"
+                },
+                {
+                  "name": "Maternity ward, Abnormal fetal heart rate",
+                  "id": "LJ16D9mvQkd"
+                },
+                {
+                  "name": "Maternity ward, Low-lying placenta",
+                  "id": "VKdYSszg8On"
+                },
+                {
+                  "name": "Maternity ward, Fetal Malpresentation ",
+                  "id": "o28MeI9Xfs2"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Referral for additional imaging",
+            "shortName": "Detected complications - additional imaging",
+            "formName": "Referral for additional imaging\u00a0",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "bw7Bywc9LFT",
+            "categoryCombo": {
+              "name": "POCUS Scan Location/Complication found",
+              "id": "Qrd4ZkoSi24",
+              "categoryOptionCombos": [
+                {
+                  "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                  "id": "Rm63c5dkbwP"
+                },
+                {
+                  "name": "Antenatal clinic, Fetal Malpresentation ",
+                  "id": "L16U3vySBd4"
+                },
+                {
+                  "name": "Antenatal clinic, Low-lying placenta",
+                  "id": "aKVRsoN9sgy"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal fetal heart rate",
+                  "id": "gmM594JH6OP"
+                },
+                {
+                  "name": "Maternity ward, Placental previa",
+                  "id": "zf4at3YvZBm"
+                },
+                {
+                  "name": "Antenatal clinic, Multiple gestations",
+                  "id": "aa75VDYkUu3"
+                },
+                {
+                  "name": "Maternity ward, Multiple gestations",
+                  "id": "h1DWzdUGUF3"
+                },
+                {
+                  "name": "Antenatal clinic, Placental previa",
+                  "id": "eN5eOIqArzf"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                  "id": "uf67GPnlUF4"
+                },
+                {
+                  "name": "Maternity ward, Abnormal fetal heart rate",
+                  "id": "LJ16D9mvQkd"
+                },
+                {
+                  "name": "Maternity ward, Low-lying placenta",
+                  "id": "VKdYSszg8On"
+                },
+                {
+                  "name": "Maternity ward, Fetal Malpresentation ",
+                  "id": "o28MeI9Xfs2"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 3. Planned cesareans",
+            "shortName": "POC - USLB - 3. Planned cesareans",
+            "formName": "How many planned (scheduled) cesareans were performed due to an ultrasound scan finding?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "KgIqvvzBYoc",
+            "categoryCombo": {
+              "name": "default",
+              "id": "bjDvmb4bfuf",
+              "categoryOptionCombos": [
+                {
+                  "code": "default",
+                  "name": "default",
+                  "id": "HllvX50cXC0"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 4a. Emergent cesareans (fetal distress)",
+            "shortName": "POC-USLB-4a. Emergent cesareans (fetal distress)",
+            "formName": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "ISQzc0fXLlQ",
+            "categoryCombo": {
+              "name": "default",
+              "id": "bjDvmb4bfuf",
+              "categoryOptionCombos": [
+                {
+                  "code": "default",
+                  "name": "default",
+                  "id": "HllvX50cXC0"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dataElement": {
+            "name": "POC - USLB - 5. Detected complications - Emergent cesarean",
+            "shortName": "Detected complications - Emergent cesarean",
+            "formName": "Emergent cesarean\u00a0",
+            "aggregationType": "SUM",
+            "valueType": "INTEGER",
+            "id": "noe76vlG8kd",
+            "categoryCombo": {
+              "name": "POCUS Scan Location/Complication found",
+              "id": "Qrd4ZkoSi24",
+              "categoryOptionCombos": [
+                {
+                  "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                  "id": "Rm63c5dkbwP"
+                },
+                {
+                  "name": "Antenatal clinic, Fetal Malpresentation ",
+                  "id": "L16U3vySBd4"
+                },
+                {
+                  "name": "Antenatal clinic, Low-lying placenta",
+                  "id": "aKVRsoN9sgy"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal fetal heart rate",
+                  "id": "gmM594JH6OP"
+                },
+                {
+                  "name": "Maternity ward, Placental previa",
+                  "id": "zf4at3YvZBm"
+                },
+                {
+                  "name": "Antenatal clinic, Multiple gestations",
+                  "id": "aa75VDYkUu3"
+                },
+                {
+                  "name": "Maternity ward, Multiple gestations",
+                  "id": "h1DWzdUGUF3"
+                },
+                {
+                  "name": "Antenatal clinic, Placental previa",
+                  "id": "eN5eOIqArzf"
+                },
+                {
+                  "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                  "id": "uf67GPnlUF4"
+                },
+                {
+                  "name": "Maternity ward, Abnormal fetal heart rate",
+                  "id": "LJ16D9mvQkd"
+                },
+                {
+                  "name": "Maternity ward, Low-lying placenta",
+                  "id": "VKdYSszg8On"
+                },
+                {
+                  "name": "Maternity ward, Fetal Malpresentation ",
+                  "id": "o28MeI9Xfs2"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "sections": [
+        {
+          "name": "Ultrasound scans performed",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 1. Total ultrasound scans",
+              "shortName": "POC - USLB - 1. Total ultrasound scans",
+              "formName": "How many total ultrasound scans were performed over the entire period?",
+              "valueType": "INTEGER",
+              "id": "OtspK3Hb14g",
+              "categoryCombo": {
+                "name": "POCUS Location",
+                "id": "kKBIgmw8ekr",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Antenatal clinic",
+                    "id": "kyvWNhEHANJ"
+                  },
+                  {
+                    "name": "Maternity ward",
+                    "id": "C0iSAJSA3VG"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 2. Ultrasound referrals made due to an ultrasound scan finding",
+              "shortName": "Ultrasound referrals due to ultrasound finding",
+              "formName": "For those scans performed in antenatal clinic, how many referrals (any) were made due to an ultrasound scan finding?",
+              "valueType": "INTEGER",
+              "id": "AAEyjGeJDBp",
+              "categoryCombo": {
+                "name": "default",
+                "id": "bjDvmb4bfuf",
+                "categoryOptionCombos": [
+                  {
+                    "code": "default",
+                    "name": "default",
+                    "id": "HllvX50cXC0"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 1,
+          "id": "aUSdELv001A"
+        },
+        {
+          "name": "Ultrasound referrals and subsequent actions",
+          "dataElements": [
+            {
+              "name": "POC - USLB - Antenatal ultrasound referral outcome",
+              "shortName": "Antenatal ultrasound referral outcome",
+              "formName": "How many referrals were to",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "id": "WzBKqxvdDQi",
+              "categoryCombo": {
+                "name": "Referral to hospital, specialist, additional imaging",
+                "id": "xSAOKwRoC53",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Referral to specialist physician at clinic",
+                    "id": "bOekiGc1dz4"
+                  },
+                  {
+                    "name": "Referral for additional imaging",
+                    "id": "dip2jKu6NUD"
+                  },
+                  {
+                    "name": "Referral to hospital",
+                    "id": "JcSsbmReHze"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 2,
+          "id": "DeZ7CbMsugU"
+        },
+        {
+          "name": "Cesareans due to an ultrasound finding",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 3. Cesareans due to an ultrasound finding",
+              "shortName": "Cesareans due to an ultrasound finding",
+              "formName": "How many cesareans were performed due to an ultrasound scan finding",
+              "valueType": "INTEGER_ZERO_OR_POSITIVE",
+              "id": "NmLvCcKZ1Wf",
+              "categoryCombo": {
+                "name": "Planned and emergent ceserean",
+                "id": "Ajr7MXkK8jU",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Emergent ceserean",
+                    "id": "WBxddYFs80K"
+                  },
+                  {
+                    "name": "Planned cesarean",
+                    "id": "SPaliYy8IRn"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 4a. Emergent cesareans (fetal distress)",
+              "shortName": "POC-USLB-4a. Emergent cesareans (fetal distress)",
+              "formName": "How many of these emergent cesareans were performed for an ultrasound finding of fetal distress (or abnormal fetal heart rate)?",
+              "valueType": "INTEGER",
+              "id": "ISQzc0fXLlQ",
+              "categoryCombo": {
+                "name": "default",
+                "id": "bjDvmb4bfuf",
+                "categoryOptionCombos": [
+                  {
+                    "code": "default",
+                    "name": "default",
+                    "id": "HllvX50cXC0"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 3,
+          "id": "fpBfoBGTsob"
+        },
+        {
+          "name": "Complications detected and actions taken",
+          "dataElements": [
+            {
+              "name": "POC - USLB - 5. Detected complications - Referral to specialist physician at clinic",
+              "shortName": "Detected complications - specialist physician",
+              "formName": "Referral to specialist physician at clinic\u00a0",
+              "valueType": "INTEGER",
+              "id": "kI4LTYZQWhc",
+              "categoryCombo": {
+                "name": "POCUS Scan Location/Complication found",
+                "id": "Qrd4ZkoSi24",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                    "id": "Rm63c5dkbwP"
+                  },
+                  {
+                    "name": "Antenatal clinic, Fetal Malpresentation ",
+                    "id": "L16U3vySBd4"
+                  },
+                  {
+                    "name": "Antenatal clinic, Low-lying placenta",
+                    "id": "aKVRsoN9sgy"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal fetal heart rate",
+                    "id": "gmM594JH6OP"
+                  },
+                  {
+                    "name": "Maternity ward, Placental previa",
+                    "id": "zf4at3YvZBm"
+                  },
+                  {
+                    "name": "Antenatal clinic, Multiple gestations",
+                    "id": "aa75VDYkUu3"
+                  },
+                  {
+                    "name": "Maternity ward, Multiple gestations",
+                    "id": "h1DWzdUGUF3"
+                  },
+                  {
+                    "name": "Antenatal clinic, Placental previa",
+                    "id": "eN5eOIqArzf"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                    "id": "uf67GPnlUF4"
+                  },
+                  {
+                    "name": "Maternity ward, Abnormal fetal heart rate",
+                    "id": "LJ16D9mvQkd"
+                  },
+                  {
+                    "name": "Maternity ward, Low-lying placenta",
+                    "id": "VKdYSszg8On"
+                  },
+                  {
+                    "name": "Maternity ward, Fetal Malpresentation ",
+                    "id": "o28MeI9Xfs2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Referral to hospital",
+              "shortName": "Detected complications - Referral to hospital",
+              "formName": "Referral to hospital\u00a0\u00a0",
+              "valueType": "INTEGER",
+              "id": "hXRzid66BUw",
+              "categoryCombo": {
+                "name": "POCUS Scan Location/Complication found",
+                "id": "Qrd4ZkoSi24",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                    "id": "Rm63c5dkbwP"
+                  },
+                  {
+                    "name": "Antenatal clinic, Fetal Malpresentation ",
+                    "id": "L16U3vySBd4"
+                  },
+                  {
+                    "name": "Antenatal clinic, Low-lying placenta",
+                    "id": "aKVRsoN9sgy"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal fetal heart rate",
+                    "id": "gmM594JH6OP"
+                  },
+                  {
+                    "name": "Maternity ward, Placental previa",
+                    "id": "zf4at3YvZBm"
+                  },
+                  {
+                    "name": "Antenatal clinic, Multiple gestations",
+                    "id": "aa75VDYkUu3"
+                  },
+                  {
+                    "name": "Maternity ward, Multiple gestations",
+                    "id": "h1DWzdUGUF3"
+                  },
+                  {
+                    "name": "Antenatal clinic, Placental previa",
+                    "id": "eN5eOIqArzf"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                    "id": "uf67GPnlUF4"
+                  },
+                  {
+                    "name": "Maternity ward, Abnormal fetal heart rate",
+                    "id": "LJ16D9mvQkd"
+                  },
+                  {
+                    "name": "Maternity ward, Low-lying placenta",
+                    "id": "VKdYSszg8On"
+                  },
+                  {
+                    "name": "Maternity ward, Fetal Malpresentation ",
+                    "id": "o28MeI9Xfs2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Referral for additional imaging",
+              "shortName": "Detected complications - additional imaging",
+              "formName": "Referral for additional imaging\u00a0",
+              "valueType": "INTEGER",
+              "id": "bw7Bywc9LFT",
+              "categoryCombo": {
+                "name": "POCUS Scan Location/Complication found",
+                "id": "Qrd4ZkoSi24",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                    "id": "Rm63c5dkbwP"
+                  },
+                  {
+                    "name": "Antenatal clinic, Fetal Malpresentation ",
+                    "id": "L16U3vySBd4"
+                  },
+                  {
+                    "name": "Antenatal clinic, Low-lying placenta",
+                    "id": "aKVRsoN9sgy"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal fetal heart rate",
+                    "id": "gmM594JH6OP"
+                  },
+                  {
+                    "name": "Maternity ward, Placental previa",
+                    "id": "zf4at3YvZBm"
+                  },
+                  {
+                    "name": "Antenatal clinic, Multiple gestations",
+                    "id": "aa75VDYkUu3"
+                  },
+                  {
+                    "name": "Maternity ward, Multiple gestations",
+                    "id": "h1DWzdUGUF3"
+                  },
+                  {
+                    "name": "Antenatal clinic, Placental previa",
+                    "id": "eN5eOIqArzf"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                    "id": "uf67GPnlUF4"
+                  },
+                  {
+                    "name": "Maternity ward, Abnormal fetal heart rate",
+                    "id": "LJ16D9mvQkd"
+                  },
+                  {
+                    "name": "Maternity ward, Low-lying placenta",
+                    "id": "VKdYSszg8On"
+                  },
+                  {
+                    "name": "Maternity ward, Fetal Malpresentation ",
+                    "id": "o28MeI9Xfs2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Planned cesarean",
+              "shortName": "Detected complications - Planned cesarean",
+              "formName": "Planned cesarean\u00a0",
+              "valueType": "INTEGER",
+              "id": "kh18gdWtwXT",
+              "categoryCombo": {
+                "name": "POCUS Scan Location/Complication found",
+                "id": "Qrd4ZkoSi24",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                    "id": "Rm63c5dkbwP"
+                  },
+                  {
+                    "name": "Antenatal clinic, Fetal Malpresentation ",
+                    "id": "L16U3vySBd4"
+                  },
+                  {
+                    "name": "Antenatal clinic, Low-lying placenta",
+                    "id": "aKVRsoN9sgy"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal fetal heart rate",
+                    "id": "gmM594JH6OP"
+                  },
+                  {
+                    "name": "Maternity ward, Placental previa",
+                    "id": "zf4at3YvZBm"
+                  },
+                  {
+                    "name": "Antenatal clinic, Multiple gestations",
+                    "id": "aa75VDYkUu3"
+                  },
+                  {
+                    "name": "Maternity ward, Multiple gestations",
+                    "id": "h1DWzdUGUF3"
+                  },
+                  {
+                    "name": "Antenatal clinic, Placental previa",
+                    "id": "eN5eOIqArzf"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                    "id": "uf67GPnlUF4"
+                  },
+                  {
+                    "name": "Maternity ward, Abnormal fetal heart rate",
+                    "id": "LJ16D9mvQkd"
+                  },
+                  {
+                    "name": "Maternity ward, Low-lying placenta",
+                    "id": "VKdYSszg8On"
+                  },
+                  {
+                    "name": "Maternity ward, Fetal Malpresentation ",
+                    "id": "o28MeI9Xfs2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Emergent cesarean",
+              "shortName": "Detected complications - Emergent cesarean",
+              "formName": "Emergent cesarean\u00a0",
+              "valueType": "INTEGER",
+              "id": "noe76vlG8kd",
+              "categoryCombo": {
+                "name": "POCUS Scan Location/Complication found",
+                "id": "Qrd4ZkoSi24",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                    "id": "Rm63c5dkbwP"
+                  },
+                  {
+                    "name": "Antenatal clinic, Fetal Malpresentation ",
+                    "id": "L16U3vySBd4"
+                  },
+                  {
+                    "name": "Antenatal clinic, Low-lying placenta",
+                    "id": "aKVRsoN9sgy"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal fetal heart rate",
+                    "id": "gmM594JH6OP"
+                  },
+                  {
+                    "name": "Maternity ward, Placental previa",
+                    "id": "zf4at3YvZBm"
+                  },
+                  {
+                    "name": "Antenatal clinic, Multiple gestations",
+                    "id": "aa75VDYkUu3"
+                  },
+                  {
+                    "name": "Maternity ward, Multiple gestations",
+                    "id": "h1DWzdUGUF3"
+                  },
+                  {
+                    "name": "Antenatal clinic, Placental previa",
+                    "id": "eN5eOIqArzf"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                    "id": "uf67GPnlUF4"
+                  },
+                  {
+                    "name": "Maternity ward, Abnormal fetal heart rate",
+                    "id": "LJ16D9mvQkd"
+                  },
+                  {
+                    "name": "Maternity ward, Low-lying placenta",
+                    "id": "VKdYSszg8On"
+                  },
+                  {
+                    "name": "Maternity ward, Fetal Malpresentation ",
+                    "id": "o28MeI9Xfs2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "POC - USLB - 5. Detected complications - Other",
+              "shortName": "Detected complications - Other",
+              "formName": "Other",
+              "valueType": "INTEGER",
+              "id": "KVAHfYPLeLR",
+              "categoryCombo": {
+                "name": "POCUS Scan Location/Complication found",
+                "id": "Qrd4ZkoSi24",
+                "categoryOptionCombos": [
+                  {
+                    "name": "Maternity ward, Abnormal amniotic fluid volume ",
+                    "id": "Rm63c5dkbwP"
+                  },
+                  {
+                    "name": "Antenatal clinic, Fetal Malpresentation ",
+                    "id": "L16U3vySBd4"
+                  },
+                  {
+                    "name": "Antenatal clinic, Low-lying placenta",
+                    "id": "aKVRsoN9sgy"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal fetal heart rate",
+                    "id": "gmM594JH6OP"
+                  },
+                  {
+                    "name": "Maternity ward, Placental previa",
+                    "id": "zf4at3YvZBm"
+                  },
+                  {
+                    "name": "Antenatal clinic, Multiple gestations",
+                    "id": "aa75VDYkUu3"
+                  },
+                  {
+                    "name": "Maternity ward, Multiple gestations",
+                    "id": "h1DWzdUGUF3"
+                  },
+                  {
+                    "name": "Antenatal clinic, Placental previa",
+                    "id": "eN5eOIqArzf"
+                  },
+                  {
+                    "name": "Antenatal clinic, Abnormal amniotic fluid volume ",
+                    "id": "uf67GPnlUF4"
+                  },
+                  {
+                    "name": "Maternity ward, Abnormal fetal heart rate",
+                    "id": "LJ16D9mvQkd"
+                  },
+                  {
+                    "name": "Maternity ward, Low-lying placenta",
+                    "id": "VKdYSszg8On"
+                  },
+                  {
+                    "name": "Maternity ward, Fetal Malpresentation ",
+                    "id": "o28MeI9Xfs2"
+                  }
+                ]
+              }
+            }
+          ],
+          "sortOrder": 4,
+          "id": "xSgvbv0QgRl"
+        }
+      ],
+      "id": "kiRLtIkWxiT"
+    }
+  ],
+  "dataEntryForms": [
+    {
+      "id": "imVxeoNYbsK",
+      "error": "HTTP Error 404: "
+    },
+    {
+      "id": "X8MJWt6fcjM",
+      "error": "HTTP Error 404: "
+    }
+  ]
+}

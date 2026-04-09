@@ -1,0 +1,20 @@
+{
+  "dataSet": {
+    "id": "kiRLtIkWxiT",
+    "name": "POCUS - Ultrasound Logbook",
+    "dataEntryForm": {
+      "id": "X8MJWt6fcjM",
+      "name": "POCUS - Form - POCUS - Ultrasound Logbook",
+      "lastUpdated": "2026-03-11T16:17:37.718"
+    }
+  },
+  "benchmark": {
+    "structure": "three-section layout with transposed matrix",
+    "section2": true,
+    "matrix": true,
+    "stickyLeftColumn": true,
+    "entryFieldCount": 81,
+    "realtimeFieldValidation": true,
+    "validationRuleType": "custom form integer validation"
+  }
+}

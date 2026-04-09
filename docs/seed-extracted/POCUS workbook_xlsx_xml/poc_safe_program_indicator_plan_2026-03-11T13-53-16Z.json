@@ -1,0 +1,170 @@
+{
+  "apply": true,
+  "plan": [
+    {
+      "action": "created",
+      "name": "POC - Course Assessment - Response volume",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "rN6doLGgFRR",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Course Assessment - Mean score",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "Y9XTPb8pKkB",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Course Assessment - Mean score percentage",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "dfR1GNRUG9p",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Tracker - Pre-test submissions",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "RylWgYo6hMd",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Tracker - Post-test submissions",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "eFaQSjgPAqG",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Tracker - OSCE evaluation count",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "MvqD37wwf64",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Tracker - OSCE mean score",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "hzjIJjzih0w",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Tracker - OSCE score percentage",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "vMPEk6zlD1Z",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - IPDCF - Reviewed records",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "wjdV3oZS5Nn",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - IPDCF - Mean scans per reviewed record",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "e0O2uoNxSUt",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - IPDCF - Records with ultrasound use",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "v40WzxId3Qy",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Qualitative Midwife Survey - Response volume",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "fqbrJtHku63",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Qualitative Patient Survey - Response volume",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "mX0fEMgsT7h",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Quantitative Midwife Survey - Response volume",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "a8MC3iX2bH6",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    },
+    {
+      "action": "created",
+      "name": "POC - Quantitative Patient Survey - Response volume",
+      "status": 201,
+      "response": {
+        "responseType": "ObjectReport",
+        "uid": "L1xpAEZOQx5",
+        "klass": "org.hisp.dhis.program.ProgramIndicator",
+        "errorReports": []
+      }
+    }
+  ]
+}

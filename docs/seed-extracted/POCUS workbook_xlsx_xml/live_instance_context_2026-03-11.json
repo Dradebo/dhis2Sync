@@ -1,0 +1,353 @@
+{
+  "capturedAt": "2026-03-11",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "summary": {
+    "programCount": 7,
+    "datasetCount": 2,
+    "indicatorCount": 1,
+    "dashboardCount": 0,
+    "visualizationCount": 0,
+    "eventChartCount": 0,
+    "eventReportCount": 0,
+    "legendSetCount": 0,
+    "programRuleVariableCount": 0,
+    "programRuleCount": 0,
+    "distinctDataElementCount": 232,
+    "optionSetDependencyCount": 25,
+    "categoryComboDependencyCount": 0
+  },
+  "programs": [
+    {
+      "id": "vIlDkm2XZ47",
+      "name": "POCUS - Course Assessment",
+      "programType": "WITHOUT_REGISTRATION",
+      "trackedEntityType": null,
+      "orgUnitCount": 46,
+      "stageCount": 1,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "IbTUtwOtAv9",
+          "name": "POCUS - Course Assessment",
+          "sectionCount": 0,
+          "dataElementCount": 12,
+          "hasDataEntryForm": true
+        }
+      ]
+    },
+    {
+      "id": "sRT2req8SUi",
+      "name": "POCUS - Individual Patient Data Collection Form",
+      "programType": "WITHOUT_REGISTRATION",
+      "trackedEntityType": null,
+      "orgUnitCount": 46,
+      "stageCount": 1,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "tT75nSXNpoz",
+          "name": "POCUS - Individual Patient Data Collection Form",
+          "sectionCount": 0,
+          "dataElementCount": 62,
+          "hasDataEntryForm": true
+        }
+      ]
+    },
+    {
+      "id": "ZAoGcrlSMJ8",
+      "name": "POCUS - Qualitative Midwife Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "trackedEntityType": null,
+      "orgUnitCount": 46,
+      "stageCount": 1,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "W59n2jjtC96",
+          "name": "POCUS - Qualitative Midwife Survey",
+          "sectionCount": 0,
+          "dataElementCount": 2,
+          "hasDataEntryForm": true
+        }
+      ]
+    },
+    {
+      "id": "UbTzr1GOEvp",
+      "name": "POCUS - Qualitative Patient Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "trackedEntityType": null,
+      "orgUnitCount": 46,
+      "stageCount": 1,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "rEEiNX9vsPu",
+          "name": "POCUS - Qualitative Patient Survey",
+          "sectionCount": 0,
+          "dataElementCount": 6,
+          "hasDataEntryForm": true
+        }
+      ]
+    },
+    {
+      "id": "qd0vN0vV8G1",
+      "name": "POCUS - Quantitative Midwife Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "trackedEntityType": null,
+      "orgUnitCount": 46,
+      "stageCount": 1,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "x1b6OtRwhHp",
+          "name": "POCUS - Quantitative Midwife Survey",
+          "sectionCount": 0,
+          "dataElementCount": 44,
+          "hasDataEntryForm": true
+        }
+      ]
+    },
+    {
+      "id": "fkKwvjpL9lL",
+      "name": "POCUS - Quantitative Patient Survey",
+      "programType": "WITHOUT_REGISTRATION",
+      "trackedEntityType": null,
+      "orgUnitCount": 46,
+      "stageCount": 1,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "u8uTN2UL2cC",
+          "name": "POCUS - Quantitative Patient Survey",
+          "sectionCount": 0,
+          "dataElementCount": 52,
+          "hasDataEntryForm": true
+        }
+      ]
+    },
+    {
+      "id": "l2ID8Y8XC3M",
+      "name": "POCUS Trainee Progress Tracker",
+      "programType": "WITH_REGISTRATION",
+      "trackedEntityType": "POCUS Trainee",
+      "orgUnitCount": 46,
+      "stageCount": 2,
+      "programRuleCount": 0,
+      "programRuleVariableCount": 0,
+      "stages": [
+        {
+          "id": "ZqHWdbIE9f5",
+          "name": "POCUS - OSCE Evaluation",
+          "sectionCount": 0,
+          "dataElementCount": 13,
+          "hasDataEntryForm": true
+        },
+        {
+          "id": "PKSwRZ8G4B6",
+          "name": "POCUS - Test",
+          "sectionCount": 0,
+          "dataElementCount": 21,
+          "hasDataEntryForm": true
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "cvbuXhPaoXv",
+      "name": "POCUS - Maternity Ward Logbook",
+      "periodType": "Monthly",
+      "formType": "CUSTOM",
+      "orgUnitCount": 46,
+      "sectionCount": 3,
+      "dataElementCount": 6,
+      "hasDataEntryForm": true,
+      "categoryCombos": []
+    },
+    {
+      "id": "kiRLtIkWxiT",
+      "name": "POCUS - Ultrasound Logbook",
+      "periodType": "Monthly",
+      "formType": "CUSTOM",
+      "orgUnitCount": 46,
+      "sectionCount": 4,
+      "dataElementCount": 14,
+      "hasDataEntryForm": true,
+      "categoryCombos": []
+    }
+  ],
+  "indicators": [
+    {
+      "id": "spXdNlPsgyY",
+      "name": "Pr_228 Percent of patients who needed an ultrasound during rounds that received it at the bedside with POCUS",
+      "code": null,
+      "indicatorType": "Percentage"
+    }
+  ],
+  "dashboards": [],
+  "analyticsDependencies": {
+    "visualizations": [],
+    "eventCharts": [],
+    "eventReports": [],
+    "legendSets": []
+  },
+  "optionSets": [
+    {
+      "id": "yIcOV7PwvMA",
+      "name": "Course sentiment",
+      "code": null,
+      "optionCount": 5
+    },
+    {
+      "id": "XbS2oYZGhPP",
+      "name": "POCUS - ANC visits",
+      "code": "POCUS_ANC_VISITS",
+      "optionCount": 5
+    },
+    {
+      "id": "IElyuO4E5E0",
+      "name": "POCUS - Anxiety scale",
+      "code": "POCUS_ANXIETY_SCALE",
+      "optionCount": 4
+    },
+    {
+      "id": "CXDbFwHvRIr",
+      "name": "POCUS - Complication management",
+      "code": null,
+      "optionCount": 3
+    },
+    {
+      "id": "ehiMiMUcKOc",
+      "name": "POCUS - Confidence 4-point",
+      "code": "POCUS_CONFIDENCE_4_POINT",
+      "optionCount": 4
+    },
+    {
+      "id": "QsgMFwnaNbV",
+      "name": "POCUS - Confidence pregnancy healthy",
+      "code": "POCUS_CONFIDENCE_PREGNANCY_HEALTHY",
+      "optionCount": 4
+    },
+    {
+      "id": "zVXW2lKPqaj",
+      "name": "POCUS - Current use frequency",
+      "code": "POCUS_CURRENT_USE_FREQUENCY",
+      "optionCount": 5
+    },
+    {
+      "id": "NwMSnbEL29u",
+      "name": "POCUS - Education level",
+      "code": "POCUS_EDUCATION_LEVEL",
+      "optionCount": 5
+    },
+    {
+      "id": "vHNpBx6x7xp",
+      "name": "POCUS - Findings frequency",
+      "code": "POCUS_FINDINGS_FREQUENCY",
+      "optionCount": 5
+    },
+    {
+      "id": "eST2zNJqkqo",
+      "name": "POCUS - Gestation category",
+      "code": "POCUS_GESTATION_CATEGORY",
+      "optionCount": 5
+    },
+    {
+      "id": "sopHrDOkicy",
+      "name": "POCUS - Management change frequency",
+      "code": "POCUS_MANAGEMENT_CHANGE_FREQUENCY",
+      "optionCount": 5
+    },
+    {
+      "id": "LH0kovusyYp",
+      "name": "POCUS - Midwife confidence 5-point",
+      "code": "POCUS_MIDWIFE_CONFIDENCE_5_POINT",
+      "optionCount": 5
+    },
+    {
+      "id": "LZctrZwgErf",
+      "name": "POCUS - Overall opinion (5-point)",
+      "code": "POCUS_OVERALL_OPINION_5_POINT",
+      "optionCount": 5
+    },
+    {
+      "id": "qTPidZzy8kz",
+      "name": "POCUS - Pre/Post Test",
+      "code": null,
+      "optionCount": 2
+    },
+    {
+      "id": "zGNXD6k3uKC",
+      "name": "POCUS - Prior scans performed",
+      "code": "POCUS_PRIOR_SCANS_PERFORMED",
+      "optionCount": 4
+    },
+    {
+      "id": "ys0gXXbc9e6",
+      "name": "POCUS - Recommend POCUS (3-point)",
+      "code": "POCUS_RECOMMEND_POCUS_3_POINT",
+      "optionCount": 3
+    },
+    {
+      "id": "D1bNYdhWIlt",
+      "name": "POCUS - Recommend likelihood 5-point",
+      "code": "POCUS_RECOMMEND_LIKELIHOOD_5_POINT",
+      "optionCount": 5
+    },
+    {
+      "id": "XrVmQnYTAex",
+      "name": "POCUS - Referral status",
+      "code": "POCUS_REFERRAL_STATUS",
+      "optionCount": 3
+    },
+    {
+      "id": "VjGg47ITwEt",
+      "name": "POCUS - Satisfaction 5-point",
+      "code": "POCUS_SATISFACTION_5_POINT",
+      "optionCount": 5
+    },
+    {
+      "id": "DUi0lmMxQdv",
+      "name": "POCUS - Scan Locations",
+      "code": "POCUS - Scan Locations",
+      "optionCount": 2
+    },
+    {
+      "id": "qXLhH5jyTSw",
+      "name": "POCUS - Scans since training",
+      "code": "POCUS_SCANS_SINCE_TRAINING",
+      "optionCount": 4
+    },
+    {
+      "id": "jpUDrZ9foX6",
+      "name": "POCUS - Ultrasound results",
+      "code": "POCUS_ULTRASOUND_RESULTS",
+      "optionCount": 3
+    },
+    {
+      "id": "z725fVtHpZC",
+      "name": "POCUS - Ultrasounds per pregnancy",
+      "code": "POCUS_ULTRASOUNDS_PER_PREGNANCY",
+      "optionCount": 3
+    },
+    {
+      "id": "A11QQzSN9MT",
+      "name": "Profeciency",
+      "code": "PROFECIENCY",
+      "optionCount": 3
+    },
+    {
+      "id": "hLwuMd4Nhzd",
+      "name": "Yes/No",
+      "code": null,
+      "optionCount": 2
+    }
+  ],
+  "categoryCombos": []
+}

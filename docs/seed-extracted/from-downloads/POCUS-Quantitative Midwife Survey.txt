@@ -1,0 +1,85 @@
+Midwife POCUS (Quantitative) Survey
+Bo Government Hospital
+Instructions: This survey is designed to be administered verbally among midwives who received obstetric point-of-care ultrasound (POCUS) training at Bo Government Hospital. Read each question as it is written. For multiple choice questions, circle the letter that corresponds to the patient’s answer.
+How many years have you worked as a midwife since graduating from school? ____years
+How many years have you served as a midwife preceptor? ____years
+Prior to the POCUS training, how many ultrasound scans had you performed in your career?
+I had never performed an ultrasound prior to the POCUS training
+1-10 scans
+11-50 scans
+>50 scans
+How long have you been using POCUS in your practice?  _____weeks ______months
+Approximately how many POCUS scans have you performed with patients since the initial in-person POCUS training?
+1-10 scans
+11-50 scans
+51-100 scans
+>100 scans
+How confident (or not confident) do you feel with the following POCUS tasks? (check one box for each row)
+Extremely poorly confident
+Somewhat poorly confident
+Neither confident nor poorly confident
+Somewhat confident
+Extremely confident
+Turning device on/off
+Adjusting gain and depth
+Performing overview scan
+Assessing fetal number
+Assessing fetal position (cephalic, breech)
+Locating the placenta
+Identifying a placenta that is at risk for being low-lying or previa
+Assessing amniotic fluid volume using single deepest pocket method
+Assessing fetal heart rate using M-mode
+Estimating 1st trimester gestational age using crown-rump length
+Sharing images with other providers
+Cleaning the probe after use
+Charging the probe after use
+How often are you using POCUS in your practice currently?
+Never
+A couple of times per month, but not every week
+At least weekly, but not everyday
+Daily
+More than one time per day
+How often has the use of POCUS changed your management of a pregnant patient?
+Never
+A couple of times per month, but not every week
+At least weekly, but not everyday
+Daily
+More than once time per day
+Reflecting on your use of POCUS in your practice, how often have you identified any of the following?  (check one box for each row)
+Never
+1-2 times
+3-5 times
+6-10 times
+>10 times
+Fetal distress
+Malpresentation (breech or transverse lie)
+Low-lying placenta or previa
+Multiple gestation
+Other abnormalities
+What barriers have you encountered when using POCUS in your practice? (circle all that apply)
+Probe malfunction
+Probe not charged
+Tablet malfunction
+Tablet not charged
+Probe won’t connect to tablet
+Probe overheating
+Lack of internet to connect to Butterfly cloud
+Lack of electricity to charge probe or tablet
+Lack of gel
+Probe missing
+Tablet missing
+Charger missing
+Troubles with the Butterfly app:  won’t open, can’t login, no longer on tablet
+Don’t know how to perform needed scan
+Don’t know how to interpret images
+Other: ___________________________________________________________
+In your opinion, how likely would you be to recommend POCUS to a midwife colleague?
+Not at all likely
+Somewhat likely
+Very likely
+What is your overall opinion about the use of POCUS in your practice so far?
+Strongly dislike
+Moderately dislike
+Neutral
+Moderately like
+Strongly like

@@ -1,0 +1,111 @@
+{
+  "stageBackup": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osceStage_backup_pre_comments_2026-03-12T12-43-42Z.json",
+  "formBackup": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_osce_form_backup_pre_comments_2026-03-12T12-43-43Z.json",
+  "indicatorBackup": "/Users/sean/Documents/GitHub/dhis2Sync/docs/seed-extracted/POCUS workbook_xlsx_xml/tracker_programIndicators_backup_pre_display_2026-03-12T12-43-46Z.json",
+  "stageResult": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 1,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 1
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.program.ProgramStage",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "formResult": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 1,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 1
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 0,
+            "updated": 1,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 1
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "indicatorResult": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 0,
+        "updated": 10,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 10
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.program.ProgramIndicator",
+          "stats": {
+            "created": 0,
+            "updated": 10,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 10
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  },
+  "verification": {
+    "stageLastCount": 20,
+    "commentCodesPresentInStage": {
+      "POC_DE_OSCE_AMNIOTIC_FLUID_COMMENTS": true,
+      "POC_DE_OSCE_FETAL_HEART_RATE_COMMENTS": true,
+      "POC_DE_OSCE_FETAL_PRESENTATION_COMMENTS": true,
+      "POC_DE_OSCE_FINAL_COMMENTS": true,
+      "POC_DE_OSCE_IMAGE_OPTIMIZATION_COMMENTS": true,
+      "POC_DE_OSCE_OVERVIEW_FETAL_NUMBER_COMMENTS": true,
+      "POC_DE_OSCE_PLACENTAL_LOCATION_COMMENTS": true
+    },
+    "formLastUpdated": "2026-03-12T12:43:45.840",
+    "formChecks": {
+      "sectionCommentsLabelPresent": true,
+      "finalCommentsHeadingPresent": true,
+      "textareaPresent": true
+    },
+    "indicatorChecks": {}
+  }
+}

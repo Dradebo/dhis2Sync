@@ -1,0 +1,204 @@
+{
+  "summary": {
+    "timestamp_utc": "2026-03-05T18:12:06.633784Z",
+    "import": {
+      "http": 200,
+      "status": "OK",
+      "stats": {
+        "created": 22,
+        "updated": 32,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 54
+      }
+    },
+    "pocus_programs": 7,
+    "pocus_stages": 9,
+    "pocus_datasets": 2,
+    "stages_with_form": 9,
+    "stages_with_des": 9,
+    "datasets_with_form": 2,
+    "blockers": 0,
+    "warnings": 2
+  },
+  "stage_de_map_counts": {
+    "IbTUtwOtAv9": 12,
+    "PKSwRZ8G4B6": 10,
+    "P6RW7ZCku9T": 10,
+    "W59n2jjtC96": 3,
+    "rEEiNX9vsPu": 3,
+    "ZqHWdbIE9f5": 3
+  },
+  "stages": [
+    {
+      "programId": "vIlDkm2XZ47",
+      "programName": "POCUS - Course Assessment",
+      "stageId": "IbTUtwOtAv9",
+      "stageName": "POCUS - Course Assessment",
+      "deCount": 12,
+      "hasForm": true,
+      "formId": "uqS5woWHHXe"
+    },
+    {
+      "programId": "sRT2req8SUi",
+      "programName": "POCUS - Individual Patient Data Collection Form",
+      "stageId": "tT75nSXNpoz",
+      "stageName": "POCUS - Individual Patient Data Collection Form",
+      "deCount": 52,
+      "hasForm": true,
+      "formId": "i0YZ6nO0lVd"
+    },
+    {
+      "programId": "ZAoGcrlSMJ8",
+      "programName": "POCUS - Qualitative Midwife Survey",
+      "stageId": "W59n2jjtC96",
+      "stageName": "POCUS - Qualitative Midwife Survey",
+      "deCount": 3,
+      "hasForm": true,
+      "formId": "uRIxNh34kd5"
+    },
+    {
+      "programId": "UbTzr1GOEvp",
+      "programName": "POCUS - Qualitative Patient Survey",
+      "stageId": "rEEiNX9vsPu",
+      "stageName": "POCUS - Qualitative Patient Survey",
+      "deCount": 3,
+      "hasForm": true,
+      "formId": "v2bOOZ2WfiL"
+    },
+    {
+      "programId": "qd0vN0vV8G1",
+      "programName": "POCUS - Quantitative Midwife Survey",
+      "stageId": "x1b6OtRwhHp",
+      "stageName": "POCUS - Quantitative Midwife Survey",
+      "deCount": 44,
+      "hasForm": true,
+      "formId": "iAx3uBlZHss"
+    },
+    {
+      "programId": "fkKwvjpL9lL",
+      "programName": "POCUS - Quantitative Patient Survey",
+      "stageId": "u8uTN2UL2cC",
+      "stageName": "POCUS - Quantitative Patient Survey",
+      "deCount": 52,
+      "hasForm": true,
+      "formId": "SqSumwABrtB"
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "P6RW7ZCku9T",
+      "stageName": "Post-test",
+      "deCount": 10,
+      "hasForm": true,
+      "formId": "VzJcI1oTn2W"
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "PKSwRZ8G4B6",
+      "stageName": "Pretest",
+      "deCount": 10,
+      "hasForm": true,
+      "formId": "FzoZ9yWlDNk"
+    },
+    {
+      "programId": "l2ID8Y8XC3M",
+      "programName": "POCUS Trainee Progress Tracker",
+      "stageId": "ZqHWdbIE9f5",
+      "stageName": "OSCE Evaluation",
+      "deCount": 3,
+      "hasForm": true,
+      "formId": "yQkP5ABjk4U"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "type": "orphan_stage_with_des",
+      "id": "ineqolLMBO2",
+      "name": "POCUS - Quantitative Midwife Survey",
+      "deCount": 44
+    },
+    {
+      "severity": "warning",
+      "type": "orphan_stage_with_des",
+      "id": "HN7mWOm3liV",
+      "name": "POCUS - Quantitative Patient Survey",
+      "deCount": 52
+    }
+  ],
+  "import_response": {
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "OK",
+      "stats": {
+        "created": 22,
+        "updated": 32,
+        "deleted": 0,
+        "ignored": 0,
+        "total": 54
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.option.Option",
+          "stats": {
+            "created": 10,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 10
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+          "stats": {
+            "created": 0,
+            "updated": 6,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 6
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.program.ProgramStage",
+          "stats": {
+            "created": 0,
+            "updated": 6,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 6
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.dataelement.DataElement",
+          "stats": {
+            "created": 9,
+            "updated": 20,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 29
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.option.OptionSet",
+          "stats": {
+            "created": 3,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 3
+          },
+          "objectReports": []
+        }
+      ]
+    }
+  }
+}

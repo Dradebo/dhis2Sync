@@ -1,0 +1,60 @@
+{
+  "program": [
+    {
+      "name": "POC - Ultrasound Patient Tracker",
+      "shortName": "US Patient Tracker",
+      "programType": "WITH_REGISTRATION",
+      "id": "lJj7Mehwwdg"
+    }
+  ],
+  "trackedEntityType": [
+    {
+      "name": "POC - Ultrasound Patient",
+      "id": "ixhzvloogMw"
+    }
+  ],
+  "trackedEntityAttributes": [
+    {
+      "name": "POCUS - Name",
+      "shortName": "POCUS Name",
+      "formName": "Name",
+      "valueType": "TEXT",
+      "id": "RfWNHJjZirX"
+    },
+    {
+      "name": "POC - US Patient - Gravida",
+      "shortName": "US gravida",
+      "formName": "Gravida",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "id": "yscVMd9U54I"
+    },
+    {
+      "name": "POC - US Patient - Parity",
+      "shortName": "US parity",
+      "formName": "Parity",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE",
+      "id": "pn4yS4cYlmf"
+    },
+    {
+      "name": "POC - US Patient - Address",
+      "shortName": "US address",
+      "formName": "Address",
+      "valueType": "TEXT",
+      "id": "B3xiIToPsRD"
+    },
+    {
+      "name": "POCUS - Age",
+      "shortName": "POCUS Age",
+      "formName": "Age",
+      "valueType": "INTEGER",
+      "id": "ulCIV0LTRgR"
+    },
+    {
+      "name": "POC - US Patient - Composite key",
+      "shortName": "US composite key",
+      "formName": "Composite key",
+      "valueType": "TEXT",
+      "id": "z4V6bt4pWwO"
+    }
+  ]
+}

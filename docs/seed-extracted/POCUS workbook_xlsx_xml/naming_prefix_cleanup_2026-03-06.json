@@ -1,0 +1,451 @@
+{
+  "timestampUTC": "2026-03-05T23:14:17.707234+00:00",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "planned": {
+    "teaUpdates": 16,
+    "stageUpdates": 3
+  },
+  "importHttp": 409,
+  "importResponse": {
+    "httpStatus": "Conflict",
+    "httpStatusCode": 409,
+    "status": "WARNING",
+    "message": "One or more errors occurred, please see full details in import report.",
+    "response": {
+      "responseType": "ImportReport",
+      "status": "WARNING",
+      "stats": {
+        "created": 0,
+        "updated": 3,
+        "deleted": 0,
+        "ignored": 16,
+        "total": 19
+      },
+      "typeReports": [
+        {
+          "klass": "org.hisp.dhis.program.ProgramStage",
+          "stats": {
+            "created": 0,
+            "updated": 3,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 3
+          },
+          "objectReports": []
+        },
+        {
+          "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+          "stats": {
+            "created": 0,
+            "updated": 0,
+            "deleted": 0,
+            "ignored": 16,
+            "total": 16
+          },
+          "objectReports": [
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 0,
+              "uid": "lPKcZiximBy",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 1,
+              "uid": "RfWNHJjZirX",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 2,
+              "uid": "ulCIV0LTRgR",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 3,
+              "uid": "eS3lAQH2gGQ",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 4,
+              "uid": "dmGp3K7MD1l",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 5,
+              "uid": "auEv6OgAOec",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 6,
+              "uid": "uT8NPU2WQ6C",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 7,
+              "uid": "iJIEIv9bEnp",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 8,
+              "uid": "BHIv2OosGMx",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 9,
+              "uid": "HDywvtEb376",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 10,
+              "uid": "VdgsBC07PEo",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 11,
+              "uid": "HxJhqVht6xv",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 12,
+              "uid": "ASfkcl1rpXv",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 13,
+              "uid": "cJiFHaG12lm",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 14,
+              "uid": "nlffeF61vPa",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            },
+            {
+              "klass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+              "index": 15,
+              "uid": "qRCIakYoB4F",
+              "errorReports": [
+                {
+                  "message": "Missing required property `aggregationType`",
+                  "args": [
+                    "aggregationType"
+                  ],
+                  "mainKlass": "org.hisp.dhis.trackedentity.TrackedEntityAttribute",
+                  "errorCode": "E4000",
+                  "errorKlass": "org.hisp.dhis.analytics.AggregationType",
+                  "errorProperty": "aggregationType",
+                  "errorProperties": [
+                    "aggregationType"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "teaNameChanges": [
+    {
+      "id": "lPKcZiximBy",
+      "name": "POCUS - Participant ID"
+    },
+    {
+      "id": "RfWNHJjZirX",
+      "name": "POCUS - Name"
+    },
+    {
+      "id": "ulCIV0LTRgR",
+      "name": "POCUS - Age"
+    },
+    {
+      "id": "eS3lAQH2gGQ",
+      "name": "POCUS - Gender"
+    },
+    {
+      "id": "dmGp3K7MD1l",
+      "name": "POCUS - Professional Degree"
+    },
+    {
+      "id": "auEv6OgAOec",
+      "name": "POCUS - Issuing Institution"
+    },
+    {
+      "id": "uT8NPU2WQ6C",
+      "name": "POCUS - Current position/role"
+    },
+    {
+      "id": "iJIEIv9bEnp",
+      "name": "POCUS - Current institution you are working at"
+    },
+    {
+      "id": "BHIv2OosGMx",
+      "name": "POCUS - Ownership of the current institution"
+    },
+    {
+      "id": "HDywvtEb376",
+      "name": "POCUS - Type of current institution"
+    },
+    {
+      "id": "VdgsBC07PEo",
+      "name": "POCUS - Years of experience as a licensed nurse or midwife"
+    },
+    {
+      "id": "HxJhqVht6xv",
+      "name": "POCUS - Previous education/experience in ultrasound?"
+    },
+    {
+      "id": "ASfkcl1rpXv",
+      "name": "POCUS - Ultrasound education/experience"
+    },
+    {
+      "id": "cJiFHaG12lm",
+      "name": "POCUS - Follow up consent"
+    },
+    {
+      "id": "nlffeF61vPa",
+      "name": "POCUS - Whatsapp number"
+    },
+    {
+      "id": "qRCIakYoB4F",
+      "name": "POCUS - Email"
+    }
+  ],
+  "stageNameChanges": [
+    {
+      "id": "P6RW7ZCku9T",
+      "name": "POCUS - Post-test"
+    },
+    {
+      "id": "PKSwRZ8G4B6",
+      "name": "POCUS - Pretest"
+    },
+    {
+      "id": "ZqHWdbIE9f5",
+      "name": "POCUS - OSCE Evaluation"
+    }
+  ]
+}

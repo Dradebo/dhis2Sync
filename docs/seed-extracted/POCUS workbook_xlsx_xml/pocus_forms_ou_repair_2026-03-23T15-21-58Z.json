@@ -1,0 +1,163 @@
+{
+  "timestamp_utc": "2026-03-23T15-21-58Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org",
+  "mode": "apply",
+  "summary": {
+    "programsChecked": 0,
+    "facilityOuCount": 0,
+    "sourceLayoutsLoaded": 11,
+    "questionMapSize": 226,
+    "formsPrepared": 2,
+    "programStagesPrepared": 0,
+    "datasetsPrepared": 2,
+    "stagesPrepared": 0,
+    "dryRunHttp": 200,
+    "applyHttp": 200,
+    "ouOps": 0,
+    "blockers": 0
+  },
+  "sourceLayoutPayload": "docs/seed-extracted/POCUS workbook_xlsx_xml/custom_forms_metadata_payload.json",
+  "datasetRepair": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "dataSetName": "POC - Maternity Ward Logbook",
+      "formId": "imVxeoNYbsK",
+      "expectedCells": 22,
+      "sourceLayoutUsed": false,
+      "curatedLayoutUsed": false,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": null,
+      "currentOuCount": 0,
+      "targetFacilityOuCount": 0,
+      "toAddCount": 0,
+      "toDeleteCount": 0,
+      "status": "prepared"
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "dataSetName": "POC - Ultrasound Logbook",
+      "formId": "X8MJWt6fcjM",
+      "expectedCells": 83,
+      "sourceLayoutUsed": false,
+      "curatedLayoutUsed": false,
+      "paperLayoutUsed": false,
+      "paperMatchRatio": null,
+      "currentOuCount": 0,
+      "targetFacilityOuCount": 0,
+      "toAddCount": 0,
+      "toDeleteCount": 0,
+      "status": "prepared"
+    }
+  ],
+  "stageRepair": [],
+  "dryRun": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 4,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 4
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 200,
+    "response": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 4,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 4
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          },
+          {
+            "klass": "org.hisp.dhis.dataset.DataSet",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "ouOps": [],
+  "datasetVerify": [
+    {
+      "dataSetId": "cvbuXhPaoXv",
+      "formId": "imVxeoNYbsK",
+      "expectedCells": 22,
+      "renderedCells": 22,
+      "missingCells": 0,
+      "ouCountAfter": 0,
+      "targetFacilityOuCount": 0,
+      "status": "ok"
+    },
+    {
+      "dataSetId": "kiRLtIkWxiT",
+      "formId": "X8MJWt6fcjM",
+      "expectedCells": 83,
+      "renderedCells": 83,
+      "missingCells": 0,
+      "ouCountAfter": 0,
+      "targetFacilityOuCount": 0,
+      "status": "ok"
+    }
+  ],
+  "stageVerify": []
+}

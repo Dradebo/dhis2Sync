@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-03-11T14:25:53Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org/api",
+  "objectIdsTouched": [
+    "uRIxNh34kd5"
+  ],
+  "backupArtifactPath": "docs/seed-extracted/POCUS workbook_xlsx_xml/qlms_form_backup_pre_width_fix_2026-03-11T14-25-50Z.json",
+  "mutationSummary": "Widened the QLMS live response table and long-text entry field to match the benchmark input treatment for qualitative narrative capture.",
+  "verificationSummary": {
+    "readbackPath": "/dataEntryForms/uRIxNh34kd5",
+    "lastUpdated": "2026-03-11T14:25:53.257",
+    "cacheBustingUsed": true,
+    "tableMinWidthPx": 1320,
+    "responseColumnMinWidthPx": 540,
+    "entryFieldMinHeightPx": 140
+  },
+  "protectedSurfacesTouched": true,
+  "userApprovalObtained": true
+}

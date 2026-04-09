@@ -1,0 +1,55 @@
+{
+  "timestampUtc": "2026-03-24T13-01-23Z",
+  "instanceUrl": "https://dev-dhis2.seedglobalhealth.org",
+  "protectedSurfacesTouched": [
+    "dataEntryForms.htmlCode",
+    "dataEntryForms CSS",
+    "layout structure",
+    "question ordering"
+  ],
+  "userApprovalObtained": true,
+  "previewArtifact": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_hybrid_form_preview_2026-03-24T13-01-23Z.json",
+  "backupArtifact": null,
+  "dryRun": {
+    "http": 200,
+    "payload": {
+      "httpStatus": "OK",
+      "httpStatusCode": 200,
+      "status": "OK",
+      "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+          "created": 0,
+          "updated": 2,
+          "deleted": 0,
+          "ignored": 0,
+          "total": 2
+        },
+        "typeReports": [
+          {
+            "klass": "org.hisp.dhis.dataentryform.DataEntryForm",
+            "stats": {
+              "created": 0,
+              "updated": 2,
+              "deleted": 0,
+              "ignored": 0,
+              "total": 2
+            },
+            "objectReports": []
+          }
+        ]
+      }
+    }
+  },
+  "apply": {
+    "http": 0,
+    "payload": {
+      "status": "skipped"
+    }
+  },
+  "verification": {
+    "mwlb": {},
+    "uslb": {}
+  }
+}

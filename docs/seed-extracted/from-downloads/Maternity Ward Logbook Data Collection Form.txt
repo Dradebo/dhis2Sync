@@ -1,0 +1,38 @@
+Basic Obstetric Ultrasound for Midwives: Chart Abstraction Tool for
+Maternity Ward Logbook
+Complete one form for the pre-intervention period, and a 2nd form for the post-intervention period.
+Date: ___________ Reviewer Name:_______________________________
+Review period (circle one):    pre-intervention        post-intervention
+Review period dates (day/month/year):   from ___________________ to ___________________
+Regarding the review period:
+How many vaginal deliveries were performed? ___________ deliveries
+How many of these were preterm (<37 weeks gestational age):  ___________ deliveries
+How many planned (scheduled) cesareans were performed?  ___________ cesareans
+Please write in the number of planned cesareans that occurred for each of the following clinical indications:
+Reason for planned cesarean
+Number of occurrences in time period
+Repeat cesarean (patient had previous cesarean, desires repeat)
+Discovery of placenta previa (stable patient, prior to labor)
+Discovery of fetal malpresentation (stable patient, prior to labor)
+Multiple gestations (stable patient, prior to labor)
+Medical indication for scheduled cesarean (preeclampsia, gestational diabetes, uterine anomaly etc.)
+Other
+How many emergent cesareans were performed?  ___________ cesareans
+Please write in the number of emergency cesareans that occurred for each of the following clinical indications:
+Reason for emergent cesarean
+Number of occurrences in time period
+Fetal distress (or abnormal fetal heart rate)
+Discovery of placenta previa (unstable patient, or in labor)
+Placental abruption
+3rd trimester bleeding of unknown reason
+Labor failure to progress
+Prolapse umbilical cord
+Multiple gestations (unstable patient, or in labor)
+Discovery of fetal malpresentation (unstable patient, or in labor)
+Shoulder dystocia
+Severe preeclampsia
+Uterine rupture
+Other
+How many post-partum hemorrhages (≥500mL) occurred?   ___________ hemorrhages
+How many newborn babies required transfer to the neonatal intensive care unit (NICU)?
+___________ babies

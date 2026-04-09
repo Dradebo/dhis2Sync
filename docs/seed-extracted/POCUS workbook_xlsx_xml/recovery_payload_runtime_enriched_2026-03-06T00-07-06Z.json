@@ -1,0 +1,334 @@
+{
+  "programStages": [
+    {
+      "id": "PKSwRZ8G4B6",
+      "name": "POCUS - Pretest",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "repeatable": false,
+      "dataEntryForm": {
+        "id": "FzoZ9yWlDNk"
+      },
+      "programStageDataElements": [
+        {
+          "dataElement": {
+            "id": "AHuMaKKhez8"
+          },
+          "sortOrder": 1,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "QmNzObupIn1"
+          },
+          "sortOrder": 2,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "uqKtqWs55rj"
+          },
+          "sortOrder": 3,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "Yu8CodahFMn"
+          },
+          "sortOrder": 4,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "gXm3hAhJuL1"
+          },
+          "sortOrder": 5,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "G203pdKy1Hq"
+          },
+          "sortOrder": 6,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "GcxBUorY0ju"
+          },
+          "sortOrder": 7,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "dUt8rh8V7YP"
+          },
+          "sortOrder": 8,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "yTVOlcI4j7J"
+          },
+          "sortOrder": 9,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "Ga2AQNKz3Wy"
+          },
+          "sortOrder": 10,
+          "compulsory": true
+        }
+      ]
+    },
+    {
+      "id": "P6RW7ZCku9T",
+      "name": "POCUS - Post-test",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "repeatable": false,
+      "dataEntryForm": {
+        "id": "VzJcI1oTn2W"
+      },
+      "programStageDataElements": [
+        {
+          "dataElement": {
+            "id": "UgVFVyDJcKk"
+          },
+          "sortOrder": 1,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "vDdzgEPBzt0"
+          },
+          "sortOrder": 2,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "kQpda0s7ZBW"
+          },
+          "sortOrder": 3,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "GnsHwu4wnXq"
+          },
+          "sortOrder": 4,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "ypYu1g25aZF"
+          },
+          "sortOrder": 5,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "CK0EHBbMaX1"
+          },
+          "sortOrder": 6,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "wOdsKuJXsSd"
+          },
+          "sortOrder": 7,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "kVsC2ou7Ujg"
+          },
+          "sortOrder": 8,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "gcAwhuAbYqa"
+          },
+          "sortOrder": 9,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "CBOEKMU0KvX"
+          },
+          "sortOrder": 10,
+          "compulsory": true
+        }
+      ]
+    },
+    {
+      "id": "ZqHWdbIE9f5",
+      "name": "POCUS - OSCE Evaluation",
+      "program": {
+        "id": "l2ID8Y8XC3M"
+      },
+      "repeatable": false,
+      "dataEntryForm": {
+        "id": "yQkP5ABjk4U"
+      },
+      "programStageDataElements": [
+        {
+          "dataElement": {
+            "id": "RfWNHJjZirX"
+          },
+          "sortOrder": 1,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "ulCIV0LTRgR"
+          },
+          "sortOrder": 2,
+          "compulsory": true
+        },
+        {
+          "dataElement": {
+            "id": "eS3lAQH2gGQ"
+          },
+          "sortOrder": 3,
+          "compulsory": true
+        }
+      ]
+    }
+  ],
+  "dataSets": [
+    {
+      "id": "cvbuXhPaoXv",
+      "name": "POCUS - Maternity Ward Logbook",
+      "shortName": "POCUS - Maternity Ward Logbook",
+      "periodType": "Monthly",
+      "dataEntryForm": {
+        "id": "imVxeoNYbsK"
+      },
+      "dataSetElements": [
+        {
+          "dataElement": {
+            "id": "teJ972S0TMK"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "AMlXMmAfnW7"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "L8dC1ZxCqkt"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "Qt1gQGIBwdZ"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "ZWzSFoybB5S"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "MWoF3Rv4tJ7"
+          }
+        }
+      ],
+      "categoryCombo": {
+        "id": "bjDvmb4bfuf"
+      }
+    },
+    {
+      "id": "kiRLtIkWxiT",
+      "name": "POCUS - Ultrasound Logbook",
+      "shortName": "POCUS - Ultrasound Logbook",
+      "periodType": "Monthly",
+      "dataEntryForm": {
+        "id": "X8MJWt6fcjM"
+      },
+      "dataSetElements": [
+        {
+          "dataElement": {
+            "id": "OtspK3Hb14g"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "AAEyjGeJDBp"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "KgIqvvzBYoc"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "BVvXkuqTi1q"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "G8h6umGmXGL"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "iUbiSmdmCgX"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "mUHRP9lUz2u"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "ISQzc0fXLlQ"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "noe76vlG8kd"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "KVAHfYPLeLR"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "kh18gdWtwXT"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "bw7Bywc9LFT"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "hXRzid66BUw"
+          }
+        },
+        {
+          "dataElement": {
+            "id": "kI4LTYZQWhc"
+          }
+        }
+      ],
+      "categoryCombo": {
+        "id": "bjDvmb4bfuf"
+      }
+    }
+  ]
+}

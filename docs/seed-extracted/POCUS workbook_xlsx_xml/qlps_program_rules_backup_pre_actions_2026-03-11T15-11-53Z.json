@@ -1,0 +1,247 @@
+{
+  "programRuleVariables": {
+    "programRuleVariables": [
+      {
+        "name": "PRV_QLPS_FIRST_ULTRASOUND",
+        "created": "2026-03-11T15:10:35.630",
+        "lastUpdated": "2026-03-11T15:10:35.630",
+        "translations": [],
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "external": false,
+          "users": {},
+          "userGroups": {}
+        },
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "dataElement": {
+          "id": "SPPllZS2AqH"
+        },
+        "useCodeForOptionSet": true,
+        "displayName": "PRV_QLPS_FIRST_ULTRASOUND",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programRuleVariables/xWjBU4KMR4f",
+        "id": "xWjBU4KMR4f",
+        "attributeValues": [],
+        "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT",
+        "valueType": "TEXT"
+      },
+      {
+        "name": "PRV_QLPS_SCAN_DIFFERENCE",
+        "created": "2026-03-11T15:10:35.630",
+        "lastUpdated": "2026-03-11T15:10:35.630",
+        "translations": [],
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "external": false,
+          "users": {},
+          "userGroups": {}
+        },
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "dataElement": {
+          "id": "V3R4D4CeSgM"
+        },
+        "useCodeForOptionSet": true,
+        "displayName": "PRV_QLPS_SCAN_DIFFERENCE",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programRuleVariables/vSOaCUeMbEt",
+        "id": "vSOaCUeMbEt",
+        "attributeValues": [],
+        "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT",
+        "valueType": "TEXT"
+      },
+      {
+        "name": "PRV_QLPS_SCAN_PREFERENCE",
+        "created": "2026-03-11T15:10:35.630",
+        "lastUpdated": "2026-03-11T15:10:35.630",
+        "translations": [],
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "external": false,
+          "users": {},
+          "userGroups": {}
+        },
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "dataElement": {
+          "id": "tpgWsxWsQ6l"
+        },
+        "useCodeForOptionSet": true,
+        "displayName": "PRV_QLPS_SCAN_PREFERENCE",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programRuleVariables/HuLuGPaAuHc",
+        "id": "HuLuGPaAuHc",
+        "attributeValues": [],
+        "programRuleVariableSourceType": "DATAELEMENT_CURRENT_EVENT",
+        "valueType": "TEXT"
+      }
+    ]
+  },
+  "programRules": {
+    "programRules": [
+      {
+        "name": "QLPS hide detailed comparison prompts when no differences selected or blank",
+        "created": "2026-03-11T15:10:35.639",
+        "lastUpdated": "2026-03-11T15:10:35.639",
+        "translations": [],
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "external": false,
+          "users": {},
+          "userGroups": {}
+        },
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "programRuleActions": [],
+        "condition": "!#{PRV_QLPS_SCAN_DIFFERENCE} || #{PRV_QLPS_SCAN_DIFFERENCE} == 'No'",
+        "priority": 11,
+        "displayName": "QLPS hide detailed comparison prompts when no differences selected or blank",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programRules/qW3ROIwpTA8",
+        "id": "qW3ROIwpTA8",
+        "attributeValues": []
+      },
+      {
+        "name": "QLPS hide preference narrative when preference is no or blank",
+        "created": "2026-03-11T15:10:35.639",
+        "lastUpdated": "2026-03-11T15:10:35.639",
+        "translations": [],
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "external": false,
+          "users": {},
+          "userGroups": {}
+        },
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "programRuleActions": [],
+        "condition": "!#{PRV_QLPS_SCAN_PREFERENCE} || #{PRV_QLPS_SCAN_PREFERENCE} == 'No'",
+        "priority": 12,
+        "displayName": "QLPS hide preference narrative when preference is no or blank",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programRules/IvpmtFynMC3",
+        "id": "IvpmtFynMC3",
+        "attributeValues": []
+      },
+      {
+        "name": "QLPS hide previous-scan prompts when first ultrasound is yes or blank",
+        "created": "2026-03-11T15:10:35.639",
+        "lastUpdated": "2026-03-11T15:10:35.639",
+        "translations": [],
+        "favorites": [],
+        "lastUpdatedBy": {
+          "id": "s46BZ8oU923",
+          "code": null,
+          "name": "Sean Atibuni",
+          "displayName": "Sean Atibuni",
+          "username": "sean.atibuni@gmail.com"
+        },
+        "sharing": {
+          "external": false,
+          "users": {},
+          "userGroups": {}
+        },
+        "program": {
+          "id": "UbTzr1GOEvp"
+        },
+        "programRuleActions": [],
+        "condition": "!#{PRV_QLPS_FIRST_ULTRASOUND} || #{PRV_QLPS_FIRST_ULTRASOUND} == 'Yes'",
+        "priority": 10,
+        "displayName": "QLPS hide previous-scan prompts when first ultrasound is yes or blank",
+        "access": {
+          "manage": true,
+          "externalize": false,
+          "write": true,
+          "read": true,
+          "update": true,
+          "delete": true
+        },
+        "favorite": false,
+        "href": "https://dev-dhis2.seedglobalhealth.org/api/programRules/rzj69I9tqJx",
+        "id": "rzj69I9tqJx",
+        "attributeValues": []
+      }
+    ]
+  }
+}

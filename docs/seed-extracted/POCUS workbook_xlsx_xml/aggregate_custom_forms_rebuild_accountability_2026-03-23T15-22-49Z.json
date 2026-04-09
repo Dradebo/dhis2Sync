@@ -1,0 +1,42 @@
+{
+  "timestampUtc": "2026-03-23T15-22-49Z",
+  "instance": "https://dev-dhis2.seedglobalhealth.org/api",
+  "userApproval": {
+    "approved": true,
+    "message": "proceed",
+    "dateLocal": "2026-03-23"
+  },
+  "protectedSurfacesTouched": {
+    "customFormHtmlCss": true,
+    "labelsOrderingNesting": true,
+    "notes": "Dataset custom form HTML regenerated to include correct de-coc-val bindings for current dataSetElements/sections, preserving existing CSS from the prior custom form."
+  },
+  "scope": {
+    "dataSets": [
+      "cvbuXhPaoXv",
+      "kiRLtIkWxiT"
+    ],
+    "dataEntryForms": [
+      "imVxeoNYbsK",
+      "X8MJWt6fcjM"
+    ]
+  },
+  "backups": {
+    "preRebuild": "docs/seed-extracted/POCUS workbook_xlsx_xml/aggregate_custom_forms_backup_pre_rebuild_2026-03-23T15-21-52Z.json"
+  },
+  "mutation": {
+    "tool": "pocus_repair_forms_and_ou.py --datasets-only --skip-ou --dataset-ids cvbuXhPaoXv,kiRLtIkWxiT --apply",
+    "report": "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_forms_ou_repair_2026-03-23T15-21-58Z.json"
+  },
+  "verification": {
+    "postSnapshot": "docs/seed-extracted/POCUS workbook_xlsx_xml/pocus_live_snapshot_2026-03-23T15-22-22Z.json",
+    "inputTokenCounts": {
+      "imVxeoNYbsK": 22,
+      "X8MJWt6fcjM": 83
+    }
+  },
+  "rollback": {
+    "source": "aggregate_custom_forms_backup_pre_rebuild_2026-03-23T15-21-52Z.json",
+    "notes": "Restore htmlCode bodies for dataEntryForms imVxeoNYbsK and X8MJWt6fcjM from the preRebuild backup if any regression is observed."
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "generatedAt": "2026-03-26T09:02:37.730Z",
+  "mode": "apply",
+  "force": false,
+  "trackerExcluded": "l2ID8Y8XC3M",
+  "results": [
+    {
+      "type": "program",
+      "id": "vIlDkm2XZ47",
+      "name": "POC - Course Assessment",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "IbTUtwOtAv9",
+        "name": "POC - Course Assessment"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 16 already meets or exceeds planned seed volume 12",
+      "months": []
+    },
+    {
+      "type": "program",
+      "id": "sRT2req8SUi",
+      "name": "POC - Individual Patient Data Collection Form",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "tT75nSXNpoz",
+        "name": "POC - Individual Patient Data Collection Form"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 20 already meets or exceeds planned seed volume 18",
+      "months": []
+    },
+    {
+      "type": "program",
+      "id": "ZAoGcrlSMJ8",
+      "name": "POC - Qualitative Midwife Survey",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "W59n2jjtC96",
+        "name": "POC - Qualitative Midwife Survey"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 11 already meets or exceeds planned seed volume 9",
+      "months": []
+    },
+    {
+      "type": "program",
+      "id": "UbTzr1GOEvp",
+      "name": "POC - Qualitative Patient Survey",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "rEEiNX9vsPu",
+        "name": "POC - Qualitative Patient Survey"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 9 already meets or exceeds planned seed volume 9",
+      "months": []
+    },
+    {
+      "type": "program",
+      "id": "qd0vN0vV8G1",
+      "name": "POC - Quantitative Midwife Survey",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "x1b6OtRwhHp",
+        "name": "POC - Quantitative Midwife Survey"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 16 already meets or exceeds planned seed volume 15",
+      "months": []
+    },
+    {
+      "type": "program",
+      "id": "fkKwvjpL9lL",
+      "name": "POC - Quantitative Patient Survey",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "u8uTN2UL2cC",
+        "name": "POC - Quantitative Patient Survey"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 18 already meets or exceeds planned seed volume 15",
+      "months": []
+    },
+    {
+      "type": "program",
+      "id": "Ks8KD6s1E2M",
+      "name": "POC- UltraSound logbook",
+      "orgUnit": {
+        "id": "GZhFMFsLCxH",
+        "name": "Bo Government Hospital"
+      },
+      "stage": {
+        "id": "VnJpYVszysY",
+        "name": "POC- UltraSound logbook"
+      },
+      "applied": true,
+      "skipped": true,
+      "reason": "Existing Q1 event count 19 already meets or exceeds planned seed volume 18",
+      "months": []
+    },
+    {
+      "type": "dataset",
+      "id": "cvbuXhPaoXv",
+      "name": "POC - Maternity Ward Logbook",
+      "orgUnit": {
+        "name": "Bo Government Hospital",
+        "id": "GZhFMFsLCxH"
+      },
+      "applied": true,
+      "months": [
+        {
+          "month": "2026-01",
+          "orgUnit": {
+            "id": "GZhFMFsLCxH",
+            "name": "Bo Government Hospital"
+          },
+          "skipped": false,
+          "valueCount": 5,
+          "sampleValues": [
+            {
+              "dataElement": "Qt1gQGIBwdZ",
+              "value": "9",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "MWoF3Rv4tJ7",
+              "value": "3",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "ZWzSFoybB5S",
+              "value": "6",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "L8dC1ZxCqkt",
+              "value": "17",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "teJ972S0TMK",
+              "value": "78",
+              "comment": "faker-q1-2026-01"
+            }
+          ],
+          "importSummary": {
+            "httpStatus": "OK",
+            "httpStatusCode": 200,
+            "status": "OK",
+            "message": "Import was successful.",
+            "response": {
+              "responseType": "ImportSummary",
+              "status": "SUCCESS",
+              "importOptions": {
+                "idSchemes": {},
+                "dryRun": false,
+                "async": false,
+                "importStrategy": "CREATE_AND_UPDATE",
+                "mergeMode": "REPLACE",
+                "reportMode": "FULL",
+                "skipExistingCheck": false,
+                "sharing": false,
+                "skipNotifications": false,
+                "skipAudit": false,
+                "datasetAllowsPeriods": false,
+                "strictPeriods": false,
+                "strictDataElements": false,
+                "strictCategoryOptionCombos": false,
+                "strictAttributeOptionCombos": false,
+                "strictOrganisationUnits": false,
+                "strictDataSetApproval": false,
+                "strictDataSetLocking": false,
+                "strictDataSetInputPeriods": false,
+                "requireCategoryOptionCombo": false,
+                "requireAttributeOptionCombo": false,
+                "skipPatternValidation": false,
+                "ignoreEmptyCollection": false,
+                "force": false,
+                "firstRowIsHeader": true,
+                "skipLastUpdated": false,
+                "mergeDataValues": false,
+                "skipCache": false
+              },
+              "description": "Import process completed successfully",
+              "importCount": {
+                "imported": 1,
+                "updated": 4,
+                "ignored": 0,
+                "deleted": 0
+              },
+              "conflicts": [],
+              "rejectedIndexes": [],
+              "dataSetComplete": "2026-03-26"
+            }
+          }
+        },
+        {
+          "month": "2026-02",
+          "orgUnit": {
+            "id": "GZhFMFsLCxH",
+            "name": "Bo Government Hospital"
+          },
+          "skipped": true,
+          "reason": "Existing dataValueSets count 23 already meets or exceeds expected 5"
+        },
+        {
+          "month": "2026-03",
+          "orgUnit": {
+            "id": "GZhFMFsLCxH",
+            "name": "Bo Government Hospital"
+          },
+          "skipped": true,
+          "reason": "Dataset period blocked by latest open future period 202602"
+        }
+      ]
+    },
+    {
+      "type": "dataset",
+      "id": "kiRLtIkWxiT",
+      "name": "POC - Ultrasound Logbook",
+      "orgUnit": {
+        "name": "Bo Government Hospital",
+        "id": "GZhFMFsLCxH"
+      },
+      "applied": true,
+      "months": [
+        {
+          "month": "2026-01",
+          "orgUnit": {
+            "id": "GZhFMFsLCxH",
+            "name": "Bo Government Hospital"
+          },
+          "skipped": false,
+          "valueCount": 17,
+          "sampleValues": [
+            {
+              "dataElement": "ISQzc0fXLlQ",
+              "value": "7",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "AAEyjGeJDBp",
+              "value": "1",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "hXRzid66BUw",
+              "value": "3",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "KVAHfYPLeLR",
+              "value": "18",
+              "comment": "faker-q1-2026-01"
+            },
+            {
+              "dataElement": "o5guhet8rw2",
+              "value": "5",
+              "comment": "faker-q1-2026-01"
+            }
+          ],
+          "importSummary": {
+            "httpStatus": "OK",
+            "httpStatusCode": 200,
+            "status": "OK",
+            "message": "Import was successful.",
+            "response": {
+              "responseType": "ImportSummary",
+              "status": "SUCCESS",
+              "importOptions": {
+                "idSchemes": {},
+                "dryRun": false,
+                "async": false,
+                "importStrategy": "CREATE_AND_UPDATE",
+                "mergeMode": "REPLACE",
+                "reportMode": "FULL",
+                "skipExistingCheck": false,
+                "sharing": false,
+                "skipNotifications": false,
+                "skipAudit": false,
+                "datasetAllowsPeriods": false,
+                "strictPeriods": false,
+                "strictDataElements": false,
+                "strictCategoryOptionCombos": false,
+                "strictAttributeOptionCombos": false,
+                "strictOrganisationUnits": false,
+                "strictDataSetApproval": false,
+                "strictDataSetLocking": false,
+                "strictDataSetInputPeriods": false,
+                "requireCategoryOptionCombo": false,
+                "requireAttributeOptionCombo": false,
+                "skipPatternValidation": false,
+                "ignoreEmptyCollection": false,
+                "force": false,
+                "firstRowIsHeader": true,
+                "skipLastUpdated": false,
+                "mergeDataValues": false,
+                "skipCache": false
+              },
+              "description": "Import process completed successfully",
+              "importCount": {
+                "imported": 16,
+                "updated": 0,
+                "ignored": 0,
+                "deleted": 0
+              },
+              "conflicts": [],
+              "rejectedIndexes": [],
+              "dataSetComplete": "2026-03-26"
+            }
+          }
+        },
+        {
+          "month": "2026-02",
+          "orgUnit": {
+            "id": "GZhFMFsLCxH",
+            "name": "Bo Government Hospital"
+          },
+          "skipped": true,
+          "reason": "Existing dataValueSets count 78 already meets or exceeds expected 17"
+        },
+        {
+          "month": "2026-03",
+          "orgUnit": {
+            "id": "GZhFMFsLCxH",
+            "name": "Bo Government Hospital"
+          },
+          "skipped": true,
+          "reason": "Dataset period blocked by latest open future period 202602"
+        }
+      ]
+    }
+  ]
+}

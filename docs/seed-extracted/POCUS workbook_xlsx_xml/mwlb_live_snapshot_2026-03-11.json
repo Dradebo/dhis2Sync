@@ -1,0 +1,23 @@
+{
+  "dataSet": {
+    "id": "cvbuXhPaoXv",
+    "name": "POCUS - Maternity Ward Logbook",
+    "dataEntryForm": {
+      "id": "imVxeoNYbsK",
+      "name": "POCUS - Form - POCUS - Maternity Ward Logbook",
+      "lastUpdated": "2026-03-11T16:17:37.025"
+    }
+  },
+  "benchmark": {
+    "structure": "single grouped vertical table",
+    "plannedBlock": true,
+    "emergentBlock": true,
+    "pretermNested": true,
+    "entryFieldCount": 22,
+    "question4InputVisible": true,
+    "question2StemRestored": true,
+    "question3StemRestored": true,
+    "realtimeFieldValidation": true,
+    "validationRuleType": "custom form integer validation"
+  }
+}

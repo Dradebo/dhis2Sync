@@ -1,0 +1,221 @@
+# POC Live Indicator Audit
+
+Date: 2026-03-11T13:45:54.540668+00:00
+Source of truth: live QA instance
+
+## Live Inventory
+
+- Programs in scope: 7
+- Data sets in scope: 2
+- Existing classic indicators in scope: 1
+- Existing program indicators in scope: 0
+
+- `POCUS - Course Assessment`: POCUS - Course Assessment (12 DEs)
+- `POCUS - Individual Patient Data Collection Form`: POCUS - Individual Patient Data Collection Form (48 DEs)
+- `POCUS - Qualitative Midwife Survey`: POCUS - Qualitative Midwife Survey (2 DEs)
+- `POCUS - Qualitative Patient Survey`: POCUS - Qualitative Patient Survey (6 DEs)
+- `POCUS - Quantitative Midwife Survey`: POCUS - Quantitative Midwife Survey (44 DEs)
+- `POCUS - Quantitative Patient Survey`: POCUS - Quantitative Patient Survey (52 DEs)
+- `POCUS Trainee Progress Tracker`: POCUS - Test (21 DEs), POCUS - OSCE Evaluation (13 DEs)
+- `POCUS - Maternity Ward Logbook`: 6 DEs across 3 sections
+- `POCUS - Ultrasound Logbook`: 14 DEs across 4 sections
+
+## Existing Classic Indicator
+
+- `spXdNlPsgyY` `Pr_228 Percent of patients who needed an ultrasound during rounds that received it at the bedside with POC`
+  - shortName: `% Needed ultrasounds done with POC`
+  - numerator: `#{PpIDauMRg4j}`
+  - denominator: `#{RQZqDimfsRl}`
+
+## Ready Now
+
+- `POC - Course Assessment - Response volume` [programIndicator]
+  - scope: Course assessment
+  - purpose: Count submitted course assessment events.
+  - logic: Event count.
+  - dependsOn: none
+- `POC - Course Assessment - Mean score by question` [programIndicator]
+  - scope: Course assessment
+  - purpose: Average each 1-5 Likert question because values are stored as integers.
+  - logic: Average each question field separately; roll up by cohort/facility/period.
+  - dependsOn: kRroHkwRffs, Nmo0PLbBXhl, n2M6fZwbTRW, PH6ADpcukNw, h76RXkPwezP, YPdgusvbDuF, F8Bq0Oq2Oc1, JjQUjA2e3lB, DqKjZpcHX8z, VUCeNwCVNvT, d1o8Qkv0m8B, dpa3ZbBK9Ke
+- `POC - Course Assessment - Favorable response rate` [programIndicator]
+  - scope: Course assessment
+  - purpose: Share of responses that are Agree/Strongly agree on each question.
+  - logic: For each question, numerator is values 4 or 5; denominator is non-null responses.
+  - dependsOn: kRroHkwRffs, Nmo0PLbBXhl, n2M6fZwbTRW, PH6ADpcukNw, h76RXkPwezP, YPdgusvbDuF, F8Bq0Oq2Oc1, JjQUjA2e3lB, DqKjZpcHX8z, VUCeNwCVNvT, d1o8Qkv0m8B, dpa3ZbBK9Ke
+- `POC - Tracker - Pre-test submissions` [programIndicator]
+  - scope: Tracker
+  - purpose: Count tracker test events marked as pre-test.
+  - logic: Count events where EdIWABOG6de == 'Pre-test'
+  - dependsOn: EdIWABOG6de
+- `POC - Tracker - Post-test submissions` [programIndicator]
+  - scope: Tracker
+  - purpose: Count tracker test events marked as post test.
+  - logic: Count events where EdIWABOG6de == 'Post test'
+  - dependsOn: EdIWABOG6de
+- `POC - Tracker - OSCE mean criterion score` [programIndicator]
+  - scope: Tracker OSCE
+  - purpose: Average proficiency score across OSCE rubric items.
+  - logic: Per-event mean of the 13 OSCE integer fields coded 0/1/2, then average across events.
+  - dependsOn: HI6eScfUW4E, NN145Rb0kk6, WuIorkr3xtI, KHzGaRgmgMf, nGK1h39c5pF, S4nOKkPO3gt, jBKNlDjFR5z, D1I6ylyJ7fm, viVxP3PCaa1, v3aDWtmOelT, G3URMq2VXBC, F7P1A9dIC93, uR121g9mbss
+- `POC - Tracker - OSCE mastery rate by criterion` [programIndicator]
+  - scope: Tracker OSCE
+  - purpose: Share of OSCE assessments scored at code 2 for each rubric item.
+  - logic: For each criterion, count events where value == '2' divided by all completed OSCE events.
+  - dependsOn: HI6eScfUW4E, NN145Rb0kk6, WuIorkr3xtI, KHzGaRgmgMf, nGK1h39c5pF, S4nOKkPO3gt, jBKNlDjFR5z, D1I6ylyJ7fm, viVxP3PCaa1, v3aDWtmOelT, G3URMq2VXBC, F7P1A9dIC93, uR121g9mbss
+- `POC - IPDCF - Records with ultrasound use` [programIndicator]
+  - scope: IPDCF
+  - purpose: Share of reviewed records with at least one ultrasound scan captured.
+  - logic: Count events where qbduZoODxGZ > 0 divided by all events.
+  - dependsOn: qbduZoODxGZ
+- `POC - IPDCF - Mean ultrasound scans per reviewed record` [programIndicator]
+  - scope: IPDCF
+  - purpose: Average number of scans in reviewed patient records.
+  - logic: Average value of qbduZoODxGZ.
+  - dependsOn: qbduZoODxGZ
+- `POC - IPDCF - Delivery mode distribution` [programIndicator]
+  - scope: IPDCF
+  - purpose: Distribution of spontaneous vaginal, induced vaginal, planned cesarean, emergent cesarean.
+  - logic: One indicator per flag: count true values divided by all reviewed records.
+  - dependsOn: U3sQtkriN9m, WEVaSX4NCgn, NCShMZGHwdH, LmPhd0drmHt
+- `POC - IPDCF - Delivery complication rate` [programIndicator]
+  - scope: IPDCF
+  - purpose: Share of reviewed records with PPH, emergent cesarean need, or NICU transfer.
+  - logic: One indicator per complication flag; optionally a composite any-complication indicator.
+  - dependsOn: TVZjKFfvYeP, UmV4wxeowN1, ALX9YJi8Bmt
+- `POC - IPDCF - Pregnancy condition prevalence` [programIndicator]
+  - scope: IPDCF
+  - purpose: Share of reviewed records with specific index-pregnancy conditions.
+  - logic: One indicator per condition flag; denominator is all reviewed records.
+  - dependsOn: rROr1Y9FMBj, zbQdVH7ehpG, teUog6D2sLF, vRLML4tslWe, sLbVyZKEkTZ, DxwV3pPbawu
+- `POC - Qualitative survey - Response volume` [programIndicator]
+  - scope: Qualitative surveys
+  - purpose: Event count for qualitative midwife and patient surveys.
+  - logic: Count events by program and period.
+  - dependsOn: none
+- `POC - Midwife - Response volume` [programIndicator]
+  - scope: Quantitative midwife
+  - purpose: Count completed midwife quantitative surveys.
+  - logic: Event count.
+  - dependsOn: none
+- `POC - Midwife - High confidence share by skill` [programIndicator]
+  - scope: Quantitative midwife
+  - purpose: Share of respondents selecting somewhat/extremely confident for each confidence item.
+  - logic: For each item, count confidence option codes mapped to the top two response levels.
+  - dependsOn: lUsnyJGT4nm, JxtRC0JusvT, NbmthocPqcf, zM8QXfiJtMt, zhZf33s7iB3, ZVoxsEIBeYL, kmsWd0N7MZM, E3gmC12zk8D, Ol4jdFC7HaY, OkC3I332Thz, IX85xb9uCX6, q3IjyS8dlla, qnWBp9vhvjG
+- `POC - Midwife - Recommend POCUS strongly` [programIndicator]
+  - scope: Quantitative midwife
+  - purpose: Share of respondents selecting the strongest recommendation option.
+  - logic: Count events where recommend option == Very likely divided by all responses.
+  - dependsOn: rrssrDQ8KC0
+- `POC - Midwife - Equipment barrier prevalence` [programIndicator]
+  - scope: Quantitative midwife
+  - purpose: Share of respondents reporting each operational barrier.
+  - logic: One indicator per true-only barrier flag; denominator is all survey events.
+  - dependsOn: grrO7grEuON, IWbcqYHc2ag, BDfYdJCiQxi, apn4AU0UOls, Rey3kWSNHbt, D2IXq0SLZxK, rzZFjTRZLuV, QkEuVH11Dgb, UDvtWagO3Rf, UacQQLk1nEM, IOyz6YqEaBy, RLsMTjUyvSl, bIUoBTssbYq, INOBiwOCsNi, EQoQcZzS7A5, qM4RB87conb
+- `POC - Patient - Consent completion rate` [programIndicator]
+  - scope: Quantitative patient
+  - purpose: Share of survey records with consent marked true.
+  - logic: Count true values divided by all events.
+  - dependsOn: kjsOvqITJ5e
+- `POC - Patient - Scan explained rate` [programIndicator]
+  - scope: Quantitative patient
+  - purpose: Share of patients who had the procedure explained and screen explained.
+  - logic: One indicator per boolean field; denominator is all patient survey events.
+  - dependsOn: YnPKamSG9S5, lqgNATTnvTI
+- `POC - Patient - Return and recommendation intent` [programIndicator]
+  - scope: Quantitative patient
+  - purpose: Share willing to return for future ultrasound and likely to recommend.
+  - logic: Count true return intent and top-box recommendation responses.
+  - dependsOn: Vjinc9cECxr, Mo2jOTUSJjc
+- `POC - Patient - Ultrasound results communicated` [programIndicator]
+  - scope: Quantitative patient
+  - purpose: Distribution of normal / abnormal / do not know communication results.
+  - logic: Three count/share indicators by coded result option.
+  - dependsOn: waV4vVj6IIg
+- `POC - USLB - Referral rate` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of scans that resulted in referral.
+  - numerator: `#{AAEyjGeJDBp}`
+  - denominator: `#{OtspK3Hb14g}`
+  - dependsOn: AAEyjGeJDBp, OtspK3Hb14g
+- `POC - USLB - Hospital referral share` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of referrals that went to hospital.
+  - numerator: `#{iUbiSmdmCgX}`
+  - denominator: `#{AAEyjGeJDBp}`
+  - dependsOn: iUbiSmdmCgX, AAEyjGeJDBp
+- `POC - USLB - Specialist referral share` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of referrals sent to specialist physician.
+  - numerator: `#{G8h6umGmXGL}`
+  - denominator: `#{AAEyjGeJDBp}`
+  - dependsOn: G8h6umGmXGL, AAEyjGeJDBp
+- `POC - USLB - Additional imaging referral share` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of referrals sent for additional imaging.
+  - numerator: `#{mUHRP9lUz2u}`
+  - denominator: `#{AAEyjGeJDBp}`
+  - dependsOn: mUHRP9lUz2u, AAEyjGeJDBp
+- `POC - USLB - Planned cesarean rate per scan` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of scans leading to planned cesarean.
+  - numerator: `#{KgIqvvzBYoc}`
+  - denominator: `#{OtspK3Hb14g}`
+  - dependsOn: KgIqvvzBYoc, OtspK3Hb14g
+- `POC - USLB - Emergent cesarean rate per scan` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of scans leading to emergent cesarean.
+  - numerator: `#{BVvXkuqTi1q}`
+  - denominator: `#{OtspK3Hb14g}`
+  - dependsOn: BVvXkuqTi1q, OtspK3Hb14g
+- `POC - USLB - Fetal distress share among emergent cesareans` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Share of emergent cesareans attributed to fetal distress.
+  - numerator: `#{ISQzc0fXLlQ}`
+  - denominator: `#{BVvXkuqTi1q}`
+  - dependsOn: ISQzc0fXLlQ, BVvXkuqTi1q
+- `POC - USLB - Detected complication rates` [indicator]
+  - scope: Ultrasound logbook
+  - purpose: Rates for each detected complication outcome over total scans.
+  - numerator: `One indicator per detected complication DE`
+  - denominator: `#{OtspK3Hb14g}`
+  - dependsOn: kI4LTYZQWhc, noe76vlG8kd, KVAHfYPLeLR, hXRzid66BUw, bw7Bywc9LFT, kh18gdWtwXT, OtspK3Hb14g
+- `POC - MWLB - Preterm vaginal share` [indicator]
+  - scope: Maternity logbook
+  - purpose: Share of vaginal deliveries recorded as preterm.
+  - numerator: `#{AMlXMmAfnW7}`
+  - denominator: `#{teJ972S0TMK}`
+  - dependsOn: AMlXMmAfnW7, teJ972S0TMK
+
+## Blocked or Needs Design Decision
+
+- `Tracker test scores`
+  - blocker: The merged test stage stores question responses only. There is no answer-key DE, score DE, or derived total score DE live.
+  - blocked indicators: Pre-test mean score, Post-test mean score, Mean score improvement, Share of trainees with score improvement above threshold
+  - recommended fix: Add stored total score DEs for pre-test and post-test, or add a scoring service/program rule workflow outside the form UI.
+  - dependsOn: EdIWABOG6de, AHuMaKKhez8, QmNzObupIn1, uqKtqWs55rj, Yu8CodahFMn, gXm3hAhJuL1, G203pdKy1Hq, GcxBUorY0ju, dUt8rh8V7YP, yTVOlcI4j7J, Ga2AQNKz3Wy, UgVFVyDJcKk, vDdzgEPBzt0, kQpda0s7ZBW, GnsHwu4wnXq, ypYu1g25aZF, CK0EHBbMaX1, wOdsKuJXsSd, kVsC2ou7Ujg, gcAwhuAbYqa, CBOEKMU0KvX
+- `Qualitative surveys`
+  - blocker: The live qualitative tools contain long-text narrative fields only. There is no coded sentiment or theme field live.
+  - blocked indicators: Sentiment distribution, Theme frequency, Negative sentiment rate
+  - recommended fix: Add coded sentiment/theme DEs or classify text externally and write results back to DHIS2.
+- `Quantitative midwife`
+  - blocker: Most Likert-style responses are stored as text codes, not numeric values. Straight averages need explicit ordinal mapping, not raw aggregation.
+  - blocked indicators: Mean confidence score across all items, Mean management-change frequency, Mean current-use frequency, Mean overall opinion score
+  - recommended fix: Either convert option codes to numeric ordinals in stored values, or create indicator-specific code-group proportions instead of means.
+- `Quantitative patient`
+  - blocker: Satisfaction, anxiety, confidence, and recommendation dimensions use text-coded option sets rather than numeric storage.
+  - blocked indicators: Mean satisfaction with ultrasound today, Mean satisfaction with care today, Mean anxiety before scan, Mean anxiety during scan, Mean confidence pregnancy healthy
+  - recommended fix: Use top-box / low-box shares now, or migrate ordinal option codes to numeric values for mean-score analytics.
+- `Maternity logbook`
+  - blocker: The live dataset does not contain total planned cesareans, total emergent cesareans, or total births across all delivery modes. It stores counts by reason only.
+  - blocked indicators: Cesarean section rate, PPH rate over all births, NICU admission rate over all births
+  - recommended fix: Add explicit total planned cesarean, total emergent cesarean, and total births DEs if those rates are required.
+
+## Immediate Build Order
+
+- Build classic indicators for the ultrasound logbook first. Those use stable aggregate DEs and have the least implementation risk.
+- Build tracker program indicators next for submission counts and OSCE rubric performance.
+- Build boolean-share program indicators for IPDCF and the quantitative surveys before attempting any mean-score analytics on text-coded option sets.
+- Defer test scoring, qualitative sentiment/theme indicators, and maternity total-delivery rates until the required source fields exist live.

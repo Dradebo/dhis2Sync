@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-03-11T13:53:16Z",
+  "action": "create safe program indicators on live QA instance",
+  "created": [
+    {
+      "id": "rN6doLGgFRR",
+      "name": "POC - Course Assessment - Response volume",
+      "code": "POC_PI_COURSE_RESPONSE_VOLUME"
+    },
+    {
+      "id": "Y9XTPb8pKkB",
+      "name": "POC - Course Assessment - Mean score",
+      "code": "POC_PI_COURSE_MEAN_SCORE"
+    },
+    {
+      "id": "dfR1GNRUG9p",
+      "name": "POC - Course Assessment - Mean score percentage",
+      "code": "POC_PI_COURSE_MEAN_SCORE_PERCENT"
+    },
+    {
+      "id": "RylWgYo6hMd",
+      "name": "POC - Tracker - Pre-test submissions",
+      "code": "POC_PI_TRACKER_PRETEST_COUNT"
+    },
+    {
+      "id": "eFaQSjgPAqG",
+      "name": "POC - Tracker - Post-test submissions",
+      "code": "POC_PI_TRACKER_POSTTEST_COUNT"
+    },
+    {
+      "id": "MvqD37wwf64",
+      "name": "POC - Tracker - OSCE evaluation count",
+      "code": "POC_PI_TRACKER_OSCE_COUNT"
+    },
+    {
+      "id": "hzjIJjzih0w",
+      "name": "POC - Tracker - OSCE mean score",
+      "code": "POC_PI_TRACKER_OSCE_MEAN_SCORE"
+    },
+    {
+      "id": "vMPEk6zlD1Z",
+      "name": "POC - Tracker - OSCE score percentage",
+      "code": "POC_PI_TRACKER_OSCE_SCORE_PERCENT"
+    },
+    {
+      "id": "wjdV3oZS5Nn",
+      "name": "POC - IPDCF - Reviewed records",
+      "code": "POC_PI_IPDCF_REVIEWED_RECORDS"
+    },
+    {
+      "id": "e0O2uoNxSUt",
+      "name": "POC - IPDCF - Mean scans per reviewed record",
+      "code": "POC_PI_IPDCF_MEAN_SCANS"
+    },
+    {
+      "id": "v40WzxId3Qy",
+      "name": "POC - IPDCF - Records with ultrasound use",
+      "code": "POC_PI_IPDCF_RECORDS_WITH_US"
+    },
+    {
+      "id": "fqbrJtHku63",
+      "name": "POC - Qualitative Midwife Survey - Response volume",
+      "code": "POC_PI_QLM_RESPONSE_VOLUME"
+    },
+    {
+      "id": "mX0fEMgsT7h",
+      "name": "POC - Qualitative Patient Survey - Response volume",
+      "code": "POC_PI_QLP_RESPONSE_VOLUME"
+    },
+    {
+      "id": "a8MC3iX2bH6",
+      "name": "POC - Quantitative Midwife Survey - Response volume",
+      "code": "POC_PI_QMW_RESPONSE_VOLUME"
+    },
+    {
+      "id": "L1xpAEZOQx5",
+      "name": "POC - Quantitative Patient Survey - Response volume",
+      "code": "POC_PI_QPT_RESPONSE_VOLUME"
+    }
+  ],
+  "notes": [
+    "Created via POST /api/programIndicators using EVENT analytics only.",
+    "This first batch intentionally excludes option-code and boolean-share logic to avoid value-encoding assumptions."
+  ]
+}

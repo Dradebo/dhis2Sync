@@ -1,0 +1,10 @@
+id,name,description,program-id,program-name,sortOrder,executionDateLabel,repeatable,generatedByEnrollmentDate,validationStrategy,style-color,style-icon,displayGenerateEventBox,autoGenerateEvent
+"IbTUtwOtAv9","POCUS - Course Assessment","","vIlDkm2XZ47","POCUS - Course Assessment","","","false","false","ON_UPDATE_AND_INSERT","","","true","true"
+"P6RW7ZCku9T","Post-test","","l2ID8Y8XC3M","POCUS Trainee Progress Tracker","","Post-test date","false","false","ON_COMPLETE","","","true","true"
+"PKSwRZ8G4B6","Pretest","","l2ID8Y8XC3M","POCUS Trainee Progress Tracker","","Pretest date","false","false","ON_COMPLETE","","","true","true"
+"W59n2jjtC96","POCUS - Qualitative Midwife Survey","","ZAoGcrlSMJ8","POCUS - Qualitative Midwife Survey","","","false","false","ON_UPDATE_AND_INSERT","","","true","true"
+"ZqHWdbIE9f5","OSCE Evaluation","","l2ID8Y8XC3M","POCUS Trainee Progress Tracker","","OSCE Evaluation date","false","false","ON_COMPLETE","","","true","true"
+"rEEiNX9vsPu","POCUS - Qualitative Patient Survey","","UbTzr1GOEvp","POCUS - Qualitative Patient Survey","","","false","false","ON_UPDATE_AND_INSERT","","","true","true"
+"tT75nSXNpoz","POCUS - Individual Patient Data Collection Form","","sRT2req8SUi","POCUS - Individual Patient Data Collection Form","","","false","false","ON_COMPLETE","","","true","true"
+"u8uTN2UL2cC","POCUS - Quantitative Patient Survey","","fkKwvjpL9lL","POCUS - Quantitative Patient Survey","","","false","false","ON_UPDATE_AND_INSERT","","","true","true"
+"x1b6OtRwhHp","POCUS - Quantitative Midwife Survey","","qd0vN0vV8G1","POCUS - Quantitative Midwife Survey","","","false","false","ON_UPDATE_AND_INSERT","","","true","true"

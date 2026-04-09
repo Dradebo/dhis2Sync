@@ -1,0 +1,88 @@
+{
+  "program": {
+    "name": "POCUS - Qualitative Midwife Survey",
+    "programType": "WITHOUT_REGISTRATION",
+    "id": "ZAoGcrlSMJ8",
+    "programStages": [
+      {
+        "name": "POCUS - Qualitative Midwife Survey",
+        "programStageDataElements": [
+          {
+            "dataElement": {
+              "name": "POC - QLMS - 1. Outcome Story",
+              "shortName": "POC - QLMS - 1. Outcome Story",
+              "formName": "Could you provide a story of when using POCUS changed the clinical outcome for a patient? ",
+              "valueType": "LONG_TEXT",
+              "id": "lIeqGN7ecnU",
+              "categoryCombo": {
+                "name": "default",
+                "id": "bjDvmb4bfuf"
+              }
+            },
+            "compulsory": false,
+            "sortOrder": 1
+          },
+          {
+            "dataElement": {
+              "name": "POC - QLMS - 2. POCUS Experience",
+              "shortName": "POC - QLMS - 2. POCUS Experience",
+              "formName": "In your own words, what has your experience with POCUS been like so far? ",
+              "valueType": "LONG_TEXT",
+              "id": "p0A0SFcicat",
+              "categoryCombo": {
+                "name": "default",
+                "id": "bjDvmb4bfuf"
+              }
+            },
+            "compulsory": false,
+            "sortOrder": 2
+          }
+        ],
+        "dataEntryForm": {
+          "name": "POCUS - Form - POCUS - Qualitative Midwife Survey",
+          "lastUpdated": "2026-03-11T14:44:24.722",
+          "id": "uRIxNh34kd5"
+        },
+        "id": "W59n2jjtC96"
+      }
+    ]
+  },
+  "indicator": {
+    "programIndicators": [
+      {
+        "code": "POC_PI_QLM_RESPONSE_VOLUME",
+        "name": "POC - Qualitative Midwife Survey - Response volume",
+        "shortName": "POC QL midwife responses",
+        "aggregationType": "COUNT",
+        "program": {
+          "name": "POCUS - Qualitative Midwife Survey",
+          "id": "ZAoGcrlSMJ8"
+        },
+        "expression": "V{event_count}",
+        "analyticsType": "EVENT",
+        "id": "fqbrJtHku63"
+      }
+    ]
+  },
+  "benchmark": {
+    "cacheVerification": {
+      "fetchedDirectlyFrom": "https://dev-dhis2.seedglobalhealth.org/api/dataEntryForms/uRIxNh34kd5",
+      "cacheControl": [
+        "no-cache",
+        "Pragma: no-cache"
+      ],
+      "verifiedAt": "2026-03-11T14:44:24Z"
+    },
+    "inputTreatment": {
+      "entryFieldTagStored": "input",
+      "entryFieldClass": "entryfield",
+      "tableLayout": "fixed",
+      "tableMinWidthPx": 0,
+      "questionColumnWidthPct": 42,
+      "responseColumnWidthPct": 58,
+      "horizontalScrollExpected": false,
+      "controlsUseFullCellWidth": true,
+      "expectedUIBehavior": "DHIS2 should render both response controls fully within the visible response column, without horizontal table scrolling, clipping, or progressive reveal while typing."
+    }
+  }
+}

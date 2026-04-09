@@ -1,0 +1,16 @@
+{
+  "name": "POCUS - Quantitative Midwife Survey",
+  "programRuleVariables": [
+    {
+      "name": "PRV_QM_CURRENT_USE_FREQUENCY",
+      "dataElement": {
+        "name": "POC - Midwife: Current POCUS use frequency",
+        "id": "UU1DatgAJTn"
+      },
+      "useCodeForOptionSet": true,
+      "id": "cKgUNGqA7Nr",
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM"
+    }
+  ],
+  "id": "qd0vN0vV8G1"
+}
